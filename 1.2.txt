@@ -1,0 +1,2827 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Chinchanachokchai, S
+   Thontirawong, P
+   Chinchanachokchai, P
+AF Chinchanachokchai, Sydney
+   Thontirawong, Pipat
+   Chinchanachokchai, Punjaporn
+TI A tale of two recommender systems: The moderating role of consumer
+   expertise on artificial intelligence based product recommendations
+SO JOURNAL OF RETAILING AND CONSUMER SERVICES
+LA English
+DT Article
+DE Artificial intelligence; Recommender systems; Expertise; Machine
+   learning; Algorithm; Consumer knowledge
+ID VARIETY-SEEKING; INFORMATION; KNOWLEDGE
+AB Recommender systems are used in e-Commerce websites to make product recommendations or deliver personalized content to users. We constructed a beer recommendation program using review data from existing online community to test the hypotheses. This research aims to bridge the gap between marketing and computer science by investigating the moderating effects of consumer knowledge (expertise) on the performance and evaluation of two widely-used recommendation systems - user-based collaborative filtering and content-based. The results show that expert consumers prefer user-based collaborative filtering systems, whereas there is no difference between the two systems among novice consumers. Theoretical and managerial implications are discussed.
+C1 [Chinchanachokchai, Sydney] Univ Akron, Polsky 569D, Akron, OH 44325 USA.
+   [Thontirawong, Pipat] Dataginjo LLC, 3316 Buckhaven Dr, Richfield, OH 44286 USA.
+   [Chinchanachokchai, Punjaporn] Thammasat Business Sch, 99 Moo 18, Klongluang 12121, Pathum Thani, Thailand.
+C3 University System of Ohio; University of Akron; Thammasat University
+RP Chinchanachokchai, S (corresponding author), Univ Akron, Polsky 569D, Akron, OH 44325 USA.
+EM schinchana@uakron.edu; pipat.th@gmail.com; punjaporn@tbs.tu.ac.th
+RI Chinchanachokchai, Sydney/AAL-2689-2020
+OI Chinchanachokchai, Sydney/0000-0003-3967-5155
+NR 72
+TC 89
+Z9 101
+U1 2
+U2 180
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0969-6989
+EI 1873-1384
+J9 J RETAIL CONSUM SERV
+JI J. Retail. Consum. Serv.
+PD JUL
+PY 2021
+VL 61
+AR 102528
+DI 10.1016/j.jretconser.2021.102528
+EA MAR 2021
+PG 12
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA SL1QY
+UT WOS:000656695500006
+DA 2026-10-31
+ER
+
+PT J
+AU Ngai, EWT
+   Lee, MCM
+   Luo, M
+   Chan, PSL
+   Liang, TL
+AF Ngai, Eric W. T.
+   Lee, Maggie C. M.
+   Luo, Mei
+   Chan, Patrick S. L.
+   Liang, Tenglu
+TI An intelligent knowledge-based chatbot for customer service
+SO ELECTRONIC COMMERCE RESEARCH AND APPLICATIONS
+LA English
+DT Article
+DE Conversational agent; Chatbot; Knowledge-based system; System design;
+   Case analysis
+ID CONVERSATIONS; AL
+AB This study proposes an intelligent knowledge-based conversational agent system architecture to support customer services in e-commerce sales and marketing. A pilot implementation of a chatbot for customer services is reported in a leading women's intimate apparel manufacturing firm. The proposed system incorporates various emerging technologies, including web crawling, natural language processing, knowledge bases, and artificial intelligence. In this study, a prototype system is built in a real-world setting. The results of the system prototype evaluation are satisfactory and support the contention that the system is effective. The study also discusses the challenges and lessons learned during system implementation and the theoretical and managerial implications of this study.
+C1 [Ngai, Eric W. T.; Lee, Maggie C. M.; Chan, Patrick S. L.; Liang, Tenglu] Hong Kong Polytech Univ, Dept Management & Mkt, Kowloon, Hong Kong, Peoples R China.
+   [Luo, Mei] Lingnan Univ, Off Fac Business, Tuen Mun, Hong Kong, Peoples R China.
+C3 Hong Kong Polytechnic University; Lingnan University
+RP Ngai, EWT (corresponding author), Hong Kong Polytech Univ, Dept Management & Mkt, Kowloon, Hong Kong, Peoples R China.
+EM eric.ngai@polyu.edu.hk
+RI Ngai, Eric/ABC-2167-2020; Lee, Maggie/KOD-3846-2024
+FU Hong Kong Polytechnic University [ZVK9]
+FX The authors are grateful for the constructive comments of the referees
+   on an earlier version of this paper. The first author was supported in
+   part by The Hong Kong Polytechnic University under a grant number ZVK9.
+NR 49
+TC 86
+Z9 108
+U1 5
+U2 211
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 1567-4223
+EI 1873-7846
+J9 ELECTRON COMMER R A
+JI Electron. Commer. Res. Appl.
+PD NOV-DEC
+PY 2021
+VL 50
+AR 101098
+DI 10.1016/j.elerap.2021.101098
+EA NOV 2021
+PG 14
+WC Business; Computer Science, Information Systems; Computer Science,
+   Interdisciplinary Applications
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Computer Science
+GA YL7SA
+UT WOS:000746087800002
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT C
+AU Secundo, G
+   Spilotro, C
+   Del Vecchio, P
+AF Secundo, Giustina
+   Spilotro, Claudia
+   Del Vecchio, Pasquale
+BE Morales-Alonso, G
+   Schiuma, G
+TI AI-Driven Digital Platforms Powering Innovation Ecosystems: A Systematic
+   Literature Review for a Research Framework
+SO 19TH INTERNATIONAL FORUM ON KNOWLEDGE ASSET DYNAMICS, IFKAD 2024
+SE Proceedings IFKAD
+LA English
+DT Proceedings Paper
+CT 19th International Forum on Knowledge Assets Dynamics-IFKAD
+CY JUN 12-14, 2024
+CL Madrid, SPAIN
+DE Innovation ecosystems; startups; digital technologies; artificial
+   intelligence; digital platforms
+ID ENTREPRENEURSHIP
+AB In the age of digital transformation, the potential for collaboration is significantly enhanced by technologies that optimize decision-making processes, especially with the deployment of Artificial Intelligence (AI) technologies. This implies the value of constructing an AI-based innovation ecosystem. Thus, this study aims to explore how AI-based digital platforms and technologies are shaping innovation ecosystems, with a particular focus on startups. Employing a systematic literature review methodology, the study examines 244 relevant publications collected from the Scopus database. The findings of the study are synthesized into three main clusters: "Digital Technologies in the Innovation Ecosystem for generating Digital Entrepreneurship", "Digital Technologies in Innovation Ecosystems for addressing Circular Economy and Sustainability", and "Digital Tech and AI for Innovation Ecosystems: Implications for Business Models". Findings suggest that startups at the forefront of adopting AI, IoT, and blockchain are not just transforming their business models but are also leading the way in promoting a sustainable and interconnected digital future. The paper concludes with managerial implications, suggesting that a profound understanding and strategic implementation of digital platforms and advanced technologies within innovation ecosystems are crucial for optimizing decision-making processes in startups. It highlights the promise of these technologies in empowering startups to navigate complex ecosystems and create value that goes beyond economic gains, aligning with societal benefits and environmental sustainability.
+C1 [Secundo, Giustina; Spilotro, Claudia; Del Vecchio, Pasquale] Univ LUM Giuseppe Degennaro, Dept Engn, Str Statale 100, I-70010 Casamassima, BA, Italy.
+RP Spilotro, C (corresponding author), Univ LUM Giuseppe Degennaro, Dept Engn, Str Statale 100, I-70010 Casamassima, BA, Italy.
+RI DEL VECCHIO, PASQUALE/S-6616-2016; Spilotro, Claudia/LWI-9161-2024
+FU PNRR grants [CUP E53D23016450001]
+FX This paper provides a contribution to the research related to the
+   on-going research project "PRIN INSPIRE Digital Innovation EcoSystem
+   Development for the Circular Economy" (CUP E53D23016450001) funded by
+   PNRR grants.
+NR 36
+TC 0
+Z9 0
+U1 2
+U2 10
+PU IKAM-INST KNOWLEDGE ASSET MANAGEMENT
+PI MATERA
+PA VIA D SCHIAVONE 1, MATERA, MT 75100, ITALY
+SN 2280-787X
+BN 978-88-96687-17-8
+J9 PR IFKAD
+PY 2024
+BP 2068
+EP 2080
+PG 13
+WC Business; Computer Science, Interdisciplinary Applications; Information
+   Science & Library Science
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Business & Economics; Computer Science; Information Science & Library
+   Science
+GA BZ0FK
+UT WOS:001524978800139
+DA 2026-10-31
+ER
+
+PT J
+AU Zeqiri, A
+   Ben Youssef, A
+   Zahar, TM
+AF Zeqiri, Adelina
+   Ben Youssef, Adel
+   Zahar, Teja Maherzi
+TI The Role of Digital Tourism Platforms in Advancing Sustainable
+   Development Goals in the Industry 4.0 Era
+SO SUSTAINABILITY
+LA English
+DT Article
+DE digital platforms; tourism; sustainability; Industry 4.0; sustainable
+   travel
+ID CAPABILITIES; INNOVATION; ECONOMY; TRAVEL; RISE
+AB The intersection of digitalization and sustainability is reshaping the tourism industry, with digital platforms playing a transformative role in optimizing travel experiences while simultaneously influencing economic inclusivity, labor dynamics, and environmental responsibility. This paper explores how Industry 4.0 technologies-such as artificial intelligence (AI), big data, blockchain, virtual reality (VR), and the Internet of Things (IoT)-are integrated into digital tourism platforms, assessing their dual impact on sustainability and market structures. The study develops a conceptual framework around five key dimensions: market power and digital dependency, AI-driven automation and workforce transformation, innovation and digital inclusion, sustainability innovations, and data security and governance. While digital platforms enhance personalization, operational efficiency, and eco-conscious travel, they also reinforce economic disparities, monopolization, and regulatory challenges, raising concerns related to SDGs such as SDG 1 (No Poverty), SDG 5 (Gender Equality), SDG 8 (Decent Work and Economic Growth), SDG 9 (Industry, Innovation and Infrastructure), SDG 10 (Reduced Inequalities), SDG 12 (Responsible Consumption, and Production), SDG 13 (Climate Action), and SDG 16 (Peace, Justice, and Strong Institutions). The study highlights the need for equitable governance frameworks to mitigate risks associated with AI-driven monopolization, algorithmic bias, and data privacy violations while ensuring digital accessibility for small and medium-sized enterprises (SMEs). The findings contribute to ongoing discussions on platform economics, digital governance, and sustainable tourism transformation, offering policy and managerial implications for fostering an inclusive and environmentally responsible tourism industry.
+C1 [Zeqiri, Adelina; Ben Youssef, Adel] Univ Cote Azur, Ctr Natl Rech Sci CNRS, Grp Rech Droit Econ Gest GREDEG, EUR ELMI 24, Ave Diables Bleus, F-06300 Nice, France.
+   [Zahar, Teja Maherzi] Univ Tunis, Tunis Higher Inst Management, Tunis 1007, Tunisia.
+C3 Universite Cote d'Azur; Centre National de la Recherche Scientifique
+   (CNRS); Universite de Tunis
+RP Zeqiri, A (corresponding author), Univ Cote Azur, Ctr Natl Rech Sci CNRS, Grp Rech Droit Econ Gest GREDEG, EUR ELMI 24, Ave Diables Bleus, F-06300 Nice, France.
+EM adelina.zeqiri@univ-cotedazur.fr; adel.ben-youssef@univ-cotedazur.fr;
+   tejamaherzi@gmail.com
+RI BEN YOUSSEF, Adel/KHT-6378-2024
+OI BEN YOUSSEF, Adel/0000-0003-1905-2663; Zeqiri,
+   Adelina/0000-0002-8255-3033
+NR 84
+TC 60
+Z9 70
+U1 44
+U2 154
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR 14
+PY 2025
+VL 17
+IS 8
+AR 3482
+DI 10.3390/su17083482
+PG 24
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 1XB5U
+UT WOS:001475700400001
+OA gold
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Bostan, I
+   Morariu, A
+   Lazar, CM
+AF Bostan, Ionel
+   Morariu, Alunica
+   Lazar, Cristina Mihaela
+TI Quantitative and Qualitative Implications of AI Adoption for HRM in
+   Last-Mile E-Commerce Delivery: A Systematic Review
+SO JOURNAL OF EAST EUROPEAN MANAGEMENT STUDIES
+LA English
+DT Article
+DE artificial intelligence; e-commerce; last-mile delivery; human resource
+   management; algorithmic management; workforce transformation and
+   impacts; L81; L86; M12; M15; O33
+ID ALGORITHMIC MANAGEMENT; BIG DATA; OPPORTUNITIES; METHODOLOGY; CHALLENGES
+AB This systematic review examines the managerial implications of Artificial Intelligence (AI) adoption in last-mile e-commerce delivery, with a particular focus on human resource management (HRM). Based on 200 Web of Science-indexed studies (2013-2025), the evidence confirms substantial operational gains, including improvements in delivery speed (+15-32%), cost savings (+8-25%), fleet utilization (+10-18%), and workforce-allocation accuracy (+12-20%). However, qualitative findings also reveal challenges related to job redesign, surveillance pressures, shifts in employee motivation, and workplace inclusion. The review introduces an integrated framework that bridges logistics and HRM, highlighting the trade-offs between efficiency and employee well-being. For managers, successful implementation depends on a human-centered approach to AI adoption, transparent performance metrics, and workforce upskilling, while policymakers must ensure context-sensitive governance.
+C1 [Bostan, Ionel; Morariu, Alunica] Stefan cel Mare Univ, Fac Law & Adm Sci, Suceava 720229, Romania.
+   [Lazar, Cristina Mihaela] Ovidius Univ, Fac Econ Sci, Constanta 900527, Romania.
+C3 Stefan cel Mare University of Suceava; Ovidius University
+RP Bostan, I (corresponding author), Stefan cel Mare Univ, Fac Law & Adm Sci, Suceava 720229, Romania.
+EM ionel.bostan@fdsa.usv.ro
+RI BOSTAN, Ionel/H-9484-2012
+FX Not applicable.
+NR 68
+TC 0
+Z9 0
+U1 12
+U2 12
+PU IMR PRESS
+PI SINGAPORE
+PA #07-07, 151 CHIN SWEE ROAD, MANHATTAN HOUSE, SINGAPORE, SINGAPORE
+SN 0949-6181
+EI 1862-0019
+J9 J E EUR MANAG STUD
+JI J. East Eur. Manag. Stud.
+PD JUN 29
+PY 2026
+VL 31
+IS 3
+AR 46188
+DI 10.31083/JEEMS46188
+PG 16
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA KP9PG
+UT WOS:001812819300002
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Teixeira, N
+AF Teixeira, Natalia
+TI Green digital finance and new quality productive forces: bridging
+   technological innovation and sustainable productivity
+SO CHINA FINANCE REVIEW INTERNATIONAL
+LA English
+DT Review; Early Access
+DE Artificial intelligence in green finance; Blockchain and ESG; Fintech
+   and sustainability; Green digital finance; New quality productive
+   forces; Sustainable financial innovation
+ID ARTIFICIAL-INTELLIGENCE
+AB Purpose-This study critically reviews the emerging literature on green digital finance, focusing on the interplay between digital technologies and sustainable financial transformation. This review examines four key domains (blockchain, artificial intelligence, big data and digital platforms) and analyses their potential contributions to green finance as well as associated risks. A conceptual framework is proposed to illustrate how digital innovations, supported by appropriate institutional contexts, can foster new quality productive forces. The study identifies major research gaps, particularly the lack of empirical assessments, the need for harmonised governance mechanisms and the limited engagement with behavioural dynamics. Policy and managerial implications are outlined, with strategic recommendations for regulators, financial institutions, platform providers and development agencies. The paper concludes by highlighting directions for future interdisciplinary research and practical frameworks to align green finance with technological transformation and sustainable productivity. Additionally, the work contributes to the ongoing debate on the emergence of new quality productive forces, analysing how green digital finance can act as a catalyst for sustainable economic transformation through technological innovation and institutional realignment. Design/methodology/approach-The paper adopts a critical literature review methodology, systematically analysing peer-reviewed studies and policy documents on green digital finance across four technological domains. A conceptual framework is developed to structure the relationship between technological tools, institutional enablers and productive transformation. The review is complemented by a structured research agenda and a matrix of stakeholder-specific implications. Findings-The review identifies four key technological drivers of green digital finance and highlights both their transformative potential and systemic risks. It finds that blockchain and AI can support traceability and automation, but face governance and bias concerns. Big data and platforms offer behavioural and analytical advantages, yet pose challenges in terms of privacy, data quality and accountability. The study concludes that green digital finance can catalyse new productive forces if supported by institutional innovation, inclusive design and standardised evaluation metrics.-Originality/value-This paper is among the first to systematically link green digital finance to the formation of new quality productive forces, providing both a conceptual framework and a policy-oriented synthesis of technological developments. Unlike prior reviews, it integrates critical reflections on governance, behavioural factors and empirical gaps, offering a structured research and policy agenda with relevance for China and other emerging economies.
+C1 [Teixeira, Natalia] ISG, Business & Econ Sch, Lisbon, Portugal.
+   [Teixeira, Natalia] CEFAGE, Evora, Portugal.
+   [Teixeira, Natalia] CIGEST, Lisbon, Portugal.
+RP Teixeira, N (corresponding author), ISG, Business & Econ Sch, Lisbon, Portugal.; Teixeira, N (corresponding author), CEFAGE, Evora, Portugal.; Teixeira, N (corresponding author), CIGEST, Lisbon, Portugal.
+EM natalia.teixeira@isg.pt
+RI Teixeira, Natália/GWC-1296-2022
+NR 132
+TC 8
+Z9 9
+U1 11
+U2 18
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 2044-1398
+EI 2044-1401
+J9 CHINA FINANC REV INT
+JI China Financ. Rev. Int.
+PD 2026 MAR 25
+PY 2026
+DI 10.1108/CFRI-06-2025-0357
+EA MAR 2026
+PG 27
+WC Business, Finance
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA FM8UK
+UT WOS:001722527600001
+DA 2026-10-31
+ER
+
+PT J
+AU Ragmoun, W
+   Aloulou, WJ
+AF Ragmoun, Wided
+   Aloulou, Wassim J.
+TI Artificial Intelligence Capabilities, Sustainable Innovation and SMEs'
+   Resilience: A Serial-Parallel Mediation Model of Dynamic and Digital
+   Platform Capabilities
+SO SUSTAINABILITY
+LA English
+DT Article
+DE artificial intelligence capabilities; digital platform capabilities;
+   dynamic capabilities; resilience; sustainable innovation; small and
+   medium enterprises
+ID PLS-SEM
+AB The development of digital capability for resilience remains a major challenge for small and medium-sized enterprises (SMEs). Drawing on dynamic capability theory (DCT), this research develops and tests a model linking artificial intelligence capabilities (AIC), digital platform capabilities (DPC), sustainable innovation (SI) and SME resilience (R). The data were collected from 321 Saudi SMEs and analysed using SmartPLS for structural equation modelling. Findings confirm AIC's mediating effect on both SI and R. Additionally, the results support the conclusion that the DPC developed through AI mediates only the relationship between AIC and SI. Moreover, the sequential parallel mediating model confirms the complementary roles of DPC and dynamic capabilities in linking AIC to SI and R. The validated model offers a practical framework for operations managers seeking to enhance resilience and sustainability and to extend this effect to the corresponding mechanisms linking AIC, SI, and R. In fact, this study clarifies a digital capability pathway in SMEs. In terms of managerial implications, it highlights the importance of AI-driven capabilities as a strategic priority. However, the use of cross-sectional data and a sectoral scope can limit the research contributions and suggest new directions for future longitudinal and cross-country research.
+C1 [Ragmoun, Wided] Qassim Univ, Coll Business & Econ, Dept Business Adm, Buraydah 51452, Saudi Arabia.
+   [Aloulou, Wassim J.] Imam Mohammad Ibn Saud Islamic Univ IMSIU, Coll Business, Dept Business Adm, Riyadh 11564, Saudi Arabia.
+C3 Qassim University; Imam Mohammad Ibn Saud Islamic University (IMSIU)
+RP Aloulou, WJ (corresponding author), Imam Mohammad Ibn Saud Islamic Univ IMSIU, Coll Business, Dept Business Adm, Riyadh 11564, Saudi Arabia.
+EM w.ragmoun@qu.edu.sa; wjaloulou@imamu.edu.sa
+RI Ragmoun, wided/ABC-7841-2022; Aloulou, Wassim/D-6754-2018
+FU Deanship of Scientific Research at Imam Mohammad Ibn Saud Islamic
+   University (IMSIU) [IMSIU-DDRSP2604]
+FX This work was supported and funded by the Deanship of Scientific
+   Research at Imam Mohammad Ibn Saud Islamic University (IMSIU) (grant
+   number IMSIU-DDRSP2604).
+NR 127
+TC 1
+Z9 1
+U1 18
+U2 18
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR 27
+PY 2026
+VL 18
+IS 9
+AR 4320
+DI 10.3390/su18094320
+PG 27
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA HW0IE
+UT WOS:001764030100001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Song, F
+   Xu, YH
+   Chen, H
+   Zhang, KP
+AF Song, Fei (Sophie)
+   Xu, Yuhang
+   Chen, Heng
+   Zhang, Kunpeng
+TI Better to deliver tomorrow morning than late today? The time-of-day
+   effect in customer perception of online sellers' logistics service
+   quality
+SO TRANSPORTATION JOURNAL
+LA English
+DT Article
+DE e-commerce; large sample; logistics service quality; machine learning;
+   time-of-day effect
+ID CIRCADIAN TYPOLOGY; EGO DEPLETION; SELF-CONTROL; LAST MILE;
+   SATISFACTION; MODEL; PERFORMANCE; CONVENIENCE; CONSEQUENCES; DRIVERS
+AB Drawing upon energy depletion theory and expectancy disconfirmation theory, this study aims to zoom in on the effect of delivery time on customer perception of online seller logistics service quality (LSQ). We conjecture that customer rating of LSQ will vary depending on the delivery time in a day (i.e., the time-of-day effect). With a large sample consisting of more than 42 million orders from Alibaba, the results from mixed-effects ordered logit model corroborate the time-of-day effect and that promised delivery service interacts with the time-of-day effect by strengthening it. Following that, machine learning techniques are employed to quantify the importance of the different predictors and results show that the time-of-day effect is the most important predictor. The study reveals a new time-related attribute, contributes to the LSQ framework, and has important managerial implications for practitioners.
+C1 [Song, Fei (Sophie)] Bowling Green State Univ, Schmidthorst Coll Business, Dept Management, Bowling Green, OH 43403 USA.
+   [Xu, Yuhang] Bowling Green State Univ, Schmidthorst Coll Business, Dept Appl Stat & Operat Res, Bowling Green, OH USA.
+   [Chen, Heng] Univ Nebraska Lincoln, Coll Business, Dept Supply Chain Management & Analyt, Lincoln, NE USA.
+   [Zhang, Kunpeng] Univ Maryland, Robert H Smith Sch Business, Dept Decis Operat & Informat Technol, College Pk, MD USA.
+C3 University System of Ohio; Bowling Green State University; University
+   System of Ohio; Bowling Green State University; University of Nebraska
+   System; University of Nebraska Lincoln; University System of Maryland;
+   University of Maryland College Park
+RP Song, F (corresponding author), Bowling Green State Univ, Schmidthorst Coll Business, Dept Management, Bowling Green, OH 43403 USA.
+EM feisong@bgsu.edu
+RI Chen, Heng/MNO-3689-2025; Xu, Yuhang/KPA-7657-2024
+OI Song, Fei/0000-0003-3144-0132
+NR 81
+TC 9
+Z9 10
+U1 6
+U2 32
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0041-1612
+EI 2157-328X
+J9 TRANSPORT J
+JI Transp. J.
+PD FAL
+PY 2024
+VL 63
+IS 4
+BP 263
+EP 278
+DI 10.1002/tjo3.12017
+PG 16
+WC Management; Transportation
+WE Social Science Citation Index (SSCI)
+SC Business & Economics; Transportation
+GA K0W6R
+UT WOS:001341180300002
+OA hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Anas, M
+   Majdouline, A
+   Hasnaa, G
+AF Anas, Moukrim
+   Majdouline, Attaoui
+   Hasnaa, Gaber
+BE Jawab, F
+TI Enhancing E-Commerce Loyalty with AI Chatbots: Unlocking the Power of
+   Reliability, Trust, and Satisfaction
+SO 2025 16TH INTERNATIONAL CONFERENCE ON LOGISTICS AND SUPPLY CHAIN
+   MANAGEMENT, LOGISTIQUA
+SE International Conference on Logistics
+LA English
+DT Proceedings Paper
+CT 16th International Conference on Logistics and Supply Chain
+   Management-LOGISTIQUA
+CY MAY 28-30, 2025
+CL MOROCCO
+SP Institute of Electrical and Electronics Engineers Inc
+DE Artificial Intelligence; Chatbot; Customer Loyalty; Satisfaction; Trust;
+   E-Commerce; Recession; Inflation; SEM
+ID SERVICE QUALITY; CUSTOMER; MODEL; PERCEPTIONS; COMMITMENT
+AB In a global economic context characterized by recession and inflationary pressures, this study examines the impact of artificial intelligence (AI)-based chatbot reliability on customer loyalty in the e-commerce sector. Emphasizing the strategic role of intelligent service practices, it explores how the perceived reliability of AI chatbots can enhance customer experience and contribute to maintaining firms' competitiveness during periods of economic uncertainty. The study further investigates the mediating effects of trust and satisfaction in this relationship. Based on data collected from 210 online shoppers and analyzed through structural equation modeling (SEM), the findings reveal that chatbot reliability significantly strengthens both customer trust and satisfaction. Although trust positively influences satisfaction, it does not directly lead to loyalty. Mediation analysis using bootstrapping techniques confirms that satisfaction fully mediates the relationship between chatbot reliability and loyalty. These results offer valuable managerial implications for firms investing in intelligent digital solutions, while also contributing to the theoretical understanding of AI-enhanced customer service models.
+C1 [Anas, Moukrim; Majdouline, Attaoui; Hasnaa, Gaber] Hassan II Univ, ENCG, Lab Prospect Res Econ & Management, Casablanca, Morocco.
+C3 Hassan II University of Casablanca
+RP Anas, M (corresponding author), Hassan II Univ, ENCG, Lab Prospect Res Econ & Management, Casablanca, Morocco.
+OI attaoui, majdouline/0009-0001-8124-3420
+NR 65
+TC 0
+Z9 0
+U1 13
+U2 30
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 2166-7349
+EI 2166-7373
+BN 979-8-3315-5313-5; 979-8-3315-5312-8
+J9 I CONF LOGISTICS
+PY 2025
+BP 304
+EP +
+DI 10.1109/LOGISTIQUA66323.2025.11122759
+PG 9
+WC Engineering, Industrial; Management; Operations Research & Management
+   Science
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Engineering; Business & Economics; Operations Research & Management
+   Science
+GA BZ4QU
+UT WOS:001586065100039
+DA 2026-10-31
+ER
+
+PT C
+AU Khoa, BT
+   Oanh, NTT
+   Uyen, VTT
+   Dung, DCH
+AF Bui Thanh Khoa
+   Nguyen Thi Trang Oanh
+   Vo Thi Thao Uyen
+   Dang Cuu Hanh Dung
+BE Somani, AK
+   Mundra, A
+   Doss, R
+   Bhattacharya, S
+TI Customer Loyalty in the Covid-19 Pandemic: The Application of Machine
+   Learning in Survey Data
+SO SMART SYSTEMS: INNOVATIONS IN COMPUTING (SSIC 2021)
+SE Smart Innovation Systems and Technologies
+LA English
+DT Proceedings Paper
+CT 3rd International Conference on Smart Systems - Innovations in Computing
+   (SSIC)
+CY JAN 22-23, 2021
+CL ELECTR NETWORK
+ID SERVICE QUALITY; PERCEIVED RISK; ETHNOCENTRISM; SATISFACTION; TRUST
+AB E-commerce has brought many benefits to businesses and customers. However, the online market's fierce competition is also pressure for businesses, especially when the electronic marketplace (e-marketplace) is launched. The competition takes place in e-marketplace not only between brands but also between foreign and domestic businesses. This study is aimed to explore the effects of trust, customer ethnocentrism, service quality, and perceived risk on customer loyalty. The mixed-method research was applied to archive the research objective. Based on the machine learning computation, which became more popular and gained significant traction in the research world, the result showed that trust, ethnocentrism, and service quality positively impacted customer loyalty; perceived risk negatively affected customer loyalty toward domestic products on the e-marketplace in the Covid-19 pandemic. Some managerial implications were also proposed based on the research result.
+C1 [Bui Thanh Khoa; Nguyen Thi Trang Oanh; Vo Thi Thao Uyen; Dang Cuu Hanh Dung] Ind Univ Ho Chi Minh City, Ho Chi Minh City, Vietnam.
+C3 Industrial University of Ho Chi Minh City
+RP Khoa, BT (corresponding author), Ind Univ Ho Chi Minh City, Ho Chi Minh City, Vietnam.
+EM buithanhkhoa@iuh.edu.vn
+RI Bui Thanh, Khoa/AAN-5873-2020
+OI Bui Thanh, Khoa/0000-0002-9878-2164
+NR 37
+TC 9
+Z9 10
+U1 0
+U2 6
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 2190-3018
+EI 2190-3026
+BN 978-981-16-2877-1; 978-981-16-2876-4
+J9 SMART INNOV SYST TEC
+PY 2022
+VL 235
+BP 419
+EP 429
+DI 10.1007/978-981-16-2877-1_38
+PG 11
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BT0TQ
+UT WOS:000792444300036
+DA 2026-10-31
+ER
+
+PT J
+AU Hari, H
+   Iyer, R
+   Sampat, B
+AF Hari, Harinder
+   Iyer, Radha
+   Sampat, Brinda
+TI Customer Brand Engagement through Chatbots on Bank Websites- Examining
+   the Antecedents and Consequences
+SO INTERNATIONAL JOURNAL OF HUMAN-COMPUTER INTERACTION
+LA English
+DT Article
+ID E-COMMERCE; MODERATING ROLE; SOCIAL MEDIA; PERSONAL INNOVATIVENESS;
+   ARTIFICIAL-INTELLIGENCE; AUGMENTED REALITY; USAGE INTENTION; USER
+   ACCEPTANCE; PERCEIVED EASE; ADOPTION
+AB Chatbots are virtual conversation agents that offer innovative features to connect with customers and thus offer a promising avenue to engage customers. Currently many private and nationalized banks are deploying chatbots for connecting and communicating with customers. This technology is expected to dominate the banking sector in the future by improving customer service. However, the success of banking chatbots will be effective when customers are satisfied with the chatbots and engage in using them. To probe in to the question, this study investigates the antecedents and consequences of customer brand engagement in using banking chatbots, with the lens of diffusion of innovation theory. The antecedents include interactivity, time convenience, compatibility, complexity, observability, and trialability. The consequences are satisfaction with the brand experience and customer brand usage intention. The theorized model has been validated with 470 Indian banking chatbot customers usable responses. The results suggest that trialability, compatibility, and interactivity positively influence customer brand engagement through a chatbot, thereby influencing satisfaction with the brand experience and customer brand usage intention. The paper presents theoretical and managerial implications which enable banks to strengthen customer engagement, satisfaction and brand usage intention through chatbots.
+C1 [Hari, Harinder] NMIMS Univ, Sch Management, Mumbai, Maharashtra, India.
+   [Iyer, Radha] Somaiya Vidyavihar Univ, KJ Somaiya Inst Management, Mumbai, Maharashtra, India.
+   [Sampat, Brinda] NMIMS Univ, NMIMS Global Access Sch Continuing Educ, Mumbai, Maharashtra, India.
+C3 SVKM's NMIMS (Deemed to be University); Somaiya Vidyavihar University; K
+   J Somaiya Institute of Management; SVKM's NMIMS (Deemed to be
+   University)
+RP Hari, H (corresponding author), NMIMS Univ, Sch Management, Mumbai, Maharashtra, India.
+EM harinderhari14@gmail.com; radhaiyer@somaiya.edu
+RI Sampat, PhD, Brinda/AAC-8947-2022; Hari, Harinder/ADW-2288-2022
+OI Hari, Harinder/0000-0001-9904-9469
+NR 141
+TC 73
+Z9 87
+U1 3
+U2 194
+PU TAYLOR & FRANCIS INC
+PI PHILADELPHIA
+PA 530 WALNUT STREET, STE 850, PHILADELPHIA, PA 19106 USA
+SN 1044-7318
+EI 1532-7590
+J9 INT J HUM-COMPUT INT
+JI Int. J. Hum.-Comput. Interact.
+PD AUG 9
+PY 2022
+VL 38
+IS 13
+BP 1212
+EP 1227
+DI 10.1080/10447318.2021.1988487
+EA NOV 2021
+PG 16
+WC Computer Science, Cybernetics; Ergonomics
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Engineering
+GA 2Q6CQ
+UT WOS:000722854200001
+DA 2026-10-31
+ER
+
+PT J
+AU Kailas, S
+   Roopalakshmi, R
+AF Kailas, Saurabh
+   Roopalakshmi, R.
+TI "Think Before You Click"-Malicious URL Detection in Cybersecurity: A
+   Systematic Review and Research Roadmap
+SO IEEE ACCESS
+LA English
+DT Review
+DE Malicious URL detection; PRISMA model; machine learning; blacklisting
+   techniques; whitelisting techniques; deep learning; feature engineering;
+   URL features
+ID PHISHING DETECTION; MACHINE
+AB Introduction: Thanks to the world wide web (www) revolutions and COVID-19 pandemic, the dependency on digital platforms has tremendously increased and making them essential for day-to-day information access. Although, technological advancements boosted digital platform usage, but also increased user's vulnerability to cyberattacks. Background: For instance, In India, the reported cyber crime complaints increased by 15.3% in Quarter-2 of 2022, totaling 237,658 complaints. Further, Phishing attacks, are responsible for over 90% of data breaches, which are the most common and severe cyber threats. Despite the diversity of cyber-threats, URLs serve as the primary gateway in most attacks, making their detection crucial for protecting users. Methodology: This article provides a comprehensive literature review on malicious URL detection techniques, including Listing, Heuristics, Machine Learning, Feature Engineering and Emerging Methods, by highlighting limitations, feature types, and datasets and thereby presents the broader perspective compared to contemporary single-methodology-based review studies. Further, this article follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) model for a thorough, transparent review process. Results: Based on the research study, this article highlights unexplored research challenges associated with each category of detection techniques, feature types, which play a crucial role in effective malicious URL detection. It also emphasizes on Theoretical, Managerial implications of this study, Real-world deployment constraints, Research Roadmap and thereby encourages the future researchers to address these challenges and develop innovative solutions.
+C1 [Kailas, Saurabh; Roopalakshmi, R.] Manipal Inst Technol, Manipal Acad Higher Educ MAHE, Dept CSE, Manipal 576104, Karnataka, India.
+C3 Manipal Academy of Higher Education (MAHE)
+RP Roopalakshmi, R (corresponding author), Manipal Inst Technol, Manipal Acad Higher Educ MAHE, Dept CSE, Manipal 576104, Karnataka, India.
+EM roopalakshmi.r@manipal.edu
+RI ; R, Roopalakshmi/O-8878-2016
+OI Kailas, Saurabh/0009-0000-5118-0177; R, Roopalakshmi/0000-0001-7931-4608
+NR 68
+TC 6
+Z9 6
+U1 0
+U2 3
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2025
+VL 13
+BP 154305
+EP 154325
+DI 10.1109/ACCESS.2025.3601387
+PG 21
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA 7GN1Q
+UT WOS:001570480100046
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mariani, MM
+   Wamba, SF
+AF Mariani, Marcello M.
+   Wamba, Samuel Fosso
+TI Exploring how consumer goods companies innovate in the digital age: The
+   role of big data analytics companies
+SO JOURNAL OF BUSINESS RESEARCH
+LA English
+DT Article
+DE Big data analytics; Forecasting; Innovation; Online review
+   crowdsourcing; Consumer goods companies; Digital data
+ID WORD-OF-MOUTH; ONLINE REVIEWS; BUSINESS INTELLIGENCE; PRODUCT REVIEWS;
+   PERFORMANCE; INFORMATION; IMPACT; HOSPITALITY; PERSPECTIVE; CRITICS
+AB The advent and development of digital technologies have brought about a proliferation of online consumer reviews (OCRs), i.e., real-time customers' evaluations of products, services, and brands. Increasingly, e-commerce platforms are using them to gain insights from customer feedback. Meanwhile, a new generation of big data analytics (BDA) companies are crowdsourcing large volumes of OCRs by means of controlled ad hoc online experiments and advanced machine learning (ML) techniques to forecast demand and determine the market potential for new products in several industries. We illustrate how this process is taking place for consumer goods companies by exploring the case of UK digital BDA company, SoundOut. Based on an in-depth qualitative analysis, we develop the consumer goods company innovation (CGCI) conceptual framework, which illustrates how digital BDA firms help consumer goods companies to test new products before they are launched on the market, and innovate. Theoretical and managerial implications are discussed.
+C1 [Mariani, Marcello M.] Univ Reading, Henley Business Sch, Henley On Thames RG9 3AU, Oxon, England.
+   [Wamba, Samuel Fosso] Toulouse Business Sch, 20 Blvd Lascrosses, F-31068 Toulouse, France.
+C3 University of Reading; Communaute d'universites et etablissements de
+   Toulouse (Comue); TBS Education
+RP Mariani, MM (corresponding author), Univ Reading, Henley Business Sch, Henley On Thames RG9 3AU, Oxon, England.
+EM m.mariani@henley.ac.uk; s.fosso-wamba@tbs-education.fr
+RI MARIANI, MARCELLO/ABW-5250-2022; Fosso Wamba, Samuel/AAB-4953-2019
+OI MARIANI, MARCELLO/0000-0002-7916-2576; 
+NR 106
+TC 166
+Z9 215
+U1 3
+U2 179
+PU ELSEVIER SCIENCE INC
+PI NEW YORK
+PA STE 800, 230 PARK AVE, NEW YORK, NY 10169 USA
+SN 0148-2963
+EI 1873-7978
+J9 J BUS RES
+JI J. Bus. Res.
+PD DEC
+PY 2020
+VL 121
+BP 338
+EP 352
+DI 10.1016/j.jbusres.2020.09.012
+PG 15
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA OU4NP
+UT WOS:000591506300001
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Adekunle, OE
+   Onyemere, I
+   Ul-Durar, S
+   Alo, O
+AF Adekunle, Oludayo E.
+   Onyemere, Ifeanyi
+   Ul-Durar, Shajara
+   Alo, Obinna
+TI E-Commerce, Institutional Voids, and Socio-Cultural Factors in Online
+   Groceries Shopping: Exploring the Interrelationships in an African
+   Context
+SO JOURNAL OF AFRICAN BUSINESS
+LA English
+DT Article; Early Access
+DE E-commerce; artificial intelligence; institutional voids; consumer
+   trust; emerging markets; online grocery shopping
+ID INFORMATION-TECHNOLOGY; PERCEIVED USEFULNESS; CONSUMER ACCEPTANCE;
+   DECISION-MAKING; USER ACCEPTANCE; SERVICE; TRUST; SATISFACTION;
+   EXPERIENCES; MODEL
+AB This study explores how socio-cultural complexities and institutional barriers affect the shopping experience of online groceries shoppers in Africa. Adopting a qualitative method with an interpretivist philosophy, 16 in-depth semi structured interviews were conducted with online groceries shoppers in Lagos, Nigeria. Findings reveal that while participants adopt online shopping due to convenience, product variety, and AI-powered decision-support devices, their engagement is constrained by digital mistrust, data insecurity, infrastructural limitations, and weak regulatory enforcement system. The theoretical contributions relate to the e-commerce and technology acceptance literature, and the managerial implications include insights for platform designers, retailers, and policymakers to enhance trust and digital inclusion. This knowledge will help to enhance the emerging markets' digital retail landscape. Our paper also extends the current theorizing around institutional theory.
+C1 [Adekunle, Oludayo E.; Onyemere, Ifeanyi; Ul-Durar, Shajara; Alo, Obinna] Univ Sunderland, Fac Business & Technol, Sunderland, England.
+C3 University of Sunderland
+RP Alo, O (corresponding author), Univ Sunderland, Fac Business & Technol, Sunderland, England.
+EM obinna.alo@sunderland.ac.uk
+RI ; ONYEMERE, IFEANYI/PQA-4330-2026; Adekunle, Oludayo/LPP-7266-2024
+OI ALO, OBINNA/0000-0002-2860-6544; ONYEMERE, IFEANYI/0009-0004-3634-7249;
+   Adekunle, Oludayo Elijah/0000-0002-5870-9384
+NR 161
+TC 0
+Z9 0
+U1 1
+U2 3
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 1522-8916
+EI 1522-9076
+J9 J AFR BUS
+JI J. Afr. Bus.
+PD 2026 MAR 1
+PY 2026
+DI 10.1080/15228916.2026.2637254
+EA MAR 2026
+PG 32
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA EK5WD
+UT WOS:001703295000001
+DA 2026-10-31
+ER
+
+PT J
+AU Ratten, V
+AF Ratten, Vanessa
+TI Art galleries usage of artificial intelligence
+SO INTERNATIONAL JOURNAL OF SOCIOLOGY AND SOCIAL POLICY
+LA English
+DT Article
+DE Art gallery; Artificial intelligence; Digitalisation; Contingency
+   theory; Transformational entrepreneurship
+ID CONTINGENCY THEORY; PERFORMANCE; TECHNOLOGY; FIT
+AB PurposeRecently there has been a surge in interest about the use of artificial intelligence in organisations with art galleries introducing new technological innovations that coincide with the digitalisation revolution. Virtual and immersive environments that are supported by social media and digital platforms are significantly changing customer experiences at art galleries. This is internationalising and making art gallery experiences more accessible thereby fostering the competitive advantage of art galleries.Design/methodology/approachArt gallery customers, stakeholders and managers are appreciating the use of artificial intelligence with resulting higher satisfaction rates. Building on competency and transformational entrepreneurship theory international art gallery managers were interviewed to understand the role of artificial intelligence in their organisations and the impact of internationalisation.FindingsThe data analysis revealed that the internationalisation of art galleries enabled artificial intelligence to transform in person and online visitor experience, work and marketing, and future art gallery development ideas. Results show that artificial intelligence is opening up new transformations derived from entrepreneurial behaviours.Originality/valueKey managerial implications are that art gallery managers need to utilise their international networks in order to learn about artificial intelligence and other new technological innovation. Theoretical implications are that existing theory can be adapted to an art gallery and artificial intelligence context. Limitations and future research suggestions focus on the need to focus more on art galleries as cultural entities that are more likely to utilise new technology innovation such as artificial intelligence.
+C1 [Ratten, Vanessa] La Trobe Univ, La Trobe Business Sch, Melbourne, Vic, Australia.
+C3 La Trobe University
+RP Ratten, V (corresponding author), La Trobe Univ, La Trobe Business Sch, Melbourne, Vic, Australia.
+EM v.ratten@latrobe.edu.au
+RI Ratten, Vanessa/KRQ-4411-2024
+NR 68
+TC 6
+Z9 7
+U1 2
+U2 30
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0144-333X
+EI 1758-6720
+J9 INT J SOCIOL SOC POL
+JI Int. J. Sociol. Soc. Policy
+PD AUG 12
+PY 2024
+VL 44
+IS 9/10
+BP 826
+EP 839
+DI 10.1108/IJSSP-02-2024-0086
+EA MAY 2024
+PG 14
+WC Sociology
+WE Emerging Sources Citation Index (ESCI)
+SC Sociology
+GA A9X1P
+UT WOS:001214379000001
+DA 2026-10-31
+ER
+
+PT J
+AU Liu, S
+   Xu, XY
+   Cheng, TCE
+AF Liu, Shuai
+   Xu, Xiaoyan
+   Cheng, T. C. E.
+TI Equilibrium analysis of live-streaming e-commerce supply chain in the AI
+   era
+SO INTERNATIONAL JOURNAL OF PRODUCTION RESEARCH
+LA English
+DT Article
+DE Live-stream selling; AI; supply chain; reselling; marketplace
+ID MARKETPLACE
+AB Live-streaming e-commerce is an emerging online shopping channel that provides consumers with a satisfying shopping experience. This paper explores the operational and strategic implications of integrating artificial intelligence (AI) into live-streaming, focussing on the partial uncertainty elimination effect of AI avatar streamers and the full uncertainty elimination effect of real human streamers. We develop game-theoretical models to evaluate whether the retailer or the manufacturer should engage in AI and traditional live-stream selling under different selling modes, i.e. reselling mode and marketplace mode. We find that highly polarised AI costs, i.e. either extremely high or extremely low, and low human costs make it easier for the retailer to profit from AI live-stream selling under both selling modes. With high hassle costs, AI live-streaming's pricing advantage weakens, and the retailer may lower prices to enhance its competitiveness. Interestingly, implementing AI live-streaming changes how commissions impact the choice of the selling mode in the context of live-streaming. Our results provide several practical managerial implications for effectively integrating AI into live-stream selling, ensuring that AI integration delivers tangible benefits in real-world settings.
+C1 [Liu, Shuai] Nanjing Univ Sci & Technol, Sch Econ & Management, Nanjing, Peoples R China.
+   [Xu, Xiaoyan] Univ Southampton, Southampton Business Sch, Southampton, England.
+   [Cheng, T. C. E.] Hong Kong Polytech Univ, Dept Logist & Maritime Studies, Kowloon, Hong Kong, Peoples R China.
+C3 Nanjing University of Science & Technology; Solent University; Hong Kong
+   Polytechnic University
+RP Xu, XY (corresponding author), Univ Southampton, Southampton Business Sch, Southampton, England.
+EM xiaoyan.xu@soton.ac.uk
+RI XU, Xiaoyan/JDD-4332-2023; Liu, Shuai/JPL-3911-2023; Cheng,
+   T./D-5688-2015
+OI XU, Xiaoyan/0000-0003-4565-5986; 
+FU Hong Kong Polytechnic University; National Natural Science Foundation of
+   China [72501142]
+FX This work was supported by the National Natural Science Foundation of
+   China under Grant 72501142. T. C. E. Cheng was supported by The Hong
+   Kong Polytechnic University under the Fung Yiu King-Wing Hang Bank
+   Endowed Professorship in Business Administration.
+NR 47
+TC 26
+Z9 27
+U1 69
+U2 207
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0020-7543
+EI 1366-588X
+J9 INT J PROD RES
+JI Int. J. Prod. Res.
+PD MAR 19
+PY 2026
+VL 64
+IS 6
+BP 2292
+EP 2310
+DI 10.1080/00207543.2025.2577169
+EA NOV 2025
+PG 19
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA EV8DD
+UT WOS:001610217900001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Chi, OH
+   Jia, SZ
+   Li, YF
+   Gursoy, D
+AF Chi, Oscar Hengxuan
+   Jia, Shizhen
+   Li, Yafang
+   Gursoy, Dogan
+TI Developing a formative scale to measure consumers' trust toward
+   interaction with artificially intelligent (AI) social robots in service
+   delivery
+SO COMPUTERS IN HUMAN BEHAVIOR
+LA English
+DT Article
+DE Trust; Artificial intelligence; Interaction; Social robot; Service;
+   Scale development
+ID REPURCHASE INTENTION; MODERATING ROLE; PERCEIVED RISK; SELF-EFFICACY;
+   E-COMMERCE; PLS-SEM; TECHNOLOGY; ACCEPTANCE; ADOPTION; MODEL
+AB This study develops and validates a scale of Social Service Robot Interaction Trust (SSRIT) that measures consumers' trust toward interaction with AI social robots in service delivery. Through a systematic literature review, semi-structured interviews, a focus group study, and rigorous quantitative studies, this study conceptualizes the interaction-based trust and proposes a third-order reflective-formative scale, which suggests that trust in interaction is measured by 3 s-order indicators: propensity to trust in robot, trustworthy robot function and design, and trustworthy service task and context. Propensity to trust in robot is predicted by familiarity, robot use self efficacy, social influence, technology attachment, and trust stance in technology. Trustworthy robot function and design is formed by anthropomorphism, robot performance, and effort expectancy. Trustworthy service task and context is determined by perceived service risk, robot-service fit, and facilitating robot-use condition. The convergent, discriminant, external, concurrent, and predictive validities of the scale are validated. Theoretical contributions and managerial implications are provided.
+C1 [Chi, Oscar Hengxuan; Gursoy, Dogan] Washington State Univ, Sch Hospitality Business Management, Carson Coll Business, Pullman, WA 99164 USA.
+   [Jia, Shizhen; Li, Yafang] Washington State Univ, Carson Coll Business, Dept Management Informat Syst & Entrepreneurship, Pullman, WA 99164 USA.
+   [Gursoy, Dogan] Univ Johannesburg, Sch Tourism & Hospitality, Johannesburg, South Africa.
+C3 Washington State University; Washington State University; University of
+   Johannesburg
+RP Jia, SZ (corresponding author), Washington State Univ, Carson Coll Business, Dept Management Informat Syst & Entrepreneurship, Pullman, WA 99164 USA.
+EM hx.chi@wsu.edu; shizhen.jia@wsu.edu; yafang.li@wsu.edu; dgursoy@wsu.edu
+RI Gursoy, Dogan/A-3493-2008; Hengxuan, Oscar/AAB-3200-2022
+OI Gursoy, Dogan/0000-0002-3602-9433; 
+NR 103
+TC 255
+Z9 277
+U1 37
+U2 897
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0747-5632
+EI 1873-7692
+J9 COMPUT HUM BEHAV
+JI Comput. Hum. Behav.
+PD MAY
+PY 2021
+VL 118
+AR 106700
+DI 10.1016/j.chb.2021.106700
+EA JAN 2021
+PG 17
+WC Psychology, Multidisciplinary; Psychology, Experimental
+WE Social Science Citation Index (SSCI)
+SC Psychology
+GA QP0WH
+UT WOS:000623557800016
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Zhou, F
+   Jiang, YC
+   Qian, Y
+   Liu, YZ
+   Chai, YD
+AF Zhou, Fan
+   Jiang, Yuanchun
+   Qian, Yang
+   Liu, Yezheng
+   Chai, Yidong
+TI Product consumptions meet reviews: Inferring consumer preferences by an
+   explainable machine learning approach
+SO DECISION SUPPORT SYSTEMS
+LA English
+DT Article
+DE Machine learning; Consumer preferences; Topic models; Consumer behavior;
+   Explainability
+ID HETEROGENEITY; SEARCH; MODEL; CHOICE
+AB Inferring consumers' preferences provides a better understanding of their purchase behavior, which is very important for business success, e.g., recommendation systems and targeted advertising. In this paper, we propose an explainable machine learning approach, namely Multi-view Latent Dirichlet Allocation (MVLDA), to infer and interpret consumer preferences. In the proposed model, we assume that there exists a downstream relationship between consumers' motivations and their purchase behaviors. We model this downstream relationship by linking two types of topics (i.e., textual topics for motivations and product-related topics for purchase behaviors), to quantify and explain consumers' choices. We validate our modeling framework using a real-world dataset collected from the online retailer Amazon. The experimental results show that the proposed model identifies a set of high-quality textual topics but also interprets its effect on consumer choices based on product-related topics. In addition, we demonstrate that the proposed model quantifies the consumer's preferences. The proposed model yields interesting insights about user preferences, and provides several important managerial implications, e.g., e-commerce platforms, brand managers, and marketers.
+C1 [Zhou, Fan; Jiang, Yuanchun; Qian, Yang; Liu, Yezheng; Chai, Yidong] Hefei Univ Technol, Sch Management, Hefei 230009, Anhui, Peoples R China.
+   [Jiang, Yuanchun; Chai, Yidong] Key Lab Philosophy & Social Sci Cyberspace Behav &, Hefei 230009, Anhui, Peoples R China.
+   [Qian, Yang] Hefei Univ Technol, Intelligent Interconnected Syst Lab Anhui Prov, Hefei 230009, Anhui, Peoples R China.
+   [Liu, Yezheng] Natl Engn Lab Big Data Distribut & Exchange Techno, Shanghai 200436, Peoples R China.
+C3 Hefei University of Technology; Hefei University of Technology
+RP Qian, Y (corresponding author), Hefei Univ Technol, Sch Management, Hefei 230009, Anhui, Peoples R China.
+EM zhoufan@mail.hfut.edu.cn; ycjiang@hfut.edu.cn; soberqian@hfut.edu.cn;
+   liuyezheng@hfut.edu.cn; chaiyd@hfut.edu.cn
+RI ; Zhou, fan/KIL-4066-2024
+OI Chai, Yidong/0000-0003-0260-7589; 
+FU Foundation of China [72101072, 72171071, 72271084, 72101079, 72322019];
+   Fundamental Research Funds for the Central Univer-sities
+   [JZ2022HGTB0282, PA2023IISL0103, JZ2023HGQA0469]; National Engineering
+   Laboratory for Big Data Distribution and Ex-change Technologies
+FX Foundation of China (72101072, 72171071, 72271084, 72101079, 72322019) ,
+   the Fundamental Research Funds for the Central Univer-sities
+   (JZ2022HGTB0282, PA2023IISL0103, JZ2023HGQA0469) , and the National
+   Engineering Laboratory for Big Data Distribution and Ex-change
+   Technologies.
+NR 65
+TC 29
+Z9 31
+U1 2
+U2 107
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0167-9236
+EI 1873-5797
+J9 DECIS SUPPORT SYST
+JI Decis. Support Syst.
+PD FEB
+PY 2024
+VL 177
+AR 114088
+DI 10.1016/j.dss.2023.114088
+EA DEC 2023
+PG 15
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Operations Research & Management Science
+GA EU6E7
+UT WOS:001141478800001
+OA Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Ahmad, SN
+   Laroche, M
+AF Ahmad, Shimi Naurin
+   Laroche, Michel
+TI Analyzing electronic word of mouth: A social commerce construct
+SO INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT
+LA English
+DT Article
+DE Social commerce; Reviews; Informational support; eWOM; Latent semantic
+   analysis
+ID ONLINE CONSUMER REVIEWS; LATENT SEMANTIC ANALYSIS; PRODUCT REVIEWS;
+   CUSTOMER REVIEWS; SERVICE QUALITY; INFORMATION; SALES; HELPFULNESS;
+   PERSUASION; PLATFORMS
+AB Due to the proliferation of Web 2.0 technology, e-commerce has evolved into social commerce. In this social commerce era, consumers are increasingly dependent on each other and look for social support (informational and emotional) online even before making purchases. This study examines the content of consumer reviews, a fundamental construct of social commerce. Topics expressed in consumer reviews (collected from Amazon.com) are explored using a machine learning technique (i.e. latent semantic analysis). This study documents the thematic differences between positive and negative reviews and finds that negative reviews report service-related failures while positive reviews relate more to the product, among other things. Next, the informational support aspect of social commerce is explored by identifying the topics expressed in reviews that are helpful in purchase decisions. The findings demonstrate that potential customers (i.e. those who would like to purchase a product in the near future and currently are reading reviews with the intention to decide whether or not to buy that product) find the negative reviews containing service failure information and the positive reviews containing information on core functionalities, technical aspects, and aesthetics to be more helpful. Theoretical and managerial implications are discussed. (C) 2016 Elsevier Ltd. All rights reserved.
+C1 [Ahmad, Shimi Naurin] Morgan State Univ, Earl G Graves Sch Business & Management, Dept Business Adm, 1700 East Cold Spring Lane, Baltimore, MD 21251 USA.
+   [Laroche, Michel] Concordia Univ, John Molson Sch Business, Dept Mkt, 1455 Maisonneuve West, Montreal, PQ H3G 1M8, Canada.
+C3 Morgan State University; Concordia University - Canada
+RP Laroche, M (corresponding author), Concordia Univ, John Molson Sch Business, Dept Mkt, 1455 Maisonneuve West, Montreal, PQ H3G 1M8, Canada.
+EM shimi.ahmad@morgan.edu; Michel.laroche@concordia.ca
+RI Laroche, Michel/H-3968-2014
+OI Laroche, Michel/0000-0002-5829-668X
+NR 76
+TC 115
+Z9 139
+U1 5
+U2 190
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0268-4012
+EI 1873-4707
+J9 INT J INFORM MANAGE
+JI Int. J. Inf. Manage.
+PD JUN
+PY 2017
+VL 37
+IS 3
+BP 202
+EP 213
+DI 10.1016/j.ijinfomgt.2016.08.004
+PG 12
+WC Information Science & Library Science
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science
+GA ER5VO
+UT WOS:000398872100013
+DA 2026-10-31
+ER
+
+PT J
+AU Huo, JL
+   Wang, RN
+   Yang, Q
+AF Huo, Jiale
+   Wang, Runnan
+   Yang, Qiang
+TI When "nonsense" makes sense: Effects of non-informational speech by
+   virtual streamers in livestream commerce
+SO JOURNAL OF RETAILING AND CONSUMER SERVICES
+LA English
+DT Article
+DE Non-informational speech; Virtual streamers; Livestream commerce;
+   Purchase intention
+ID SOCIAL RESPONSES; REPETITION; ATTITUDE; BRAND; UM
+AB Artificial intelligence has enabled the rapid adoption of virtual streamers in livestream e-commerce, making their language style a consequential determinant of selling effectiveness. Non-informational speech-utterances that add little to no new information and may seem dispensable, yet shape conversational flow-is widely viewed as a cue to naturalness and immersion in human interaction. However, its persuasive role when the source is a nonhuman virtual streamer, as well as the mechanisms through which it operates, has been underexplored. We distinguish two forms of non-informational speech (filler vs. redundant) and report four laboratory experiments that examine their effects on consumers' livestream purchase intention, the mediating mechanisms, and the boundary conditions. The results show that (1) The use of non-informational speech by virtual streamers will positively influence consumers' purchase intentions. Compared with redundant talk, filler talk is more effective in increasing consumers' purchase intentions. (2) social presence and attitudes toward the streamer mediate this effect; and (3) AI identity disclosure and AI familiarity serve as boundary conditions, moderating the effect of non-informational speech on purchase intention. These findings contribute to research on virtual streamers' language styles and non-informational speech, while also offering managerial implications for firms designing marketing strategies involving virtual streamers.
+C1 [Huo, Jiale] Nanjing Agr Univ, Sch Econ & Management, Nanjing, Peoples R China.
+   [Wang, Runnan; Yang, Qiang] Nanjing Audit Univ, Sch Business, Nanjing, Peoples R China.
+C3 Nanjing Agricultural University; Nanjing Audit University
+RP Yang, Q (corresponding author), Nanjing Audit Univ, Sch Business, Nanjing, Peoples R China.
+EM huojiale@njau.edu.cn; ma2403024@stu.nau.edu.cn; yangqiang@nau.edu.cn
+RI Yang, Qiang/HLQ-4173-2023
+OI Yang, Qiang/0000-0002-5373-1566
+FU National Natural Science Foundation of China Youth Science Fund
+   [72402097]; Youth Program of the Ministry of Education of China for
+   Humanities and Social Sciences Research [25YJC630044]; Fundamental
+   Research Funds for the Central Universities [SKYC2025020]; Philosophy
+   and Social Science Laboratories of Jiangsu Higher Education Institutions
+   - Intelligent Laboratory for Big Food Security Governance and Policy,
+   Nanjing Agricultural University
+FX This work was supported by the National Natural Science Foundation of
+   China Youth Science Fund (grant numbers 72402097) ; Youth Program of the
+   Ministry of Education of China for Humanities and Social Sciences
+   Research (grant number 25YJC630044) ; Fundamental Research Funds for the
+   Central Universities (grant number SKYC2025020) ; Philosophy and Social
+   Science Laboratories of Jiangsu Higher Education Institutions -
+   Intelligent Laboratory for Big Food Security Governance and Policy,
+   Nanjing Agricultural University.
+NR 62
+TC 2
+Z9 2
+U1 37
+U2 37
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0969-6989
+EI 1873-1384
+J9 J RETAIL CONSUM SERV
+JI J. Retail. Consum. Serv.
+PD JUN
+PY 2026
+VL 92
+AR 104848
+DI 10.1016/j.jretconser.2026.104848
+EA MAY 2026
+PG 16
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA HV1QP
+UT WOS:001763441900001
+DA 2026-10-31
+ER
+
+PT J
+AU Ghobakhloo, M
+   Ching, NT
+AF Ghobakhloo, Morteza
+   Ching, Ng Tan
+TI Adoption of digital technologies of smart manufacturing in SMEs
+SO JOURNAL OF INDUSTRIAL INFORMATION INTEGRATION
+LA English
+DT Article
+DE Industry 4.0; Smart manufacturing; Manufacturing digitalization; Small
+   and medium-sized enterprises; Information Technology
+ID E-COMMERCE ADOPTION; INDUSTRY 4.0; INFORMATION-TECHNOLOGY; SMALL
+   BUSINESS; ERP SYSTEMS; FUTURE; ENVIRONMENT; ORGANIZATION; INNOVATION;
+   IMPLEMENTATION
+AB The Fourth Industrial Revolution-commonly referred to as Industry 4.0-with smart manufacturing currently on its forefront-has arrived. The manufacturing industry is evolving and manufacturers of all sizes, worldwide, need to evolve too. In order not to be left behind from early adopters, Small and Medium-sized Enterprises (SMEs) integrate modern Smart Manufacturing-related Information and Digital Technologies (SMIDT) such as artificial intelligence with their business operations to enable smart manufacturing. The present study is concerned with identifying the determinants of SMIDT adoption within manufacturing SMEs. The study benefits from a cross-sectional survey to capture the opinions of Malaysian and Iranian participating SMEs. Results indicate that a collection of technological, organizational, and environmental factors determine SMEs decision for SMIDT adoption. The study further explores how various combinations of identified determinants have influenced the implementation of 13 individual SMIDT among SMEs. Theoretical contribution and managerial implications of this research are discussed which are believed to offer valuable insights to academicians, executives, and policymakers.
+C1 [Ghobakhloo, Morteza] Univ Hormozgan, Minab Higher Educ Ctr, Dept Ind Engn, Bandar Abbas, Iran.
+   [Ghobakhloo, Morteza] Univ Hormozgan, Modern Technol Dev & Implementat Res Ctr, Bandar Abbas, Iran.
+   [Ching, Ng Tan] Univ Tunku Abdul, Dept Mech & Mat Engn, Rahman Kuala Lumpur Campus, Kuala Lumpur, Malaysia.
+C3 University of Hormozgan; University of Hormozgan
+RP Ghobakhloo, M (corresponding author), Univ Hormozgan, Minab Higher Educ Ctr, Dept Ind Engn, Bandar Abbas, Iran.
+EM morteza_ghobakhloo@yahoo.com; ngtc@utar.edu.my
+RI Ng, Tan Ching/B-3992-2018; Ghobakhloo, Morteza/AAF-2508-2020
+OI Ng, Tan Ching/0000-0003-1589-4150; 
+NR 107
+TC 289
+Z9 343
+U1 10
+U2 198
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2467-964X
+EI 2452-414X
+J9 J IND INF INTEGR
+JI J. Ind. Inf. Integr.
+PD DEC
+PY 2019
+VL 16
+AR 100107
+DI 10.1016/j.jii.2019.100107
+PG 14
+WC Computer Science, Interdisciplinary Applications; Engineering,
+   Industrial
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA JQ4BA
+UT WOS:000498891100007
+DA 2026-10-31
+ER
+
+PT J
+AU Vimalkumar, M
+   Sharma, SK
+   Singh, JB
+   Dwivedi, YK
+AF Vimalkumar, M.
+   Sharma, Sujeet Kumar
+   Singh, Jang Bahadur
+   Dwivedi, Yogesh K.
+TI 'Okay google, what about my privacy?': User's privacy perceptions and
+   acceptance of voice based digital assistants
+SO COMPUTERS IN HUMAN BEHAVIOR
+LA English
+DT Article
+DE Voice based digital assistants; Privacy concerns; Privacy risk; Trust;
+   Technology adoption
+ID INFORMATION-PRIVACY; MOBILE BANKING; E-COMMERCE; DEVELOPING-COUNTRY;
+   PERCEIVED RISK; UNIFIED THEORY; TECHNOLOGY; ADOPTION; BEHAVIOR; INTERNET
+AB Conversational Artificial Intelligence (AI) backed Alexa, Siri and Google Assistants are examples of Voice-based digital assistants (VBDA) that are ubiquitously occupying our living spaces. While they gather an enormous amount of personal information to provide bespoke user experience, they also evoke serious privacy concerns regarding the collection, use and storage of personal data of the consumers. The objective of this research is to examine the perception of the consumers towards the privacy concerns and in turn its influence on the adoption of VBDA. We extend the celebrated UTAUT2 model with perceived privacy concerns, perceived privacy risk and perceived trust. With the assistance of survey data collected from tech-savvy respondents, we show that trust in technology and the service provider plays an important role in the adoption of VBDA. In addition, we notice that consumers showcase a trade-off between privacy risks and benefits associated with VBDA while adopting the VBDA such technologies, reiterating their calculus behaviour. Contrary to the extant literature, our results indicate that consumers? perceived privacy risk does not influence adoption intention directly. It is mediated through perceived privacy concerns and consumers? trust. Then, we propose theoretical and managerial implications to conclude the paper.
+C1 [Vimalkumar, M.; Sharma, Sujeet Kumar; Singh, Jang Bahadur] Indian Inst Management Tiruchirappalli, Informat Syst & Analyt Area, Tiruchirappalli, India.
+   [Dwivedi, Yogesh K.] Swansea Univ, Emerging Markets Res Ctr EMaRC, Sch Management, Bay Campus, Swansea, W Glam, Wales.
+C3 Indian Institute of Management (IIM System); Indian Institute of
+   Management Tiruchirappalli; Swansea University
+RP Dwivedi, YK (corresponding author), Swansea Univ, Emerging Markets Res Ctr EMaRC, Sch Management, Bay Campus, Swansea, W Glam, Wales.
+EM vimalkumar.f15005@iimtrichy.ac.in; sujeet@iimtrichy.ac.in;
+   jbs@iimtrichy.ac.in; y.k.dwivedi@swansea.ac.uk
+RI ; Dwivedi, Yogesh/A-5362-2008; Sharma, Sujeet Kumar/HTP-3338-2023
+OI Vimalkumar, M/0000-0001-5880-8676; Dwivedi, Yogesh/0000-0002-5547-9990;
+   Sharma, Sujeet Kumar/0009-0009-5691-5879
+NR 106
+TC 338
+Z9 385
+U1 23
+U2 722
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0747-5632
+EI 1873-7692
+J9 COMPUT HUM BEHAV
+JI Comput. Hum. Behav.
+PD JUL
+PY 2021
+VL 120
+AR 106763
+DI 10.1016/j.chb.2021.106763
+EA MAR 2021
+PG 13
+WC Psychology, Multidisciplinary; Psychology, Experimental
+WE Social Science Citation Index (SSCI)
+SC Psychology
+GA RO8ZR
+UT WOS:000641329700012
+OA Green Submitted
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Özyirmidokuz, EK
+   Elmas, BM
+   Stoica, EA
+AF Kahya Ozyirmidokuz, Esra
+   Molu Elmas, Bengisu
+   Stoica, Eduard Alexandru
+TI AI-Based Sentiment Analysis of E-Commerce Customer Feedback: A Bilingual
+   Parallel Study on the Fast Food Industry in Turkish and English
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE sentiment analysis; social media analytics; e-commerce analytics;
+   machine learning; deep learning; quick-service restaurants; fast food
+   industry
+AB Across digital platforms, large-scale assessment of customer sentiment has become integral to brand management, service recovery, and data-driven marketing in e-commerce. Still, most studies center on single-language settings, with bilingual and culturally diverse environments receiving comparatively limited attention. In this study, a bilingual sentiment analysis of consumer feedback on X (formerly Twitter) was conducted for three global quick-service restaurant (QSR) brands-McDonald's, Burger King, and KFC-using 145,550 English tweets and 15,537 Turkish tweets. After pre-processing and leakage-safe augmentation for low-resource Turkish data, both traditional machine learning models (Na & iuml;ve Bayes, Support Vector Machines, Logistic Regression, Random Forest) and a transformer-based deep learning model, BERT (Bidirectional Encoder Representations from Transformers), were evaluated. BERT achieved the highest performance (macro-F1 approximate to 0.88 in Turkish; approximate to 0.39 in temporally split English), while Random Forest emerged as the strongest ML baseline. An apparent discrepancy was observed between pseudo-label agreement (Accuracy > 0.95) and human-label accuracy (EN: 0.75; TR: 0.49), indicating the limitations of lexicon-derived labels and the necessity of human validation. Beyond methodological benchmarking, linguistic contrasts were identified: English tweets were more polarized (positive/negative), whereas Turkish tweets were overwhelmingly neutral. These differences reflect cultural patterns of online expression and suggest direct managerial implications. The findings indicate that bilingual sentiment analysis yields brand-level insights that can inform strategic and operational decisions.
+C1 [Kahya Ozyirmidokuz, Esra] Erciyes Univ, Fac Econ & Adm Sci, TR-38039 Kayseri, Turkiye.
+   [Molu Elmas, Bengisu] Erciyes Univ, Inst Social Sci, MIS Dept Grad Studies, Management Informat Syst MIS Master Program, TR-38030 Kayseri, Turkiye.
+   [Stoica, Eduard Alexandru] Lucian Blaga Univ, Fac Econ, Sibiu 550324, Romania.
+C3 Erciyes University; Erciyes University; Lucian Blaga University of Sibiu
+RP Özyirmidokuz, EK (corresponding author), Erciyes Univ, Fac Econ & Adm Sci, TR-38039 Kayseri, Turkiye.
+EM esrakahya@erciyes.edu.tr; eduard.stoica@ulbsibiu.ro
+RI Kahya Özyirmidokuz, Esra/OCL-6975-2025; Stoica, Eduard
+   Alexandru/J-5269-2012
+OI Kahya Özyirmidokuz, Esra/0000-0001-8255-1313; MOLU ELMAS,
+   BENGİSU/0000-0002-0289-3979; Stoica, Eduard
+   Alexandru/0000-0002-0693-8433
+FU Erciyes University Scientific Research Project Coordination Unit [SBA
+   202312790]
+FX This research was funded by Erciyes University Scientific Research
+   Project Coordination Unit (grant number SBA 202312790) and Erciyes
+   University Scientific Research Project Coordination Unit grant number
+   (SYL-2022-11838).
+NR 49
+TC 1
+Z9 2
+U1 8
+U2 11
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD NOV 1
+PY 2025
+VL 20
+IS 4
+AR 294
+DI 10.3390/jtaer20040294
+PG 34
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA AH6HC
+UT WOS:001648334400001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Dekkal, M
+   Arcand, M
+   Tep, SP
+   Rajaobelina, L
+   Ricard, L
+AF Dekkal, Massilva
+   Arcand, Manon
+   Prom Tep, Sandrine
+   Rajaobelina, Lova
+   Ricard, Line
+TI Factors affecting user trust and intention in adopting chatbots: the
+   moderating role of technology anxiety in insurtech
+SO JOURNAL OF FINANCIAL SERVICES MARKETING
+LA English
+DT Article
+DE Chatbot; Adoption intention; Trust; Technology anxiety; Creepiness;
+   Insurtech
+ID MOBILE PAYMENT; ARTIFICIAL-INTELLIGENCE; ONLINE TRUST; BANKING ADOPTION;
+   SERVICE QUALITY; E-COMMERCE; WEB SITES; ACCEPTANCE; ANTECEDENTS;
+   CONSUMERS
+AB By 2030, the global chatbot market in the fintech industry is expected to reach 6.83 billion USD (Vailshery 2022), and while using chatbots, consumers might be unable to tell whether they are interacting with a human. As chatbots are increasingly being used to provide a more human-like service experience, understanding the factors affecting trust, adoption, and how chatbots drive consumer experience in insurtech is important. This study investigates key factors that encourage (practicity, enjoyment and personalization) and inhibit (privacy concerns, creepiness) trust in and intention to adopt a chatbot and the moderating role of technology anxiety. To do so, 430 respondents applied a simulated auto insurance quote involving a textual-based chatbot and responded to a questionnaire. The results highlight practicity and enjoyment as the key drivers of trust and adoption intention, while the positive impact of personalization is marginal. Creepiness decreases trust in chatbots and their adoption intention, whereas privacy concerns have little effect. Almost half of these relationships are moderated by technological anxiety; for instance, trust does not translate into stronger adoption intention for technology-anxious users, but positively impacts less anxious users. Managerial implications are provided for the successful implementation of chatbots.
+C1 [Dekkal, Massilva; Arcand, Manon; Prom Tep, Sandrine; Rajaobelina, Lova; Ricard, Line] Univ Quebec Montreal, Dept Mkt, Case Postale 8888,Succ Ctr ville, Montreal, PQ H3C 3P8, Canada.
+C3 University of Quebec; University of Quebec Montreal
+RP Arcand, M (corresponding author), Univ Quebec Montreal, Dept Mkt, Case Postale 8888,Succ Ctr ville, Montreal, PQ H3C 3P8, Canada.
+EM arcand.manon@uqam.ca
+RI Prom Tep, Sandrine/JZE-5805-2024
+OI Prom Tep, Sandrine/0000-0002-7501-1981; Arcand,
+   Manon/0000-0002-8340-5606; Dekkal, Massilva/0000-0002-3818-7144
+FU Social Sciences and Humanities Research Council of Canada (SSHRC);
+   Fintech Research Chair AMF-Finance Montreal of Universite du Quebec a
+   Montreal
+FX The authors wish to thank the Social Sciences and Humanities Research
+   Council of Canada (SSHRC) and the Fintech Research Chair AMF-Finance
+   Montreal of the Universite du Quebec a Montreal for their financial
+   contributions to the project. The authors would like to thank the
+   anonymous reviewers for their valuable feedback, which helped to improve
+   the quality of this manuscript. Please note that this project is part of
+   a larger research program on chatbot in the financial industry.
+   Therefore, the data of this study have also been used in other published
+   paper (Rajaobelina et al. 2021).
+NR 198
+TC 56
+Z9 60
+U1 4
+U2 149
+PU PALGRAVE MACMILLAN LTD
+PI BASINGSTOKE
+PA BRUNEL RD BLDG, HOUNDMILLS, BASINGSTOKE RG21 6XS, HANTS, ENGLAND
+SN 1363-0539
+EI 1479-1846
+J9 J FINANC SERV MARK
+JI J. Financ. Serv. Mark.
+PD SEP
+PY 2024
+VL 29
+IS 3
+BP 699
+EP 728
+DI 10.1057/s41264-023-00230-y
+EA APR 2023
+PG 30
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA F6J8D
+UT WOS:000978709500001
+DA 2026-10-31
+ER
+
+PT J
+AU Siemon, D
+   Elshan, E
+   de Vreede, T
+   Ebel, P
+   de Vreede, GJ
+AF Siemon, Dominik
+   Elshan, Edona
+   de Vreede, Triparna
+   Ebel, Philipp
+   de Vreede, Gert-Jan
+TI Beyond Anthropomorphism: Social Presence in Human-AI Collaboration
+   Processes
+SO JOURNAL OF MANAGEMENT STUDIES
+LA English
+DT Article
+DE artificial intelligence; augmentation; future of work; human-AI
+   collaboration; social presence theory; theory of planned behaviour
+ID TECHNOLOGY ACCEPTANCE MODEL; WORK ENGAGEMENT; E-COMMERCE; MEMBER
+   FAMILIARITY; MANAGEMENT TEAMS; TIME PRESSURE; SELF-EFFICACY; BEHAVIOR;
+   ONLINE; PERFORMANCE
+AB Artificial intelligence (AI) systems, evolving from reactive tools to proactive collaborators, reshape team dynamics in today's digital workplaces. Text-based collaboration now frequently involves AI participants that perform tasks traditionally handled by humans, such as creative problem-solving and decision-making. This transition has been linked to changes in group dynamics, particularly in relation to social presence, which appears to shape the patterns of productivity and collaboration. We conducted three empirical studies on human-AI teams to investigate the relationship between social presence and willingness to depend on teammates, team-oriented commitment, and motivation to contribute. Drawing on social presence theory and theory of planned behaviour, our results show that while social presence has a direct association with motivation to contribute, an equally important indirect pathway is associated with human factors like team-oriented commitment and team members' willingness to depend on each other. We show that while social presence is significantly associated with behavioural intentions, greater AI familiarity and understandability are associated with a stronger relationship, raising questions about the sufficiency of relying solely on anthropomorphic features. Our study contributes to the understanding of human-AI collaboration in social presence research, highlighting the importance of considering social and interpersonal processes in hybrid teams. Our findings have managerial implications for organizations looking to adopt AI-based systems for collaboration.
+C1 [Siemon, Dominik] LUT Univ, Lappeenranta, Finland.
+   [Elshan, Edona] Vrije Univ Amsterdam, Amsterdam, Netherlands.
+   [de Vreede, Triparna] Univ S Florida, Tampa, FL USA.
+   [Ebel, Philipp] Univ St Gallen, St Gallen, Switzerland.
+   [de Vreede, Gert-Jan] Stevens Inst Technol, Hoboken, NJ USA.
+C3 Lappeenranta-Lahti University of Technology LUT; Vrije Universiteit
+   Amsterdam; State University System of Florida; University of South
+   Florida; University of St Gallen; Stevens Institute of Technology
+RP Elshan, E (corresponding author), Vrije Univ Amsterdam, KIN Ctr Digital Innovat, Amsterdam, Netherlands.
+EM e.elshan@vu.nl
+RI Elshan, Edona/HJB-0200-2022
+OI Elshan, Edona/0000-0002-4737-2392
+FU KIN Center for Digital Innovation; LUT School of Business
+FX We would like to express our gratitude to Editor Dominic Chalmers and
+   the anonymous reviewers for their invaluable feedback, which has greatly
+   enhanced this paper. We would also like to thank the organization
+   committee and participants of the JMS special issue workshop for their
+   support in further developing the manuscript. Discussions at the
+   International Conference on Information Systems, project meetings of the
+   'REPAIR: Valuable Breakages - Repair and Renewal of Algorithmic Systems'
+   project, and exchanges at LUT University's Department of Software
+   Engineering, the KIN Center for Digital Innovation, the USF Muma College
+   of Business, and the LUT School of Business have also greatly benefited
+   this research.
+NR 192
+TC 26
+Z9 28
+U1 155
+U2 493
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0022-2380
+EI 1467-6486
+J9 J MANAGE STUD
+JI J. Manage. Stud.
+PD MAR
+PY 2026
+VL 63
+IS 2
+SI SI
+BP 515
+EP 560
+DI 10.1111/joms.70000
+EA SEP 2025
+PG 46
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA DX0XW
+UT WOS:001578412200001
+OA Green Published, Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Cui, XJ
+   Yu, ZQ
+   Sun, JK
+   Li, Y
+AF Cui, Xiujun
+   Yu, Zhaoqing
+   Sun, Jiakun
+   Li, Ying
+TI Artificial intelligence marketing for green products in E-commerce
+   supply chain
+SO ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS
+LA English
+DT Article; Early Access
+DE AI marketing; e-commerce supply chain; Green products; Sales models;
+   Sustainability
+AB Purpose The pursuit of sustainable development and the rapid progress of digital technologies have made artificial intelligence (AI) marketing an important business trend to promote products. Although applying AI marketing can significantly reduce operational costs, it may impact consumers' perception of the value of green products. Its influence on e-commerce supply chain (eSC) operation decisions warrants further investigation.Design/methodology/approach Considering the influences of sales models, this paper constructs decision-making models for scenarios with and without AI marketing under the resale model and agency model. Applying game theory, it analyzes optimal decisions across four cases, thereby investigating AI marketing's impacts on optimal decisions. Furthermore, numerical simulation methods are employed to explore sales model selection within eSC when AI marketing is applied.Findings The findings indicate that when AI marketing significantly enhances consumers' perceived value of green products, it becomes advantageous to promote green products. However, when AI marketing exerts a weak effect on consumers, AI marketing can only enhance the operational efficiency of eSC if the scale effect exceeds a critical threshold. When cost scale effects in AI marketing experience stochastic disturbances, the volatility differences in sales models outweigh those caused by power structure-based distribution disparities. In the eSC dominated by platform, manufacturer or hybrid sales models, the manufacturer consistently prefers the agency model, while the platform favors the resale model. However, when considering consumers' resistance to excessive marketing, both manufacturers and platforms tend to opt for the agency model.Originality/value This paper investigates the equilibrium between sales models and AI marketing strategies for green products in eSC, providing theoretical insights and managerial implications for the platform utilizing AI marketing to promote green products under different sales models.
+C1 [Cui, Xiujun; Yu, Zhaoqing; Sun, Jiakun; Li, Ying] Shandong Jianzhu Univ, Sch Management Engn, Jinan, Peoples R China.
+C3 Shandong Jianzhu University
+RP Yu, ZQ (corresponding author), Shandong Jianzhu Univ, Sch Management Engn, Jinan, Peoples R China.
+EM 2650036275@qq.com; zqyu93@foxmail.com; zpsunjk@sdjzu.edu.cn;
+   liying22@sdjzu.edu.cn
+FU Natural Science Foundation of Shandong Province [ZR2025QC773]; National
+   Natural Science Foundation of China [72301161]
+FX This work was supported by National Natural Science Foundation of China
+   (award number: 72301161) and Natural Science Foundation of Shandong
+   Province (award number: ZR2025QC773).
+NR 36
+TC 1
+Z9 1
+U1 20
+U2 20
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1355-5855
+EI 1758-4248
+J9 ASIA PAC J MARKET LO
+JI Asia Pac. J. Market. Logist.
+PD 2026 MAY 27
+PY 2026
+DI 10.1108/APJML-10-2025-2185
+EA MAY 2026
+PG 22
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA IL9AR
+UT WOS:001774789000001
+DA 2026-10-31
+ER
+
+PT J
+AU Li, YR
+   Zhang, LY
+AF Li, Yiran
+   Zhang, Liyi
+TI Do online reviews truly matter? A study of the characteristics of
+   consumers involved in different online review scenarios
+SO BEHAVIOUR & INFORMATION TECHNOLOGY
+LA English
+DT Article
+DE Online review scenarios; consumer characteristics; fusion analysis;
+   E-commerce; precision marketing
+ID WORD-OF-MOUTH; PRODUCT; SALES; MULTICHANNEL; HELPFULNESS; INTELLIGENCE;
+   DISCLOSURE; ANALYTICS; BEHAVIOR; SEARCH
+AB Online reviews have become one of the most influential persuasive messages concerning decisions making. Researchers have explored different aspects of online reviews and the characteristics of reviewers using various methods; however, few studies have focused on consumers who do not post online reviews after purchasing, resulting in a gap in the research. This study aims to identify consumers' characteristics and analyze the importance of consumers in different online review scenarios. We employed a fusion analysis framework, which used machine learning to determine the value of different types of consumers; in addition, we quantitatively estimate the relationship between variables and consumer types using econometrics modelling. This research used real consumer data from three data resources, solving problems related to the use of limited questionnaire datasets and single-source data. Through rigorous analysis, we demonstrate that lurkers are more valuable than posters because they can be easily served and create more profit; thus, researchers should consider those who do not post online reviews rather than focusing only on the influence of online reviews and posters. Our findings also provide managerial implications for precision marketing by indicating that e-marketers should employ various marketing strategies and pay attention to different types of consumers, especially lurkers.
+C1 [Li, Yiran; Zhang, Liyi] Wuhan Univ, Sch Informat Management, 299 Bayi Rd, Wuhan 430072, Peoples R China.
+C3 Wuhan University
+RP Zhang, LY (corresponding author), Wuhan Univ, Sch Informat Management, 299 Bayi Rd, Wuhan 430072, Peoples R China.
+EM lyzhang@whu.edu.cn
+RI Li, Yiran/PSL-7691-2026
+FU National Natural Science Foundation of China [71874126]; MOE Project of
+   key research Institute of Humanities AMP; Social Science in Chinese
+   Universities [14JJD870002]
+FX This research is supported by the National Natural Science Foundation of
+   China (grant number: 71874126) and the MOE Project of key research
+   Institute of Humanities & Social Science in Chinese Universities (No:
+   14JJD870002).
+NR 67
+TC 14
+Z9 16
+U1 1
+U2 99
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0144-929X
+EI 1362-3001
+J9 BEHAV INFORM TECHNOL
+JI Behav. Inf. Technol.
+PD OCT 3
+PY 2021
+VL 40
+IS 13
+BP 1448
+EP 1466
+DI 10.1080/0144929X.2020.1759691
+EA MAY 2020
+PG 19
+WC Computer Science, Cybernetics; Ergonomics
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Engineering
+GA WN9MV
+UT WOS:000532434900001
+DA 2026-10-31
+ER
+
+PT J
+AU Ye, TH
+   Cheng, SK
+   Hijazi, A
+   Van Hentenryck, P
+AF Ye, Tinghan
+   Cheng, Sikai
+   Hijazi, Amira
+   Van Hentenryck, Pascal
+TI Contextual Stochastic Optimization for Omnichannel Multicourier Order
+   Fulfillment Under Delivery Time Uncertainty
+SO M&SOM-MANUFACTURING & SERVICE OPERATIONS MANAGEMENT
+LA English
+DT Article
+DE logistics; order fulfillment; machine learning; contextual stochastic
+   optimization; contextual robust optimization
+ID RETAIL; MANAGEMENT; LOGISTICS; ANALYTICS
+AB Problem definition: The paper studies a large-scale order fulfillment problem for a leading e-commerce company in the United States. The challenge involves selecting fulfillment centers and shipping carriers with observational data only to efficiently process orders from a vast network of physical stores and warehouses. The company's current practice relies on heuristic rules that choose the cheapest fulfillment and shipping options for each unit without considering opportunities for batching items or the reliability of carriers in meeting expected delivery dates. Methodology/results: The paper develops a data-driven contextual stochastic optimization (CSO) framework that integrates distributional forecasts of delivery time deviations with stochastic and robust order fulfillment optimization models. The framework optimizes the selection of fulfillment centers and carriers, accounting for item consolidation and delivery time uncertainty. Validated on a real-world data set containing tens of thousands of products, each with hundreds to thousands of fulfillment options, the proposed CSO framework significantly enhances the accuracy of meeting customer-expected delivery dates compared with current practices. It provides a flexible balance between reducing fulfillment costs and managing delivery time deviation risks, emphasizing the importance of contextual information and distributional forecasts in order fulfillment. Managerial implications: This is the first study of an omnichannel multi-courier order fulfillment problem with delivery time uncertainty through the lens of contextual optimization, fusing machine learning and optimization. The results offer actionable guidance for retailers to enhance service quality and customer satisfaction while balancing cost efficiency and risk, supporting higher retention and profitability.
+C1 [Ye, Tinghan; Cheng, Sikai; Hijazi, Amira; Van Hentenryck, Pascal] Georgia Inst Technol, H Milton Stewart Sch Ind & Syst Engn, Atlanta, GA 30332 USA.
+C3 University System of Georgia; Georgia Institute of Technology
+RP Ye, TH (corresponding author), Georgia Inst Technol, H Milton Stewart Sch Ind & Syst Engn, Atlanta, GA 30332 USA.
+EM joe.ye@gatech.edu; sikaicheng@gatech.edu; ahijazi6@gatech.edu;
+   pvh@gatech.edu
+RI Hijazi, Amira/QPB-3292-2026; Ye, Tinghan/LFS-3464-2024
+FU NSF AI Institute for Advances in Optimization [2112533]
+FX This research was partly supported by the NSF AI Institute for Advances
+   in Optimization [Award 2112533].
+NR 63
+TC 2
+Z9 2
+U1 12
+U2 12
+PU INFORMS
+PI CATONSVILLE
+PA 5521 RESEARCH PARK DR, SUITE 200, CATONSVILLE, MD 21228 USA
+SN 1523-4614
+EI 1526-5498
+J9 M&SOM-MANUF SERV OP
+JI M&SOM-Manuf. Serv. Oper. Manag.
+PD JUL-AUG
+PY 2026
+VL 28
+IS 4
+DI 10.1287/msom.2024.1328
+PG 24
+WC Management; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Operations Research & Management Science
+GA LE3GL
+UT WOS:001822561800004
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Cai, YJ
+   Lo, CKY
+AF Cai, Ya-Jun
+   Lo, Chris K. Y.
+TI Omni-channel management in the new retailing era: A systematic review
+   and future research agenda
+SO INTERNATIONAL JOURNAL OF PRODUCTION ECONOMICS
+LA English
+DT Review
+DE Omni-channel management; Omni-channel strategy; Omni-channel retailing;
+   Review
+ID ONLINE SERVICE FAILURE; VALUE CO-CREATION; E-COMMERCE; OMNICHANNEL
+   RETAIL; BUY-ONLINE; CUSTOMER SATISFACTION; INVENTORY MANAGEMENT;
+   PURCHASE INTENTIONS; OFFLINE CHANNELS; CITATION NETWORK
+AB Omni-channel retailing is a popular strategy in a new retailing era when digitalization, social media, big data and other emerging technologies (e.g., Artificial Intelligence (AI), virtual reality (VR), augmented reality (AR), blockchain, etc.) are transforming the retail business models. Meanwhile, omni-channel related operations impose a challenge on either well-established firms or new setups that they have to make "right" decisions to fit in the new retail environment. This review paper endeavors to reveal the established knowledge behind the omni-channel retailing literature, generate managerial implications for firms, and provides a guideline for future research. We conduct this systematic review by adopting citation network analysis (CNA). The CNA helps identify seven independent and interdependent research domains, which depict (or constitute) a whole picture of "omnichannel management". The main path analysis reveals that each identified research domain is under study. We also find that the extant literature seldom examines the roles of how new technologies play in the "omnichannel management". Moreover, the domain of supply chain management and inventory management in the omnichannel environment is absent in this systematic literature review. Therefore, we propose a prescribed framework for "omnichannel management" (PFOM), which contributes to the literature on "omnichannel management" and provides important managerial applications to the retail firms that plan to implement the omnichannel strategy.
+C1 [Cai, Ya-Jun; Lo, Chris K. Y.] Hong Kong Polytech Univ, Fac Appl Sci & Text, Inst Text & Clothing, Business Div,Hung Hom,Kowloon, Hong Kong, Peoples R China.
+C3 Hong Kong Polytechnic University
+RP Lo, CKY (corresponding author), Hong Kong Polytech Univ, Fac Appl Sci & Text, Inst Text & Clothing, Business Div,Hung Hom,Kowloon, Hong Kong, Peoples R China.
+EM julianne.cai@connect.polyu.hk; kwan.yu.lo@polyu.edu.hk
+RI Lo, Chris K. Y/AAW-7270-2021
+OI Lo, Chris K. Y/0000-0002-0145-7948
+NR 211
+TC 234
+Z9 293
+U1 13
+U2 935
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0925-5273
+EI 1873-7579
+J9 INT J PROD ECON
+JI Int. J. Prod. Econ.
+PD NOV
+PY 2020
+VL 229
+AR 107729
+DI 10.1016/j.ijpe.2020.107729
+PG 16
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Engineering; Operations Research & Management Science
+GA OH1MF
+UT WOS:000582335000001
+DA 2026-10-31
+ER
+
+PT J
+AU Hennighausen, C
+   Navarro-Schär, VGY
+   Eller, E
+AF Hennighausen, Christine
+   Yarza Navarro-Schar, Vanessa Gabriela
+   Eller, Eric
+TI AI-Mediated Communication in E-Commerce: Implications for Customer Trust
+SO INTERNATIONAL JOURNAL OF CONSUMER STUDIES
+LA English
+DT Article
+DE AI-mediated communication (AI-MC); artificial intelligence; CRM;
+   customer trust; E-commerce; generative AI; service criticality
+ID UNBALANCED DATA
+AB Generative artificial intelligence (AI) technologies offer new potential for marketing and customer operations, such as automation and personalization of customer service. However, more must be understood about how AI-mediated communication (AI-MC) affects customer trust. We conducted an online experiment to investigate the impact of AI-MC on customer trust in an online retail context. We presented N = 294 participants with two email scenarios describing a product return context, labeled as written by either (a) a service employee, (b) a service employee assisted by AI, or (c) AI on behalf of the service employee. We further varied levels of service criticality to consider customers' perception of vulnerability. Our findings revealed higher customer trust ratings in the online retailer when the email communications were written by the service employee, compared to those written by the service employee assisted by AI. When analyzing the different components of trust, it was found that communications written by the service employee assisted by AI reduced perceptions of both the online retailer's benevolence and integrity, while communications written by AI on behalf of the employee led to lower perceived integrity of the online retailer. Surprisingly, service criticality did not affect trust ratings. We discuss the managerial implications of integrating generative AI into customer service in the context of the EU AI Act, which came into force on 1 August 2024.
+C1 [Hennighausen, Christine; Eller, Eric] TH Ingolstadt, Business Sch, Ingolstadt, Germany.
+   [Yarza Navarro-Schar, Vanessa Gabriela] Ludwig Maximilian Univ Munchen, Ctr Leadership & People Management, Munich, Germany.
+C3 University of Munich
+RP Hennighausen, C (corresponding author), TH Ingolstadt, Business Sch, Ingolstadt, Germany.
+EM christine.hennighausen@thi.de
+RI ; Hennighausen, Christine/PTE-4931-2026
+OI Yarza Navarro-Schär, Vanessa Gabriela/0009-0007-7396-9807; Hennighausen,
+   Christine/0009-0008-3703-9079; 
+FU Open Access Publication Fund of Technische Hochschule Ingolstadt (THI)
+FX The open access publication of this work was supported by the Open
+   Access Publication Fund of Technische Hochschule Ingolstadt (THI).
+NR 83
+TC 12
+Z9 13
+U1 75
+U2 178
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 1470-6423
+EI 1470-6431
+J9 INT J CONSUM STUD
+JI Int. J. Consum. Stud.
+PD AUG 26
+PY 2025
+VL 49
+IS 5
+AR e70111
+DI 10.1111/ijcs.70111
+PG 17
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 6OI8O
+UT WOS:001558142300001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Koryzis, D
+   Spiliotopoulos, D
+   Margaris, D
+   Vassilakis, C
+   Fitsilis, F
+AF Koryzis, Dimitris
+   Spiliotopoulos, Dimitris
+   Margaris, Dionisis
+   Vassilakis, Costas
+   Fitsilis, Fotios
+TI The Evolution of the Digital Parliament: Enabling Technologies, Research
+   Gaps, and Future Directions
+SO INFORMATION
+LA English
+DT Review
+DE digital parliament; cooperative technology platforms; digital
+   institutionalization; parliamentary digital environment; ParlTech;
+   hybrid; PRISMA; digital transformation
+ID COMMUNICATION; INTERNET; EXPLORE; IMPACT; TOOL
+AB The evolution of digital technologies is reshaping parliaments worldwide, driving fundamental changes in their operations. Parliaments, being traditionally conservative institutions, typically lean toward "mature" emerging or disruptive technologies through cautious, incremental digital transformation attempts, resulting in complex digital parliamentary environments for their users, processes, systems, and tools. The paper employs an integrative literature review as its methodological tool, examining the concept of the "digital parliament" and the technologies that enable it. Using a PRISMA-informed methodology as a guide, we conducted an integrative review covering the period 2006-2025, and in this context, we retrieved 535 publications, screened 260, thoroughly examined 57, and analyzed and synthesized 34 studies addressing digital parliamentary technologies, digital platforms, and cooperative workspaces. We found that while specific parliamentary technology (ParlTech) applications-including big data analytics, artificial intelligence (AI), and hybrid parliamentary tools-are reaching institutional maturity, the concept of a digital parliament remains fragmented, lacking a unified definitional and operational framework. Key research gaps have been identified concerning user classification, the digitization of parliamentary functions, operations, and processes, as well as the institutionalization of cooperation platforms. Based on these findings, we propose strategic directions toward establishing a responsible, inclusive, and evidence-based digital parliament. This research contributes as a guideline for parliamentary organizations seeking to create, retain, and disseminate public value through the responsible adoption of emerging digital technologies.
+C1 [Koryzis, Dimitris; Spiliotopoulos, Dimitris] Univ Peloponnese, Dept Management Sci & Technol, Akadimaikou G K Vlachou, Tripoli 22131, Greece.
+   [Margaris, Dionisis] Univ Peloponnese, Dept Digital Syst, Akadimaikou G K Vlachou, Tripoli 22131, Greece.
+   [Vassilakis, Costas] Univ Peloponnese, Dept Informat & Telecommun, Akadimaikou G K Vlachou, Tripoli 22131, Greece.
+   [Fitsilis, Fotios] Univ Austral, Sch Govt, Cerrito 1250, Cerrito 1250, RA-C1010AAZ Buenos Aires, Argentina.
+C3 University of Peloponnese; University of Peloponnese; University of
+   Peloponnese; Universidad Austral de Argentina
+RP Koryzis, D (corresponding author), Univ Peloponnese, Dept Management Sci & Technol, Akadimaikou G K Vlachou, Tripoli 22131, Greece.
+EM dkoryzis@go.uop.gr; dspiliot@uop.gr; margaris@uop.gr; costas@uop.gr;
+   ffitsilis@mail.austral.edu.ar
+RI Costas, Vassilakis/AAH-5948-2019; Fitsilis, Fotios/AAF-4261-2021;
+   Spiliotopoulos, Dimitris/AAH-8178-2020
+FX This research received no external funding.
+NR 108
+TC 0
+Z9 1
+U1 0
+U2 0
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2078-2489
+J9 INFORMATION
+JI Information
+PD JUN 27
+PY 2026
+VL 17
+IS 7
+AR 633
+DI 10.3390/info17070633
+PG 27
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA LS2WH
+UT WOS:001832026200001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Nozari, S
+   Alavi, S
+AF Nozari, Salar
+   Alavi, Soogand
+TI Please Arrive On Time: The Impact of Early and Delayed Delivery on
+   Product Ratings
+SO PRODUCTION AND OPERATIONS MANAGEMENT
+LA English
+DT Article
+DE Product Delivery; E-Commerce; Product Ratings; Logistics Performance;
+   Causal Machine Learning
+ID INFORMATION; FAILURE
+AB In digital marketplaces, product ratings play a critical role in shaping consumer demand and seller success, yet their relationship with logistical factors remains unexplored. This study investigates how deviations from promised delivery dates, whether early or delayed, influence product ratings. Using transaction-level data from a major e-commerce platform encompassing over 11M product purchases and 500K customers, we estimate the causal effect of deviating from the promised delivery time on both rating incidence and valence. To overcome the challenges of matching imposed by an unbalanced treatment and control distribution, we used a machine learning-based estimator, R-learner, to estimate the effects of interest. We find that both delayed and early deliveries increase customers' likelihood of leaving a rating but reduce rating valence. Delayed deliveries lower rating valence by an average of 0.4, with some categories seeing a drop of up to 0.6. Early deliveries also reduce rating valence, with an average decrease of 0.2 and reductions of up to 0.5 depending on the product category. The negative effect of early delivery is consistent across all categories, except for food and beverages, where experienced customers show a small positive response. This is due to reduced uncertainty from reordering previously purchased products, a pattern that does not occur as often in other categories. We contribute to the service and logistics performance literature by establishing the causal link between delivery performance and product ratings by quantifying the direction and magnitude of these effects across various product categories and customer segments. We propose managerial implications for mitigating customer dissatisfaction arising from both early and delayed deliveries.
+C1 [Nozari, Salar; Alavi, Soogand] Univ Iowa, Tippie Coll Business, Iowa City, IA 52242 USA.
+C3 University of Iowa
+RP Alavi, S (corresponding author), Univ Iowa, Tippie Coll Business, Iowa City, IA 52242 USA.
+EM soogand-alavi@uiowa.edu
+RI Alavi, Soogand/KVY-5020-2024
+NR 40
+TC 0
+Z9 0
+U1 17
+U2 21
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 1059-1478
+EI 1937-5956
+J9 PROD OPER MANAG
+JI Prod. Oper. Manag.
+PD SEP
+PY 2026
+VL 35
+IS 9
+BP 3488
+EP 3507
+DI 10.1177/10591478261437451
+EA MAR 2026
+PG 20
+WC Engineering, Manufacturing; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA LO0UM
+UT WOS:001731700600001
+DA 2026-10-31
+ER
+
+PT J
+AU Bhatt, PC
+   Hsu, YC
+   Lai, KK
+   Drave, VA
+AF Bhatt, Priyanka C.
+   Hsu, Yu-Chun
+   Lai, Kuei-Kuei
+   Drave, Vinayak A.
+TI From Transactions to Transformations: A Bibliometric Study on Technology
+   Convergence in E-Payments
+SO APPLIED SYSTEM INNOVATION
+LA English
+DT Article
+DE e-payment technology; technology convergence; scientometrics; financial
+   inclusion; technology evolution
+ID ELECTRONIC COMMERCE; MOBILE PAYMENTS; ADOPTION; TRUST; EVOLUTION;
+   INTENTION; SECURITY; UTAUT; MODEL; RISK
+AB This study investigates the convergence of blockchain, artificial intelligence (AI), near-field communication (NFC), and mobile technologies in electronic payment (e-payment) systems, proposing an innovative integrative framework to deconstruct the systemic innovations and transformative impacts driven by such technological synergy. Unlike prior research, which often focuses on single-technology adoption, this study uniquely adopts a cross-technology convergence perspective. To our knowledge, this is the first study to empirically map the multi-technology convergence landscape in e-payment using scientometric techniques. By employing bibliometric and thematic network analysis methods, the research maps the intellectual evolution and key research themes of technology convergence in e-payment systems. Findings reveal that while the integration of these technologies holds significant promise, improving transparency, scalability, and responsiveness, it also presents challenges, including interoperability barriers, privacy concerns, and regulatory complexity. Furthermore, this study highlights the potential for convergent technologies to unintentionally deepen the digital divide if not inclusively designed. The novelty of this study is threefold: (1) theoretical contribution-this study expands existing frameworks of technology adoption and digital governance by introducing an integrated perspective on cross-technology adoption and regulatory responsiveness; (2) practical relevance-it offers actionable, stakeholder-specific recommendations for policymakers, financial institutions, developers, and end-users; (3) methodological innovation-it leverages scientometric and topic modeling techniques to capture the macro-level trajectory of technology convergence, complementing traditional qualitative insights. In conclusion, this study advances the theoretical foundations of digital finance and provides forward-looking policy and managerial implications, paving the way for a more secure, inclusive, and innovation-driven digital payment ecosystem.
+C1 [Bhatt, Priyanka C.] Natl Tsing Hua Univ, Innovat Incubat Ctr, Hsinchu 300044, Taiwan.
+   [Hsu, Yu-Chun; Lai, Kuei-Kuei; Drave, Vinayak A.] Chaoyang Univ Technol, Dept Business Adm, Taichung 413310, Taiwan.
+   [Drave, Vinayak A.] OP Jindal Global Univ, Jindal Global Business Sch, Sonipat 131001, Haryana, India.
+C3 National Tsing Hua University; Chaoyang University of Technology; O.P.
+   Jindal Global University
+RP Lai, KK (corresponding author), Chaoyang Univ Technol, Dept Business Adm, Taichung 413310, Taiwan.
+EM bhattpriyanka88@gmail.com; sir1819@hotmail.com; laikk@cyut.edu.tw;
+   vadrave@jgu.edu.tw
+RI ; Bhatt, Priyanka Chand/ABC-7570-2020
+OI , Yu-Jin/0009-0006-5434-6498; Bhatt, Priyanka Chand/0000-0001-5638-6844
+NR 51
+TC 1
+Z9 1
+U1 0
+U2 3
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2571-5577
+J9 APPL SYST INNOV
+JI Appl. Syst. Innov.
+PD JUN 28
+PY 2025
+VL 8
+IS 4
+AR 91
+DI 10.3390/asi8040091
+PG 26
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science; Engineering; Telecommunications
+GA 6MV7K
+UT WOS:001557123900001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Wang, Y
+   Shi, JZ
+   Ow, TT
+   Yun, J
+   Yang, YY
+AF Wang, Yue
+   Shi, Jianzheng
+   Ow, Terence T.
+   Yun, Jia
+   Yang, Yuanyu
+TI The Impact of Technological Innovations on Consumer Behavior in
+   E-Commerce: A Systematic Review
+SO JOURNAL OF ORGANIZATIONAL AND END USER COMPUTING
+LA English
+DT Review
+DE Technological Innovations; E-Commerce; Consumer Behavior; SPAR-4-SLR;
+   TCCM
+ID SOCIAL MEDIA; ARTIFICIAL-INTELLIGENCE; ELECTRONIC COMMERCE; INTERFACES
+AB This study systematically reviews the literature on the impact of technological innovations in e-commerce on consumer behavior, using the SPAR-4-SLR methodology and TCCM framework. It consolidates research across various technologies, including websites, social media, live streaming, AR/VR, and AI. The analysis reveals a growing interest in this field post-2017, with a focus on websites and social media, but highlights a research gap in emerging technologies. Key theoretical frameworks are identified, emphasizing the need for integration to comprehensively understand consumer behavior. The review maps out antecedents, mediators, moderators, and outcomes, stressing the importance of longitudinal studies and advanced analytics. This approach aims to bridge research gaps and suggest future directions, enhancing theoretical and practical understanding of e-commerce technological innovations, and contributing to a more dynamic and consumer-centric e-commerce ecosystem.
+C1 [Wang, Yue; Shi, Jianzheng] Singapore Univ Social Sci, Singapore, Singapore.
+   [Ow, Terence T.] Marquette Univ, Marquette, MI USA.
+   [Yun, Jia] Natl Univ Singapore, Singapore, Singapore.
+   [Yang, Yuanyu] Renmin Univ China, Renmin, Peoples R China.
+C3 Singapore University of Social Sciences (SUSS); Marquette University;
+   National Bureau of Economic Research; National University of Singapore;
+   Renmin University of China
+RP Wang, Y (corresponding author), Singapore Univ Social Sci, Singapore, Singapore.
+RI ; SHI, JIANZHENG/KHW-3983-2024
+OI SHI, JIANZHENG/0009-0000-0793-9668; YUN, Jia/0009-0005-9679-8401; Wang,
+   Yue/0000-0001-8322-5384; 
+NR 65
+TC 2
+Z9 4
+U1 19
+U2 76
+PU IGI GLOBAL
+PI HERSHEY
+PA 701 E CHOCOLATE AVE, STE 200, HERSHEY, PA 17033-1240 USA
+SN 1546-2234
+EI 1546-5012
+J9 J ORGAN END USER COM
+JI J. Organ. End User Comput.
+PY 2025
+VL 37
+IS 1
+AR 372896
+DI 10.4018/JOEUC.372896
+PG 27
+WC Computer Science, Information Systems; Information Science & Library
+   Science; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Information Science & Library Science; Business &
+   Economics
+GA 1UY7R
+UT WOS:001474275000001
+OA gold
+DA 2026-10-31
+ER
+
+PT C
+AU Okesipe, VO
+   Demazure, T
+   Labelle, J
+   Huang, C
+   Sénécal, S
+   Fredette, M
+   Pourchon, R
+   Coursaris, CK
+   Karran, AJ
+   Chen, SL
+   Léger, PM
+AF Okesipe, Victoria Oluwakemi
+   Demazure, Theophile
+   Labelle, Jasmine
+   Huang, Chenyi
+   Senecal, Sylvain
+   Fredette, Marc
+   Pourchon, Romain
+   Coursaris, Constantinos K.
+   Karran, Alexander J.
+   Chen, Shang Lin
+   Leger, Pierre-Majorique
+BE Davis, FD
+   Riedl, R
+   VomBrocke, J
+   Leger, PM
+   Randolph, AB
+   Muller-Putz, GR
+TI Predicting User Satisfaction and Recommendation Intentions: A Machine
+   Learning Approach Using Psychophysiological and Self-Reported Data
+SO INFORMATION SYSTEMS AND NEUROSCIENCE, NEUROIS RETREAT 2024
+SE Lecture Notes in Information Systems and Organization
+LA English
+DT Proceedings Paper
+CT 16th NeuroIS Retreat
+CY JUN 09-11, 2024
+CL Vienna, AUSTRIA
+DE Digital platforms; Customer satisfaction; E-commerce; Machine learning;
+   Psychophysiological measures; User experience
+ID DETERMINANTS; PLATFORMS
+AB The finance sector, just like e-commerce, utilizes online platforms (websites or mobile apps) to deliver its services or products, making usability and user experience one of the key concerns of digital banking. Having identified a research gap in using psychophysiological data to understand the determinants of customer satisfaction on digital platforms, this study focuses on predicting factors influencing users' satisfaction and intention to recommend a banking website using both self-reported and psychophysiological data. With a within-subject study design, we collected data on 100 participants. Our research-in-progress aims to develop a machine learning model capable of predicting real-time user satisfaction and the likelihood of a user recommending a digital banking experience to friends or colleagues. Results showed that psychophysiological metrics improved the prediction of users' intention to recommend. Similar features such as Phasic EDA, pupil size, time-to-first-mouse-click, k-coefficient, emotional valence, and subjective success were found to be good predictors of both intention to recommend and customer satisfaction.
+C1 [Okesipe, Victoria Oluwakemi; Demazure, Theophile; Labelle, Jasmine; Huang, Chenyi; Coursaris, Constantinos K.; Karran, Alexander J.; Chen, Shang Lin; Leger, Pierre-Majorique] HEC Montreal, Dept Informat Technol, Montreal, PQ, Canada.
+   [Senecal, Sylvain] HEC Montreal, Dept Mkt, Montreal, PQ, Canada.
+   [Fredette, Marc] HEC Montreal, Dept Decis Sci, Montreal, PQ, Canada.
+C3 Universite de Montreal; HEC Montreal; Universite de Montreal; HEC
+   Montreal; Universite de Montreal; HEC Montreal
+RP Okesipe, VO (corresponding author), HEC Montreal, Dept Informat Technol, Montreal, PQ, Canada.
+EM victoria.oluwakemi-okesipe@hec.ca; theophile.demazure@hec.ca;
+   jasmine.labelle@hec.ca; chenyi.huang@hec.ca; sylvain.senecal@hec.ca;
+   constantinos.coursaris@hec.ca; alexander-john.karran@hec.ca;
+   shang-lin.chen@hec.ca; pierre-majorique.leger@hec.ca
+RI Demazure, Théophile/GZM-8014-2022
+NR 38
+TC 0
+Z9 0
+U1 0
+U2 6
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 2195-4968
+EI 2195-4976
+BN 978-3-031-71384-2; 978-3-031-71385-9
+J9 L N INF SYST ORGAN
+PY 2025
+VL 66
+BP 385
+EP 395
+DI 10.1007/978-3-031-71385-9_34
+PG 11
+WC Psychology, Biological; Behavioral Sciences; Computer Science,
+   Information Systems
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Psychology; Behavioral Sciences; Computer Science
+GA BY6HQ
+UT WOS:001478813800034
+DA 2026-10-31
+ER
+
+PT J
+AU Gamoura, SC
+   Damand, D
+   Lahrichi, Y
+   Saikouk, T
+AF Gamoura, Samia Chehbi
+   Damand, David
+   Lahrichi, Youssef
+   Saikouk, Tarik
+TI FP-Growth-based risk pattern discovery for dual cost-risk mitigation in
+   resilient multi-sourcing order allocation under time-varying demand
+SO INTERNATIONAL JOURNAL OF PRODUCTION ECONOMICS
+LA English
+DT Article
+DE Order allocation optimization; Cost-risk mitigation; Supply chain
+   resilience; Artificial intelligence; Association-rules algorithm;
+   Time-varying demand
+ID SUPPLIER SELECTION; PROGRAMMING-MODEL; NETWORK
+AB The huge growth of e-commerce and globalization has increased the complexity of inbound supply chain resilience, especially in multi-sourcing order allocation decisions. Despite extensive research, traditional methods often prove inadequate for handling the dual cost-risk minimization, particularly when confronted with dynamic changes. This research aims to fill this gap by proposing a novel solution that simultaneously tackles the dual objectives with order allocation under time-varying demand. The uniqueness of our approach lies in the application of the FP-Growth association-rules algorithm to uncover latent risk patterns based on criteria interdependency. We hybridize this technique with a new proposed variant of the Weighted Sum Method (WSM), offering a risk-aware decision-making model. A numerical application based on real-world case study from the automotive industry is proposed to demonstrate the applicability. Furthermore, to adapt to data availability constraints, we proposed a data augmentation algorithm using the Joint and Conditional Probability Distributions (JCPD) method. This technique generates volumetric synthetic data while preserving interdependencies between attributes (criteria), enabling realistic validation. Experimental results demonstrate the effectiveness of the proposed solution across various scenarios, highlighting its superiority. This research provides twofold theoretical and managerial implications. First, it introduces a theoretical understanding of a bottom-up riskpattern discovery approach for real-time risk modelling in an AI-driven model. Second, it introduces a practical AI-driven stepwise approach for purchasers that enhances cost efficiency, resilience, and proactive risk mitigation in the emerging risk-prone markets. Despite the promising results, we acknowledge the limitations of our study and suggest future research directions.
+C1 [Gamoura, Samia Chehbi; Damand, David] Strasbourg Univ, HuManis Res Ctr UR 7308, EM Strasbourg Business Sch, Strasbourg, France.
+   [Lahrichi, Youssef] Dept Informat Syst & Decis Making, Higher Inst Commerce & Business Adm, Casablanca, Morocco.
+   [Saikouk, Tarik] Excelia Business Sch, CERIIM, La Rochelle, France.
+C3 Universites de Strasbourg Etablissements Associes; Universite de
+   Strasbourg
+RP Gamoura, SC (corresponding author), Strasbourg Univ, HuManis Res Ctr UR 7308, EM Strasbourg Business Sch, Strasbourg, France.
+EM samia.gamoura@em-strasbourg.eu
+RI SAIKOUK, Tarik/AEL-2177-2022
+OI SAIKOUK, Tarik/0000-0001-9674-4722
+NR 55
+TC 5
+Z9 5
+U1 8
+U2 22
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0925-5273
+EI 1873-7579
+J9 INT J PROD ECON
+JI Int. J. Prod. Econ.
+PD OCT
+PY 2025
+VL 288
+AR 109672
+DI 10.1016/j.ijpe.2025.109672
+EA JUL 2025
+PG 19
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA 4QR4R
+UT WOS:001524382200003
+DA 2026-10-31
+ER
+
+PT J
+AU Baena, V
+   Cerviño, J
+AF Baena, Veronica
+   Cervino, Julio
+TI From Greenwashing to Circularity: The Strategic Role of Marketing and
+   Digital Technologies in Sustainable Tourism
+SO BUSINESS STRATEGY AND THE ENVIRONMENT
+LA English
+DT Article; Early Access
+DE artificial intelligence; circular economy; digital sustainability;
+   stakeholder theory; strategic marketing; tourism
+AB This paper addresses the research gap on how marketing leverages digital technologies to enable circular economy transitions in tourism. Guided by Stakeholder Theory, it examines how artificial intelligence, blockchain, and digital platforms reshape sustainable value creation, accountability, and collaborative governance within Spain's tourism sector. A qualitative case study combining content analysis and 25 semistructured interviews with executives and international tourists reveals that blockchain verification mitigates greenwashing, AI personalizes sustainability-aligned travel, and platforms like Espa & ntilde;a Accesible (Accessible Spain) enhance inclusivity. The study extends Stakeholder Theory into digitally mediated contexts and conceptualizes circular marketing as a mechanism linking technology, ethics, and stakeholder co-creation. Managerially, it offers actionable insights for implementing eco-calculators, digital product passports, and AI-driven behavioral nudges. Although limited to Spain, the findings provide transferable lessons for other destinations seeking to align tourism competitiveness with systemic sustainability.
+C1 [Baena, Veronica] Univ Europea Madrid, Fac Econ Business & Commun Sci, Commun & Mkt Dept, Villaviciosa De Odon, Madrid, Spain.
+   [Cervino, Julio] Univ Carlos III Madrid, Sch Social Sci, Business Econ Dept, Getafe, Madrid, Spain.
+C3 European University of Madrid; Universidad Carlos III de Madrid
+RP Baena, V (corresponding author), Univ Europea Madrid, Fac Econ Business & Commun Sci, Commun & Mkt Dept, Villaviciosa De Odon, Madrid, Spain.
+EM veronica.baena@universidadeuropea.es
+RI /AAO-7686-2020
+NR 49
+TC 2
+Z9 2
+U1 26
+U2 38
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0964-4733
+EI 1099-0836
+J9 BUS STRATEG ENVIRON
+JI Bus. Strateg. Environ.
+PD 2026 FEB 20
+PY 2026
+DI 10.1002/bse.70677
+EA FEB 2026
+PG 14
+WC Business; Environmental Studies; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics; Environmental Sciences & Ecology
+GA DZ3KZ
+UT WOS:001695664200001
+OA Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Pfeiffer, J
+   Pfeiffer, T
+   Meissner, M
+   Weiss, E
+AF Pfeiffer, Jella
+   Pfeiffer, Thies
+   Meissner, Martin
+   Weiss, Elisa
+TI Eye-Tracking-Based Classification of Information Search Behavior Using
+   Machine Learning: Evidence from Experiments in Physical Shops and
+   Virtual Reality Shopping Environments
+SO INFORMATION SYSTEMS RESEARCH
+LA English
+DT Article
+DE virtual reality; recommender system; mobile eye tracking; goal-directed
+   search; exploratory search; electronic commerce field experiments;
+   laboratory experiments; decision support systems
+ID DECISION-MAKING; DESIGN SCIENCE; ONLINE; TECHNOLOGY; ATTENTION; CHOICE;
+   IMPACT; MODEL; TIME; INDIVIDUALS
+AB Classifying information search behavior helps tailor recommender systems to individual customers' shopping motives. But how can we identify these motives without requiring users to exert too much effort? Our research goal is to demonstrate that eye tracking can be used at the point of sale to do so. We focus on two frequently investigated shopping motives: goal-directed and exploratory search. To train and test a prediction model, we conducted two eye-tracking experiments in front of supermarket shelves. The first experiment was carried out in immersive virtual reality; the second, in physical reality-in other words, as a field study in a real supermarket. We conducted a virtual reality study, because recently launched virtual shopping environments suggest that there is great interest in using this technology as a retail channel. Our empirical results show that support vector machines allow the correct classification of search motives with 80% accuracy in virtual reality and 85% accuracy in physical reality. Our findings also imply that eye movements allow shopping motives to be identified relatively early in the search process: our models achieve 70% prediction accuracy after only 15 seconds in virtual reality and 75% in physical reality. Applying an ensemble method increases the prediction accuracy substantially, to about 90%. Consequently, the approach that we propose could be used for the satisfiable classification of consumers in practice. Furthermore, both environments' best predictor variables overlap substantially. This finding provides evidence that in virtual reality, information search behavior might be similar to the one used in physical reality. Finally, we also discuss managerial implications for retailers and companies that are planning to use our technology to personalize a consumer assistance system.
+C1 [Pfeiffer, Jella] Justus Liebig Univ Giessen, D-35394 Giessen, Germany.
+   [Pfeiffer, Thies] Univ Appl Sci Emden Leer, D-26723 Emden, Germany.
+   [Meissner, Martin] Zeppelin Univ, D-88045 Friedrichshafen, Germany.
+   [Weiss, Elisa] Karlsruhe Inst Technol, D-76133 Karlsruhe, Germany.
+C3 Justus Liebig University Giessen; Zeppelin University; Helmholtz
+   Association; Karlsruhe Institute of Technology
+RP Pfeiffer, J (corresponding author), Justus Liebig Univ Giessen, D-35394 Giessen, Germany.
+EM jella.pfeiffer@wirtschaft.uni-giessen.de;
+   thies.pfeiffer@hs-emden-leer.de; martin.meissner@zu.de;
+   elisa@fam-weiss.de
+RI Meissner, Martin/O-3209-2019; Pfeiffer, Thies/H-6036-2019
+OI Meissner, Martin/0000-0002-3574-4283; Pfeiffer,
+   Jella/0000-0001-6125-2808; Pfeiffer, Thies/0000-0001-6619-749X
+NR 91
+TC 100
+Z9 117
+U1 10
+U2 298
+PU INFORMS
+PI CATONSVILLE
+PA 5521 RESEARCH PARK DR, SUITE 200, CATONSVILLE, MD 21228 USA
+SN 1047-7047
+EI 1526-5536
+J9 INFORM SYST RES
+JI Inf. Syst. Res.
+PD SEP
+PY 2020
+VL 31
+IS 3
+BP 675
+EP 691
+DI 10.1287/isre.2019.0907
+PG 17
+WC Information Science & Library Science; Management
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science; Business & Economics
+GA NV5UN
+UT WOS:000574386400018
+OA Green Published, Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Mahabir, N
+   Himanshi, H
+AF Mahabir, Narwal
+   Himanshi, Himanshi
+TI Causal Analysis of AI-based Recommendation System Factors Using
+   Decision-Making Trial and Evaluation Laboratory (DEMATEL) Method
+SO JOURNAL OF INFORMATION & KNOWLEDGE MANAGEMENT
+LA English
+DT Article
+DE AI recommendation systems; DeMaTel; causal analysis; accuracy; user
+   satisfaction; trust
+ID SATISFACTION; IMPACT; MODEL
+AB The study explores the causal framework of the major technical and user-oriented variables that define the efficacy of e-commerce recommendation systems (RSs) that are based on artificial intelligence (AI). Although the interdependency between algorithmic quality attributes (e.g. accuracy, diversity) and user perception variables (e.g. satisfaction, trust) has been studied in the research literature before, their directional relationships have not been well explored. In order to fill this gap, the paper uses the Decision-Making Trial and Evaluation Laboratory (DeMaTel) to simulate the cause and effect relationships among seven factors, including accuracy, completeness, diversity, and novelty, ease of use, satisfaction, and trust. The data were the pairwise influence data of 15 domain experts in academia and industry and processed through a standardized DeMaTel procedure. The findings establish accuracy, completeness, diversity, novelty, and ease of use as causal factors, and satisfaction and trust as dependent factors with high degrees of prominence. Most of the net causal influence is on accuracy, so it can be seen as the main determinant of the system's performance and perceptions of the users. The combined application of both technical and behavioural constructs in a unified causal model enables the study to offer a new hierarchical perspective of the effectiveness of an RS that goes beyond the traditional correlation-based models. The managerial implications of the findings indicate that upstream technical quality improvement, especially accuracy of recommendations and completeness of information, indirectly leads to user satisfaction and trust, and there is a specific design consideration for AI engineers and e-commerce managers. The contribution of the study to methodology is that it shows how DeMaTel is appropriate in modelling complex socio-technical interactions in the case of recommender systems, and a theoretical contribution is providing a route of causation between the performance of an algorithm and the user-level consequences. Limitations related to expert sample size are acknowledged, and future research directions are proposed.
+C1 [Mahabir, Narwal] Kurukshetra Univ, Fac Commerce & Management, Dept Commerce, Kurukshetra, India.
+   [Himanshi, Himanshi] Kurukshetra Univ, Dept Commerce, Kurukshetra 136118, Haryana, India.
+C3 Kurukshetra University; Kurukshetra University
+RP Himanshi, H (corresponding author), Kurukshetra Univ, Dept Commerce, Kurukshetra 136118, Haryana, India.
+EM msnarwal@kuk.ac.in; 2329himanshiphd@kuk.ac.in
+RI ; Narwal, Mahabir/JYQ-4251-2024
+OI HIMANSHI, HIMANSHI/0009-0006-3961-0799; Narwal,
+   Mahabir/0000-0003-2423-4971
+NR 43
+TC 0
+Z9 0
+U1 0
+U2 0
+PU WORLD SCIENTIFIC PUBL CO PTE LTD
+PI SINGAPORE
+PA 5 TOH TUCK LINK, SINGAPORE 596224, SINGAPORE
+SN 0219-6492
+EI 1793-6926
+J9 J INF KNOWL MANAG
+JI J. Inf. Knowl. Manag.
+PD AUG
+PY 2026
+VL 25
+IS 08
+DI 10.1142/S0219649226500255
+EA JUN 2026
+PG 20
+WC Information Science & Library Science
+WE Emerging Sources Citation Index (ESCI)
+SC Information Science & Library Science
+GA OF8BA
+UT WOS:001782944000001
+DA 2026-10-31
+ER
+
+PT J
+AU Jia, YB
+   Cui, L
+   Su, JQ
+   Wu, L
+   Akter, S
+   Kumar, A
+AF Jia, Yibo
+   Cui, Li
+   Su, Jingqin
+   Wu, Lin
+   Akter, Shahriar
+   Kumar, Ajay
+TI Digital servitization in digital enterprise: Leveraging digital platform
+   capabilities to unlock data value
+SO INTERNATIONAL JOURNAL OF PRODUCTION ECONOMICS
+LA English
+DT Article
+DE Digital servitization; Digital enterprise; Digital platform capability;
+   Data value; Artificial intelligence
+ID BIG DATA ANALYTICS; DYNAMIC CAPABILITIES; SERVICE INNOVATION; FIRM
+   PERFORMANCE; BUSINESS MODELS; CO-CREATION; DIGITIZATION; INTERNET;
+   ROLES; FIELD
+AB Existing research has not clearly defined digital platform capabilities or explained how they unlock data value, limiting the understanding of digital servitization in digital enterprises. Therefore, our study draws upon the Dynamic Capability Theory and employs an exploratory, in-depth single case study approach to bridge this research gap. We identify three key digital platform capabilities: data integration capability, data analytics capability, and data productization capability. Our results demonstrate that these capabilities function as "reservoirs," "catalysts," and "pipelines" in a specific iterative sequence to unlock data value, thereby facilitating the successful implementation of digital servitization in digital enterprises. Furthermore, these capabilities are interconnected, collectively forming a dynamic capability-digital platform capability-that unlocks data value by integrating and reconfiguring data resources. Additionally, we delineate the differences in digital servitization between digital enterprises and traditional manufacturers across three dimensions: motivation, key service design activities, and benefits. Our findings enrich the existing literature on digital platform capabilities and data value while expanding the research scope of digital servitization from the perspective of digital enterprises.
+C1 [Jia, Yibo; Su, Jingqin] Dalian Univ Technol, Sch Econ & Management, Dalian, Peoples R China.
+   [Cui, Li] Dalian Univ Technol, Business Sch, Panjin, Peoples R China.
+   [Wu, Lin] Univ Nottingham, Nottingham Univ Business Sch, Nottingham, England.
+   [Akter, Shahriar] Univ Wollongong, Fac Business & Law, Wollongong, Australia.
+   [Kumar, Ajay] EMLYON Business Sch, Lyon, France.
+C3 Dalian University of Technology; Dalian University of Technology;
+   University of Nottingham; University of Wollongong; emlyon business
+   school
+RP Akter, S (corresponding author), Univ Wollongong, Fac Business & Law, Wollongong, Australia.
+EM jiayibo@dlut.edu.cn; cuili@dlut.edu.cn; jingqin@dlut.edu.cn;
+   lin.wu@nottingham.ac.uk; sakter@uow.edu.au; akumar@em-lyon.com
+RI Cui, Li/AFK-5732-2022; KUMAR, AJAY/KIC-8060-2024; Jia,
+   Yibo/JJD-1357-2023; Akter, Shahriar/S-2888-2019
+OI Wu, Lin/0000-0001-9873-6435; Akter, Shahriar/0000-0002-2050-9985
+FU National Natural Science Foundation of China [72102029,72402024]
+FX This study is supported by National Natural Science Foundation of China
+   (72102029,72402024) .
+NR 89
+TC 38
+Z9 42
+U1 42
+U2 331
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0925-5273
+EI 1873-7579
+J9 INT J PROD ECON
+JI Int. J. Prod. Econ.
+PD DEC
+PY 2024
+VL 278
+AR 109434
+DI 10.1016/j.ijpe.2024.109434
+EA OCT 2024
+PG 15
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA J8P2A
+UT WOS:001339618600001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Elkattan, AG
+   Gavilan, D
+   Elsharnouby, MH
+   Mahran, AFA
+AF Elkattan, Ahmed Gamal
+   Gavilan, Diana
+   Elsharnouby, Mohamed Hamed
+   Mahran, Amira Fouad Ahmed
+TI Mapping sharing economy themes: science mapping, topic modeling, and
+   research agenda
+SO JOURNAL OF MARKETING ANALYTICS
+LA English
+DT Article
+DE Sharing economy; Marketing; Digital platforms; Topic modeling; Machine
+   learning; Uber; Airbnb
+ID BIBLIOMETRIC ANALYSIS; CONSUMPTION; PERSPECTIVE; COCITATION; BUSINESS;
+   LOYALTY; TRUST; DETERMINANTS; FOUNDATIONS; ENGAGEMENT
+AB Digital and sharing platforms are transforming the business landscape and significantly impacting the global economy. This study provides a systematic review of the sharing economy (SE) in marketing and presents a future research agenda to advance the discipline. A comprehensive approach is utilized, incorporating bibliometric analysis, performance analysis, science mapping techniques, and topic modeling to analyze sharing economy research within marketing. The dataset comprises 325 articles on the sharing economy, from which eight key topics are identified: (1) analyzing customer ratings and sentiments, (2) understanding and evaluating customer experience, (3) customer orientation towards peer-to-peer accommodation services, (4) mapping customer relationships in the sharing economy, (5) analysis of user loyalty, (6) development of marketing strategies to enhance platforms, (7) identification of platform openness, and (8) actors within the digital platform ecosystem. By identifying research gaps, a future research model is proposed to comprehend the roles and influence of customers, peer service providers, and platform providers in the sharing economy. The findings of this study have practical implications for marketing practices within the SE.
+C1 [Elkattan, Ahmed Gamal] Univ Complutense Madrid, Fac Econ & Business, Madrid, Spain.
+   [Elkattan, Ahmed Gamal] Univ Surrey, Surrey Business Sch, Guildford, England.
+   [Gavilan, Diana] Univ Complutense Madrid, Dept Mkt, Madrid, Spain.
+   [Elsharnouby, Mohamed Hamed; Mahran, Amira Fouad Ahmed] Cairo Univ, Fac Commerce, Giza, Egypt.
+C3 Complutense University of Madrid; University of Surrey; Complutense
+   University of Madrid; Egyptian Knowledge Bank (EKB); Cairo University
+RP Elkattan, AG (corresponding author), Univ Complutense Madrid, Fac Econ & Business, Madrid, Spain.; Elkattan, AG (corresponding author), Univ Surrey, Surrey Business Sch, Guildford, England.
+EM a.elkattan@surrey.ac.uk; dgavilan@ucm.es;
+   Mohamed_elsharnouby@foc.cu.edu.eg; Amira_Fouad_Mahran@foc.cu.edu.eg
+RI Gamal ELKattan, Ahmed/OEO-4336-2025; Elsharnouby, Mohamed
+   H/AAO-2237-2020; GAVILAN, DIANA/R-3705-2018
+OI Gamal ELKattan, Ahmed/0000-0003-3091-6899; Elsharnouby, Mohamed
+   H/0000-0001-9447-5717; GAVILAN, DIANA/0000-0002-5293-779X
+NR 117
+TC 15
+Z9 16
+U1 1
+U2 28
+PU PALGRAVE MACMILLAN LTD
+PI BASINGSTOKE
+PA BRUNEL RD BLDG, HOUNDMILLS, BASINGSTOKE RG21 6XS, HANTS, ENGLAND
+SN 2050-3318
+EI 2050-3326
+J9 J MARK ANAL
+JI J. Market. Anal.
+PD DEC
+PY 2024
+VL 12
+IS 4
+BP 843
+EP 864
+DI 10.1057/s41270-023-00238-2
+EA SEP 2023
+PG 22
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA N0T1M
+UT WOS:001075287100001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Kalkha, H
+   Khiat, A
+   Bahnasse, A
+   Ouajji, H
+AF Kalkha, Hicham
+   Khiat, Azeddine
+   Bahnasse, Ayoub
+   Ouajji, Hassan
+TI The Rising Trends of Smart E-Commerce Logistics
+SO IEEE ACCESS
+LA English
+DT Article
+DE Logistics; Electronic commerce; Artificial intelligence; Systematics;
+   Market research; Cloud computing; Bibliographies; Information and
+   communication technologies; Blockchains; 5G mobile communication; Smart
+   logistics; SL; smart e-commerce logistics; ICT; trends; supply chain;
+   information and communication technologies; artificial intelligence;
+   e-commerce logistics; cloud computing; 5G; blockchain
+ID ARTIFICIAL-INTELLIGENCE; NEGOTIATION; CLOUD; INTENTIONS; CHALLENGES;
+   MANAGEMENT
+AB Smart Logistics (SL) offers a competitive advantage for e-commerce by utilizing Information and Communication Technologies (ICT) such as IoT, AI, Blockchain, Cloud computing, 5G, etc. This technology automates, optimizes, and enables real-time tracking and monitoring of shipments, predicts, and prevents delays, and optimizes delivery routes and schedules. It also provides greater visibility and control, allowing e-commerce businesses to react quickly and efficiently to changes in demand or supply. The purpose of this study is to investigate the impact of digitalization on trade logistics in e-commerce, emphasizing the significance of smart logistics for the e-commerce industry. We reviewed 288 articles published in the last decade in the Scopus database to assess the maturity of research in this area. For researchers, this study provides a better understanding of smart e-commerce logistics and identifies research gaps in the literature. For e-commerce professionals, it can help them adopt the latest technological trends in their logistics. Through a systematic literature review and network analysis approach, the study has contributed by identifying 5 clusters related to ICT application fields in e-commerce and 5 clusters related to important ICT enablers in smart logistics. We also identified several research gaps and areas for future study, including the underutilization of computer vision technology and the need for further research on product quality inspection and accessibility for people with disabilities. Additionally, we suggest exploring the power of deep learning to solve Vehicle Routing Problems (VRP) and optimizing sensing data volume for minimizing costs associated with data storage and transfer. This study provides a comprehensive overview of the state of the art in smart logistics for e-commerce and serves as a guide for future research in this field.
+C1 [Kalkha, Hicham; Khiat, Azeddine; Ouajji, Hassan] Univ Hassan II Casablanca, ENSET Mohammedia, Lab Comp Artificial Intelligence & Cyber Secur 2IA, Casablanca 20000, Morocco.
+   [Bahnasse, Ayoub] ENSAM Casablanca, Lab Engn Struct Proc Intelligent Syst & Comp Sci I, Casablanca 20670, Morocco.
+C3 Hassan II University of Casablanca; Hassan II University of Casablanca
+RP Kalkha, H (corresponding author), Univ Hassan II Casablanca, ENSET Mohammedia, Lab Comp Artificial Intelligence & Cyber Secur 2IA, Casablanca 20000, Morocco.
+EM hicham.kalkha-etu@etu.univh2c.ma
+RI ; KHIAT, Azeddine/Y-3187-2019; Bahnasse, Ayoub/G-3366-2017
+OI KALKHA, Hicham/0000-0001-8616-1646; KHIAT, Azeddine/0000-0002-7090-9098;
+   Bahnasse, Ayoub/0000-0003-0426-2860
+NR 83
+TC 39
+Z9 57
+U1 11
+U2 180
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2023
+VL 11
+BP 33839
+EP 33857
+DI 10.1109/ACCESS.2023.3252566
+PG 19
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA D8BB1
+UT WOS:000970914900001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Puertas, SM
+   Manzano, MDI
+   Lopez, CS
+   Cardoso, PR
+AF Puertas, Sergio Martinez
+   Manzano, Maria Dolores Illescas
+   Lopez, Cristina Segovia
+   Cardoso, Paulo Ribeiro
+TI Purchase intentions in a chatbot environment: An examination of the
+   effects of customer experience
+SO OECONOMIA COPERNICANA
+LA English
+DT Article
+DE artificial intelligence tools; chatbot; customer experience; purchase
+   intention; uses and gratifications theory; usage frequency
+ID STRUCTURAL EQUATION MODELS; CONVERSATIONAL AGENT; FIT INDEXES;
+   GRATIFICATIONS; INFORMATION; ACCEPTANCE; IMPACT; COMMUNICATION;
+   TECHNOLOGIES; TRUST
+AB Research background: Chatbots represent valuable technological tools that allow companies to improve customer experiences, meet their expectations in real time, and provide them with personalized assistance. They have contributed to the transformation of conventional customer service models into online solutions, offering accessibility and efficiency through their integration across various digital platforms. Nevertheless, the existing literature is limited in terms of exploring the potential of chatbots in business communication and studying their impact on the customer's response. Purpose of the article: The main objective of this study is to examine how consumers perceive chatbots as customer service devices. In particular, the paper aims to analyze the influence of the dimensions of "Information", "Entertainment", "Media Appeal", "Social Presence" and "Risk for Privacy" on the "Customer Experience" and the latter on the "Purchase Intention", under the consideration of the Uses and Gratifications Theory. Moderations due to Chatbot Usage Frequency for some of the relationships proposed are also analyzed. Methods: An empirical study was performed through a questionnaire to Spanish consumers. The statistical data analysis was conducted with R software through the lavaan package. To test the hypotheses from the conceptual model a structural equation modelling approach was adopted. Findings & value added: The results obtained identify the main characteristics of chatbots that can support brands to effectively develop their virtual assistants in order to manage their relational communication strategies and enhance their value proposal through the online customer journey. Findings demonstrate the contribution that chatbot dimensions make to the online consumer experience and its impact on the purchase intention, with the consideration of the moderating effect exercised by the user's level of experience (novice vs. experienced) with the use of chatbots. Regarding managerial implications, this research offers recommendations for e -commerce professionals to manage chatbots more effectively. The "Entertainment" and "Social Presence" dimensions can be operationalized at a visual (e.g., appearance of the avatar and text box, use of designs aligned with the website) and textual level (e.g., style and tone of voice, use of expressions typical of the target audience) to generate a feeling of proximity with the chatbot and facilitate its adoption. "Media Appeal" requires that the chatbot be easy to use, effective, and accessible, to facilitate its usability. Finally, mitigation of "Privacy Risk" concerns should be achieved by presenting an appropriate privacy policy and requesting permission for the use of customers' private information.
+C1 [Puertas, Sergio Martinez; Manzano, Maria Dolores Illescas; Lopez, Cristina Segovia] Univ Almeria, Almeria, Spain.
+   [Cardoso, Paulo Ribeiro] Univ Fernando Pessoa, Porto, Portugal.
+   [Cardoso, Paulo Ribeiro] IPAM Porto, Portuguese Inst Mkt Adm, Porto, Portugal.
+C3 Universidad de Almeria; Universidade Fernando Pessoa
+RP Cardoso, PR (corresponding author), Univ Fernando Pessoa, Porto, Portugal.; Cardoso, PR (corresponding author), IPAM Porto, Portuguese Inst Mkt Adm, Porto, Portugal.
+EM pjrcardoso@gmail.com
+RI ; Martínez Puertas, Sergio/G-9433-2015; ILLESCAS MANZANO,
+   MARÍA/ABH-4283-2020; Ribeiro Cardoso, Paulo/GQQ-3007-2022
+OI Segovia-López, Cristina/0000-0001-6740-2133; Martínez Puertas,
+   Sergio/0000-0003-3822-4336; ILLESCAS MANZANO, MARÍA/0000-0002-7458-5553;
+   Ribeiro Cardoso, Paulo/0000-0002-4643-8716
+FU R&D project - MCIN/AEI [PID2020-119994RB-I00]
+FX The authors wish to express their gratitude for the support received
+   from the R&D project PID2020-119994RB-I00, financed by
+   MCIN/AEI/10.13039/501100011033/
+NR 148
+TC 20
+Z9 24
+U1 19
+U2 238
+PU INST BADAN GOSPODARCZYCH
+PI OLSZTYN
+PA UL KS ROBERTA BILITEWSKIEGO NR 5, LOK 19, OLSZTYN, 10-693, POLAND
+SN 2083-1277
+EI 2353-1827
+J9 OECON COPERNIC
+JI Oecon. Copernic.
+PD MAR
+PY 2024
+VL 15
+IS 1
+BP 145
+EP 194
+DI 10.24136/oc.2914
+PG 50
+WC Economics
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NE7R5
+UT WOS:001198847600002
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Long, HY
+   Zhang, HY
+   Wang, B
+AF Long, Huayu
+   Zhang, Huiying
+   Wang, Bo
+TI Enhancing Supply Chain Resilience through Platform Boundary -Spanning
+   Search: A Resource Orchestration Perspective
+SO OPERATIONS MANAGEMENT RESEARCH
+LA English
+DT Article
+DE Supply Chain Resilience (SCR); Platform Boundary-Spanning Search (PBS);
+   Resource Orchestration Theory; Heterogeneous Resource Acquisition (HRA);
+   Alliance Portfolio Diversity (APD)
+ID ALLIANCE PORTFOLIO DIVERSITY; COMPETITIVE ADVANTAGE; FIRM PERFORMANCE;
+   ARTIFICIAL-INTELLIGENCE; INNOVATION PERFORMANCE; DYNAMIC CAPABILITIES;
+   SCALE DEVELOPMENT; METHOD VARIANCE; MANAGEMENT; RECOMMENDATIONS
+AB Existing research mainly focuses on the perspective of digital platform developers and examines the advantages of platforms. However, there is still insufficient analysis of why participating enterprises enhance their supply chain resilience (SCR) after engaging in platform boundary-spanning search (PBS) activities through digital platforms. This study aims to investigate, from a resource orchestration perspective, how platform boundary-spanning search, heterogeneous resource acquisition (HRA), and alliance portfolio diversity (APD) are interrelated and jointly influence supply chain resilience. This study employs SPSS 26.0, SmartPLS 4.0, and AMOS 28 to test the proposed model using a covariance-based structural equation modeling (CB-SEM) approach. Through stratified sampling, data were collected from 234 senior supply-chain managers. Common method bias was preliminarily assessed via multicollinearity tests, and content validity was established using item-level and scale-level indices. Structural relationships and mediating effects were analyzed with AMOS 28 and SPSS 26.0. The results indicate that platform boundary-spanning search via digital platforms enhances enterprises' supply chain resilience. Both heterogeneous resource acquisition and alliance portfolio diversity serve as mediating variables in this relationship. Furthermore, a chained mediation effect exists between these two factors. By emphasizing the role of resource orchestration, this study fills the research gap between platform boundary-spanning search and supply chain resilience. It identifies the crucial roles of heterogeneous resource acquisition and alliance portfolio diversity in improving the effectiveness of supply chain resilience. Moreover, the findings provide theoretical guidance for enterprises seeking to enhance their resilience through boundary-spanning search activities on digital platforms.
+C1 [Long, Huayu; Zhang, Huiying] Tianjin Univ, Coll Management & Econ, 92 Weijin Rd Nankai Dist, Tianjin 300072, Peoples R China.
+   [Wang, Bo] Boston Univ, Questrom Sch Business, Commonwealth Ave, Boston, MA 02215 USA.
+C3 Tianjin University; Boston University
+RP Zhang, HY (corresponding author), Tianjin Univ, Coll Management & Econ, 92 Weijin Rd Nankai Dist, Tianjin 300072, Peoples R China.
+EM lhy_0422@tju.edu.cn; hyzhang@tju.edu.cn; bowang120509@gmail.com
+FU Major Program of National Fund of Philosophy and Social Science of China
+   [No. 21ZD102]
+FX This research is supported by Major Program of the National Social
+   Science Foundation of China (Grant No. 21&ZD102). The reviewers'
+   comments are also highly appreciated.
+NR 95
+TC 0
+Z9 0
+U1 22
+U2 22
+PU SPRINGER
+PI NEW YORK
+PA ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN 1936-9735
+EI 1936-9743
+J9 OPER MANAGE RES
+JI Oper. Manag. Res.
+PD MAY 7
+PY 2026
+VL 19
+IS 2
+AR 28
+DI 10.1007/s12063-026-00590-3
+EA MAY 2026
+PG 24
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA HO7HO
+UT WOS:001759079700001
+DA 2026-10-31
+ER
+
+PT J
+AU Calzolai, S
+   Timpanaro, G
+   Grasso, A
+   Vindigni, G
+AF Calzolai, Sara
+   Timpanaro, Giuseppe
+   Grasso, Alessandro
+   Vindigni, Gabriella
+TI Digital technologies and social inequalities in agriculture and rural
+   contexts: a gap-oriented systematic mapping review
+SO JOURNAL OF RURAL STUDIES
+LA English
+DT Review
+DE Digital agriculture; Rural inequalities; Digital technologies; Social
+   inclusion; Governance; Systematic mapping review
+ID E-COMMERCE; ADOPTION; TRANSFORMATION; FRAMEWORK; INTERNET
+AB The digital transformation of agriculture has generated a rapidly expanding body of research, alongside growing concerns about its social and spatial implications for rural areas. While digital technologies such as precision farming, artificial intelligence, the Internet of Things, and big data are widely promoted as drivers of efficiency and sustainability, their implications for social inequality and inclusion remain unevenly examined. This paper investigates research gaps in the literature on digital technologies in agriculture and rural contexts, with specific attention to how social, institutional, and distributive dimensions are addressed. Using a multi-level review design that combines bibliometric analysis, a meta-review of existing reviews, and a gap-oriented systematic mapping of original empirical studies, the paper synthesises international research published over the last decade. The findings reveal a highly fragmented field in which technical and performance-oriented studies predominate, while social and governance-related aspects remain inconsistently integrated. Although recent research increasingly addresses issues such as gender, smallholder inclusion, and contextual diversity, significant conceptual, methodological, and governance-related gaps persist. Drawing on insights from digital inequality theory, technological justice, and the capabilities approach, the discussion interprets these gaps and identifies priority directions for future research and policy aimed at supporting more inclusive and equitable digital transitions in agriculture and rural areas. By identifying persistent research gaps and uneven empirical attention to rural inequalities, the study contributes to ongoing debates on inclusive digital transitions in agriculture and rural development.
+C1 [Calzolai, Sara; Timpanaro, Giuseppe; Grasso, Alessandro; Vindigni, Gabriella] Univ Catania, Dept Agr Food & Environm, Via S Sofia, I-95124 Catania, Italy.
+C3 University of Catania
+RP Timpanaro, G (corresponding author), Univ Catania, Dept Agr Food & Environm, Via S Sofia, I-95124 Catania, Italy.
+EM sara.calzolai95@gmail.com; giuseppe.timpanaro@unict.it;
+   alessandro.grasso@phd.unict.it; gabriella.vindigni@unict.it
+RI Grasso, Alessandro/MIU-0009-2025; calzolai, sara/NRB-0593-2025;
+   Timpanaro, Giuseppe/AFM-4791-2022
+OI Grasso, Alessandro/0009-0005-6562-736X; 
+FU European Union Next-GenerationEU (PIANO NAZIONALE DI RIPRESA E
+   RESILIENZA (PNRR)-MISSIONE 4 COMPONENTE 2, INVESTIMENTO 1.4) [1032,
+   CN00000022]
+FX This study was carried out within the Agritech National Research Center
+   and received funding from the European Union Next-GenerationEU (PIANO
+   NAZIONALE DI RIPRESA E RESILIENZA (PNRR)-MISSIONE 4 COMPONENTE 2,
+   INVESTIMENTO 1.4-D.D. 1032 17/06/2022, CN00000022). This manuscript
+   reflects only the authors' views and opinions; neither the European
+   Union nor the European Commission can be considered responsible for
+   them.
+NR 115
+TC 2
+Z9 3
+U1 15
+U2 15
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0743-0167
+EI 1873-1392
+J9 J RURAL STUD
+JI J. Rural Stud.
+PD JUN
+PY 2026
+VL 125
+AR 104199
+DI 10.1016/j.jrurstud.2026.104199
+EA APR 2026
+PG 14
+WC Geography; Regional & Urban Planning
+WE Social Science Citation Index (SSCI)
+SC Geography; Public Administration
+GA HQ0JV
+UT WOS:001759964700001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Goti, A
+   Querejeta-Lomas, L
+   Almeida, A
+   de la Puerta, JG
+   López-de-Ipiña, D
+AF Goti, Aitor
+   Querejeta-Lomas, Leire
+   Almeida, Aitor
+   de la Puerta, Jose Gaviria
+   Lopez-de-Ipina, Diego
+TI Artificial Intelligence in Business-to-Customer Fashion Retail: A
+   Literature Review
+SO MATHEMATICS
+LA English
+DT Review
+DE AI; fashion; business-to-customer; retail
+ID NEURAL-NETWORKS; MODEL; DESIGN; CLASSIFICATION; SYSTEM; RECOMMENDATIONS;
+   GENERATION; COVID-19; BEHAVIOR; IMPACT
+AB Many industries, including healthcare, banking, the auto industry, education, and retail, have already undergone significant changes because of artificial intelligence (AI). Business-to-Customer (B2C) e-commerce has considerably increased the use of AI in recent years. The purpose of this research is to examine the significance and impact of AI in the realm of fashion e-commerce. To that end, a systematic review of the literature is carried out, in which data from the Web Of Science and Scopus databases were used to analyze 219 publications on the subject. The articles were first categorized using AI techniques. In the realm of fashion e-commerce, they were divided into two categories. These categorizations allowed for the identification of research gaps in the use of AI. These gaps offer potential and possibilities for further research.
+C1 [Goti, Aitor; Querejeta-Lomas, Leire; Almeida, Aitor; de la Puerta, Jose Gaviria; Lopez-de-Ipina, Diego] Univ Deusto, Fac Engn, Bilbao 48007, Bizkaia, Spain.
+C3 University of Deusto
+RP Goti, A (corresponding author), Univ Deusto, Fac Engn, Bilbao 48007, Bizkaia, Spain.
+EM aitor.goti@deusto.es
+RI López-de-Ipiña, Diego/A-9651-2012; Goti, Aitor/I-5151-2016; Almeida,
+   Aitor/A-9586-2012
+OI López-de-Ipiña, Diego/0000-0001-8055-6823; Goti,
+   Aitor/0000-0003-4244-3670; 
+NR 273
+TC 24
+Z9 31
+U1 8
+U2 139
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2227-7390
+J9 MATHEMATICS-BASEL
+JI Mathematics
+PD JUL
+PY 2023
+VL 11
+IS 13
+AR 2943
+DI 10.3390/math11132943
+PG 32
+WC Mathematics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Mathematics
+GA M2FA4
+UT WOS:001028379300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Shrikrishna, BH
+   Deepa, G
+AF Shrikrishna, B. H.
+   Deepa, G.
+TI Team-based learning and its impact on clinical reasoning in medical
+   education: A review and the unexplored role of artificial intelligence
+SO JOURNAL OF EDUCATION AND HEALTH PROMOTION
+LA English
+DT Review
+DE Artificial intelligence; clinical reasoning; medical education; medical
+   students; team-based learning
+AB Team-based learning (TBL) is widely adopted in medical education to promote active learning, collaboration, and improved clinical reasoning. Although digital platforms are increasingly integrated into TBL, the use of artificial intelligence (AI) in this context remains largely theoretical. We systematically reviewed empirical studies evaluating the effectiveness of TBL on clinical reasoning skills among medical students. Searches were conducted using PubMed with Boolean operators targeting terms such as "team-based learning," "clinical reasoning," "AI," and "medical education." After screening 21 studies, 16 met the inclusion criteria. Data were extracted on study design, participants, TBL interventions, assessment methods, and presence of digital or AI tools. Of the 16 studies included, none employed true AI-based interventions. Although three studies incorporated digital platforms such as Tronclass, InteDashboard, or the Learning Activity Management System, these lacked adaptive, intelligent functionalities characteristic of AI. Most studies reported that TBL significantly improved clinical reasoning outcomes, assessed through validated tools such as the Script Concordance Test, readiness assurance tests, or final examinations. However, variability in study design and outcome measures limited cross-comparability. TBL appears effective in enhancing clinical reasoning among medical students, yet no current study has explored its integration with AI. This highlights a critical research gap and the need for future studies evaluating AI-driven, personalized learning tools within TBL frameworks.
+C1 [Shrikrishna, B. H.] All India Inst Med Sci, Dept ENT, Bibinagar, Telangana, India.
+   [Deepa, G.] All India Inst Med Sci, Dept Anat, Bibinagar, Telangana, India.
+RP Deepa, G (corresponding author), All India Inst Med Sci, Dept Anat, Bibinagar, Telangana, India.
+EM drshrikrishna@gmail.com
+RI B H, SHRIKRISHNA/ITU-6838-2023
+NR 16
+TC 0
+Z9 0
+U1 0
+U2 0
+PU WOLTERS KLUWER MEDKNOW PUBLICATIONS
+PI Pune
+PA Wolters Kluwer India Private LTD, Smartworks, Marisoft, Wing -C, Wadgaon
+   Sheri, Kalyani Nagar Annex, Pune, Maharashtra, INDIA
+SN 2277-9531
+EI 2319-6440
+J9 J EDUC HEALTH PROMOT
+JI J. Educ. Health Promot.
+PD SEP
+PY 2026
+VL 15
+IS 1
+AR 398
+DI 10.4103/jehp.jehp_1218_25
+PG 5
+WC Education, Scientific Disciplines; Public, Environmental & Occupational
+   Health
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research; Public, Environmental & Occupational
+   Health
+GA OY6BD
+UT WOS:001889272300001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Sellami, M
+   Kamel, N
+   Lakhfif, A
+AF Sellami, Meriem
+   Kamel, Nadjet
+   Lakhfif, Abdelaziz
+TI Fake news detection in Arabic: a survey of linguistic challenges,
+   resources, and classification approaches
+SO INTERNATIONAL JOURNAL OF MACHINE LEARNING AND CYBERNETICS
+LA English
+DT Article
+DE Arabic fake news detection; Arabic datasets; Machine learning; Deep
+   learning; Transformers; NLP; Survey
+ID ENSEMBLE
+AB With the rapid growth of Internet technology and the increasing reliance on digital platforms for information, the spread of fake news has become a serious global concern. Fake news undermines public trust, distorts informed decision-making, and threatens the stability of key sectors, including healthcare, politics, and the economy. In the Arabic context, challenges such as linguistic complexity, dialectal variation, and the limited availability of annotated datasets make detection particularly difficult, highlighting the need for focused research. We present the first comprehensive survey covering all relevant papers published between 2019 and 2025, examining available datasets with respect to their collection, annotation methodologies, topical coverage, and limitations. Additionally, we categorize detection approaches according to classification paradigms including machine learning, deep learning, transformer-based models, and other strategies. We analyze discriminative features used to differentiate fake from real news, organizing them into content-based and context-based groups. Finally, we identify key research gaps and outline future directions, aiming to provide a solid foundation for developing more robust and adaptable Arabic fake news detection systems.
+C1 [Sellami, Meriem; Kamel, Nadjet] Univ Ferhat Abbas Set 1, Fac Sci, Dept Comp Sci, LRSD Lab, Setif, Algeria.
+   [Lakhfif, Abdelaziz] Univ Ferhat Abbas Set 1, Fac Sci, Dept Comp Sci, AI Lab Lab, Setif, Algeria.
+RP Sellami, M (corresponding author), Univ Ferhat Abbas Set 1, Fac Sci, Dept Comp Sci, LRSD Lab, Setif, Algeria.
+EM sellami.meriem@univ-setif.dz; nkamel@univ-setif.dz;
+   abdelaziz.lakhfif@univ-setif.dz
+NR 144
+TC 0
+Z9 0
+U1 0
+U2 0
+PU SPRINGER HEIDELBERG
+PI HEIDELBERG
+PA TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY
+SN 1868-8071
+EI 1868-808X
+J9 INT J MACH LEARN CYB
+JI Int. J. Mach. Learn. Cybern.
+PD MAY 28
+PY 2026
+VL 17
+IS 7
+AR 321
+DI 10.1007/s13042-026-03144-y
+EA MAY 2026
+PG 33
+WC Computer Science, Artificial Intelligence
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA IR0MU
+UT WOS:001778286700016
+DA 2026-10-31
+ER
+
+PT J
+AU Loebbecke, C
+   Obeng-Antwi, A
+   Boboschko, I
+   Cremer, S
+AF Loebbecke, Claudia
+   Obeng-Antwi, Astrid
+   Boboschko, Irina
+   Cremer, Stefan
+TI Towards AI-based thumbnail design for fostering consumption on digital
+   media platforms
+SO INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT
+LA English
+DT Article
+DE Digital media consumption; Thumbnail image; Visual cue; AI-based imagery
+   analysis
+ID CONSUMER CHOICE; GOOD-NEWS; BAD-NEWS; INFORMATION; COMPLEXITY;
+   ATTENTION; SYSTEMS; IMPACT; MODEL; COLOR
+AB On digital platforms, thumbnails are omnipresent promotion tools for hedonic media goods. However, thumbnail designs still constitute a black box regarding their effects on consumption. To address this research gap, we apply artificial intelligence (AI) based imagery analysis to quantify and analyze almost 500,000 thumbnails drawn from two international digital media platforms - an advertisement-based video-sharing platform and a salesoriented e-commerce one. Through multiple linear regression analyses, we provide quantitative evidence on the relationship between thumbnail designs and the consumption of hedonic media goods. For both digital media platforms, we find that several classes of visual cues and more faces especially with negative emotions foster consumption, while more text decreases consumption. We also find several distinct impacts on consumption across the two digital media platforms that we explain with the different underlying business models. We contribute to the literature on visual information processing and choice, AI-based design, and platform and ecommerce strategies. Further, we supplement the inventory of Information Systems (IS) research methods by adding AI-based imagery analysis. We provide implications for practice concerning AI-based thumbnail design and strategic pathways for digital platforms and offer directions for future research. We conclude with some key insights and a brief outlook.
+C1 [Loebbecke, Claudia; Obeng-Antwi, Astrid; Boboschko, Irina; Cremer, Stefan] Univ Cologne, Dept Media & Technol Management, Pohligstr 1, D-50969 Cologne, Germany.
+C3 University of Cologne
+RP Loebbecke, C (corresponding author), Univ Cologne, Dept Media & Technol Management, Pohligstr 1, D-50969 Cologne, Germany.
+EM claudia.loebbecke@uni-koeln.de
+NR 123
+TC 6
+Z9 8
+U1 5
+U2 87
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0268-4012
+EI 1873-4707
+J9 INT J INFORM MANAGE
+JI Int. J. Inf. Manage.
+PD OCT
+PY 2024
+VL 78
+AR 102801
+DI 10.1016/j.ijinfomgt.2024.102801
+EA MAY 2024
+PG 12
+WC Information Science & Library Science
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science
+GA TP1L7
+UT WOS:001242371800001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Sonni, AF
+AF Sonni, Alem Febri
+TI Digital transformation in journalism: mini review on the impact of AI on
+   journalistic practices
+SO FRONTIERS IN COMMUNICATION
+LA English
+DT Review
+DE digital journalism; media transformation; newsroom innovation; AI
+   journalism; digital business models
+ID ARTIFICIAL-INTELLIGENCE
+AB This mini-review examines the digital transformation in journalism over the past decade (2014-2024), focusing on adopting AI technologies, changing business models, and evolving professional practices. Through an analysis of recent literature, we identify three main streams of research: technology integration in newsrooms, shifting content consumption patterns, and business model innovation. Findings show that AI has changed how news is produced and distributed but poses significant ethical and professional challenges. Current research gaps include a limited understanding of the long-term impact of AI on journalistic practice, insufficient cross-cultural studies of digital adoption patterns, and early explorations of the effectiveness of immersive journalism. This review suggests future research directions in the ethics of automated journalism, sustainable digital business models, and cross-platform content optimization strategies.
+C1 [Sonni, Alem Febri] Hasanuddin Univ, Fac Social & Polit Sci, Dept Commun Studies, Makassar, Indonesia.
+C3 Universitas Hasanuddin
+RP Sonni, AF (corresponding author), Hasanuddin Univ, Fac Social & Polit Sci, Dept Commun Studies, Makassar, Indonesia.
+EM alemfebris@unhas.ac.id
+RI Sonni, Alem Febri/NJT-3663-2025
+OI Sonni, Alem Febri/0000-0002-6785-5033
+NR 19
+TC 13
+Z9 19
+U1 14
+U2 60
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+EI 2297-900X
+J9 FRONT COMMUN
+JI Front. Commun.
+PD FEB 26
+PY 2025
+VL 10
+AR 1535156
+DI 10.3389/fcomm.2025.1535156
+PG 4
+WC Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Communication
+GA 0AH0L
+UT WOS:001442595200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+EF
