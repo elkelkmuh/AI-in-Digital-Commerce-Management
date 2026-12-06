@@ -83,12 +83,4 @@ Baydili, I. T., Özmen, Ö. N. T., Tasci, B., Dogan, S., & Tuncer, T. *Predictiv
 
 The bibliographic materials are provided to support academic research and methodological transparency. Third-party bibliographic records remain subject to the applicable database terms and intellectual property rights.
 
-## Correspondence
 
-**Assoc. Prof. Dr. Burak Tasci**  
-Vocational School of Technical Sciences  
-Firat University, Elazig, Türkiye
-
-Email: btasci@firat.edu.tr
-
-Repository: https://github.com/elkelkmuh/AI-in-Digital-Commerce-Management
