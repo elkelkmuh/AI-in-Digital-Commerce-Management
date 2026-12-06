@@ -1,0 +1,3037 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Basingab, MS
+   Bukhari, H
+   Serbaya, SH
+   Fotis, G
+   Vita, V
+   Pappas, S
+   Rizwan, A
+AF Basingab, Mohammed Salem
+   Bukhari, Hatim
+   Serbaya, Suhail H.
+   Fotis, Georgios
+   Vita, Vasiliki
+   Pappas, Stylianos
+   Rizwan, Ali
+TI AI-Based Decision Support System Optimizing Wireless Sensor Networks for
+   Consumer Electronics in E-Commerce
+SO APPLIED SCIENCES-BASEL
+LA English
+DT Article
+DE artificial intelligence; clustering; consumer electronics; data
+   transmission; e-commerce; energy consumption; fuzzy logic; genetic
+   algorithms; machine learning; network performance; optimization;
+   protocols; resource allocation; wireless sensor networks
+ID FUZZY-LOGIC; LIFETIME; SCHEME
+AB The purpose of this study is to investigate the potential of AI technology in developing a decision support system that can improve the effectiveness of wireless sensor networks (WSNs) in e-commerce, specifically in enhancing the features of consumer electronics. This research project is focused on optimizing wireless sensor networks for e-commerce consumer electronics by incorporating AI-based decision support systems. The primary objective of this study is to enhance energy efficiency and performance in online shopping platforms. Various algorithms and methodologies are proposed and assessed, including Adaptive Clustering, the Path Selection Algorithm, Fuzzy Logic-Controlled Energy Management, the Genetic Algorithm for Resource Allocation, and Deep Sleep Scheduling. These techniques improve network efficiency and reduce power consumption in e-commerce applications. The study demonstrates that integrating AI in consumer electronics can result in a remarkable 40% increase in energy efficiency. Comparative analyses conducted through simulations and real-world assessments indicate that the proposed methodology outperforms traditional techniques by 35%. This research underscores the vital role of AI in enhancing network performance and energy efficiency in e-commerce. The results suggest that implementing AI-driven strategies in wireless sensor networks for consumer electronics can significantly improve online shopping experiences. AI-based decision support systems can optimize wireless sensor networks for consumer electronics, improving energy efficiency and network performance on online shopping platforms.
+C1 [Basingab, Mohammed Salem; Serbaya, Suhail H.; Rizwan, Ali] King Abdulaziz Univ, Fac Engn, Dept Ind Engn, Jeddah 21589, Saudi Arabia.
+   [Bukhari, Hatim] Univ Jeddah, Coll Engn, Dept Ind & Syst Engn, Jeddah 21959, Saudi Arabia.
+   [Fotis, Georgios; Vita, Vasiliki] ASPETE Sch Pedag & Technol Educ Athens, Dept Elect & Elect Engn Educ, Iraklion 14121, Greece.
+   [Pappas, Stylianos] Merchant Marine Acad Aspropyrgos, Dept Engn, Aspropyrgos 19300, Greece.
+C3 King Abdulaziz University; University of Jeddah
+RP Rizwan, A (corresponding author), King Abdulaziz Univ, Fac Engn, Dept Ind Engn, Jeddah 21589, Saudi Arabia.; Pappas, S (corresponding author), Merchant Marine Acad Aspropyrgos, Dept Engn, Aspropyrgos 19300, Greece.
+EM mbasengab@kau.edu.sa; habukhari@uj.edu.sa; sserbaya@kau.edu.sa;
+   20fot.geo@ta.aspete.gr; vasvita@aspete.gr; steliospappas@yna.gov.gr;
+   arkhan71@kau.edu.sa
+RI Pappas, Stylianos/AAX-9519-2021; SERBAYA, SUHAIL/GNH-3427-2022; Fotis,
+   Georgios/GPP-2396-2022; Rizwan, Ali/B-8330-2019; Basingab,
+   Mohammed/AAZ-1860-2020
+OI Pappas, Stylianos/0000-0001-8211-7322; SERBAYA,
+   SUHAIL/0000-0003-0541-0511; Fotis, Georgios/0000-0003-1684-8738; Vita,
+   Vasiliki/0000-0003-2850-1600; Rizwan, Ali/0000-0002-2348-8577; Basingab,
+   Mohammed/0000-0001-8760-7726; Bukhari, Hatim/0000-0002-5086-8241
+NR 33
+TC 13
+Z9 15
+U1 1
+U2 22
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2076-3417
+J9 APPL SCI-BASEL
+JI Appl. Sci.-Basel
+PD JUN
+PY 2024
+VL 14
+IS 12
+AR 4960
+DI 10.3390/app14124960
+PG 24
+WC Chemistry, Multidisciplinary; Engineering, Multidisciplinary; Materials
+   Science, Multidisciplinary; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Chemistry; Engineering; Materials Science; Physics
+GA WJ3S3
+UT WOS:001254470000001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Dahò, M
+AF Daho, Margherita
+TI Supporting Parental Decision-Making After Life-Limiting Fetal Diagnoses:
+   The Role of Perinatal Hospice and the NOVA-L Decision Support System
+SO HEALTHCARE
+LA English
+DT Article
+DE artificial intelligence; comfort care; decision support system;
+   decision-making; general psychology; human-computer interaction;
+   life-limiting condition; palliative care; perinatal grief; hospice
+ID MATERNAL ANXIETY; BABY; CARE; BABIES
+AB Background: Prenatal diagnosis of life-limiting fetal conditions often leads to counseling focused primarily on therapeutic abortion. Perinatal hospice has emerged as an alternative model of care for families who choose to continue the pregnancy. This paper has two primary aims. First, it discusses structured perinatal hospice programs and their role in supporting parental decision-making after such diagnoses, with attention to ethical and emotional complexities. Second, the paper introduces NOVA-L (Navigating Options & Vital Assistance for Life-limiting conditions), a conceptual Decision Support System (DSS) designed to complement perinatal hospice care. Methods: The paper provides a conceptual and descriptive analysis of the Comfort Care clinical model. It also outlines the proposed architecture of NOVA-L. DSSs combine clinical guidelines, research data, and outcome registries on digital platforms, providing evidence-based information and AI-supported analytical tools. Their potential adaptation to perinatal hospice care is explored. Results: The Comfort Care model involves interdisciplinary counseling, structured communication, and psychosocial support to facilitate clarification of parental values and care pathways. NOVA-L is presented as a complementary tool that may enhance transparency in risk evaluation and option comparison through accessible interfaces under professional supervision. Conclusions: Structured perinatal hospice programs may enhance clarity and compassion in decision-making. The conceptual integration of AI-supported DSS tools, such as NOVA-L, could strengthen ethically grounded, emotionally sensitive parental support.
+C1 [Daho, Margherita] Univ Palermo, Dept Psychol Educ Sci & Human Movement, Viale Sci Ed 15, I-90146 Palermo, Italy.
+C3 University of Palermo
+RP Dahò, M (corresponding author), Univ Palermo, Dept Psychol Educ Sci & Human Movement, Viale Sci Ed 15, I-90146 Palermo, Italy.
+EM margherita.daho@unipa.it
+RI Dahò, Margherita/LMN-8765-2024
+NR 91
+TC 3
+Z9 3
+U1 1
+U2 1
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2227-9032
+J9 HEALTHCARE-BASEL
+JI Healthcare
+PD MAY 29
+PY 2026
+VL 14
+IS 11
+AR 1516
+DI 10.3390/healthcare14111516
+PG 15
+WC Health Care Sciences & Services; Health Policy & Services
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Health Care Sciences & Services
+GA JI9EL
+UT WOS:001790410200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Tezel, S
+   Can, VB
+   Korkut, SO
+AF Tezel, Secil
+   Can, Veli Bahadir
+   Korkut, Sila Ovgu
+GP IEEE COMPUTER SOC
+TI Recent Trends in Web Intelligence and Agent Technology: Hybrid Topic
+   Modeling Approaches
+SO 2024 IEEE/WIC INTERNATIONAL CONFERENCE ON WEB INTELLIGENCE AND
+   INTELLIGENT AGENT TECHNOLOGY, WI-IAT
+LA English
+DT Proceedings Paper
+CT 2024 International Conference on Web Intelligence and Intelligent Agent
+   Technology-WI-IAT
+CY DEC 09-12, 2024
+CL THAILAND
+SP Institute of Electrical and Electronics Engineers Inc
+DE hybrid topic modeling; LDA; LSA; NMF; BERTopic; topic extraction
+AB Digitalization and the widespread use of the internet have resulted in an exponential growth of information in the contemporary era. Determining the key themes in various fields has become essential for researchers and leaders to stay current. This study presents the design and implementation of several strategies for identifying topics within "Web Intelligence" and "Intelligent Agent Technology" to explore recent trends. To do this, the BERTopic model was hybridized with traditional topic modeling methods such as Latent Dirichlet Allocation (LDA), Non-Negative Matrix Factorization (NMF), and Latent Semantic Analysis (LSA). The coherence of these hybrid models was compared, and the resulting topics were analyzed. The findings indicate that the NMF-BERT method outperformed the others. The final analysis revealed that the main trends in the field include personalized information and search services, customer behavior analysis, e-commerce, artificial intelligence, decision support systems, and individualized education, driven by pervasive digitalization and internet use. The findings, highlighting trends such as personalized services and AI-driven decision support systems, offer actionable insights relevant to multiple sectors navigating digital transformation.
+C1 [Tezel, Secil] Izmir Katip Celebi Univ, Software Engn, Izmir, Turkiye.
+   [Can, Veli Bahadir] Izmir Katip Celebi Univ, Comp Engn, Izmir, Turkiye.
+   [Korkut, Sila Ovgu] Izmir Katip Celebi Univ, Engn Sci, Izmir, Turkiye.
+C3 Izmir Katip Celebi University; Izmir Katip Celebi University; Izmir
+   Katip Celebi University
+RP Tezel, S (corresponding author), Izmir Katip Celebi Univ, Software Engn, Izmir, Turkiye.
+EM tezel.secil@outlook.com; velibahadircan@gmail.com;
+   silaovgu.korkut@ikcu.edu.tr
+RI KORKUT, Sila/ABB-1202-2020
+FU Scientific and Technological Research Council of Turkiye (TUBITAK)
+   [124E073]
+FX The authors would like to express their gratitude to the Scientific and
+   Technological Research Council of Turkiye (TUBITAK) for their financial
+   support through project number [124E073], which made this research
+   possible.
+NR 24
+TC 0
+Z9 0
+U1 0
+U2 3
+PU IEEE COMPUTER SOC
+PI LOS ALAMITOS
+PA 10662 LOS VAQUEROS CIRCLE, PO BOX 3014, LOS ALAMITOS, CA 90720-1264 USA
+BN 979-8-3315-0495-3; 979-8-3315-0494-6
+PY 2024
+BP 612
+EP 617
+DI 10.1109/WI-IAT62293.2024.00098
+PG 6
+WC Computer Science, Information Systems; Computer Science,
+   Interdisciplinary Applications; Engineering, Electrical & Electronic;
+   Telecommunications
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering; Telecommunications
+GA BY9QS
+UT WOS:001517268400090
+DA 2026-10-31
+ER
+
+PT J
+AU Ladeira, EF
+   Silva, BMC
+AF Ladeira, Edgar F.
+   Silva, Bruno M. C.
+TI A Machine Learning-Based Platform for Monitoring and Prediction of
+   Hazardous Gases in Rural and Remote Areas
+SO IEEE ACCESS
+LA English
+DT Article
+DE Gases; Monitoring; Real-time systems; Internet of Things; Predictive
+   models; Data models; Long short term memory; Urban areas; Pollution
+   measurement; Decision support systems; Cloud computing; decision support
+   system (DSS); digital platform; environmental gases; indoor monitoring;
+   Internet of Things (IoT); long short-term memory (LSTM); machine
+   learning (ML); public health; real-time monitoring; time-series analysis
+ID INTERNET; SYSTEM; THINGS
+AB The emissions of pollutants and radioactive gases are the main causes of several environmental disasters that may cause premature deaths. The significant impact of these gases on public health is a major concern, especially in remote and rural regions. In these areas, access to security and health services is scarce, and real-time monitoring of citizens and the conditions in which they live is very difficult. Without means to monitor or predict, healthcare and government stakeholders typically act too late when indoor incidents occur. Hence, this paper presents a digital decision support system that uses Machine Learning (ML) for monitoring and prediction of incidents related with indoor hazardous gases. This system is implemented on top of an Internet of Things (IoT) ecosystem named RuraLTHINGS. This project, developed by the University of Beira Interior, Portugal, monitors the quality of air in remote and rural regions in real-time. The platform aims to predict and notify residents and other stakeholders about environmental conditions and prevent the risk of exposure to dangerous gases. The system uses ML techniques to analyze the collected data and provide future predictions using unidirectional Long Short-Term Memory (LSTM) layers overlaid on bidirectional LSTM layers, meaning layers stacked together, which was the model architecture that delivered the best results in this context. This paper presents the validation of the digital platform and the ML model using a real test bed environment. The model successfully predicted future data trends related to indoor monitoring of hazardous gases.
+C1 [Ladeira, Edgar F.; Silva, Bruno M. C.] Univ Beira Interior, Dept Informat, P-6201001 Covilha, Portugal.
+   [Silva, Bruno M. C.] Univ Beira Interior, Inst Telecomunicacoes, P-6201001 Covilha, Portugal.
+C3 Universidade da Beira Interior; Universidade da Beira Interior
+RP Silva, BMC (corresponding author), Univ Beira Interior, Dept Informat, P-6201001 Covilha, Portugal.; Silva, BMC (corresponding author), Univ Beira Interior, Inst Telecomunicacoes, P-6201001 Covilha, Portugal.
+EM bruno.silva@it.ubi.pt
+RI Silva, Bruno/E-9113-2015
+OI Silva, Bruno/0000-0002-5939-8370; Ladeira, Edgar/0009-0000-9743-0127
+FU Foundation for Science and Technology (FCT)/Ministry of Education,
+   Science and Innovation (MECI) through national funds; European Union
+   (EU) [UID/50008]; FCT; Banco Portugues de Investimento (BPI), in the
+   scope of the PROMOVE Research and Development projects; La Caixa
+   Foundation
+FX This work was supported in part by the Foundation for Science and
+   Technology (FCT)/Ministry of Education, Science and Innovation(MECI)
+   through national funds; in part by European Union (EU) funds through the
+   Instituto de Telecomunicac & otilde;es under Grant under UID/50008; and
+   in part by ''la Caixa'' Foundation, in partnership with the FCT and
+   Banco Portugues de Investimento (BPI), in the scope of the PROMOVE
+   Research and Development projects.
+NR 59
+TC 6
+Z9 6
+U1 1
+U2 5
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2025
+VL 13
+BP 20297
+EP 20315
+DI 10.1109/ACCESS.2025.3535158
+PG 19
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA U5I7W
+UT WOS:001412136300035
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pu, LX
+   Quan, Z
+AF Pu, Luoxi
+   Quan, Zhi
+TI A CIMS-based decision support system for e-commerce: boosting real-time
+   and effective digital marketing
+SO JOURNAL OF SUPERCOMPUTING
+LA English
+DT Article
+DE Decision support systems (DSS); CIMS (computerized information
+   management system); Decision optimization model; E-commerce
+AB The e-commerce industry has experienced unprecedented growth and increasing competition in recent years. The dynamic market environment highlights the need for more advanced and adaptable decision support systems (DSS). Our study explores the enhancement of DSS within the realm of e-commerce marketing, proposing a solution based on a novel CIMS (computerized information management system) method. Aiming at transcending the constraints of traditional marketing methodologies, particularly the issue of response time lag, this research has crafted a CIMS framework that meticulously refines DSS functional modules for faster processing of marketing data at the corporate level. To validate the effectiveness of our proposed system, we conducted a comparative analysis against two existing models, which mainly utilize swarm intelligence and the model-view-controller (MVC) frameworks, respectively. The results demonstrated that our CIMS-based DSS achieved a marked improvement in response times and revenue growth. This empirical evidence points to our system's capability to empower managers with rapid, informed decision-making, thus potentially catalyzing the growth of e-commerce enterprises. The significance of this study extends beyond its immediate application to DSS design; rather, by showcasing a technically feasible path to integrate complex data handling and predictive analytics, this research sheds light on future explorations into scalable intelligent decision support tools in the digital marketplace. As the e-commerce industry continues to evolve and grow, the development of advanced DSS will become increasingly critical for businesses seeking to maintain a competitive edge and drive long-term success.
+C1 [Pu, Luoxi] Lincoln Univ, Christchurch, New Zealand.
+   [Quan, Zhi] Southwestern Univ Finance & Econ, Fac Int Studies, 555 Liutai Ave, Chengdu, Sichuan, Peoples R China.
+C3 Lincoln University - New Zealand; Southwestern University of Finance &
+   Economics - China
+RP Quan, Z (corresponding author), Southwestern Univ Finance & Econ, Fac Int Studies, 555 Liutai Ave, Chengdu, Sichuan, Peoples R China.
+EM quanzhi@swufe.edu.cn
+RI Quan, Zhi/IIS-5931-2023; PU, Luoxi/JUV-3407-2023
+NR 51
+TC 2
+Z9 2
+U1 0
+U2 8
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 0920-8542
+EI 1573-0484
+J9 J SUPERCOMPUT
+JI J. Supercomput.
+PD DEC 2
+PY 2024
+VL 81
+IS 1
+AR 229
+DI 10.1007/s11227-024-06730-5
+PG 22
+WC Computer Science, Hardware & Architecture; Computer Science, Theory &
+   Methods; Engineering, Electrical & Electronic
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA P3H1W
+UT WOS:001376854100005
+DA 2026-10-31
+ER
+
+PT J
+AU Leung, KH
+   Luk, CC
+   Choy, KL
+   Lam, HY
+   Lee, CKM
+AF Leung, K. H.
+   Luk, C. C.
+   Choy, K. L.
+   Lam, H. Y.
+   Lee, Carman K. M.
+TI A B2B flexible pricing decision support system for managing the request
+   for quotation process under e-commerce business environment
+SO INTERNATIONAL JOURNAL OF PRODUCTION RESEARCH
+LA English
+DT Article
+DE data mining; artificial intelligence; market intelligence; fuzzy
+   association rule mining; decision support system; e-commerce
+ID FUZZY ASSOCIATION RULES; SUPPLY CHAIN
+AB In the era of digitalisation, e-commerce retail sites have become decisive channels for reaching millions of potential customers worldwide. Digital marketing strategies are formulated by the marketing teams in order to increase the traffic on their e-commerce sites, thereby boosting the sales of the products. With the massive amount of data available from the cloud, which were conventionally made with a high degree of intuition based on decision makers' knowledge and experience, can now be supported with the application of artificial intelligence techniques. This paper introduces a novel approach in applying the fuzzy association rule mining approach and the fuzzy logic technique, for discovering the factors influencing the pricing decision of products launched in e-commerce retail site, and in formulating flexible, dynamic pricing strategies for each product launched in an e-commerce site. A pricing decision support system for B2B e-commerce retail businesses, namely Smart-Quo, is developed and implemented in a Hong Kong-based B2B e-commerce retail company. A six-month pilot run reveals a significant improvement in terms of the efficiency and effectiveness in making pricing decisions on each product. The case study demonstrates the feasibility and potential benefits of applying artificial intelligence techniques in marketing management in today's digital age.
+C1 [Leung, K. H.; Luk, C. C.; Choy, K. L.; Lam, H. Y.; Lee, Carman K. M.] Hong Kong Polytech Univ, Dept Ind & Syst Engn, Hung Hom, Kowloon, Hong Kong, Peoples R China.
+C3 Hong Kong Polytechnic University
+RP Choy, KL (corresponding author), Hong Kong Polytech Univ, Dept Ind & Syst Engn, Hung Hom, Kowloon, Hong Kong, Peoples R China.
+EM kl.choy@polyu.edu.hk
+RI ; LAM, Hoi Yan/AAA-2616-2019; Lee, Carman/G-5618-2010; /AAE-4272-2019
+OI CHOY, King Lun Tommy/0000-0001-9252-1476; LAM, Hoi
+   Yan/0000-0002-5858-1894; Lee, Carman/0000-0001-8577-4547; 
+NR 33
+TC 55
+Z9 60
+U1 6
+U2 135
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0020-7543
+EI 1366-588X
+J9 INT J PROD RES
+JI Int. J. Prod. Res.
+PD OCT 18
+PY 2019
+VL 57
+IS 20
+BP 6528
+EP 6551
+DI 10.1080/00207543.2019.1566674
+PG 24
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA IZ7UF
+UT WOS:000487303600016
+DA 2026-10-31
+ER
+
+PT C
+AU Hofmann, A
+   Gwinner, F
+   Fuchs, K
+   Winkelmann, A
+AF Hofmann, Adrian
+   Gwinner, Fabian
+   Fuchs, Kevin
+   Winkelmann, Axel
+GP Assoc Informat Syst
+TI An Industry-Agnostic Approach for the Prediction of Return Shipments
+SO AMCIS 2020 PROCEEDINGS
+LA English
+DT Proceedings Paper
+CT Conference of the Association-for-Information-Systems (AMCIS)
+CY AUG 10-14, 2020
+CL ELECTR NETWORK
+SP Assoc Informat Syst
+DE Machine Learning; E-Commerce; Product Returns; Prediction; Decision
+   Support Systems
+AB Return shipments are a major problem in E-commerce not only economically for the companies selling the products, but also for the environment. We introduce a universally applicable Decision Support System (DSS) for the prediction of product returns. Most of the prediction algorithms used in the research were developed on datasets with high return rates and are product feature centric. However, these algorithms work best for fast-moving products with many features that can be found in the fashion industry. We tackle these challenges by using Design Science Research (DSR) to develop a prediction mechanism based on the current shopping cart of a customer. Using a dataset from a German technical wholesale company, we validate and demonstrate our approach. Thus, we identify consumption patterns within fulfillment datasets containing a low product return rate at sufficient accuracy. This allows supplying a broader industry with prediction algorithms that have low return rates.
+C1 [Hofmann, Adrian; Gwinner, Fabian; Fuchs, Kevin; Winkelmann, Axel] Univ Wurzburg, Wurzburg, Germany.
+C3 University of Wurzburg
+RP Hofmann, A (corresponding author), Univ Wurzburg, Wurzburg, Germany.
+EM adrian.hofmann@uni-wuerzburg.de; fabian.gwinner@uni-wuerzburg.de;
+   kevin.fuchs@uni-wuerzburg.de; axel.winkelmann@uni-wuerzburg.de
+FU German ministry of education and research (BMBF) within the research
+   programme "IKT 2020 -Forschung fur Innovationen" [01IS18045A]
+FX This work has been developed in the project DeepScan. DeepScan
+   (reference number: 01IS18045A) is partly funded by the German ministry
+   of education and research (BMBF) within the research programme "IKT 2020
+   -Forschung fur Innovationen" and managed by the Project Management
+   Agency of the DLR. The author is responsible for the content of this
+   publication.
+NR 27
+TC 0
+Z9 0
+U1 0
+U2 3
+PU ASSOC INFORMATION SYSTEMS
+PI ATLANTA
+PA P.O. BOX 2712, ATLANTA, GA 30301-2712 USA
+BN 978-1-7336325-4-6
+PY 2020
+PG 10
+WC Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BP6LR
+UT WOS:000559924500059
+DA 2026-10-31
+ER
+
+PT J
+AU Cheng, YD
+   Yin, GH
+   Yang, SS
+AF Cheng, Yuandong
+   Yin, Guanghui
+   Yang, Shanshan
+TI A machine learning-based intelligent decision supporting model for
+   E-commerce operations
+SO DISCOVER COMPUTING
+LA English
+DT Article
+DE e-commerce; Data-driven decisions; Decision-support system; Deep neural
+   networks; Genetic algorithm, machine learning; Recommendation systems;
+   Reinforcement learning
+AB Introduction In today's dynamic E-commerce environment, efficient inventory management and streamlined logistics pose significant hurdles for online retailers. Online retailers face new daily challenges with transportation, pricing, product recommendations, and inventory management. Making the best judgments to optimize revenue and consumer delight is not straightforward due to the dynamic, complex nature of e-commerce data. Using real-world data, this research compares SDMA-ML to traditional techniques, demonstrating how its intelligent, data-driven tactics can increase revenue, reduce costs, and improve customer satisfaction. The research proposes Smart Decision-Making Aids based on Machine Learning (SDMA-ML) to support data-driven decisions for e-commerce operations. Using cutting-edge machine learning methods, such as reinforcement learning and deep neural networks, this strategy enables data-driven decision-making across key e-commerce areas.Materials and methods The study compares the performance of the SDMA-ML model with baseline methods using real-world e-commerce datasets. Some essential elements include recurrent neural networks for inventory management, deep reinforcement learning for logistics optimization, collaborative filtering for product suggestions, and genetic algorithm pricing optimization. The product recommendations system offers tailored recommendations via collaborative filtering to foster customer loyalty and cross-selling. It uses optimization components that employ genetic algorithms to search for the field's most lucrative dynamic pricing schemes. The suggested approach outperforms conventional techniques across several decision domains, as demonstrated by tests on real e-commerce datasets.Results The method efficiently boosts income by making tailored recommendations, improving inventory levels, reducing operating expenses, and increasing profitability through astute pricing. A decision-support system helps online retailers make data-driven decisions and provides a combined AI-powered solution to gain a competitive edge.Clinical trial number Not applicable.
+C1 [Cheng, Yuandong] Anhui Univ Sci & Technol, Sch Econ & Management, Huainan 232001, Peoples R China.
+   [Yin, Guanghui] Xianning Polytech, Sch Informat Engn, Xianning 437100, Peoples R China.
+   [Yang, Shanshan] Zhengzhou Univ Ind Technol, Zhengzhou 451150, Peoples R China.
+C3 Anhui University of Science & Technology; Zhengzhou University of
+   Industrial Technology
+RP Yin, GH (corresponding author), Xianning Polytech, Sch Informat Engn, Xianning 437100, Peoples R China.; Yang, SS (corresponding author), Zhengzhou Univ Ind Technol, Zhengzhou 451150, Peoples R China.
+EM yghygh@yeah.net; YangShanshan_yss@outlook.com
+FU 2023 Ministry of Education supply and demand docking employment
+   education project "School and enterprise seamless joint construction
+   model research" [20230112015]; 2022 Ministry of Education's
+   industry-University-research Collaborative Education project
+   "Construction of Practical Teaching System of Human Resource Management
+   under the Background of 1+X Certificate" [220501712253047]
+FX This study was supported by the 2022 Ministry of Education's
+   industry-University-research Collaborative Education project
+   "Construction of Practical Teaching System of Human Resource Management
+   under the Background of 1 + X Certificate" (Project No.
+   220501712253047); 2023 Ministry of Education supply and demand docking
+   employment education project "School and enterprise seamless joint
+   construction model research" (Project No. 20230112015).
+NR 37
+TC 0
+Z9 0
+U1 1
+U2 1
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 2948-2984
+EI 2948-2992
+J9 DISCOV COMPUT
+JI Discov. Comput.
+PD OCT 13
+PY 2026
+VL 29
+IS 1
+AR 751
+DI 10.1007/s10791-026-10620-0
+PG 40
+WC Computer Science, Information Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA PT8SO
+UT WOS:001903714500005
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Shan, WL
+AF Shan, Wenli
+TI Optimal pricing strategies and decision-making systems in e-commerce
+   using integrated fuzzy multi-criteria method
+SO EXPERT SYSTEMS
+LA English
+DT Article
+DE artificial intelligence; data mining; decision support system;
+   e-commerce; fuzzy theory; market intelligence
+ID EVOLUTION; MODEL
+AB E-commerce online stores are now virtual platforms for connecting with millions of potential clients worldwide in the age of digitization. The marketing teams develop digital marketing tactics to attract traffic to their e-commerce sites and increase sales volume. With the vast amount of data provided by the cloud, decisions that were previously made with a significant level of intuition based on the knowledge and experience of decision-makers can now be backed using artificial intelligence algorithms. To identify the variables influencing pricing decisions for products launched on e-commerce shopping sites and to develop variable pricing techniques for each product found on an e-commerce site. This paper introduces a novel approach that applies Fuzzy association rule mining (FARM) and Fuzzy TOPSIS MCDM methodology. A B2B e-commerce marketing store based in Hong Kong has created and implemented Smart-Quo, a pricing decision support system for B2B e-commerce retail businesses. After a six-month trial period, there has been a substantial advance in the effectiveness and efficiency of choosing prices for each product. The case study illustrates the viability and potential advantages of implementing artificial intelligence tools in marketing management in the digital era.
+C1 [Shan, Wenli] Jiangxi Open Univ, Nanchang 330000, Peoples R China.
+RP Shan, WL (corresponding author), Jiangxi Open Univ, Nanchang 330000, Peoples R China.
+EM swl8020@163.com
+FU This article was funded by the following research grants: 1. Jiangxi
+   Province Education Science "14th Five-Year Plan" Project (project
+   number: 21QN101): Research on the application of "precision teaching"
+   model in talent training under the background of hi [21QN101]; Jiangxi
+   Province Education Science "14th Five-Year Plan" Project [JKND2003];
+   Jiangxi Radio and Television University University-level Project
+FX This article was funded by the following research grants: 1. Jiangxi
+   Province Education Science "14th Five-Year Plan" Project (project
+   number: 21QN101): Research on the application of "precision teaching"
+   model in talent training under the background of higher vocational
+   enrollment expansion; 2. Jiangxi Radio and Television University
+   University-level Project (project number: JKND2003): Research on the
+   application of "precision teaching" model in talent training under the
+   background of higher vocational enrollment expansion.
+NR 37
+TC 5
+Z9 7
+U1 6
+U2 67
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0266-4720
+EI 1468-0394
+J9 EXPERT SYST
+JI Expert Syst.
+PD JAN
+PY 2025
+VL 42
+IS 1
+AR e13468
+DI 10.1111/exsy.13468
+EA OCT 2023
+PG 14
+WC Computer Science, Artificial Intelligence; Computer Science, Theory &
+   Methods
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA P0A8J
+UT WOS:001085564600001
+DA 2026-10-31
+ER
+
+PT J
+AU Thomsen, CHN
+   Kronborg, T
+   Hangaard, S
+   Vestergaard, P
+   Jensen, MH
+AF Thomsen, Camilla Heisel Nyholm
+   Kronborg, Thomas
+   Hangaard, Stine
+   Vestergaard, Peter
+   Jensen, Morten Hasselstrom
+TI Developing an AI-Based clinical decision support system for basal
+   insulin titration in type 2 diabetes in primary Care: A Mixed-Methods
+   evaluation using heuristic Analysis, user Feedback, and eye tracking
+SO INTERNATIONAL JOURNAL OF MEDICAL INFORMATICS
+LA English
+DT Article
+DE T2D; AI; Titration; Decision support; Usability
+ID HYPERGLYCEMIA; ACHIEVEMENT; PARADIGM; GUIDANCE; THERAPY
+AB Background and aim: The progressive nature of type 2 diabetes often, in time, necessitates basal insulin therapy to achieve glycemic targets. However, despite standardized titration algorithms, many people remain poorly controlled after initiating insulin therapy, leading to suboptimal glycemic control and complications. Both healthcare professionals and people with type 2 diabetes have expressed the need for novel tools to aid in this process. Traditional titration methods often lack the precision needed to address individual differences in glycemic response. Recent studies have highlighted the potential of AI-driven solutions, which can leverage large datasets to model patient-specific characteristics. Therefore, this study aims to develop a digital platform for an AI-based clinical decision support system to assist healthcare professionals in primary care with personalized and optimal basal insulin titration for people with type 2 diabetes. Methods: An iterative mixed-method approach was used for system development, incorporating usability engineering principles. Initial requirements were gathered from domain experts and followed by heuristic evaluation and user-based evaluation. Data from these evaluations guided successive iterations of the prototype. Results: The initial prototype featured a retrospective graph of insulin doses and fasting glucose levels and a dose adjustment simulation environment. Heuristic evaluation identified 92 issues, primarily related to minimalistic and aesthetic design. The second prototype addressed these concerns, but user-based evaluation found 66 additional usability problems, notably with HbA1c presentation and the need for more glucose measures. The final prototype showed high usability, with a median System Usability Scale score of 93.8. Task completion rates were high (task 1: 87.5%, task 2: 75.0%, and task 3: 100%). Eye-tracking data showed minimal distractions. Conclusions: The AI-based Clinical Decision Support System shows promise in managing basal insulin titration for people with type 2 diabetes, addressing clinical inertia, and providing a user-friendly, efficient tool to improve glycemic control during insulin titration.
+C1 [Thomsen, Camilla Heisel Nyholm; Kronborg, Thomas; Hangaard, Stine; Jensen, Morten Hasselstrom] Aalborg Univ, Dept Hlth Sci & Technol, Selma Lagerlofs Vej 249, DK-9260 Gistrup, Denmark.
+   [Thomsen, Camilla Heisel Nyholm; Kronborg, Thomas; Hangaard, Stine; Vestergaard, Peter] Steno Diabet Ctr North Denmark, Reg North Denmark, Sondre Skovvej 3E, DK-9000 Aalborg, Denmark.
+   [Vestergaard, Peter] Aalborg Univ Hosp, Dept Endocrinol, Aalborg, Denmark.
+   [Jensen, Morten Hasselstrom] Novo Nord AS, Data Sci, Soborg, Denmark.
+C3 Aalborg University; Aalborg University; Aalborg University Hospital;
+   Novo Nordisk
+RP Thomsen, CHN (corresponding author), Aalborg Univ, Dept Hlth Sci & Technol, Selma Lagerlofs Vej 249, DK-9260 Gistrup, Denmark.; Thomsen, CHN (corresponding author), Steno Diabet Ctr North Denmark, Reg North Denmark, Sondre Skovvej 3E, DK-9000 Aalborg, Denmark.
+EM chnt@hst.aau.dk; tkl@hst.aau.dk; svh@hst.aau.dk;
+   peter.vestergaard@rn.dk; mhj@hst.aau.dk
+OI Kronborg, Thomas/0000-0002-2693-0527; Jensen, Morten
+   Hasselstrøm/0000-0002-6649-8644; Thomsen, Camilla Heisel
+   Nyholm/0000-0001-6229-7282; Vestergaard, Peter/0000-0002-9046-2967
+FU Novo Nordisk Foundation
+FX The authors declare the following financial interests/personal
+   re-lationships which may be considered as potential competing interests:
+   Author P.V. is head of research at the Steno Diabetes Center North
+   Denmark, funded by the Novo Nordisk Foundation. Author M.H.J is an
+   employee at Novo Nordisk A/S and holds Novo Nordisk shares.
+NR 41
+TC 7
+Z9 7
+U1 0
+U2 14
+PU ELSEVIER IRELAND LTD
+PI CLARE
+PA ELSEVIER HOUSE, BROOKVALE PLAZA, EAST PARK SHANNON, CO, CLARE, 00000,
+   IRELAND
+SN 1386-5056
+EI 1872-8243
+J9 INT J MED INFORM
+JI Int. J. Med. Inform.
+PD MAR
+PY 2025
+VL 195
+AR 105783
+DI 10.1016/j.ijmedinf.2024.105783
+EA MAR 2025
+PG 9
+WC Computer Science, Information Systems; Health Care Sciences & Services;
+   Medical Informatics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Health Care Sciences & Services; Medical Informatics
+GA U8S3Z
+UT WOS:001414421200001
+PM 39787659
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Dave, JM
+   Patel, P
+   Zhang, PF
+AF Dave, Jay M.
+   Patel, Prachi
+   Zhang, Pengfei
+GP IEEE
+TI Transformer-Based Misinformation Detection in Headache Medicine: A BERT
+   Model Approach
+SO 2025 47TH ANNUAL INTERNATIONAL CONFERENCE OF THE IEEE ENGINEERING IN
+   MEDICINE AND BIOLOGY SOCIETY, EMBC
+SE Annual International Conference of the IEEE Engineering in Medicine and
+   Biology Society
+LA English
+DT Proceedings Paper
+CT 47th International Conference of the Engineering in Medicine and Biology
+   Society-EMBC-Annual
+CY JUL 14-18, 2025
+CL Copenhagen, DENMARK
+SP Institute of Electrical and Electronics Engineers Inc, IEE International Electronics & Engineering SA, MathWorks, Verasonics Inc
+AB The widespread dissemination of misinformation in headache medicine through digital platforms, including social media and blogs, poses significant challenges for both clinicians and patients. Erroneous information about headache treatments can lead to misinformed clinical decisions, patient anxiety, and suboptimal therapeutic outcomes. To mitigate this issue, we propose a Bidirectional Encoder Representations from Transformers (BERT)-based artificial intelligence (AI) model for automated classification of true versus misleading headache-related information. Our model was trained on a domain-specific dataset comprising 1,950 expert-validated statements derived from the International Classification of Headache Disorders 3 (ICHD-3). Utilizing pre-trained BERT embeddings fine-tuned on this dataset, our model achieved a classification accuracy of 97.43% on an independent test set, outperforming traditional machine learning baselines. These results underscore the efficacy of transformer-based architectures in combating misinformation and demonstrate their potential integration into clinical decision-support systems to enhance medical information reliability.
+RI /AAT-6558-2020
+NR 11
+TC 0
+Z9 0
+U1 0
+U2 0
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 2375-7477
+BN 979-8-3315-8619-5; 979-8-3315-8618-8
+J9 Annual Inter Enginee
+PY 2025
+DI 10.1109/EMBC58623.2025.11252870
+PG 5
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications; Engineering, Biomedical
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering
+GA BA0VU
+UT WOS:001673004000431
+PM 41336850
+DA 2026-10-31
+ER
+
+PT C
+AU Giuliani, F
+   Zingoni, A
+   Filieri, J
+   Calabrò, G
+AF Giuliani, Federica
+   Zingoni, Andrea
+   Filieri, Jurji
+   Calabro, Giuseppe
+BE Schiavone, F
+   Omrani, N
+   Gabteni, H
+TI AI-Aided Creativity for Technological Innovation and Sustainability:
+   Proof of Concept of a Digital Platform to Support Decisions in the Field
+   of Daylighting Design
+SO ADVANCED PERSPECTIVES AND TRENDS IN DIGITAL TRANSFORMATION OF FIRMS,
+   NETWORKS, AND SOCIETY
+SE Springer Proceedings in Business and Economics
+LA English
+DT Proceedings Paper
+CT 2nd International Conference of the Digital Transformation Society-DTS
+CY MAY 23-24, 2024
+CL Naples, ITALY
+DE Artificial intelligence (AI); Sustainable architecture; Generative AI;
+   Non-generative AI; Decision support system (DSS); Daylighting design
+AB Artificial intelligence (AI) is likely to be increasingly present in the future of building design practices. Indeed, its use offers significant advantages, including reducing project execution times and the replicability of design solutions. The primary application is through generative artificial intelligence (Gen AI). However, the indiscriminate use of Gen AI poses significant risks, including potential loss of control over the design process, lack of originality, and overconfidence in automation. As a result, a rethink is needed on how AI can be leveraged in architectural design contexts by imagining other applications to exploit its potential, which could open new and more human-centric scenarios. An alternative exploration pathway is utilising non-generative AI (Non-Gen AI) in architectural design. This chapter presents SOLARIA, an applied research project that proposes Non-Gen AI integrated into sustainable architectural design. SOLARIA mainly focuses on improving daylighting, even if it can be easily extended to other aspects of architectural design. The project output will be a digital platform, embedding a decision support system (DSS) that allows designers to make informed choices in the early design stage to increase daylighting and integrate sustainable design elements into their projects without delegating all the creative processes to the machine. A proof of concept for implementing the digital platform is provided here, highlighting its strengths, limitations, and expected results.
+C1 [Giuliani, Federica; Zingoni, Andrea; Filieri, Jurji; Calabro, Giuseppe] Univ Tuscia, Viterbo, Italy.
+C3 Tuscia University
+RP Giuliani, F (corresponding author), Univ Tuscia, Viterbo, Italy.
+EM federica.giuliani@unitus.it
+RI ; Zingoni, Andrea/ABE-9022-2020
+OI FILIERI, JURJI/0000-0002-1197-7517; 
+NR 26
+TC 0
+Z9 0
+U1 3
+U2 4
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 2198-7246
+EI 2198-7254
+BN 978-3-031-80694-0; 978-3-031-80692-6; 978-3-031-80691-9
+J9 SPR PROC BUS ECON
+PY 2025
+BP 47
+EP 58
+DI 10.1007/978-3-031-80692-6_5
+PG 12
+WC Business; Computer Science, Information Systems; Computer Science,
+   Interdisciplinary Applications; Management
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Business & Economics; Computer Science
+GA BA1YO
+UT WOS:001692843400005
+DA 2026-10-31
+ER
+
+PT J
+AU Zouaghia, Z
+   Kodia, Z
+   Ben Said, L
+AF Zouaghia, Zakia
+   Kodia, Zahra
+   Ben Said, Lamjed
+TI TunPredML: A Machine Learning-Based Financial Decision Support System
+   for Crisis-Aware Stock Market Forecasting and Risk Mitigation: Empirical
+   Insights from the Tunisian Stock Market
+SO COMPUTATIONAL ECONOMICS
+LA English
+DT Article; Early Access
+DE Machine learning; Intelligent system; Stock market prediction;
+   Crisis-driven data; Financial decision making; User-freindly interface
+AB This paper introduces TunPredML, an intelligent financial decision support system designed to predict stock market prices under volatile and uncertain conditions. The system integrates machine learning models, advanced data analytics, and visualization techniques to enhance financial forecasting and decision-making for investors. First, we analyze the Tunisian stock market's reaction to recent crises, including financial, political, and health disruptions, to assess their impact on market volatility and losses. Next, we conduct an initial experiment using eight machine learning algorithms: Linear Regression (LR), Support Vector Regression (SVR), eXtreme Gradient Boosting (XGBoost), Simple Recurrent Neural Network (SRNN), Gated Recurrent Unit (GRU), Long Short-Term Memory (LSTM), Artificial Neural Network (ANN), and Random Forest (RF). These models are evaluated on the Tunindex, incorporating event-related data, and assessed using four regression metrics in addition to execution time to ensure both predictive accuracy and computational efficiency. Based on the evaluation results, the most accurate models are selected for a second experiment, where they are combined into an ensemble stacked model to improve predictive performance. To enhance accessibility and usability, TunPredML is deployed as a web-based financial decision support system, offering interactive data visualization and real-time analytics. The platform provides investors and traders with key insights, including model performance metrics, graphical comparisons of predicted versus actual stock prices, error distributions, and 10-day future price forecasts. By leveraging cutting-edge machine learning techniques and a user-friendly digital platform, the proposed system empowers investors to mitigate risks, navigate market uncertainties, and make well-informed investment decisions. The effectiveness of TunPredML is validated using real-world financial data, demonstrating its potential as a robust, data-driven forecasting tool for financial markets, particularly during periods of economic instability.
+C1 [Zouaghia, Zakia; Kodia, Zahra; Ben Said, Lamjed] Univ Tunis, SMART Lab, ISG Tunis, 41 Ave Liberte,Bouchoucha, Le Bardo 2000, Tunis, Tunisia.
+C3 Universite de Tunis
+RP Zouaghia, Z (corresponding author), Univ Tunis, SMART Lab, ISG Tunis, 41 Ave Liberte,Bouchoucha, Le Bardo 2000, Tunis, Tunisia.
+EM zakia.zouaghia@isi.utm.tn; zahra.kodia@isg.rnu.tn;
+   lamjed.bensaid@isg.rnu.tn
+RI Kodia, Zahra/JYO-4994-2024; zouaghia, zakia/NIU-7652-2025
+OI zouaghia, zakia/0000-0002-3102-6559
+NR 46
+TC 2
+Z9 2
+U1 2
+U2 5
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 0927-7099
+EI 1572-9974
+J9 COMPUT ECON
+JI Comput. Econ.
+PD 2026 JAN 9
+PY 2026
+DI 10.1007/s10614-025-11221-7
+EA JAN 2026
+PG 62
+WC Economics; Management; Mathematics, Interdisciplinary Applications
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Mathematics
+GA AT8CH
+UT WOS:001656595600001
+DA 2026-10-31
+ER
+
+PT J
+AU Pathirannehelage, SH
+   Shrestha, YR
+   von Krogh, G
+AF Herath Pathirannehelage, Savindu
+   Shrestha, Yash Raj
+   von Krogh, Georg
+TI Design principles for artificial intelligence-augmented decision making:
+   An action design research study
+SO EUROPEAN JOURNAL OF INFORMATION SYSTEMS
+LA English
+DT Article
+DE AI-augmented decision making; artificial intelligence; decision support
+   systems; design principles; action design research
+ID SUPPORT-SYSTEMS DEVELOPMENT; INFORMATION-SYSTEMS; ORGANIZATIONAL DESIGN;
+   SCIENCE RESEARCH; IMPACT; AI; FRAMEWORK; MODEL; PREDICTION; MANAGEMENT
+AB Artificial intelligence (AI) applications have proliferated, garnering significant interest among information systems (IS) scholars. AI-powered analytics, promising effective and low-cost decision augmentation, has become a ubiquitous aspect of contemporary organisations. Unlike traditional decision support systems (DSS) designed to support decisionmakers with fixed decision rules and models that often generate stable outcomes and rely on human agentic primacy, AI systems learn, adapt, and act autonomously, demanding recognition of IS agency within AI-augmented decision making (AIADM) systems. Given this fundamental shift in DSS; its influence on autonomy, responsibility, and accountability in decision making within organisations; the increasing regulatory and ethical concerns about AI use; and the corresponding risks of stochastic outputs, the extrapolation of prescriptive design knowledge from conventional DSS to AIADM is problematic. Hence, novel design principles incorporating contextual idiosyncrasies and practice-based domain knowledge are needed to overcome unprecedented challenges when adopting AIADM. To this end, we conduct an action design research (ADR) study within an e-commerce company specialising in producing and selling clothing. We develop an AIADM system to support marketing, consumer engagement, and product design decisions. Our work contributes to theory and practice with a set of actionable design principles to guide AIADM system design and deployment.
+C1 [Herath Pathirannehelage, Savindu; von Krogh, Georg] Swiss Fed Inst Technol, Dept Management Technol & Econ, Zurich, Switzerland.
+   [Shrestha, Yash Raj] Univ Lausanne, Fac Business & Econ HEC, Lausanne, Switzerland.
+C3 Swiss Federal Institutes of Technology Domain; ETH Zurich; University of
+   Lausanne
+RP Pathirannehelage, SH (corresponding author), Swiss Fed Inst Technol, Dept Management Technol & Econ, Zurich, Switzerland.
+EM sherath@ethz.ch
+RI ; Herath, Savindu/LSL-9788-2024
+OI Herath, Savindu/0000-0001-9364-3096; 
+FU Swiss National Science Foundation [197763]
+FX This work was supported by the Swiss National Science Foundation under
+   Grant [197763].
+NR 123
+TC 50
+Z9 64
+U1 49
+U2 369
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0960-085X
+EI 1476-9344
+J9 EUR J INFORM SYST
+JI Eur. J. Inform. Syst.
+PD MAR 4
+PY 2025
+VL 34
+IS 2
+BP 207
+EP 229
+DI 10.1080/0960085X.2024.2330402
+EA MAR 2024
+PG 23
+WC Computer Science, Information Systems; Information Science & Library
+   Science; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Information Science & Library Science; Business &
+   Economics
+GA 0HX2O
+UT WOS:001188065900001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Molin, JP
+   Bazame, HC
+   Maldaner, L
+   Corredo, LD
+   Martello, M
+   Canata, TF
+AF Molin, Jose Paulo
+   Bazame, Helizani Couto
+   Maldaner, Leonardo
+   Corredo, Lucas de Paula
+   Martello, Mauricio
+   Canata, Tatiana Fernanda
+TI Precision agriculture and the digital contributions for site-specific
+   management of the fields
+SO REVISTA CIENCIA AGRONOMICA
+LA English
+DT Article
+DE Artificial Intelligence; Cloud Computing; Decision-support System;
+   Internet of Things
+ID WIRELESS SENSOR NETWORKS; MACHINE VISION; BIG DATA; DECISION-MAKING;
+   SUPPORT-SYSTEM; CLASSIFICATION; IOT; CHALLENGES; VEHICLES; PLATFORM
+AB Site-specific management practices have been possible due to the wide range of solutions for data acquisition and interventions at the field level. Different approaches have to be considered for data collection, like dedicated soil and plant sensors, or even associated with the capacity of the agricultural machinery to generate valuable data that allows the farmer or the manager to infer the spatial variability of the fields. However, high computational resources are needed to convert extensive databases into useful information for site-specific management. Thus, technologies from industry, such as the Internet of Things and Artificial Intelligence, applied to agricultural production, have supported the decision-making process of precision agriculture practices. The interpretation and the integration of information from different sources of data allow enhancement of agricultural management due to its capacity to predict attributes of the crop and soil using advanced data-driven tools. Some examples are crop monitoring, local applications of inputs, and disease detection using cloud-based systems in digital platforms, previously elaborated for decision-support systems. In this review, we discuss the different approaches and technological resources, popularly named as Agriculture 4.0 or digital farming, inserted in the context of the management of spatial variability of the fields considering different sources of crop and soil data.
+C1 [Molin, Jose Paulo; Bazame, Helizani Couto; Maldaner, Leonardo; Corredo, Lucas de Paula; Martello, Mauricio; Canata, Tatiana Fernanda] Univ Sao Paulo, Escola Super Agr Luiz de Queiroz ESALQ, Lab Agr Precisdo, Dept Engn Biossistemas, Piracicaba, SP, Brazil.
+C3 Universidade de Sao Paulo
+RP Molin, JP (corresponding author), Univ Sao Paulo, Escola Super Agr Luiz de Queiroz ESALQ, Lab Agr Precisdo, Dept Engn Biossistemas, Piracicaba, SP, Brazil.
+EM jpmolin@usp.br; helizanicouto@usp.br; leonardofm@usp.br;
+   lucaspcorredo@usp.br; mauriciomartello@usp.br; tatiana.canata@usp.br
+RI Maldaner, Leonardo Felipe/AAB-3401-2021; Molin, José Paulo/E-2827-2012;
+   Canata, Tatiana/IXN-8871-2023; Corrêdo, Lucas/ABB-5111-2021
+OI Maldaner, Leonardo Felipe/0000-0003-2675-767X; Molin, José
+   Paulo/0000-0001-7250-3780; Bazame, Helizani/0000-0001-5685-1099; Canata,
+   Tatiana/0000-0003-3255-5361; 
+FU Coordination for the Improvement of Higher Education Personnel
+   (Coordenacao de Aperfeicoamento de Pessoal de Nivel Superior - CAPES)
+   [001]; National Council for Scientific and Technological Development
+   (Conselho Nacional de Desenvolvimento Cientifico e Tecnologico - CNPq)
+   [168643/2017-0]; Sao Paulo State Research Support Foundation (Fundacao
+   de Amparo a Pesquisa do Estado de Sao Paulo, FAPESP) [2018/25008-8];
+   Fundacao de Amparo a Pesquisa do Estado de Sao Paulo (FAPESP)
+   [18/25008-8] Funding Source: FAPESP
+FX The authors gratefully acknowledge the Coordination for the Improvement
+   of Higher Education Personnel (Coordenacao de Aperfeicoamento de Pessoal
+   de Nivel Superior -CAPES) for the graduate scholarship provided to the
+   authors H.C.B., M.M., and T.F.C. (Finance Code 001). Also, to the
+   National Council for Scientific and Technological Development (Conselho
+   Nacional de Desenvolvimento Cientifico e Tecnologico -CNPq) for granting
+   a graduate scholarship to L.F.M. (Grant No. 168643/2017-0), and to the
+   financial support of Sao Paulo State Research Support Foundation
+   (Fundacao de Amparo a Pesquisa do Estado de Sao Paulo, FAPESP) for
+   granting a graduate scholarship to L.P.C. (Grant No. 2018/25008-8).
+NR 86
+TC 13
+Z9 17
+U1 0
+U2 44
+PU UNIV FEDERAL CEARA, DEPT GEOL
+PI FORTALEZA
+PA CAMPUS UNIV PICI, BLOCO 912, CX POSTAL 6027, FORTALEZA, CEARA 60451-970,
+   BRAZIL
+SN 0045-6888
+EI 1806-6690
+J9 REV CIENC AGRON
+JI Rev. Cienc. Agron.
+PY 2020
+VL 51
+SI SI
+AR e20207720
+DI 10.5935/1806-6690.20200088
+PG 10
+WC Agriculture, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Agriculture
+GA UL5VP
+UT WOS:000692719200008
+OA Green Submitted, Green Published, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Medina, RIG
+   Mendoza, JAC
+   Goyzueta, EJZ
+   Morán-Silva, RM
+   López-Gonzales, JL
+AF Gonzales Medina, Ronny Ivan
+   Carlos Mendoza, Juan Adriel
+   Zuniga Goyzueta, Eduardo Jose
+   Moran-Silva, Rosa Maria
+   Lopez-Gonzales, Javier Linkolk
+TI Random Forest Model for Optimizing Coagulant Doses in Drinking Water
+   Treatment: Application at the Miguel de la Cuba Ibarra Plant
+SO ENVIRONMENTS
+LA English
+DT Article
+DE coagulant dosage optimization; random forest; machine learning; drinking
+   water treatment plant; turbidity; real-time decision support system
+ID NEURAL-NETWORKS; PREDICTION; TURBIDITY; DOSAGE
+AB Optimizing coagulant dosages in Drinking Water Treatment Plants (DWTPs) is critical for reducing operational costs, minimizing chemical waste, mitigating environmental impacts, and ensuring consistent water quality, particularly in resource-constrained settings where conventional jar tests are labor-intensive and poorly suited to real-time demands. This study develops and validates a Random Forest (RF) machine learning model to predict optimal dosages of aluminum sulfate, polyaluminum chloride, and a polymer flocculant at the Miguel de la Cuba Ibarra DWTP in Peru, addressing the need for an efficient, real-time decision support system. Using a historical dataset of 2556 jar tests, a univariate RF model was developed to predict settled water turbidity, tailored to the plant's typical operational range. The model demonstrated robust predictive performance, achieving a coefficient of determination (R2) of 0.92 during training and 0.76 during validation with unseen data, alongside a Root Mean Square Error (RMSE) of 0.11 NTU and a Mean Absolute Percentage Error (MAPE) of 0.11 in the training phase. Integrated into a digital platform, the model generates real-time NTU ppm dosing curves, providing a practical and responsive tool to enhance operational efficiency for DWTP operators. This work offers a scalable, data-driven solution to improve water treatment processes in resource-limited contexts.
+C1 [Gonzales Medina, Ronny Ivan] Univ Catolica Santa Maria, Fac Ciencias & Ingn Fis & Formales, Arequipa 04013, Peru.
+   [Carlos Mendoza, Juan Adriel; Zuniga Goyzueta, Eduardo Jose] Univ Nacl San Agustin Arequipa, Fac Ingn Proc, Arequipa 04000, Peru.
+   [Moran-Silva, Rosa Maria] Univ Nacl Santa, Fac Ciencias, Chimbote 02710, Peru.
+   [Lopez-Gonzales, Javier Linkolk] Univ Peruana Union, Escuela Posgrad, Lima 15024, Peru.
+C3 Universidad Catolica de Santa Maria; Universidad Nacional de San Agustin
+   de Arequipa; Universidad Nacional del Santa; Universidad Peruana Union
+RP López-Gonzales, JL (corresponding author), Univ Peruana Union, Escuela Posgrad, Lima 15024, Peru.
+EM rgonzalesm@ucsm.edu.pe; jcarlosme@unsa.edu.pe; ezunigag@unsa.edu.pe;
+   rmoran@uns.edu.pe; javierlinkolk@gmail.com
+RI Carlos Mendoza, Juan Adriel/AFE-8274-2022; López-Gonzales, Javier
+   Linkolk/JHU-7967-2023
+OI López-Gonzales, Javier Linkolk/0000-0003-0847-0552; Morán Silva, Rosa
+   María/0000-0003-4674-0007
+NR 42
+TC 0
+Z9 0
+U1 2
+U2 4
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2076-3298
+J9 ENVIRONMENTS
+JI Environments
+PD DEC 30
+PY 2025
+VL 13
+IS 1
+AR 17
+DI 10.3390/environments13010017
+PG 16
+WC Environmental Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Environmental Sciences & Ecology
+GA CN8VQ
+UT WOS:001670241400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Champati, S
+   Moahanty, B
+   Barisal, SK
+AF Champati, Santilata
+   Moahanty, Bijayini
+   Barisal, Swadhin Kumar
+TI MLDSS: Customer-Centric Retail Recommendation via Multi-Layered Decision
+   Support System
+SO IEEE ACCESS
+LA English
+DT Article
+DE Recommender systems; Association rule learning; Accuracy; Real-time
+   systems; Market research; Feature extraction; Scalability; Adaptation
+   models; Electronic commerce; Consumer behavior; Recommendation system;
+   retailing; association rule mining; multi-layer decision support system
+ID ANOMALY DETECTION
+AB In the ever-evolving landscape of retail, the need for an advanced recommendation system has become crucial to enhance customer experience and drive sales. This research introduces a novel multilayered recommendation system designed to provide personalized product recommendations by leveraging a combination of machine learning techniques and association rule mining (ARM). To design this system, we made the following contributions: Our first contribution is to generate association rules from the transaction dataset. The second contribution is to extract features from the association rules to have a better input to the proposed model. The third contribution is to design a multilayered recommendation system where, at each layer, we have applied and synchronized different ML techniques to generate customer-centric recommendations. The performance of the proposed system achieves a comparative accuracy of 99.09%, F1 score of 0.95, precision of 0.94, recall of 0.925, and AUC value of 0.987, demonstrating the ability to provide accurate, personalized, and dynamic recommendations. Furthermore, the system is rigorously validated under noise, drift, seasonality, and anomaly simulations, confirming its robustness and fault tolerance for real-world retail deployment. This approach improves the accuracy of recommendations and ensures adaptability to changing customer preferences and market trends, offering a robust solution for modern retail environments.
+C1 [Champati, Santilata] Siksha O Anusandhan, Dept Math, ITER, FET, Bhubaneswar 751030, India.
+   [Moahanty, Bijayini] Siksha O Anusandhan, Ctr Data Sci, ITER, Bhubaneswar 751030, India.
+   [Barisal, Swadhin Kumar] Siksha O Anusandhan, Dept Comp Sci & Engn, ITER, FET, Bhubaneswar 751030, India.
+C3 Siksha 'O' Anusandhan University; Siksha 'O' Anusandhan University;
+   Siksha 'O' Anusandhan University
+RP Moahanty, B (corresponding author), Siksha O Anusandhan, Ctr Data Sci, ITER, Bhubaneswar 751030, India.
+EM bijayinimohanty7@gmail.com
+OI Mohanty, Bijayini/0009-0009-9313-0528
+FU Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha,
+   India
+FX This work was supported by Siksha 'O' Anusandhan (Deemed to be
+   University), Bhubaneswar, Odisha, India.
+NR 51
+TC 3
+Z9 3
+U1 3
+U2 8
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2025
+VL 13
+BP 140644
+EP 140666
+DI 10.1109/ACCESS.2025.3596795
+PG 23
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA 6DO8H
+UT WOS:001550816100022
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Zhong, XY
+   Liu, FH
+   Lan, SW
+   Du, ZJ
+AF Zhong, Xiangyu
+   Liu, Fuhao
+   Lan, Shaowen
+   Du, Zhijiao
+TI Integral quantification-based minimum cost consensus model for group
+   decision-making: Incorporating relative influence-based trust
+   propagation and multi-feature-integrated unit adjustment cost
+SO ENGINEERING APPLICATIONS OF ARTIFICIAL INTELLIGENCE
+LA English
+DT Article
+DE Group decision-making; Trust propagation; Minimum cost consensus model;
+   Social network; Intelligent decision support systems
+ID SOCIAL NETWORK ANALYSIS; REACHING PROCESS; SETS
+AB With the increasing application of social networks in group decision-making (GDM), interactions among decision-makers (DMs) have become more frequent and complex, leading to intensified opinion divergence and coordination difficulties. Existing trust propagation mechanisms and consensus models still face challenges in jointly modeling heterogeneous trust decay and process-oriented adjustment costs. To address these challenges, this study proposes a relative influence-based trust propagation mechanism and an integral quantification-based minimum cost consensus model (MCCM). First, an improved trust propagation mechanism is designed, in which relative influence is used as the decay factor for trust propagation and the weight basis for multi-path aggregation, thereby enhancing the accuracy of indirect trust estimation. Second, a personalized evaluation value unit adjustment cost function is developed by integrating multiple DM characteristics, including subjective willingness to adhere to original opinions, relative influence, evaluation value hesitancy, opinion similarity, and trustbased recommended adjustment values, which improves the realism of adjustment cost modeling. Next, an integral quantification method is introduced to compute cumulative adjustment cost and construct an MCCM that captures the continuous adjustment trajectory rather than only endpoint deviations, thus accelerating the consensus-reaching process. Finally, an application example and comparative analyses are provided to validate the effectiveness of the proposed method. From the perspective of artificial intelligence, the proposed approach integrates computational intelligence and social network analysis to simulate adaptive trust propagation and human-like consensus reasoning, and can be embedded into intelligent decision support systems and multi-agent platforms to support collaborative decision-making in domains such as strategic planning and e-commerce recommendation.
+C1 [Zhong, Xiangyu; Liu, Fuhao; Lan, Shaowen] Fuzhou Univ, Sch Econ & Management, Fuzhou 350108, Peoples R China.
+   [Du, Zhijiao] Sun Yat Sen Univ, Business Sch, Shenzhen 518107, Peoples R China.
+C3 Fuzhou University; Sun Yat Sen University
+RP Lan, SW (corresponding author), Fuzhou Univ, Sch Econ & Management, Fuzhou 350108, Peoples R China.
+EM zhongxy@fzu.edu.cn; liufh23@163.com; shaowenlan@fzu.edu.cn;
+   duzhj5@mail.sysu.edu.cn
+RI Du, Zhi-jiao/ABB-2801-2020
+FU Social Science Planning Fund Project of Fujian Province [FJ2024B107];
+   National Natural Science Foundation of China [72401068, 72301300];
+   Hu-manities and Social Science Fund of Ministry of Education of China
+   [24YJC630096]; Natural Science Foundation of Fujian Province of China
+   [2024J08134]
+FX This research was supported by the Social Science Planning Fund Project
+   of Fujian Province (No. FJ2024B107) ; the National Natural Science
+   Foundation of China (Nos. 72401068 and 72301300) ; the Hu-manities and
+   Social Science Fund of Ministry of Education of China (No. 24YJC630096)
+   ; Natural Science Foundation of Fujian Province of China (No.
+   2024J08134) .
+NR 51
+TC 4
+Z9 4
+U1 11
+U2 21
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0952-1976
+EI 1873-6769
+J9 ENG APPL ARTIF INTEL
+JI Eng. Appl. Artif. Intell.
+PD MAR 15
+PY 2026
+VL 168
+AR 113985
+DI 10.1016/j.engappai.2026.113985
+EA JAN 2026
+PG 23
+WC Automation & Control Systems; Computer Science, Artificial Intelligence;
+   Engineering, Multidisciplinary; Engineering, Electrical & Electronic
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Automation & Control Systems; Computer Science; Engineering
+GA DF7MC
+UT WOS:001682354800001
+DA 2026-10-31
+ER
+
+PT J
+AU Shah, AM
+   Muhammad, W
+   Lee, K
+   Naqvi, RA
+AF Shah, Adnan Muhammad
+   Muhammad, Wazir
+   Lee, Kangyoon
+   Naqvi, Rizwan Ali
+TI Examining Different Factors in Web-Based Patients' Decision-Making
+   Process: Systematic Review on Digital Platforms for Clinical Decision
+   Support System
+SO INTERNATIONAL JOURNAL OF ENVIRONMENTAL RESEARCH AND PUBLIC HEALTH
+LA English
+DT Review
+DE systematic review; physician rating websites; online physician reviews;
+   clinical decision support system
+ID ONLINE HEALTH COMMUNITIES; CONSULTATION MARKET; EMPIRICAL-ANALYSIS;
+   SIGNALING THEORY; PHYSICIAN; INFORMATION; TRUST; CONCORDANCE; DOCTOR;
+   PERCEPTIONS
+AB (1) Background: The appearance of physician rating websites (PRWs) has raised researchers' interest in the online healthcare field, particularly how users consume information available on PRWs in terms of online physician reviews and providers' information in their decision-making process. The aim of this study is to consistently review the early scientific literature related to digital healthcare platforms, summarize key findings and study features, identify literature deficiencies, and suggest digital solutions for future research. (2) Methods: A systematic literature review using key databases was conducted to search published articles between 2010 and 2020 and identified 52 papers that focused on PRWs, different signals in the form of PRWs' features, the findings of these studies, and peer-reviewed articles. The research features and main findings are reported in tables and figures. (3) Results: The review of 52 papers identified 22 articles for online reputation, 15 for service popularity, 16 for linguistic features, 15 for doctor-patient concordance, 7 for offline reputation, and 11 for trustworthiness signals. Out of 52 studies, 75% used quantitative techniques, 12% employed qualitative techniques, and 13% were mixed-methods investigations. The majority of studies retrieved larger datasets using machine learning techniques (44/52). These studies were mostly conducted in China (38), the United States (9), and Europe (3). The majority of signals were positively related to the clinical outcomes. Few studies used conventional surveys of patient treatment experience (5, 9.61%), and few used panel data (9, 17%). These studies found a high degree of correlation between these signals with clinical outcomes. (4) Conclusions: PRWs contain valuable signals that provide insights into the service quality and patient treatment choice, yet it has not been extensively used for evaluating the quality of care. This study offers implications for researchers to consider digital solutions such as advanced machine learning and data mining techniques to test hypotheses regarding a variety of signals on PRWs for clinical decision-making.
+C1 [Shah, Adnan Muhammad; Lee, Kangyoon] Gachon Univ, Dept Comp Engn, Seoul 13120, South Korea.
+   [Shah, Adnan Muhammad; Muhammad, Wazir] Florida Atlantic Univ, Charles E Schmidt Coll Sci, Dept Phys, Boca Raton, FL 33431 USA.
+   [Shah, Adnan Muhammad] Shaheed Zulfikar Ali Bhutto Inst Sci & Technol, Dept Management Sci, Islamabad 44320, Pakistan.
+   [Naqvi, Rizwan Ali] Sejong Univ, Dept Unmanned Vehicle Engn, Seoul 05006, South Korea.
+C3 Gachon University; State University System of Florida; Florida Atlantic
+   University; Shaheed Zulfikar Ali Bhutto Institute of Science &
+   Technology; Sejong University
+RP Lee, K (corresponding author), Gachon Univ, Dept Comp Engn, Seoul 13120, South Korea.
+EM keylee@gachon.ac.kr; rizwanali@sejong.ac.kr
+RI Lee, KangYoon/ABQ-4131-2022; Shah, Adnan/AAF-4027-2021; Naqvi, Rizwan
+   Ali/AAW-9242-2020; Muhammad, Wazir/ADC-5195-2022
+OI Naqvi, Rizwan Ali/0000-0002-7473-8441; Muhammad,
+   Wazir/0000-0002-0240-2930; Lee, KangYoon/0000-0003-3078-6166
+FU MSIT (Ministry of Science and ICT), Korea [IITP-2021-2017-0-01630]; 
+   [2020-0-01907]
+FX This research was supported by the MSIT (Ministry of Science and ICT),
+   Korea, under the ITRC (Information Technology Research Center) support
+   program (IITP-2021-2017-0-01630) and the work (No.2020-0-01907,
+   Development of Smart Signage Technology for Automatic Classification of
+   Untact Examination and Patient Status Based on AI) supervised by the
+   IITP (Institute for Information & communications Technology Promotion).
+NR 129
+TC 17
+Z9 18
+U1 0
+U2 78
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1660-4601
+J9 INT J ENV RES PUB HE
+JI Int. J. Environ. Res. Public Health
+PD NOV
+PY 2021
+VL 18
+IS 21
+AR 11226
+DI 10.3390/ijerph182111226
+PG 23
+WC Environmental Sciences; Public, Environmental & Occupational Health
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Environmental Sciences & Ecology; Public, Environmental & Occupational
+   Health
+GA XA2AP
+UT WOS:000720457000001
+PM 34769745
+OA Green Accepted, Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pereira, AM
+   Moura, JAB
+   Costa, ED
+   Vieira, T
+   Landim, ARDB
+   Bazaki, E
+   Wanick, V
+AF Pereira, Artur M.
+   Moura, J. Antao B.
+   Costa, Evandro De B.
+   Vieira, Thales
+   Landim, Andre R. D. B.
+   Bazaki, Eirini
+   Wanick, Vanissa
+TI Customer models for artificial intelligence-based decision support in
+   fashion online retail supply chains
+SO DECISION SUPPORT SYSTEMS
+LA English
+DT Article
+DE Decision support systems; Artificial intelligence; Customer model;
+   Retail supply chain; Fashion; User model
+ID SYSTEM; DESIGN
+AB Fashion is a global, multi-trillion dollar industry devoted to producing and selling clothing, footwear, and accessories to individuals or groups of people. Its sheer numbers, together with social and environmental sustainability concerns, and the move towards digitalization of customer-centric operations, make the fashion business a prime target for Decision Support Systems (DSSs). On the other hand, decision support in fashion retail is particularly problematic and embraces all major supply chain domains. Decisions in an online fashion retail supply chain (FRSC) are highly dependent on time-varying customers' preferences and product availability, often leading to a combinatorial explosion. To address such a problem, DSSs could greatly benefit from high-quality information stored in customer models (CMs), constructed by using Artificial Intelligence techniques, allowing informed decisions on how to personalize (adapt) to match the customer's needs and preferences. Combinations of CMs with recommender systems (RSs) have been increasingly utilized in fashion e-commerce to provide personalized product recommendations. Nevertheless, works on enhancing CMs for e-commerce or other decision-making chain domains are scanty. This paper offers a systematic review of the literature on fashion CMs with applications to decision-making in FRSCs, mining topics for a research agenda. Research on the theme is relevant and urgent for the fashion business, which is still in its infancy. Work on the agenda topics could benefit distinct fashion stakeholders, not just customers, and produce well-grounded decision-making in varied FRSC contexts and dynamics.
+C1 [Pereira, Artur M.; Moura, J. Antao B.; Landim, Andre R. D. B.] Univ Fed Campina Grande, Grad Program Comp Sci PPGCC, R Aprigio Veloso 882, BR-58428830 Campina Grande, PB, Brazil.
+   [Costa, Evandro De B.; Vieira, Thales] Univ Fed Alagoas, Inst Comp IC, Ave Lourival Melo Mota,S-N, BR-57072900 Maceio, AL, Brazil.
+   [Bazaki, Eirini; Wanick, Vanissa] Univ Southampton, Fac Arts & Humanities, Winchester Sch Art, Pk Ave, Winchester SO23 8DL, Hants, England.
+C3 Universidade Federal de Campina Grande; Universidade Federal de Alagoas;
+   University of Southampton
+RP Pereira, AM (corresponding author), Univ Fed Campina Grande, Grad Program Comp Sci PPGCC, R Aprigio Veloso 882, BR-58428830 Campina Grande, PB, Brazil.
+EM artur.pereira@copin.ufcg.edu.br; antao@computacao.ufcg.edu.br;
+   evandro@ic.ufal.br; thales@ic.ufal.br; andredantas@copin.ufcg.edu.br;
+   e.bazaki@soton.ac.uk; v.w.vieira@soton.ac.uk
+RI Bazaki, Eirini/ONK-2996-2025; de Almeida Vieira, Thales/C-7689-2017;
+   Dantas Bezerra Landim, André Ricardo/LXW-7169-2024; Wanick Vieira,
+   Vanissa/C-9763-2014
+OI Bazaki, Eirini/0000-0001-7320-8169; Dantas Bezerra Landim, André
+   Ricardo/0000-0003-3932-6852; Wanick Vieira, Vanissa/0000-0002-6367-1202
+NR 77
+TC 65
+Z9 79
+U1 9
+U2 181
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0167-9236
+EI 1873-5797
+J9 DECIS SUPPORT SYST
+JI Decis. Support Syst.
+PD JUL
+PY 2022
+VL 158
+AR 113795
+DI 10.1016/j.dss.2022.113795
+EA MAY 2022
+PG 12
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Operations Research & Management Science
+GA 1Q5KR
+UT WOS:000802726500007
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Howard, J
+AF Howard, John
+TI Artificial intelligence: Implications for the future of work
+SO AMERICAN JOURNAL OF INDUSTRIAL MEDICINE
+LA English
+DT Editorial Material
+DE artificial intelligence; decision support systems; machine learning;
+   robotics; smart sensors
+ID NEURAL-NETWORKS; MACHINE; CLASSIFICATION; TECHNOLOGY; PREDICTION;
+   FEATURES; HISTORY; HUMANS; JOBS
+AB Artificial intelligence (AI) is a broad transdisciplinary field with roots in logic, statistics, cognitive psychology, decision theory, neuroscience, linguistics, cybernetics, and computer engineering. The modern field of AI began at a small summer workshop at Dartmouth College in 1956. Since then, AI applications made possible by machine learning (ML), an AI subdiscipline, include Internet searches, e-commerce sites, goods and services recommender systems, image and speech recognition, sensor technologies, robotic devices, and cognitive decision support systems (DSSs). As more applications are integrated into everyday life, AI is predicted to have a globally transformative influence on economic and social structures similar to the effect that other general-purpose technologies, such as steam engines, railroads, electricity, electronics, and the Internet, have had. Novel AI applications in the workplace of the future raise important issues for occupational safety and health. This commentary reviews the origins of AI, use of ML methods, and emerging AI applications embedded in physical objects like sensor technologies, robotic devices, or operationalized in intelligent DSSs. Selected implications on the future of work arising from the use of AI applications, including job displacement from automation and management of human-machine interactions, are also reviewed. Engaging in strategic foresight about AI workplace applications will shift occupational research and practice from a reactive posture to a proactive one. Understanding the possibilities and challenges of AI for the future of work will help mitigate the unfavorable effects of AI on worker safety, health, and well-being.
+C1 [Howard, John] Ctr Dis Control & Prevent, US Dept HHS, NIOSH, 395 E St SW,Suite 9200, Washington, DC 20201 USA.
+C3 Centers for Disease Control & Prevention - USA; National Institute for
+   Occupational Safety & Health (NIOSH)
+RP Howard, J (corresponding author), Ctr Dis Control & Prevent, US Dept HHS, NIOSH, 395 E St SW,Suite 9200, Washington, DC 20201 USA.
+EM jhoward1@cdc.gov
+OI Nkem, Faith Okobia/0009-0000-3167-7389; Howard, John/0000-0002-1875-3516
+NR 152
+TC 284
+Z9 409
+U1 2
+U2 345
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0271-3586
+EI 1097-0274
+J9 AM J IND MED
+JI Am. J. Ind. Med.
+PD NOV
+PY 2019
+VL 62
+IS 11
+BP 917
+EP 926
+DI 10.1002/ajim.23037
+EA AUG 2019
+PG 10
+WC Public, Environmental & Occupational Health
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Public, Environmental & Occupational Health
+GA JB5TR
+UT WOS:000482863200001
+PM 31436850
+DA 2026-10-31
+ER
+
+PT J
+AU Mouratiadou, I
+   Lemke, N
+   Chen, C
+   Wartenberg, A
+   Bloch, R
+   Donat, M
+   Gaiser, T
+   Basavegowda, DH
+   Helming, K
+   Yekani, SAH
+   Krull, M
+   Lingemann, K
+   Macpherson, J
+   Melzer, M
+   Nendel, C
+   Piorr, A
+   Shaaban, M
+   Zander, P
+   Weltzien, C
+   Bellingrath-Kimura, SD
+AF Mouratiadou, Ioanna
+   Lemke, Nahleen
+   Chen, Cheng
+   Wartenberg, Ariani
+   Bloch, Ralf
+   Donat, Marco
+   Gaiser, Thomas
+   Basavegowda, Deepak Hanike
+   Helming, Katharina
+   Yekani, Seyed Ali Hosseini
+   Krull, Marcos
+   Lingemann, Kai
+   Macpherson, Joseph
+   Melzer, Marvin
+   Nendel, Claas
+   Piorr, Annette
+   Shaaban, Mostafa
+   Zander, Peter
+   Weltzien, Cornelia
+   Bellingrath-Kimura, Sonoko Dorothea
+TI The Digital Agricultural Knowledge and Information System (DAKIS):
+   Employing digitalisation to encourage diversified and multifunctional
+   agricultural systems
+SO ENVIRONMENTAL SCIENCE AND ECOTECHNOLOGY
+LA English
+DT Article
+DE Digital agriculture; Ecosystem services; Decision support system;
+   Farming practices; Biodiversity; Modelling; Small-scale management
+ID DECISION-SUPPORT-SYSTEMS; IMPACT ASSESSMENT; MANAGEMENT; POLICY
+AB Multifunctional and diversified agriculture can address diverging pressures and demands by simulta-neously enhancing productivity, biodiversity, and the provision of ecosystem services. The use of digital technologies can support this by designing and managing resource-efficient and context-specific agri-cultural systems. We present the Digital Agricultural Knowledge and Information System (DAKIS) to demonstrate an approach that employs digital technologies to enable decision-making towards diver-sified and sustainable agriculture. To develop the DAKIS, we specified, together with stakeholders, re-quirements for a knowledge-based decision-support tool and reviewed the literature to identify limitations in the current generation of tools. The results of the review point towards recurring chal-lenges regarding the consideration of ecosystem services and biodiversity, the capacity to foster communication and cooperation between farmers and other actors, and the ability to link multiple spatiotemporal scales and sustainability levels. To overcome these challenges, the DAKIS provides a digital platform to support farmers' decision-making on land use and management via an integrative spatiotemporally explicit approach that analyses a wide range of data from various sources. The approach integrates remote and in situ sensors, artificial intelligence, modelling, stakeholder-stated demand for biodiversity and ecosystem services, and participatory sustainability impact assessment to address the diverse drivers affecting agricultural land use and management design, including natural and agronomic factors, economic and policy considerations, and socio-cultural preferences and settings. Ultimately, the DAKIS embeds the consideration of ecosystem services, biodiversity, and sustainability into farmers' decision-making and enables learning and progress towards site-adapted small-scale multifunctional and diversified agriculture while simultaneously supporting farmers' objectives and societal demands. (c) 2023 The Authors. Published by Elsevier B.V. on behalf of Chinese Society for Environmental Sciences, Harbin Institute of Technology, Chinese Research Academy of Environmental Sciences. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+C1 [Mouratiadou, Ioanna; Lemke, Nahleen; Chen, Cheng; Wartenberg, Ariani; Donat, Marco; Helming, Katharina; Yekani, Seyed Ali Hosseini; Krull, Marcos; Macpherson, Joseph; Melzer, Marvin; Nendel, Claas; Piorr, Annette; Shaaban, Mostafa; Zander, Peter; Bellingrath-Kimura, Sonoko Dorothea] Leibniz Ctr Agr Landscape Res ZALF, Eberswalder Str 84, D-15374 Muncheberg, Germany.
+   [Mouratiadou, Ioanna] ISARA, Lab Rural Studies Res Unit, 23 Rue Jean Baldassini, F-69364 Lyon 07, France.
+   [Bloch, Ralf; Helming, Katharina] Univ Sustainable Dev HNEE, Fac Landscape Management & Nat Conservat, Schickler Str 5, D-16225 Eberswalde, Germany.
+   [Gaiser, Thomas] Univ Bonn, Inst Crop Sci & Resource Conservat, D-53115 Bonn, Germany.
+   [Basavegowda, Deepak Hanike; Weltzien, Cornelia] Leibniz Inst Agr Engn & Bioecon ATB, Max Eyth Allee 100, D-14469 Potsdam, Germany.
+   [Lingemann, Kai] German Res Ctr Artificial Intelligence DFKI, Trippstadter Str 122, D-67663 Kaiserslautern, Germany.
+   [Nendel, Claas] Univ Potsdam, Inst Biochem & Biol, Muhlenberg 3, D-14476 Potsdam Golm, Germany.
+   [Nendel, Claas] Czech Acad Sci, Global Change Res Inst, Belidla 986 4a, Brno 60300, Czech Republic.
+C3 Leibniz Association; Leibniz Zentrum fur Agrarlandschaftsforschung
+   (ZALF); ISARA; University of Bonn; Leibniz Association; Leibniz Institut
+   fur Agrartechnik und Biookonomie (ATB); German Research Center for
+   Artificial Intelligence (DFKI); University of Potsdam; Czech Academy of
+   Sciences; Global Change Research Centre of the Czech Academy of Sciences
+RP Mouratiadou, I (corresponding author), Leibniz Ctr Agr Landscape Res ZALF, Eberswalder Str 84, D-15374 Muncheberg, Germany.
+EM imouratiadou@isara.fr
+RI Hosseini-Yekani, Seyed-Ali/J-7626-2017; Gaiser, Thomas/AAD-6326-2021;
+   Nendel, Claas/C-8844-2013; katharina, helming/HGC-2714-2022; Chen,
+   Cheng/GZK-6593-2022; Zander, Peter/C-9321-2015; Krull,
+   Marcos/ABB-6446-2020; Wartenberg, Ariani/HSG-2734-2023; Mouratiadou,
+   Ioanna/MSV-9693-2025
+OI Hanike Basavegowda, Deepak/0000-0003-1692-2256; Chen,
+   Cheng/0000-0003-1318-2854; Zander, Peter/0000-0003-4905-2971; Krull,
+   Marcos/0000-0002-1586-7454; Wartenberg, Ariani/0000-0002-0052-5005;
+   Donat, Marco/0000-0003-4254-6055; Bellingrath-Kimura, Sonoko
+   Dorothea/0000-0001-7392-7796; Bloch, Ralf/0000-0002-4088-9807;
+   Mouratiadou, Ioanna/0000-0002-3541-6271
+FU Digital Agriculture Knowledge and Information System (DAKIS) Project -
+   German Federal Ministry of Education and Research (BMBF) [FKZ 031B0729A]
+FX This work was made possible through funding from the Digital Agriculture
+   Knowledge and Information System (DAKIS) Project (ID: FKZ 031B0729A),
+   financed by the German Federal Ministry of Education and Research
+   (BMBF). Sincere thanks to Amir Armaghan for his amazing sketches on the
+   DAKIS GUI, enabling us to approach the work from the user's perspective.
+   We acknowledge the valuable contributions of Stefan Zachaeus, Sebastian
+   Moller and Nils Niemann on the design of the DAKIS back end. We thank
+   the many other members of the DAKIS crew that one way or another
+   contribute expertise and input to the development of the DAKIS.
+NR 73
+TC 42
+Z9 49
+U1 6
+U2 65
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2666-4984
+J9 ENVIRON SCI ECOTECH
+JI Env. Sci. Ecotechnol.
+PD OCT
+PY 2023
+VL 16
+AR 100274
+DI 10.1016/j.ese.2023.100274
+EA MAY 2023
+PG 13
+WC Green & Sustainable Science & Technology; Environmental Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA I2OL2
+UT WOS:001001227600001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Vazquez-Noguerol, M
+   Prado-Prado, C
+   Liu, SF
+   Poler, R
+AF Vazquez-Noguerol, Mar
+   Prado-Prado, Carlos
+   Liu, Shaofeng
+   Poler, Raul
+BE Camarinha-Matos, LM
+   Ferreira, P
+   Brito, G
+TI How Can e-Grocers Use Artificial Intelligence Based on Technology
+   Innovation to Improve Supply Chain Management?
+SO TECHNOLOGICAL INNOVATION FOR APPLIED AI SYSTEMS, DOCEIS 2021
+SE IFIP Advances in Information and Communication Technology
+LA English
+DT Proceedings Paper
+CT 12th Advanced Doctoral Conference on Computing Electrical and Industrial
+   Systems-DoCEIS
+CY JUL 07-09, 2021
+CL Caparica, PORTUGAL
+SP International Federation for Information Processing
+DE Artificial intelligence; Digital transformation; E-commerce; Grocery
+   sales; Applied systems
+ID DECISION-SUPPORT-SYSTEM; E-COMMERCE; LOGISTICS
+AB The digital transformation among grocery sales is in full swing. However, some retailers are struggling to adapt to technological innovation in the grocery industry to achieve digital excellence. The purpose of this article is to analyse artificial intelligence systems applied in e-commerce that could be implemented in online grocery sales. Unlike other online businesses, grocery sales face logistical challenges that differentiate them, such as fresh product conservation and tight delivery times. Through a literature review, this study aims to provide researchers and practitioners with a starting point for the selection of technological innovation to solve e-grocery problems.
+C1 [Vazquez-Noguerol, Mar; Prado-Prado, Carlos] Univ Vigo, Grp Ingn Org GIO, Business Org & Mkt Dept, Sch Ind Engn, Galicia, Spain.
+   [Liu, Shaofeng] Univ Plymouth, Plymouth Business Sch, Plymouth, Devon, England.
+   [Poler, Raul] Univ Politecn Valencia, Res Ctr Prod Management & Engn CIGIP, Alicante, Spain.
+C3 Universidade de Vigo; University of Plymouth; Universitat Politecnica de
+   Valencia
+RP Vazquez-Noguerol, M (corresponding author), Univ Vigo, Grp Ingn Org GIO, Business Org & Mkt Dept, Sch Ind Engn, Galicia, Spain.
+EM marfernandezvazquez@uvigo.es
+RI Liu, Shaofeng/K-7905-2012; Prado-Prado, J./M-7112-2014;
+   Vazquez-Noguerol, Mar/IWU-6903-2023; Poler, Raul/D-2549-2012
+OI Poler, Raul/0000-0003-4475-6371
+NR 63
+TC 2
+Z9 2
+U1 0
+U2 4
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 1868-4238
+EI 1868-422X
+BN 978-3-030-78290-0; 978-3-030-78288-7; 978-3-030-78287-0
+J9 IFIP ADV INF COMM TE
+PY 2021
+VL 626
+BP 142
+EP 150
+DI 10.1007/978-3-030-78288-7_14
+PG 9
+WC Computer Science, Artificial Intelligence; Engineering, Industrial
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering
+GA BZ3OT
+UT WOS:001565591200014
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Bautronis, Z
+   Alzbutas, R
+AF Bautronis, Zydrunas
+   Alzbutas, Robertas
+TI Trustworthy Reinforcement Learning for AI-Driven Urban Decision-Making:
+   Sustainable Dynamic Pricing and Resource Optimization for Smart City
+   Operations
+SO SUSTAINABILITY
+LA English
+DT Article
+DE trustworthy artificial intelligence; reinforcement learning; AI-driven
+   urban decision-making; smart city operations; sustainable dynamic
+   pricing; resource optimization; energy management; explainable AI; SHAP;
+   demand response
+AB Rapid urbanization, increasing demand variability, and digitalisation of urban infrastructure require intelligent decision-support systems that can improve sustainability, resilience, and operational efficiency in smart city operations. Artificial intelligence (AI) and data-driven optimization offer strong potential for adaptive urban services, including dynamic pricing, demand response, resource allocation, and energy-aware management. However, many reinforcement learning applications still focus mainly on short-term performance while giving limited attention to transparency, fairness, stability, and accountability. This study proposes a trustworthy reinforcement learning framework for AI-driven urban decision-making, using sustainable dynamic pricing and resource optimization as mechanisms for adaptive and responsible decision-making. A custom reinforcement learning environment was developed using historical e-commerce transactional data as a methodological proxy to simulate interactions among demand, resource or inventory availability, service categories, price elasticity, and changing market conditions. Three reinforcement learning algorithms, namely Deep Q-Network, Proximal Policy Optimization, and Advantage Actor-Critic, were evaluated under comparable experimental conditions. Performance was assessed using profitability, decision stability, fairness-oriented pricing behavior, decision consistency, and interpretability. To improve transparency, trajectory-based policy audits and SHapley Additive exPlanations were applied to identify the main factors influencing pricing decisions. The results show that the Deep Q-Network agent achieved the most balanced performance, increasing total profit by 12.58% while recording no unethical price increases under low-demand conditions. Explainability analysis showed that stock or resource levels, demand shifts, and price elasticity were the strongest positive drivers of pricing actions, whereas inventory hoarding and unfavorable price increases reduced decision quality. The findings indicate that reinforcement learning can support sustainable and resilient urban decision-making when optimization objectives are combined with trustworthy AI principles. The proposed framework provides a practical basis for accountable AI-based decision-support systems in smart city operations, including demand-responsive services, resource optimization, sustainable dynamic pricing, and energy-aware management.
+C1 [Bautronis, Zydrunas; Alzbutas, Robertas] Lithuanian Energy Inst, Breslaujos Str 3, LT-44403 Kaunas, Lithuania.
+   [Bautronis, Zydrunas; Alzbutas, Robertas] Kaunas Univ Technol, Fac Math & Nat Sci, Dept Appl Math, Studentu Str 50, LT-51368 Kaunas, Lithuania.
+C3 Lithuanian Energy Institute; Kaunas University of Technology
+RP Alzbutas, R (corresponding author), Lithuanian Energy Inst, Breslaujos Str 3, LT-44403 Kaunas, Lithuania.; Alzbutas, R (corresponding author), Kaunas Univ Technol, Fac Math & Nat Sci, Dept Appl Math, Studentu Str 50, LT-51368 Kaunas, Lithuania.
+EM zydrunas.bautronis@lei.lt; robertas.alzbutas@ktu.lt
+RI Alzbutas, Robertas/ABO-3698-2022
+NR 23
+TC 0
+Z9 0
+U1 2
+U2 2
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 2
+PY 2026
+VL 18
+IS 17
+AR 9009
+DI 10.3390/su18179009
+PG 21
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA OB0EB
+UT WOS:001873261800001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Li, DY
+   Sun, JS
+   Yuan, K
+   Shang, JNF
+AF Li, Dongyang
+   Sun, Jianshan
+   Yuan, Kun
+   Shang, Jennifer
+TI Designing for persuasion: A theory-driven intent-aware explainable
+   social recommendation system
+SO DECISION SUPPORT SYSTEMS
+LA English
+DT Article
+DE Decision support systems; E-commerce; Consumer intention; Large language
+   model; Explainable artificial intelligence
+ID INFLUENTIALS; DIFFUSION
+AB Social recommendation leverages users' social network information to enhance product recommendation. To mitigate the issue of low-quality social signals, prior studies have introduced graph denoising and graph disentanglement. However, due to the lack of strong supervision, these methods often yield suboptimal performance. In this study, we propose a new framework for explicit semantic disentanglement. Specifically, we first use a Large Language Model (LLM) to extract user intentions from reviews and construct intention-specific collaborative subgraphs, which serve as supervision signals to disentangle the social graph into multiple intention-specific social subgraphs. This enables the model to independently learn interaction and social signals under different intentions. Extensive experiments on three real-world datasets demonstrate that our model significantly outperforms state-of-the-art methods in both accuracy and explainability.
+C1 [Li, Dongyang; Sun, Jianshan; Yuan, Kun] Hefei Univ Technol, Sch Management, Hefei 230009, Anhui, Peoples R China.
+   [Sun, Jianshan] Minist Educ, Key Lab Proc Optimizat & Intelligent Decis Making, Hefei 230009, Anhui, Peoples R China.
+   [Yuan, Kun] Key Lab Philosophy & SocialSciences Cyberspace Beh, Hefei, Peoples R China.
+   [Shang, Jennifer] Univ Pittsburgh, Katz Grad Sch Business, Pittsburgh, PA USA.
+C3 Hefei University of Technology; Pennsylvania Commonwealth System of
+   Higher Education (PCSHE); University of Pittsburgh
+RP Sun, JS (corresponding author), Hefei Univ Technol, Sch Management, Hefei 230009, Anhui, Peoples R China.
+EM dyli@mail.hfut.edu.cn; sunjs9413@hfut.edu.cn; yuankun@hfut.edu.cn;
+   shang@katz.pitt.edu
+FU National Natural Science Foundation of China [72271083, 72342011,
+   72431005, 72271084, 72472044]
+FX This work was supported by the National Natural Science Foundation of
+   China under Grant Nos. 72271083, 72342011, 72431005, 72271084, and
+   72472044.
+NR 62
+TC 0
+Z9 0
+U1 8
+U2 8
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0167-9236
+EI 1873-5797
+J9 DECIS SUPPORT SYST
+JI Decis. Support Syst.
+PD OCT
+PY 2026
+VL 209
+AR 114737
+DI 10.1016/j.dss.2026.114737
+EA JUL 2026
+PG 16
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Operations Research & Management Science
+GA LQ4RF
+UT WOS:001830794400001
+DA 2026-10-31
+ER
+
+PT J
+AU Bagwari, A
+   Sinha, A
+   Singh, NK
+   Garg, N
+   Kanti, J
+AF Bagwari, Ashish
+   Sinha, Anurag
+   Singh, N. K.
+   Garg, Namit
+   Kanti, Jyotshana
+TI CBIR-DSS: Business Decision Oriented Content-Based Recommendation Model
+   for E-Commerce
+SO INFORMATION
+LA English
+DT Article
+DE content-based image retrieval; recommendation system; big data;
+   business; textile; image processing; MBTI factor; natural language
+   processing
+ID IMAGE RETRIEVAL
+AB Business-based decision support systems have been proposed for a few decades in the e-commerce and textile industries. However, these Decision Support Systems (DSS) have not been so productive in terms of business decision delivery. In our proposed model, we introduce a content-based image retrieval model based on a DSS and recommendations system for the textile industry, either offline or online. We used the Fashion MNIST dataset developed by Zalando to train our deep learning model. Our proposed hybrid model can demonstrate how a DSS can be integrated with a system that can separate customers based on their personal characteristics in order to tailor recommendations of products using behavioral analytics, which is trained based on MBTI personality data and Deap EEG data containing numerous pre-trained EEG brain waves. With this hybrid, a DSS can also show product usage analytics. Our proposed model has achieved the maximum accuracy compared to other proposed state-of-the-art models due to its qualitative analysis. In the first section of our analysis, we used a deep learning algorithm to train our CBIR model based on different classifiers such as VGG-net, Inception-Net, and U-net which have achieved an accuracy of 98.2% with a 2% of minimized error rate. The result was validated using different performance metrics such as F-score, F-weight, Precision, and Recall. The second part of our model has been tested on different machine learning algorithms with an accuracy rate of 89.9%. Thus, the entire model has been trained, validated, and tested separately to gain maximum efficiency. Our proposal for a DSS system, which integrates several subsystems with distinct functional sets and several model subsystems, is what makes this study special. Customer preference is one of the major problems facing merchants in the textile industry. Additionally, it can be extremely difficult for retailers to predict customer interests and preferences to create products that fulfill those needs. The three innovations presented in this work are a conceptual model for personality characterization, utilizing an amalgamation of an ECG classification model, a suggestion for a textile image retrieval model using Denoising Auto-Encoder, and a language model based on the MBTI for customer rating. Additionally, we have proposed a section showing how blockchain integration in data pre-processing can enhance its security and AI-based software quality assurance in a multi-model system.
+C1 [Bagwari, Ashish] Uttarakhand Tech Univ, Dept Elect & Commun Engn, WIT, Dehra Dun 248007, Uttarakhand, India.
+   [Sinha, Anurag] IGNOU, Dept Comp Sci, New Delhi 110068, India.
+   [Singh, N. K.] Birla Inst Technol, Dept CSE, Ranchi 834001, Bihar, India.
+   [Garg, Namit] Indian Inst Technol, Dept Maths & Comp, Kanpur 208016, Uttar Pradesh, India.
+   [Kanti, Jyotshana] Adv & Innovat Res Lab, Dehra Dun 248001, Uttarakhand, India.
+C3 Uttarakhand Technical University; Birla Institute of Technology Mesra;
+   Indian Institute of Technology System (IIT System); Indian Institute of
+   Technology (IIT) - Kanpur
+RP Bagwari, A (corresponding author), Uttarakhand Tech Univ, Dept Elect & Commun Engn, WIT, Dehra Dun 248007, Uttarakhand, India.
+EM ashishbagwari@ieee.org
+RI Singh, Niraj/QKY-7791-2026; Bagwari, Ashish/AAC-6499-2020; Sinha,
+   Anurag/ADZ-4895-2022
+OI Bagwari, Ashish/0000-0002-6232-2772; Sinha, Anurag/0000-0002-1034-6334
+NR 35
+TC 10
+Z9 11
+U1 0
+U2 17
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2078-2489
+J9 INFORMATION
+JI Information
+PD OCT
+PY 2022
+VL 13
+IS 10
+AR 479
+DI 10.3390/info13100479
+PG 31
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA 5T7AG
+UT WOS:000876013800001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pegado-Bardayo, A
+   Lorenzo-Espejo, A
+   Muñuzuri, J
+   Aparicio-Ruiz, P
+AF Pegado-Bardayo, Ana
+   Lorenzo-Espejo, Antonio
+   Munuzuri, Jesus
+   Aparicio-Ruiz, Pablo
+TI A data-driven decision support system for service completion prediction
+   in last mile logistics
+SO TRANSPORTATION RESEARCH PART A-POLICY AND PRACTICE
+LA English
+DT Article
+DE Last mile; Clustering; Routing; Machine learning
+ID ROUTE CHOICE BEHAVIOR; E-COMMERCE; DELIVERY EFFICIENCY; TRAVEL BEHAVIOR;
+   SIMILARITY; MODEL
+AB The growing demand for last mile services (deliveries and pickups) often results in the work overload of couriers, who are unable to complete all their assigned services within their working day. Uncompleted services are a source of strong dissatisfaction by customers, particularly since they were probably aware that their requested service was scheduled for the day. The possibility of predicting how many and which are going to be these uncompleted services becomes an effective decision-making tool that would allow carriers to increase their perceived service levels without increasing the number of couriers and vehicles. This issue is addressed through the combination of two models. Firstly, machine learning techniques are applied to estimate how many services will remain uncompleted on a given route. Secondly, the use of clustering techniques is proposed as the basis to predict the routes to be followed by couriers, thus identifying potentially uncompleted services as the last ones in each route. The posited methodology is illustrated with a case study comprising four regions in Spain, obtaining promising results in terms of the predictive capacity and the accuracy of the models.
+C1 [Pegado-Bardayo, Ana; Lorenzo-Espejo, Antonio; Aparicio-Ruiz, Pablo] Univ Seville, Escuela Tecn Super Ingn, Dept Org Ind & Gest Empresas 2, Cm Descubrimientos S-N, Seville 41092, Spain.
+C3 University of Sevilla
+RP Pegado-Bardayo, A (corresponding author), Univ Seville, Escuela Tecn Super Ingn, Dept Org Ind & Gest Empresas 2, Cm Descubrimientos S-N, Seville 41092, Spain.
+EM apegado@us.es
+RI Pegado-Bardayo, Ana/JFK-4609-2023; Aparicio-Ruiz, Pablo/M-2832-2014;
+   Lorenzo-Espejo, Antonio/AAZ-6527-2021; Muñuzuri, Jesús/KJM-1427-2024
+OI Pegado-Bardayo, Ana/0000-0002-5087-203X; Aparicio-Ruiz,
+   Pablo/0000-0002-9979-4183; Lorenzo-Espejo, Antonio/0000-0002-0404-5594; 
+FU Consejeria de Economia, Conocimiento, Empresas y Universidad of
+   Andalusia [P20_01183]; Spanish State Research Agency
+   [PID2021-125125OB-I00]; ERDF; Ministry of Universities of Spain through
+   a grant for the Training of University Researchers (Ayuda para la
+   Formacio'n del Profesorado Universitario) [FPU20/05584]
+FX This research has been funded through project TRACSINT (P20_01183) by
+   the Consejeria de Economia, Conocimiento, Empresas y Universidad of
+   Andalusia and through project CAROLUM (PID2021-125125OB-I00) by the
+   Spanish State Research Agency, both co-financed by the ERDF. The
+   research was also supported by the Ministry of Universities of Spain
+   through a grant for the Training of University Researchers (Ayuda para
+   la Formacio'n del Profesorado Universitario, reference FPU20/05584) .
+NR 47
+TC 15
+Z9 16
+U1 2
+U2 28
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0965-8564
+EI 1879-2375
+J9 TRANSPORT RES A-POL
+JI Transp. Res. Pt. A-Policy Pract.
+PD OCT
+PY 2023
+VL 176
+AR 103817
+DI 10.1016/j.tra.2023.103817
+EA AUG 2023
+PG 18
+WC Economics; Transportation; Transportation Science & Technology
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Transportation
+GA S1HJ9
+UT WOS:001068745300001
+DA 2026-10-31
+ER
+
+PT J
+AU Beguni, C
+   Zadobrischi, E
+   Cailean, AM
+   Avatamanitei, SA
+   Stoian, FM
+AF Beguni, Catalin
+   Zadobrischi, Eduard
+   Cailean, Alin-Mihai
+   Avatamanitei, Sebastian-Andrei
+   Stoian, Florinel-Madalin
+TI AI-Driven Mobility-as-a-Service: A Review
+SO SUSTAINABILITY
+LA English
+DT Review
+DE AI-based Mobility-as-a-Service; data integration and interoperability;
+   predictive systems and demand forecasting; decision support system;
+   policy and planning; fairness and ethical AI; cybersecurity and privacy
+   protection
+ID MAAS; BARRIERS
+AB Mobility-as-a-Service (MaaS) has emerged as a promising approach to urban transportation by integrating multiple mobility services into a single digital platform for trip planning, booking, and payment. More recently, Artificial Intelligence (AI) has expanded the capabilities of MaaS, enabling more efficient data processing, predictive analytics, personalized services, and intelligent decision support. This narrative review examines the current state of research on AI-enabled MaaS from both technological and socioeconomic perspectives. The analysis covers five major research areas: data integration and interoperability, predictive systems and demand forecasting, AI-enabled decision support for policy and planning, fairness and ethical AI, and cybersecurity and privacy protection. The findings show that successful implementation depends not only on advances in AI algorithms but also on high-quality interoperable data, effective governance, regulatory support, public trust, and collaboration among stakeholders. The review concludes that the main challenges facing AI-enabled MaaS are no longer primarily technical but organizational, institutional, and social. Future research should focus on trustworthy and explainable AI, privacy-preserving learning, standardized evaluation methods, fairness-aware optimization, resilient cybersecurity, and long-term assessments of MaaS impacts on sustainable urban mobility.
+C1 [Beguni, Catalin; Zadobrischi, Eduard; Cailean, Alin-Mihai] Stefan cel Mare Univ Suceava, Dept Comp Elect & Automat, Suceava 720229, Romania.
+   [Beguni, Catalin; Zadobrischi, Eduard; Cailean, Alin-Mihai; Avatamanitei, Sebastian-Andrei] Stefan cel Mare Univ Suceava, Integrated Ctr Res Dev & Innovat Adv Mat Nanotechn, Suceava 720229, Romania.
+   [Stoian, Florinel-Madalin] Proptech Ind, Slatina 230047, Romania.
+C3 Stefan cel Mare University of Suceava; Stefan cel Mare University of
+   Suceava
+RP Cailean, AM (corresponding author), Stefan cel Mare Univ Suceava, Dept Comp Elect & Automat, Suceava 720229, Romania.; Cailean, AM (corresponding author), Stefan cel Mare Univ Suceava, Integrated Ctr Res Dev & Innovat Adv Mat Nanotechn, Suceava 720229, Romania.
+EM catalin.beguni@usm.ro; eduard.zadobrischi@usm.ro; alin.cailean@usm.ro;
+   sebastian.avatamanitei@usm.ro; florinstoian2003@gmail.com
+RI BEGUNI, Catalin/AAQ-3889-2021; Zadobrischi, Eduard/AAV-5117-2020
+FU North-East Regional Programme 2021-2027 [338686]
+FX This research was funded within the project "AI-based IT Platform for
+   Innovative and Sustainable Shared Mobility Solutions" (SMIS Code:
+   338686), implemented by PROPTECH INDUSTRY S.R.L. as project leader. The
+   project is funded through the North-East Regional Programme 2021-2027,
+   Priority PRNE_P1-A more competitive and innovative region, under the
+   call Support for strengthening the innovation capacity of SMEs through
+   RDI projects and investments necessary for the development of innovative
+   products and processes (PR/NE/2024/P1/RSO1.1_RSO1.3/1).
+NR 76
+TC 0
+Z9 0
+U1 0
+U2 0
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 4
+PY 2026
+VL 18
+IS 17
+AR 9109
+DI 10.3390/su18179109
+PG 32
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA OB0UB
+UT WOS:001873303400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Kalinichenko, Y
+   Rudenko, S
+   Holovan, A
+   Vasalatii, N
+   Zaiets, A
+   Koliesnik, O
+   Santana, LO
+   Dolynska, N
+AF Kalinichenko, Yevgeniy
+   Rudenko, Sergey
+   Holovan, Andrii
+   Vasalatii, Nadiia
+   Zaiets, Anastasiia
+   Koliesnik, Oleksandr
+   Santana, Leonid Oberto
+   Dolynska, Nataliia
+TI Smart Routing for Sustainable Shipping: A Review of Trajectory
+   Optimization Approaches in Waterborne Transport
+SO SUSTAINABILITY
+LA English
+DT Review
+DE energy efficiency; smart routing; trajectory optimization; sustainable
+   shipping; maritime navigation; artificial intelligence; autonomous
+   vessels
+ID PLANNING METHOD; PREDICTION; PORT; ALGORITHMS
+AB Smart routing has emerged as a critical enabler of sustainable shipping, addressing the growing demand for energy-efficient, safe, and adaptive vessel navigation in both maritime and inland waterborne transport. This review examines the current landscape of trajectory optimization approaches by analyzing selected peer-reviewed studies and categorizing them into six thematic areas: AI/ML-based prediction, optimization and path planning algorithms, data-driven methods using AIS and GIS, weather routing and environmental modeling, digital platforms and decision support systems, and hybrid or rule-based frameworks for autonomous navigation. The analysis highlights recent advances in deep learning for trajectory forecasting, multi-objective and heuristic optimization techniques, and the use of real-time environmental data in routing decisions. Supplemental review using Scopus-based topic mapping confirms the centrality of integrated digital strategies, high-performance computing, and physics-informed modeling in emerging research. Despite notable progress, the field remains fragmented, with limited real-time integration, underexplored regulatory alignment, and a lack of explainable AI applications. The review concludes by outlining future directions, including the development of hybrid and interpretable optimization frameworks, and expanding research tailored to inland navigation with its distinct operational challenges. These insights aim to support the design of next-generation navigation systems that are robust, intelligent, and environmentally compliant.
+C1 [Kalinichenko, Yevgeniy; Holovan, Andrii; Vasalatii, Nadiia; Koliesnik, Oleksandr; Santana, Leonid Oberto; Dolynska, Nataliia] Odesa Natl Maritime Univ, Dept Nav & Control Ship, Mechnykova St 34, UA-65029 Odesa, Ukraine.
+   [Rudenko, Sergey] Odesa Natl Maritime Univ, Dept Nav & Maritime Safety, Mechnykova St 34, UA-65029 Odesa, Ukraine.
+   [Zaiets, Anastasiia] Odesa Natl Maritime Univ, Dept Shipbuilding & Ship Repair, Mechnykova St 34, UA-65029 Odesa, Ukraine.
+C3 Ministry of Education & Science of Ukraine; Odessa National Maritime
+   University; Ministry of Education & Science of Ukraine; Odessa National
+   Maritime University; Ministry of Education & Science of Ukraine; Odessa
+   National Maritime University
+RP Holovan, A (corresponding author), Odesa Natl Maritime Univ, Dept Nav & Control Ship, Mechnykova St 34, UA-65029 Odesa, Ukraine.
+EM kalinichenko.yevgeniy1964@gmail.com; rudsv@i.ua; g.onmu@ukr.net;
+   03041979na@gmail.com; au.lopatnyova@gmail.com; capt.vandalex@gmail.com;
+   leonixoberto@gmail.com; tala.borisovna2011@gmail.com
+RI Vasalatii, Nadiia/GRJ-9921-2022; Oberto Santana, Leonid/KBB-6621-2024;
+   Holovan, Andrii/O-6271-2017; Kalinichenko, Yevgeniy/AAY-7559-2021
+OI Васалатий, Надежда/0000-0002-7188-9922; Oberto Santana,
+   Leonid/0009-0009-4407-3766; Koliesnik, Oleksandr/0009-0003-3713-2015;
+   Holovan, Andrii/0000-0001-6589-4381; Dolynska,
+   Nataliia/0009-0003-1347-0538; Kalinichenko,
+   Yevgeniy/0000-0003-2898-7313; Zaiets, Anastasiia/0000-0002-5803-9069
+NR 159
+TC 9
+Z9 9
+U1 7
+U2 41
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 21
+PY 2025
+VL 17
+IS 18
+AR 8466
+DI 10.3390/su17188466
+PG 40
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 7WB6E
+UT WOS:001581029800001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Baray, J
+   Cliquet, G
+AF Baray, Jerome
+   Cliquet, Gerard
+TI AI-Driven Sentiment Analysis for Retail Management: A Graph-Based DSS
+   Comparing Franchise and Company-Owned Stores
+SO MANAGERIAL AND DECISION ECONOMICS
+LA English
+DT Article
+DE L - Industrial Organization; L8 - Industry Studies: Services; L81 -
+   Retail and Wholesale Trade - e-Commerce; L1 - Market Structure, Firm
+   Strategy, and Market Performance; L2 - Firm Objectives, Organization,
+   and Behavior; L21 - Business Objectives of the Firm
+ID CUSTOMER SATISFACTION; INFORMATION-TECHNOLOGY; REVIEWS; FAILURE; IMAGE;
+   FIRMS; FORM
+AB This paper introduces an AI-driven Decision Support System (DSS) for sentiment analysis of customer reviews in Starbucks UK. The methodology involves three main steps: collecting customer reviews from trusted sources, applying AI-driven preprocessing techniques to extract key attributes, and using Graph Machine Learning techniques to unveil customer satisfaction. A new Graph-Based Sentiment Analysis Algorithm is proposed to extract object-sentiment pairs from each comment and model relationships through a graph-based approach. Results indicate a superior performance in terms of accuracy and efficiency compared to cell-based methods. The analysis identifies drivers of customer satisfaction, including value for money, quality experience, and ambiance.
+C1 [Baray, Jerome] Le Mans Univ, Argumans, Le Mans, France.
+   [Cliquet, Gerard] Univ Rennes, CREM UMR CNRS 6211, Rennes, France.
+C3 Le Mans Universite; Universite de Rennes
+RP Baray, J (corresponding author), Le Mans Univ, Argumans, Le Mans, France.
+EM jerome-baray@orange.fr
+RI Cliquet, Gérard/AAI-4587-2020; baray, jerome/KOD-4713-2024
+OI baray, jerome/0000-0002-1720-7185
+NR 69
+TC 1
+Z9 1
+U1 3
+U2 18
+PU JOHN WILEY & SONS LTD
+PI CHICHESTER
+PA THE ATRIUM, SOUTHERN GATE, CHICHESTER PO19 8SQ, W SUSSEX, ENGLAND
+SN 0143-6570
+EI 1099-1468
+J9 MANAG DECIS ECON
+JI Manag. Decis. Econ.
+PD JUN
+PY 2025
+VL 46
+IS 4
+BP 2345
+EP 2363
+DI 10.1002/mde.4462
+EA DEC 2024
+PG 19
+WC Economics; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 2OT4X
+UT WOS:001379582800001
+DA 2026-10-31
+ER
+
+PT J
+AU Marchand, A
+   Marx, P
+AF Marchand, Andre
+   Marx, Paul
+TI Automated Product Recommendations with Preference-Based Explanations
+SO JOURNAL OF RETAILING
+LA English
+DT Article
+DE Recommender systems; Recommendation explanations; Decision support
+   systems; Consumer preferences; Netflix; MoviePilot
+ID SYSTEMS; ADVICE
+AB Many online retailers, such as Amazon, use automated product recommender systems to encourage customer loyalty and cross-sell products. Despite significant improvements to the predictive accuracy of contemporary recommender system algorithms, they remain prone to errors. Erroneous recommendations pose potential threats to online retailers in particular, because they diminish customers' trust in, acceptance of, satisfaction with, and loyalty to a recommender system. Explanations of the reasoning that lead to recommendations might mitigate these negative effects. That is, a recommendation algorithm ideally would provide both accurate recommendations and explanations of the reasoning for those recommendations. This article proposes a novel method to balance these concurrent objectives. The application of this method, using a combination of content-based and collaborative filtering, to two real-world data sets with more than 100 million product ratings reveals that the proposed method outperforms established recommender approaches in terms of predictive accuracy (more than five percent better than the Netflix Prize winner algorithm according to normalized root mean squared error) and its ability to provide actionable explanations, which is also an ethical requirement of artificial intelligence systems. (C) 2020 New York University. Published by Elsevier Inc. All rights reserved.
+C1 [Marchand, Andre] Univ Leipzig, Chair Mkt, Grimma Str 12, D-04109 Leipzig, Germany.
+   [Marx, Paul] Univ Siegen, Dept Mkt, Hoelderlinstr 3, D-57068 Siegen, Germany.
+C3 Leipzig University; Universitat Siegen
+RP Marchand, A (corresponding author), Univ Leipzig, Chair Mkt, Grimma Str 12, D-04109 Leipzig, Germany.
+EM mail@andre-marchand.de; paul.marx@uni-siegen.de
+RI Marchand, Andre/I-7208-2013
+OI Marchand, Andre/0000-0002-2531-9881
+FU German Research Foundation (DFG)
+FX The authors thank Thorsten Hennig-Thurau, Mark B. Houston, and Denis
+   Rechkin for intellectual support, Tobias Bauckhage for providing the
+   data for the tests, and the German Research Foundation (DFG) for its
+   financial support of this project.
+NR 44
+TC 66
+Z9 84
+U1 3
+U2 148
+PU ELSEVIER SCIENCE INC
+PI NEW YORK
+PA STE 800, 230 PARK AVE, NEW YORK, NY 10169 USA
+SN 0022-4359
+EI 1873-3271
+J9 J RETAILING
+JI J. Retail.
+PD SEP
+PY 2020
+VL 96
+IS 3
+BP 328
+EP 343
+DI 10.1016/j.jretai.2020.01.001
+PG 16
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NW7AK
+UT WOS:000575168600004
+DA 2026-10-31
+ER
+
+PT J
+AU Kumar, RJ
+   Kumar, IA
+   Eswaran, M
+   Mohan, MB
+   Aseer, JR
+   Bahubalendruni, MVAR
+AF Kumar, Raghupatruni Jagadeesh
+   Kumar, I. Anil
+   Eswaran, M.
+   Mohan, M. Beju
+   Aseer, J. Ronald
+   Bahubalendruni, M. V. A. Raju
+TI Autonomous mobile robots in intelligent warehousing: Workflow-centric
+   integration for Industry 5.0 logistics
+SO ADVANCED ENGINEERING INFORMATICS
+LA English
+DT Review
+DE Autonomous mobile robots; Warehouse automation; Robotic logistics;
+   Industry 5.0; Multi-robot coordination
+ID TASK ALLOCATION; SENSOR FUSION; BIG DATA; SYSTEMS; DESIGN; LOCALIZATION;
+   OPTIMIZATION; METHODOLOGY; CHALLENGES; MANAGEMENT
+AB The rapid expansion of e-commerce and digital supply chains has increased the operational complexity of warehouse logistics, creating demand for flexible automation systems capable of handling dynamic inventory flows and high-throughput order fulfillment. Autonomous mobile robots (AMRs) have emerged as a key enabling technology, supporting mobile material handling, adaptive navigation, and scalable coordination in modern warehouse environments. However, existing research often examines individual robotic capabilities in isolation, such as localization, navigation, or multi-robot coordination, without fully addressing how these technologies integrate into real warehouse workflows. This review examines AMR-enabled warehouse systems from a workflow-centric perspective, connecting core robotic technologies with operational logistics processes. The study synthesizes developments in perception, localization and mapping, path planning, fleet coordination, communication infrastructures, and AI-driven decision-support systems. It further analyzes how these technologies support major warehouse operations including inbound receiving, storage allocation, robotic material transport, order fulfillment, and outbound dispatch. Industrial implementations from large logistics operators are also discussed to illustrate practical deployment strategies and large-scale robotic coordination. The review also outlines emerging intelligent warehouse ecosystems in which robotic fleets interact with digital platforms, predictive analytics, and human supervision aligned with Industry 5.0 principles. Key challenges and future research directions are identified to support the development of scalable, resilient, and human-centric robotic warehouse systems.
+C1 [Kumar, Raghupatruni Jagadeesh; Mohan, M. Beju; Aseer, J. Ronald; Bahubalendruni, M. V. A. Raju] Natl Inst Technol Puducherry, Dept Mech Engn, Ind Robot & Mfg Automat Lab, Karaikal 609609, India.
+   [Kumar, Raghupatruni Jagadeesh; Kumar, I. Anil] Lendi Inst Engn & Technol, Dept Mech Engn, Robot Simulat & Digital Mfg Lab, Vizianagaram 535005, India.
+   [Eswaran, M.] Vellore Inst technol, Sch Mech Engn, Chennai Campus, Chennai 600127, India.
+C3 National Institute of Technology (NIT System); National Institute of
+   Technology Puducherry; Vellore Institute of Technology (VIT); VIT
+   Chennai
+RP Bahubalendruni, MVAR (corresponding author), Natl Inst Technol Puducherry, Dept Mech Engn, Robot Simulat & Digital Mfg Lab, Karaikal 609609, India.
+EM bahubalindruni@gmail.com
+RI Bahubalendruni, M V A Raju/L-6404-2013; M, Eswaran/HTN-4058-2023;
+   RAGHUPATRUNI, JAGADEESH KUMAR/OBO-4533-2025; Aseer, J.
+   Ronald/AAQ-7278-2020
+OI RAGHUPATRUNI, JAGADEESH KUMAR/0009-0004-8505-2025; 
+NR 288
+TC 2
+Z9 2
+U1 29
+U2 29
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 1474-0346
+EI 1873-5320
+J9 ADV ENG INFORM
+JI Adv. Eng. Inform.
+PD NOV
+PY 2026
+VL 76
+AR 104858
+DI 10.1016/j.aei.2026.104858
+PN A
+PG 29
+WC Computer Science, Artificial Intelligence; Engineering,
+   Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA JQ3LF
+UT WOS:001795448300001
+DA 2026-10-31
+ER
+
+PT J
+AU Deng, T
+   Xue, Y
+   Methakanjanasak, N
+AF Deng, Ting
+   Xue, Yi
+   Methakanjanasak, Nonglak
+TI Digital health integration in chronic kidney disease
+SO CLINICA CHIMICA ACTA
+LA English
+DT Article
+DE Chronic kidney disease; Digital health technologies; Remote patient
+   monitoring; Artificial intelligence in nephrology; Telemedicine and
+   mHealth
+ID DECISION-MAKING; MOBILE HEALTH; MANAGEMENT; NEPHROLOGY; USABILITY;
+   FRAMEWORK; RECORDS
+AB Chronic kidney disease (CKD) is a growing global health burden characterized by progressive renal dysfunction, high comorbidity rates, and substantial healthcare costs. Digital health technologies, including telemedicine, wearable biosensors, mobile health applications, and AI-driven decision support systems, offer transformative potential for improving CKD management across the care continuum. This review synthesizes current evidence on digital health integration in CKD, highlighting its role in early detection, remote monitoring, patient selfmanagement, and personalized therapeutic interventions. Mechanistically, digital platforms enable real-time tracking of renal biomarkers, blood pressure, and medication adherence while facilitating predictive analytics for risk stratification and disease progression. Integration with electronic health records and interoperability standards further enhances multidisciplinary coordination and data-driven care. Despite promising outcomes in pilot studies and clinical trials, challenges remain in terms of scalability, data privacy, digital literacy, and regulatory compliance. Future directions include the development of interoperable, patient-centric digital ecosystems and validation through multicenter trials. Digital health integration represents a paradigm shift toward proactive, precision nephrology, with the potential to mitigate CKD burden and improve patient outcomes.
+C1 [Deng, Ting; Methakanjanasak, Nonglak] Khon Kaen Univ, Fac Nursing, Khon Kaen 40002, Thailand.
+   [Deng, Ting] Youjiang Med Univ Nationalities, Fac Nursing, Baise 533000, Peoples R China.
+   [Xue, Yi] Youjiang Med Univ Nationalities, Affiliated Hosp, Baise 533000, Peoples R China.
+C3 Khon Kaen University; Youjiang Medical University for Nationalities;
+   Youjiang Medical University for Nationalities
+RP Deng, T (corresponding author), Khon Kaen Univ, Fac Nursing, Khon Kaen 40002, Thailand.
+EM tingdeng@atomicmail.io
+FU Technology Research and Development Project of Science and Technology in
+   Baise City, Guangxi, China
+FX Funding for this research was provided by Technology Research and
+   Development Project of Science and Technology in Baise City, Guangxi,
+   China, granted number-20234215. The authors declare that they have no
+   known competing financial interests or personal relationships that could
+   have appeared to influence the work reported in this paper.
+NR 54
+TC 11
+Z9 13
+U1 0
+U2 4
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0009-8981
+EI 1873-3492
+J9 CLIN CHIM ACTA
+JI Clin. Chim. Acta
+PD FEB 15
+PY 2026
+VL 582
+AR 120749
+DI 10.1016/j.cca.2025.120749
+EA DEC 2025
+PG 7
+WC Medical Laboratory Technology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Medical Laboratory Technology
+GA AG9YF
+UT WOS:001647905700001
+PM 41319907
+DA 2026-10-31
+ER
+
+PT C
+AU Tople, A
+   Bharathi, SV
+AF Tople, Ashish
+   Bharathi, S. Vijayakumar
+BE Kumar, S
+   Anita, EAM
+   Kim, JH
+   Nagar, A
+TI Application of Large Language Models on E-Commerce Data for Generating
+   Automated Supplier Score
+SO FIFTH CONGRESS ON INTELLIGENT SYSTEMS, CIS 2024, VOL 3
+SE Lecture Notes in Networks and Systems
+LA English
+DT Proceedings Paper
+CT 2024 Congress on Intelligent Systems-CIS-Annual
+CY SEP 04-05, 2024
+CL Bengaluru, INDIA
+DE Supply chain management; Natural language processing; E-commerce;
+   Sentiment analysis; Large language models; Supplier selection; Supplier
+   scoring
+AB Supplier selection has significant impact on entire supply chain and there are various methods being derived to generate supplier scoring for supplier selection. Most of this existing research mainly focus on use of decision support system using fuzzy logic or heuristic and meta-heuristic optimization techniques. Available literature is lagging behind in using more advanced methods like AI, machine learning and deep learning or Generative AI. In this paper, we use the publicly available secondary data about suppliers from social e-commerce websites. Unstructured reviews data is processed using large language models (LLM) to generate supplier sentiment score (SSS) and other extracted data variables are processed to generate supplier reputation scores (SRS) and supplier performance score (SPS) of the supplier. Finally combining these three scores final supplier score is derived which can be useful method for supplier selection. Our findings indicate that, with advanced mechanism like AI and LLM, e-commerce data can be processed to build a supplier scoring mechanism. This framework assists organizations with supplier selection and thereby attain all the benefits.
+C1 [Tople, Ashish] Symbiosis Int, Fac Management, Pune, Maharashtra, India.
+   [Bharathi, S. Vijayakumar] Symbiosis Int, Symbiosis Ctr Informat Technol, Pune, Maharashtra, India.
+C3 Symbiosis International University; Symbiosis International University;
+   Symbiosis Centre for Information Technology (SCIT)
+RP Tople, A (corresponding author), Symbiosis Int, Fac Management, Pune, Maharashtra, India.
+EM ashishtop@gmail.com; svkbharathi@scit.edu
+RI S, Vijayakumar/I-6239-2012
+NR 15
+TC 0
+Z9 0
+U1 1
+U2 1
+PU SPRINGER-VERLAG SINGAPORE PTE LTD
+PI SINGAPORE
+PA 152 BEACH ROAD, #21-01/04 GATEWAY EAST, SINGAPORE, 189721, SINGAPORE
+SN 2367-3370
+EI 2367-3389
+BN 978-981-96-2699-1; 978-981-96-2700-4
+J9 LECT NOTE NETW SYST
+PY 2025
+VL 1277
+BP 237
+EP 246
+DI 10.1007/978-981-96-2700-4_18
+PG 10
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications; Engineering, Multidisciplinary
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering
+GA BA8WH
+UT WOS:001809320300018
+DA 2026-10-31
+ER
+
+PT C
+AU Ho, GTS
+   Tang, YM
+   Lam, HY
+   Tang, V
+AF Ho, G. T. S.
+   Tang, Y. M.
+   Lam, H. Y.
+   Tang, Valerie
+GP IEEE
+TI A Blockchain-based Decision Support System for E-commerce Order
+   Prediction
+SO 2023 INTERNATIONAL CONFERENCE ON ARTIFICIAL INTELLIGENCE IN INFORMATION
+   AND COMMUNICATION, ICAIIC
+SE Conference on Artificial Intelligence in Information and Communication
+LA English
+DT Proceedings Paper
+CT 5th International Conference on Artificial Intelligence in Information
+   and Communication (ICAIIC)
+CY FEB 20-23, 2023
+CL Bali, INDONESIA
+SP IEEE, IEEE Commun Soc, Korean Inst Commun & Informat Sci, IEICE Commun Soc, Elect & Telecommunicat Res Inst, Korea Elect Technol Inst, Inst Informat & Commun Technol Planning & Evaluat, Samsung Elect, LG Elect, KT, SK Telecom, LG U+, ESG Convergence Forum, Kookmin Univ, Internet Energy Res Ctr, Kyungpook Natl Univ, Ctr ICT & Automot Convergence, Kookmin Univ, AI Mobil Res Inst
+DE E-commerce; logistic industries; Blockchain; Machine learning
+AB The rapidly growing e-commerce sector has created new opportunities and challenges to the logistics industry. Nonetheless, the majority of Hong Kong logistics industry, especially small-and-medium (SMEs) firms, lack operational decision support to adequately handle the seasonal, fragmented, and fluctuating e-commerce orders. To grasp the opportunities of the e-commerce logistics business, logistics service providers (LSPs) should enhance their capability in information exchange and operational planning. With these improvements, the logistics industry would be better able to sustain and expand their e-commerce logistics business. In this paper, a Blockchain-based E-Commerce Analytics Model is developed to enhance digital supply chain integration. Firstly, timely operational decision support would be achieved as blockchain technology, after that, the ML algorithm would enable the logistics industry to manage data efficiently and to forecast dynamic e-commerce order demand. Subsequently, the proposed model allows LSPs to flexibly reallocate the right number of resources in real time to deal with the hour-to-hour fluctuating arrival of orders in distribution centers. Additionally, the proposed model enables logistics practitioners to predict the sales performance related to e-commerce.
+C1 [Ho, G. T. S.; Lam, H. Y.; Tang, Valerie] Hang Seng Univ Hong Kong, Shatin, Dept Supply Chain & Informat Management, Hong Kong, Peoples R China.
+   [Tang, Y. M.] Hong Kong Polytech Univ, Hung Hom, Dept Ind & Syst Engn, Hong Kong, Peoples R China.
+C3 Hang Seng University of Hong Kong; Hong Kong Polytechnic University
+RP Ho, GTS (corresponding author), Hang Seng Univ Hong Kong, Shatin, Dept Supply Chain & Informat Management, Hong Kong, Peoples R China.
+RI LAM, Hoi Yan/AAA-2616-2019; Tang, YM/AAF-2055-2020; Tang,
+   Valerie/Y-4653-2019
+OI LAM, Hoi Yan/0000-0002-5858-1894; 
+FU Research Grants Council of Hong Kong [UGC/FDS14/E06/19]; University
+   Grants Committee of Hong Kong (RMGS) [700011]; Big Data Intelligence
+   Centre in The Hang Seng University of Hong Kong
+FX The authors would like to thank the Research Grants Council of Hong Kong
+   for supporting this research under the Grant UGC/FDS14/E06/19. In
+   addition, this project is also supported with a partially matching grant
+   from the University Grants Committee of Hong Kong (RMGS Project No.
+   700011). The authors would like to thank the support by the Big Data
+   Intelligence Centre in The Hang Seng University of Hong Kong.
+NR 19
+TC 4
+Z9 5
+U1 2
+U2 21
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 2831-6991
+BN 978-1-6654-5645-6
+J9 Art Intel Info Commu
+PY 2023
+BP 41
+EP 45
+DI 10.1109/ICAIIC57133.2023.10067036
+PG 5
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications; Engineering, Electrical & Electronic
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering
+GA BV2ZU
+UT WOS:001012997600009
+DA 2026-10-31
+ER
+
+PT J
+AU Grigg, NS
+AF Grigg, Neil S.
+TI Digital Transformation in Water Utilities: Status, Challenges, and
+   Prospects
+SO SMART CITIES
+LA English
+DT Review
+DE digital transformation; water utilities; distribution systems; digital
+   twins; process optimization; enterprise management
+ID ARTIFICIAL-INTELLIGENCE; TWINS; TECHNOLOGY; MANAGEMENT
+AB Highlights What are the main findings? Digital transformation in water utilities occurs along two pathways, one to serve business operations and the other to operate and maintain their intensive infrastructures with evolving tools like data-centric asset management, decision support systems, SCADA systems, digital twins, and process optimization. Digital advances in water utilities occur more through their support community of their own technology gatekeepers, consultants, and vendors than through academic and government research projects, and technological innovation will evolve slowly among leading edge utilities, as many others are too stressed with basic issues to adopt many of them. What is the implication of the main finding? Support for utility leadership in data-centric management offers a promising avenue to overcome legacy problems of aging infrastructure, water losses, and contamination problems in drinking water networks. Promoting innovation through utility networking and peer-to-peer knowledge transfer offers policy leaders a promising pathway to improve urban water services and requires understanding of the importance of knowledge management in allocating financial resources for utility work.Highlights What are the main findings? Digital transformation in water utilities occurs along two pathways, one to serve business operations and the other to operate and maintain their intensive infrastructures with evolving tools like data-centric asset management, decision support systems, SCADA systems, digital twins, and process optimization. Digital advances in water utilities occur more through their support community of their own technology gatekeepers, consultants, and vendors than through academic and government research projects, and technological innovation will evolve slowly among leading edge utilities, as many others are too stressed with basic issues to adopt many of them. What is the implication of the main finding? Support for utility leadership in data-centric management offers a promising avenue to overcome legacy problems of aging infrastructure, water losses, and contamination problems in drinking water networks. Promoting innovation through utility networking and peer-to-peer knowledge transfer offers policy leaders a promising pathway to improve urban water services and requires understanding of the importance of knowledge management in allocating financial resources for utility work.Abstract While digital transformation in e-commerce receives the most publicity, applications in energy and water utilities have been ongoing for decades. Using a methodology based on a systematic review, the paper offers a model of how it occurs in water utilities, reviews experiences from the field, and derives lessons learned to create a road map for future research and implementation. Innovation in water utilities occurs more in the field than through organized research, and utilities share their experiences globally through networks such as water associations, focus groups, and media outlets. Their digital transformation journeys are evident in business practices, operations, and asset management, including methods like decision support systems, SCADA systems, digital twins, and process optimization. Meanwhile, they operate traditional regulated services while being challenged by issues like aging infrastructure and workforce capacity. They operate complex and expensive distribution systems that require grafting of new controls onto older systems with vulnerable components.
+   Digital transformation in utilities is driven by return on investment and regulatory and workforce constraints and leads to cautious adoption of innovative methods unless required by external pressures. Utility adoption occurs gradually as digital tools help utilities to leverage system data for maintenance management, system renewal, and water loss control. Digital twins offer the advantages of enterprise data, decision support, and simulation models and can support distribution system optimization by integrating advanced metering infrastructure devices and water loss control through more granular pressure control. Models to anticipate water main breaks can also be included. With such advances, concerns about cyber security will grow. The lessons learned from the review indicate that research and development for new digital tools will continue, but utility adoption will continue to evolve slowly, even as many utilities globally are too stressed with difficult issues to adopt them. Rather than rely on government and academics for research support, utilities will need help from their support community of regulators, consultants, vendors, and all researchers to navigate the pathways that lie ahead.
+C1 [Grigg, Neil S.] Colorado State Univ, Dept Civil & Environm Engn, Ft Collins, CO 80523 USA.
+C3 Colorado State University System; Colorado State University Fort Collins
+RP Grigg, NS (corresponding author), Colorado State Univ, Dept Civil & Environm Engn, Ft Collins, CO 80523 USA.
+EM neilg@engr.colostate.edu
+NR 81
+TC 14
+Z9 16
+U1 13
+U2 29
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2624-6511
+J9 SMART CITIES-BASEL
+JI Smart Cities
+PD JUN 15
+PY 2025
+VL 8
+IS 3
+AR 99
+DI 10.3390/smartcities8030099
+PG 19
+WC Engineering, Electrical & Electronic; Urban Studies
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering; Urban Studies
+GA 4EX2U
+UT WOS:001516381000001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Guillén, A
+   Herrera, LJ
+   Pomares, H
+   Rojas, I
+   Liébana-Cabanillas, F
+AF Guillen, Alberto
+   Herrera, Luis J.
+   Pomares, Hector
+   Rojas, Ignacio
+   Liebana-Cabanillas, Francisco
+TI Decision Support System to Determine Intention to Use Mobile Payment
+   Systems on Social Networks: A Methodological Analysis
+SO INTERNATIONAL JOURNAL OF INTELLIGENT SYSTEMS
+LA English
+DT Article
+ID INFORMATION-TECHNOLOGY USAGE; ACCEPTANCE MODEL; CONSUMER ACCEPTANCE;
+   VARIABLE SELECTION; E-COMMERCE; ADOPTION; ANTECEDENTS; GENDER;
+   EXTENSION; SERVICES
+AB The rapid growth of social networks has led many companies to use mobile payment systems as business sales tools. As these platforms have an increasing acceptance among the consumers, the main goal of this research is to analyze the individuals' use intention of these systems in a social network environment. The data used were collected after performing an experiment using the Zong Payment tool. The paper includes a comparative analysis of several machine learning methods applied to the variable selection problem considering strategic, sociodemographic, and behavioral variables. The methods were applied isolatedly and, in a novel approach, using multiobjective optimization criteria. The results obtained by these algorithms were validated by an expert committee, who ranked them on the basis of their quality. The proposed methodology obtained the best results in terms of optimization as well as the highest scores from the experts. (C) 2015 Wiley Periodicals, Inc.
+C1 [Guillen, Alberto; Herrera, Luis J.; Pomares, Hector; Rojas, Ignacio] Univ Granada, Res Ctr Informat & Commun Technol, CITIC UGR, Granada, Spain.
+   [Liebana-Cabanillas, Francisco] Univ Granada, Fac Business & Econ, Mkt & Market Res Dept, Granada, Spain.
+C3 University of Granada; University of Granada
+RP Guillén, A (corresponding author), Univ Granada, Res Ctr Informat & Commun Technol, CITIC UGR, Granada, Spain.
+EM aguillen@ugr.es
+RI LIEBANA-CABANILLAS, FRANCISCO/I-1063-2015; Rojas, Ignacio/B-7481-2013;
+   Guillén Perales, Alberto/C-2389-2012; Pomares, Hector/B-1841-2012;
+   Herrera, Luis/L-2392-2014
+OI LIEBANA-CABANILLAS, FRANCISCO/0000-0002-3255-0651; Rojas,
+   Ignacio/0000-0002-1033-5635; Guillén Perales,
+   Alberto/0000-0001-9918-3238; Pomares, Hector/0000-0002-8528-828X;
+   Herrera, Luis/0000-0003-3220-9389
+FU Andalusian Excellence Project [P09-SEJ-5395, P12-TIC-2082]
+FX This work has been partially funded by the Andalusian Excellence Project
+   P09-SEJ-5395 and P12-TIC-2082.
+NR 80
+TC 5
+Z9 8
+U1 0
+U2 102
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 0884-8173
+EI 1098-111X
+J9 INT J INTELL SYST
+JI Int. J. Intell. Syst.
+PD FEB
+PY 2016
+VL 31
+IS 2
+SI SI
+BP 153
+EP 172
+DI 10.1002/int.21749
+PG 20
+WC Computer Science, Artificial Intelligence
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science
+GA CX6GC
+UT WOS:000365798200004
+DA 2026-10-31
+ER
+
+PT J
+AU Ali, A
+   Wadi, M
+   Elmasry, W
+AF Ali, Ahmad
+   Wadi, Mohammed
+   Elmasry, Wisam
+TI Cybersecurity in Smart Grids and Other Application Fields: A Review
+   Paper
+SO ENERGIES
+LA English
+DT Review
+DE cyber security (CS); smart grids (SG); cyber protocols (CP); machine
+   learning (ML); Internet of things (IoT); theories of defense and attack
+   (TDA)
+ID DATA INJECTION ATTACKS; CYBER-PHYSICAL SECURITY; MALICIOUS DATA ATTACK;
+   LOAD ALTERING ATTACK; AUTHENTICATION SCHEME; POWER-SYSTEMS; DISTRIBUTED
+   DETECTION; INTRUSION DETECTION; SIGNATURE SCHEME; PRIVACY
+AB This article explores various applications and advancements in the fields of energy management (EM), cybersecurity (CS), and automation across multiple sectors, including smart grids (SGs), the Internet of things (IoT), trading, e-commerce, and autonomous systems. A variety of innovative solutions and methodologies are discussed, such as enhanced impedance methods for simulation stability, decision support systems for resource allocation, and advanced algorithms for detecting cyber-physical threats. The integration of artificial intelligence (AI) and machine learning (ML) techniques is highlighted, particularly in addressing challenges such as fault tolerance, economic distribution in cyber-physical systems (CPSs), and protection coordination in complex environments. Additionally, the development of robust algorithms for real-time monitoring and control demonstrates significant potential for improving system efficiency and resilience against various types of attacks.
+C1 [Ali, Ahmad] Istanbul Sabahattin Zaim Univ, Comp Sci & Engn Dept, TR-34303 Istanbul, Turkiye.
+   [Wadi, Mohammed] Istanbul Sabahattin Zaim Univ, Elect Engn Dept, TR-34303 Istanbul, Turkiye.
+   [Elmasry, Wisam] Istanbul Kultur Univ, Dept Comp Engn, TR-34158 Istanbul, Turkiye.
+C3 Istanbul Sabahattin Zaim University; Istanbul Sabahattin Zaim
+   University; Istanbul Kultur University
+RP Ali, A (corresponding author), Istanbul Sabahattin Zaim Univ, Comp Sci & Engn Dept, TR-34303 Istanbul, Turkiye.
+EM ali.ahmad@std.izu.edu.tr; mohammed.wadi@izu.edu.tr; w.elmasry@iku.edu.tr
+RI ELMASRY, WISAM/KBB-0675-2024; Wadi, Mohammed/ABG-8088-2020
+NR 215
+TC 5
+Z9 7
+U1 7
+U2 20
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1996-1073
+J9 ENERGIES
+JI Energies
+PD JAN 1
+PY 2026
+VL 19
+IS 1
+AR 246
+DI 10.3390/en19010246
+PG 46
+WC Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels
+GA AU8EN
+UT WOS:001657283200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Alzubi, MMS
+AF Alzubi, Mohammad Mahmoud Saleem
+TI ARTIFICIAL INTELLIGENCE AS AN ENABLER OF PLATFORM-BASED FINANCIAL
+   ECOSYSTEMS: EVIDENCE FROM COMMERCIAL AND ISLAMIC BANKS LISTED ON THE
+   AMMAN STOCK EXCHANGE
+SO BANKS AND BANK SYSTEMS
+LA English
+DT Article
+DE digital transformation; platform integration; regulatory readiness;
+   emerging markets
+AB The growing use of Artificial Intelligence is revolutionizing bank operations and contributing to the emergence of financial platform ecosystems, especially in economies in transition with digital and regulatory transformation. little empirical research has been conducted on the effects of AI capabilities on the market performance of banks in integrated platform ecosystems, particularly in dual banking systems (commercial and Islamic banks). This study examines the influence of AI-based data analytics, AI-based automation, and AI-based decision-making systems on the market performance of Amman Stock Exchange-listed banks. It also explores the mediation of platform integration capability and the moderation of regulatory readiness. The study used a mixed-method approach with secondary market data from 2014-2025 and primary data from a survey of 368 valid observations of commercial and Islamic banks in Jordan in January-May 2025. The relationships were tested using Partial Least Squares Structural Equation Modeling. The findings indicated a positive impact of AI-powered data analytics (beta = 0.29, p < 0.001), smart automation (beta = 0.24, p = 0.001), and AI-powered decision support systems (beta = 0.21, p = 0.002) on market performance. Digital platform integration capability partially mediated the relationships, while regulatory readiness positively moderated the effect of AI capabilities on market outcomes. It is argued that banks' market performance can be improved by investing in AI capabilities along with a platform integration capability and regulatory readiness. The study offers insights for managers and policymakers to drive sustainable change in banking.
+C1 [Alzubi, Mohammad Mahmoud Saleem] Middle East Univ, Fac Business, Dept Business, Amman, Jordan.
+C3 Middle East University
+RP Alzubi, MMS (corresponding author), Middle East Univ, Fac Business, Dept Business, Amman, Jordan.
+RI Alzubi, Mohammad/GSI-7645-2022
+NR 38
+TC 0
+Z9 0
+U1 3
+U2 3
+PU LLC CPC BUSINESS PERSPECTIVES
+PI SUMY
+PA HRYHORII SKOVORODA LN, 10, SUMY, 40022, UKRAINE
+SN 1816-7403
+EI 1991-7074
+J9 BANKS BANK SYST
+JI Banks Bank Syst.
+PY 2026
+VL 21
+IS 2
+BP 234
+EP 244
+DI 10.21511/bbs.21(2).2026.16
+PG 11
+WC Business, Finance; Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA KN6QV
+UT WOS:001811255000007
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Luo, JW
+   Nan, GF
+   Li, DH
+AF Luo, Jiwei
+   Nan, Guofang
+   Li, Dahui
+TI AI-generated fake review detection
+SO DECISION SUPPORT SYSTEMS
+LA English
+DT Article
+DE Online reviews; Generative AI; Review manipulation; Anomaly detection;
+   Supervised learning
+ID ONLINE; REPUTATION; SYSTEMS
+AB Online reviews of e-commerce platforms have long been recognized as a major factor that influences a consumer's purchasing decisions. However, the emergence of generative artificial intelligence (GAI) has accelerated the proliferation of fake online reviews, which can significantly reduce consumer trust in these platforms. This study proposes a novel supervised learning approach that can be flexibly integrated into decision support system to help platforms effectively detect AI-generated fake reviews. In the approach, we first construct two types of variables to distinguish between human-written genuine reviews and AI-generated fake reviews. Then, we introduce an outlier detection method based on cumulative probability density to calculate the probability that a fake review generated by AI. Finally, we train the AdaBoost model using the cumulative probability density values of reviews computed above to obtain classifier that can accurately detect AI-generated fake reviews. Numerical experiments demonstrate that the proposed method can produce more accurate detections of AI-generated fake review than several state-of-the-art baseline methods. We contribute to the related literature by the exploitation of statistical theory, which posits that outliers, as small probability events, are typically located at the tails of feature distributions, a principle effectively employed in detecting AI-generated fake reviews.
+C1 [Luo, Jiwei; Nan, Guofang] Hainan Univ, Int Business Sch, Haikou 570228, Peoples R China.
+   [Li, Dahui] Univ Colorado, Coll Business, Colorado Springs, CO 80918 USA.
+C3 Hainan University; University of Colorado System; University of Colorado
+   at Colorado Springs
+RP Nan, GF (corresponding author), Hainan Univ, Int Business Sch, Haikou 570228, Peoples R China.
+EM jiweiluo@hainanu.edu.cn; gfnan@hainanu.edu.cn; dli@uccs.edu
+FU National Natural Science Foundation of China [72171163, 72571077];
+   Hainan Provincial Special Funding for Key Laboratories of Philosophy and
+   Social Sciences; Major Project of Key Research Base of Humanities and
+   Social Sciences, Ministry of Education of China [22JJD630004]
+FX This research is supported by the National Natural Science Foundation of
+   China (Grants 72171163 and 72571077) , the Hainan Provincial Special
+   Funding for Key Laboratories of Philosophy and Social Sciences and the
+   Major Project of Key Research Base of Humanities and Social Sciences,
+   Ministry of Education of China (Grant 22JJD630004) .
+NR 60
+TC 4
+Z9 5
+U1 25
+U2 57
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0167-9236
+EI 1873-5797
+J9 DECIS SUPPORT SYST
+JI Decis. Support Syst.
+PD APR
+PY 2026
+VL 203
+AR 114628
+DI 10.1016/j.dss.2026.114628
+EA FEB 2026
+PG 13
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Operations Research & Management Science
+GA DI4AD
+UT WOS:001684153000001
+DA 2026-10-31
+ER
+
+PT J
+AU Bhangale, S
+   Roy, PK
+AF Bhangale, Siddharth
+   Roy, Pradeep Kumar
+TI Is It genuine or fake? Analyzing e-commerce reviews using large language
+   models
+SO KNOWLEDGE-BASED SYSTEMS
+LA English
+DT Article
+DE Deceptive reviews; Deep learning; Opinion spam detection; E-commerce;
+   Large language models
+ID NEURAL-NETWORKS; FRAMEWORK
+AB The widespread acceptance of online platforms has brought user-generated reviews to the forefront as a determinant of consumer decision-making, particularly in sectors such as hospitality and e-commerce. However, the growing prevalence of fake and misleading reviews poses significant challenges, often confusing consumers and undermining the credibility of online platforms. This research proposes a transformer-based framework for fake review detection using Large Language Models, achieving an overall classification accuracy of 90.50%. The contextual capacity of transformer-based architectures enables the model to effectively resolve ambiguity between genuine and deceptive user reviews. The objective of this research is twofold: to strengthen consumer trust and to preserve the reputation of online businesses. Performance benchmarks were established through comprehensive evaluations against multiple baseline algorithms on real-world e-commerce review datasets. Finally, the effects of deceptive reviews on strategic customer experience management are discussed, and directions toward scalable and real-time review verification systems are suggested. The obtained results show how well LLMs successfully capture the fine-grained linguistic patterns behind opinion spam and provide a strong method for automatic review authenticity verification in intelligent decision support systems. The datasets and experimental framework are available in the GitHub Repository.
+C1 [Bhangale, Siddharth] Univ Massachusetts Amherst, Coll Informat & Comp Sci, Amherst, MA 01002 USA.
+   [Roy, Pradeep Kumar] Indian Inst Management, Decis Sci & Informat Syst Area, Nagpur 441108, India.
+C3 University of Massachusetts System; University of Massachusetts Amherst;
+   Indian Institute of Management (IIM System); Indian Institute of
+   Management Nagpur
+RP Roy, PK (corresponding author), Indian Inst Management, Decis Sci & Informat Syst Area, Nagpur 441108, India.
+EM sbhangale@umass.edu; pradeep@iimnagpur.ac.in
+RI Roy, Pradeep/W-8259-2018
+NR 92
+TC 3
+Z9 3
+U1 10
+U2 26
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0950-7051
+EI 1872-7409
+J9 KNOWL-BASED SYST
+JI Knowledge-Based Syst.
+PD NOV 25
+PY 2025
+VL 330
+AR 114556
+DI 10.1016/j.knosys.2025.114556
+EA OCT 2025
+PN B
+PG 18
+WC Computer Science, Artificial Intelligence
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA 8RB2Y
+UT WOS:001595296500001
+DA 2026-10-31
+ER
+
+PT J
+AU Griva, A
+   Zampou, E
+   Stavrou, V
+   Papakiriakopoulos, D
+   Doukidis, G
+AF Griva, Anastasia
+   Zampou, Eleni
+   Stavrou, Vasilis
+   Papakiriakopoulos, Dimitris
+   Doukidis, George
+TI A two-stage business analytics approach to perform behavioural and
+   geographic customer segmentation using e-commerce delivery data
+SO JOURNAL OF DECISION SYSTEMS
+LA English
+DT Article
+DE Customer segmentation; geographic segmentation; e-commerce; data mining;
+   business analytics; home delivery
+ID DECISION-SUPPORT-SYSTEMS; BIG DATA ANALYTICS; MARKET-SEGMENTATION;
+   RELATIONSHIP MANAGEMENT; DESIGN; IMPLEMENTATION; SCIENCE; MATTER; MODEL
+AB Customer segmentation is considered the cornerstone for personalisation, target advertising, and promotion assisting both researchers and practitioners to enhance customers' buying behaviour understanding. Pertinent literature mainly exploits one distinct segmentation type such as behavioural to segment customers solely under one lens. We develop a two-stage business analytics approach that introduces a combination of geographic and behavioural customer segmentation. Our approach is based on data mining and machine learning techniques. We evaluate the suggested approach using e-commerce home delivery data. First, we segment customers based on the products ordered to identify behavioural customer segments with similar product preferences. Then, we perform geographic segmentation. By applying the approach developed we also identify challenges that affect the segmentation process and results. The suggested approach can serve as a guide to business analysts to understand which are the steps that they should perform when analysing similar datasets. Whereas its results may assist third-party logistics (3PL) companies, retailers, and brands in supporting decision making.
+C1 [Griva, Anastasia] Univ Galway, Galway, Ireland.
+   [Griva, Anastasia] JE Cairnes Sch Business & Econ, Galway, Ireland.
+   [Griva, Anastasia] Lero Sci Fdn Ireland Res Ctr Software, Galway, Ireland.
+   [Zampou, Eleni; Stavrou, Vasilis; Doukidis, George] Athens Univ Econ & Business, Athens 11362, Greece.
+   [Zampou, Eleni; Stavrou, Vasilis; Doukidis, George] Dept Management Sci & Technol, Athens 11362, Greece.
+   [Zampou, Eleni; Stavrou, Vasilis; Doukidis, George] ELTRUN Res Ctr, Athens 11362, Greece.
+   [Papakiriakopoulos, Dimitris] Univ West Attica, Athens 12241, Greece.
+   [Papakiriakopoulos, Dimitris] Dept Business Adm, Athens 12241, Greece.
+   [Griva, Anastasia] Univ Galway, Upper Newcastle Rd, Galway H91WN80, Ireland.
+   [Griva, Anastasia] JE Cairnes Sch Business & Econ, Upper Newcastle Rd, Galway H91WN80, Ireland.
+   [Griva, Anastasia] Lero Sci Fdn Ireland Res Ctr Software, Upper Newcastle Rd, Galway H91WN80, Ireland.
+C3 Ollscoil na Gaillimhe-University of Galway; Athens University of
+   Economics & Business; University of West Attica
+RP Griva, A (corresponding author), Univ Galway, Upper Newcastle Rd, Galway H91WN80, Ireland.; Griva, A (corresponding author), JE Cairnes Sch Business & Econ, Upper Newcastle Rd, Galway H91WN80, Ireland.; Griva, A (corresponding author), Lero Sci Fdn Ireland Res Ctr Software, Upper Newcastle Rd, Galway H91WN80, Ireland.
+EM anastasia.griva@universityofgalway.ie
+RI Griva, Anastasia/ABW-1016-2022; Papakyriakopoulos,
+   Dimitris/AAP-7080-2021; Doukidis, Georgios/ABI-4443-2020
+OI Griva, Anastasia/0000-0001-8346-9389; Papakyriakopoulos,
+   Dimitris/0000-0001-7033-1890; 
+FU Science Foundation Ireland [Science Foundation Ireland] [731932];
+   Horizon 2020 [project Transforming Transport [13/RC/2094_2]
+FX This work was partially funded by by the Horizon 2020 [project
+   Transforming Transport, Grant agreement ID: 731932]; Science Foundation
+   Ireland [Science Foundation Ireland grant 13/RC/2094_2] and Action 2:
+   Support for Postdoctoral Researchers - Year 2017 -2018 - AUEB.
+NR 90
+TC 14
+Z9 18
+U1 2
+U2 34
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 1246-0125
+EI 2116-7052
+J9 J DECIS SYST
+JI J. Decis. Syst.
+PD JAN 2
+PY 2024
+VL 33
+IS 1
+BP 1
+EP 29
+DI 10.1080/12460125.2022.2151071
+EA DEC 2022
+PG 29
+WC Operations Research & Management Science
+WE Emerging Sources Citation Index (ESCI)
+SC Operations Research & Management Science
+GA GV7A1
+UT WOS:000894816500001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Gergov, I
+   Sharabov, M
+   Rusev, A
+   Tsochev, G
+AF Gergov, Ivo
+   Sharabov, Maksim
+   Rusev, Alexander
+   Tsochev, Georgi
+TI Critical Infrastructure Restoration and Artificial Intelligence Systems:
+   Applications and Practical Limitations
+SO SUSTAINABILITY
+LA English
+DT Review
+DE critical infrastructure restoration; artificial intelligence; disaster
+   management; disaster risk reduction; infrastructure resilience;
+   sustainable recovery; digital twins; interoperability
+AB Critical infrastructure restoration (CIR) is a disaster-management and sustainability challenge because prolonged disruption of energy, water, transport, communications, healthcare, and public-administration services can amplify social, economic, and environmental losses. This PRISMA 2020-reported systematic review synthesizes post-2016 scientific literature and official policy, legal, standards, and technical documents on CIR and AI decision support. The review identified 55 records, removed 1 duplicate, excluded 1 ineligible record, and retained 53 core sources for qualitative synthesis, including 31 scholarly publications and 22 official documents. Manual screening was used; no automated screening or AI-assisted exclusion tools were applied. The results are organized around four research questions covering regulatory frameworks, recovery practices, supporting systems, and AI model families. The synthesis shows that CIR is shaped by layered governance through NIS2, the CER Directive, the AI Act, and national measures; by operational recovery practices such as continuity planning, cyber crisis coordination, interdependency mapping, and model-supported restoration; by digital platforms including SCADA/ICS, IoT sensing, GIS/common operating pictures, decision-support systems, simulation environments, and digital twins; and by AI methods ranging from classical machine learning and computer vision to reinforcement learning and generative assistants. However, evidence maturity remains uneven, with many AI applications still simulation-based, sector-specific, or weakly validated in real restoration settings. The review contributes an integrated CIR-oriented framework showing that AI creates practical value when embedded in interoperable, human-supervised, regulation-aware, and empirically validated restoration architectures that support sustainable service continuity rather than isolated automation.
+C1 [Gergov, Ivo] Tech Univ Sofia, Fac Comp Syst & Technol, Dept Comp Syst, Sofia 1000, Bulgaria.
+   [Sharabov, Maksim; Rusev, Alexander; Tsochev, Georgi] Tech Univ Sofia, Fac Comp Syst & Technol, Dept Informat Technol Ind, Sofia 1000, Bulgaria.
+C3 Technical University Sofia; Technical University Sofia
+RP Tsochev, G (corresponding author), Tech Univ Sofia, Fac Comp Syst & Technol, Dept Informat Technol Ind, Sofia 1000, Bulgaria.
+EM igergov@tu-sofia.bg; msharabov@tu-sofia.bg; alrusev@tu-sofia.bg;
+   gtsochev@tu-sofia.bg
+RI Tsochev, Georgi/ABB-7929-2021
+OI Tsochev, Georgi/0000-0003-2442-8311
+FU European Regional Development Fund [BG-RRP-2.004-0005]
+FX This work has been accomplished with financial support from the European
+   Regional Development Fund within the Operational Program "Bulgarian
+   National Recovery and Resilience Plan", the procedure for the direct
+   provision of grants "Establishing a network of research higher education
+   institutions in Bulgaria", and under Project BG-RRP-2.004-0005
+   "Improving the research capacity and quality to achieve international
+   recognition and resilience of TU-Sofia (IDEAS)".
+NR 54
+TC 0
+Z9 1
+U1 3
+U2 3
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD MAY 25
+PY 2026
+VL 18
+IS 11
+AR 5297
+DI 10.3390/su18115297
+PG 23
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA JI7ER
+UT WOS:001790275600001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ferreira, KJ
+   Lee, BHA
+   Simchi-Levi, D
+AF Ferreira, Kris Johnson
+   Lee, Bin Hong Alex
+   Simchi-Levi, David
+TI Analytics for an Online Retailer: Demand Forecasting and Price
+   Optimization
+SO M&SOM-MANUFACTURING & SERVICE OPERATIONS MANAGEMENT
+LA English
+DT Article
+DE online retailing; flash sales; initial pricing; revenue management;
+   price optimization; machine learning; regression trees; demand
+   forecasting; demand interdependency; model implementation
+ID DECISION-SUPPORT-SYSTEM; SUBSTITUTABLE PRODUCTS; SALES; LINE
+AB We present our work with an online retailer, Rue La La, as an example of how a retailer can use its wealth of data to optimize pricing decisions on a daily basis. Rue La La is in the online fashion sample sales industry, where they offer extremely limited-time discounts on designer apparel and accessories. One of the retailer's main challenges is pricing and predicting demand for products that it has never sold before, which account for the majority of sales and revenue. To tackle this challenge, we use machine learning techniques to estimate historical lost sales and predict future demand of new products. The nonparametric structure of our demand prediction model, along with the dependence of a product's demand on the price of competing products, pose new challenges on translating the demand forecasts into a pricing policy. We develop an algorithm to efficiently solve the subsequent multiproduct price optimization that incorporates reference price effects, and we create and implement this algorithm into a pricing decision support tool for Rue La La's daily use. We conduct a field experiment and find that sales does not decrease because of implementing tool recommended price increases for medium and high price point products. Finally, we estimate an increase in revenue of the test group by approximately 9.7% with an associated 90% confidence interval of [2.3%, 17.8%].
+C1 [Ferreira, Kris Johnson] Harvard Univ, Sch Business, Technol & Operat Management Unit, Boston, MA 02163 USA.
+   [Lee, Bin Hong Alex] MIT, Engn Syst Div, Cambridge, MA 02193 USA.
+   [Simchi-Levi, David] MIT, Engn Syst Div, Dept Civil & Environm Engn, Inst Data Syst & Soc, Cambridge, MA 02193 USA.
+   [Simchi-Levi, David] MIT, Ctr Operat Res, Cambridge, MA 02193 USA.
+C3 Harvard University; Massachusetts Institute of Technology (MIT);
+   Massachusetts Institute of Technology (MIT); Massachusetts Institute of
+   Technology (MIT)
+RP Ferreira, KJ (corresponding author), Harvard Univ, Sch Business, Technol & Operat Management Unit, Boston, MA 02163 USA.; Lee, BHA (corresponding author), MIT, Engn Syst Div, Cambridge, MA 02193 USA.; Simchi-Levi, D (corresponding author), MIT, Engn Syst Div, Dept Civil & Environm Engn, Inst Data Syst & Soc, Cambridge, MA 02193 USA.; Simchi-Levi, D (corresponding author), MIT, Ctr Operat Res, Cambridge, MA 02193 USA.
+EM kferreira@hbs.edu; binhong@mit.edu; dslevi@mit.edu
+FU Accenture through the MIT Alliance in Business Analytics
+FX The authors thank Murali Narayanaswamy, the vice president of pricing
+   and operations strategy at Rue La La; Jonathan Waggoner, the former
+   chief operating officer at Rue La La; and Philip Roizin, the former
+   chief financial officer at Rue La La, for their continuing support and
+   for sharing valuable business expertise through numerous discussions and
+   providing a considerable amount of time and resources to ensure a
+   successful project. The integration of the authors' pricing decision
+   support tool with their ERP system could not have been done without the
+   help of Hemant Pariawala and Debadatta Mohanty. The authors also thank
+   the numerous other Rue La La executives and employees for their
+   assistance and support throughout this project. This research also
+   benefitted from discussions with Roy Welsch (MIT), Ozalp Ozer
+   (University of Texas at Dallas), Matt O'Kane (Accenture), Andy Fano
+   (Accenture), Paul Mahler (Accenture), Marjan Baghaie (Accenture), and
+   students in D. Simchi-Levi's research group at MIT. Finally, the authors
+   thank the referees and area editor, whose comments significantly helped
+   the presentation and analysis in this paper. This work was supported by
+   Accenture through the MIT Alliance in Business Analytics.
+NR 37
+TC 311
+Z9 497
+U1 16
+U2 538
+PU INFORMS
+PI CATONSVILLE
+PA 5521 RESEARCH PARK DR, SUITE 200, CATONSVILLE, MD 21228 USA
+SN 1523-4614
+EI 1526-5498
+J9 M&SOM-MANUF SERV OP
+JI M&SOM-Manuf. Serv. Oper. Manag.
+PD WIN
+PY 2016
+VL 18
+IS 1
+SI SI
+BP 69
+EP 88
+DI 10.1287/msom.2015.0561
+PG 20
+WC Management; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Operations Research & Management Science
+GA DL4JT
+UT WOS:000375601500006
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Wanner, J
+   Herm, LV
+   Heinrich, K
+   Janiesch, C
+AF Wanner, Jonas
+   Herm, Lukas-Valentin
+   Heinrich, Kai
+   Janiesch, Christian
+TI The effect of transparency and trust on intelligent system acceptance:
+   Evidence from a user-based study
+SO ELECTRONIC MARKETS
+LA English
+DT Article
+DE User acceptance; Intelligent system; Artificial intelligence; Trust;
+   System transparency
+ID SOCIAL COGNITIVE THEORY; INFORMATION-TECHNOLOGY;
+   ARTIFICIAL-INTELLIGENCE; UNIFIED THEORY; E-COMMERCE; RECOMMENDATION
+   AGENTS; BLACK-BOX; ADOPTION; UTAUT; MODEL
+AB Contemporary decision support systems are increasingly relying on artificial intelligence technology such as machine learning algorithms to form intelligent systems. These systems have human-like decision capacity for selected applications based on a decision rationale which cannot be looked-up conveniently and constitutes a black box. As a consequence, acceptance by end-users remains somewhat hesitant. While lacking transparency has been said to hinder trust and enforce aversion towards these systems, studies that connect user trust to transparency and subsequently acceptance are scarce. In response, our research is concerned with the development of a theoretical model that explains end-user acceptance of intelligent systems. We utilize the unified theory of acceptance and use in information technology as well as explanation theory and related theories on initial trust and user trust in information systems. The proposed model is tested in an industrial maintenance workplace scenario using maintenance experts as participants to represent the user group. Results show that acceptance is performance-driven at first sight. However, transparency plays an important indirect role in regulating trust and the perception of performance.
+C1 [Wanner, Jonas; Herm, Lukas-Valentin] Julius Maximilians Univ Wurzburg, Sanderring 2, D-97070 Wurzburg, Germany.
+   [Heinrich, Kai] Otto von Guericke Univ, Magdeburg, Germany.
+   [Janiesch, Christian] TU Dortmund Univ, Dortmund, Germany.
+C3 University of Wurzburg; Otto von Guericke University; Dortmund
+   University of Technology
+RP Herm, LV (corresponding author), Julius Maximilians Univ Wurzburg, Sanderring 2, D-97070 Wurzburg, Germany.
+EM lukas-valentin.herm@uni-wuerzburg.de
+RI Janiesch, Christian/HZJ-2795-2023; Heinrich, Kai/KYQ-2254-2024
+OI Janiesch, Christian/0000-0002-8050-123X; Heinrich,
+   Kai/0000-0002-4907-6802
+FU Projekt DEAL
+FX Open Access funding enabled and organized by Projekt DEAL.
+NR 159
+TC 162
+Z9 188
+U1 24
+U2 252
+PU SPRINGER HEIDELBERG
+PI HEIDELBERG
+PA Europaplatz 3, HEIDELBERG, GERMANY
+SN 1019-6781
+EI 1422-8890
+J9 ELECTRON MARK
+JI Electron. Mark.
+PD DEC
+PY 2022
+VL 32
+IS 4
+BP 2079
+EP 2102
+DI 10.1007/s12525-022-00593-5
+EA OCT 2022
+PG 24
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 8P0YF
+UT WOS:000871512400001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Abdalla, R
+   Infantia, HN
+AF Abdalla, Reem
+   Infantia, H. Niroshini
+TI APPLICATION OF NEURO-SYMBOLIC KNOWLEDGE MINING FOR CUSTOMER BEHAVIOR
+   ANALYSIS AND STRATEGIC CRM DECISION-MAKING
+SO ARCHIVES FOR TECHNICAL SCIENCES
+LA English
+DT Article
+DE neuro-symbolic AI; knowledge mining; customer behavior analysis;
+   strategic CRM; explainable artificial intelligence; customer
+   segmentation; decision support systems
+AB Rapid development of digital platforms has led to an abundance of data collected from customers, necessitating the use of intelligent methods that can be used to analyze behavior patterns and aid in making effective Customer Relationship Management (CRM) decisions. Current CRM artificial intelligence systems mainly aim at high prediction accuracy and rarely provide features like interpretable analysis, contextual reasoning, and interpretation. To overcome this challenge, the current research introduces the NeuroCRM-KM (Neuro-Symbolic Knowledge Mining) approach that can be used to analyze customers' behavior patterns and aid in making decisions through neural learning, knowledge graph representation, and symbolic reasoning. In particular, the NeuroCRM-KM method involves collecting heterogeneous customer information such as transactions, demographics, customer reviews, and interactions, and then proceeding with data preprocessing, behavioral analysis using statistics, feature learning using neural networks, knowledge graph creation, and symbolic rule-based reasoning. The experimental evaluation performed on 5,000 customers' data shows that the suggested NeuroCRM-KM framework provides better results than those obtained with the help of machine learning and deep learning frameworks by achieving 96.4% accuracy, 95.8% F1 score, and 0.97 AUC. In addition, the ablation study has proven the significance of symbolic reasoning, knowledge graph integration, and neural learning elements for predicting performance and making it more interpretable. Finally, the result of the research is represented by the intelligent and explainable CRM decision-making system that allows for personal marketing, customer retention, and business strategy planning.
+C1 [Abdalla, Reem] Univ Technol Bahrain, Coll Adm & Financial Sci, BSBI Program, Manama, Bahrain.
+   [Infantia, H. Niroshini] St Joseph Inst Technol, Dept Informat Technol, Chennai, Tamil Nadu, India.
+RP Abdalla, R (corresponding author), Univ Technol Bahrain, Coll Adm & Financial Sci, BSBI Program, Manama, Bahrain.
+EM r.abdalla@utb.edu.bh; niroshiniinfantiah@gmail.com
+RI Abdalla, Reem Abbas Hidaytalla/PFR-7812-2026; H, Niroshini
+   Infantia/ITV-9699-2023
+NR 20
+TC 0
+Z9 0
+U1 0
+U2 0
+PU TECHNICAL INST BIJELJINA
+PI BIJELJINA
+PA STARINE NOVAKA ST NN, BIJELJINA, 76300, BOSNIA & HERCEG
+SN 1840-4855
+EI 2233-0046
+J9 ARCH TECH SCI
+JI Arch. Tech. Sci.
+PY 2026
+IS 36
+BP 1070
+EP 1085
+DI 10.70102/afts.2026.1836.1070
+PG 16
+WC Engineering, Geological
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering
+GA PS7MM
+UT WOS:001902951500020
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Rajput, IS
+   Tewari, AS
+   Tiwari, AK
+AF Rajput, Ishwari Singh
+   Tewari, Anand Shanker
+   Tiwari, Arvind Kumar
+TI NSGA-II optimized deep autoencoders for enhanced multi-criteria
+   recommendation system
+SO COMPUTERS & ELECTRICAL ENGINEERING
+LA English
+DT Article
+DE Multi-criteria; Recommendation system; Collaborative filtering; Deep
+   learning; Autoencoder; Meta-heuristics; NSGA-II
+AB Recommendation systems are decision-support systems used by e-commerce enterprises to evaluate customers' preferences and suggest items based on their interests. Moreover, they also tackle the problem of information overload. Multi-criteria recommendation systems differ from standard approaches by using multiple-criterion ratings instead of single-criterion ratings while rating products. Multi-criteria recommendation systems has attracted significant attention in the field of recommendation systems due to the lower accuracy of single-criteria recommendation systems. Furthermore, deep learning models have demonstrated encouraging results in several domains including image processing, computer vision, pattern recognition, and natural language processing. This paper introduces a novel methodology leveraging deep autoencoders optimized using the Non-dominated sorting genetic algorithm (NSGA-II) a meta-heuristic optimization technique to enhance the accuracy of multi-criteria recommendation systems. In the first stage of the proposed method, NSGA-II is employed to optimize the weights of the deep autoencoder for enhancing the fine-tuning of the hyperparameters. Secondly, missing ratings and overall ratings are predicted using autoencoders for more precise top-N recommendations. The model is validated using two real-world multi-criteria datasets Yahoo! Movies and TripAdvisor. Experimental results demonstrate that the model achieves significant improvements in prediction accuracy, with a Mean Absolute Error (MAE) of 0.6012 and 0.7215, and Root Mean Squared Error (RMSE) of 0.6137 and 0.7362 on Yahoo! Movies and TripAdvisor datasets, respectively. These findings indicate that the model outperforms both single-criteria recommendation algorithms and other state-of-the-art multi-criteria recommendation models in accuracy.
+C1 [Rajput, Ishwari Singh; Tewari, Anand Shanker] Natl Inst Technol Patna, Patna, India.
+   [Tiwari, Arvind Kumar] Kamla Nehru Inst Technol, Sultanpur, India.
+C3 National Institute of Technology (NIT System); National Institute of
+   Technology Patna; Kamla Nehru Institute of Technology Sultanpur
+RP Rajput, IS (corresponding author), Natl Inst Technol Patna, Patna, India.
+EM ishwarir.phd19.cs@nitp.ac.in
+RI ; /AAB-6887-2019; Tiwari, Arvind/JYO-4923-2024; RAJPUT,
+   ISHWARI/RCH-2953-2026
+OI TIWARI, ARVIND/0000-0001-5837-0854; 
+NR 62
+TC 7
+Z9 9
+U1 6
+U2 17
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0045-7906
+EI 1879-0755
+J9 COMPUT ELECTR ENG
+JI Comput. Electr. Eng.
+PD APR
+PY 2025
+VL 123
+AR 110159
+DI 10.1016/j.compeleceng.2025.110159
+EA FEB 2025
+PN C
+PG 17
+WC Computer Science, Hardware & Architecture; Computer Science,
+   Interdisciplinary Applications; Engineering, Electrical & Electronic
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA Y5Z7S
+UT WOS:001432907500001
+DA 2026-10-31
+ER
+
+PT J
+AU Al-Rahmi, WM
+AF Al-Rahmi, Waleed Mugahed
+TI Exploring Organisational Drivers and Innovation Attributes of Artificial
+   Intelligence Adoption in Higher Education
+SO JOURNAL OF UNIVERSITY TEACHING AND LEARNING PRACTICE
+LA English
+DT Article
+DE Artificial intelligence; structural equation model;
+   technology-organisational framework; diffusion of
+ID E-COMMERCE ADOPTION; WASTE MANAGEMENT; SUSTAINABILITY; PERFORMANCE;
+   CULTURE; MODEL
+AB This study examines the organisational and technological determinants influencing the adoption of artificial intelligence (AI) technologies specifically data-driven decision support systems (DSS) and smart learning platforms in Saudi Arabian higher education institutions. Guided by the integrated Technology-Organisation-Environment (TOE) framework and Diffusion of Innovations (DOI) theory, the study employs a quantitative approach using a structured survey administered to 300 academic and administrative staff across multiple institutions. The survey captures key constructs, including social trends, organisational culture, sustainability practices, waste management, technology compatibility, relative advantage, complexity, social drivers, innovation attributes, intention to use data-driven DSS, and government regulatory support. Structural equation modelling (SEM) was applied to test the hypothesised relationships and evaluate the interplay among organisational, technological, and environmental factors. The results reveal that internal organisational conditions, particularly organisational culture, sustainability policies, and waste-management practices-significantly strengthen internal social drivers that promote technological change. Technological characteristics, including Compatibility with existing systems and perceived relative advantage, strongly enhance the perceived innovation attributes of AI technologies. These innovation attributes, in turn, serve as a major catalyst for both the intention to use and actual adoption of AI-enabled systems. Adoption within the higher education context was associated with improvements in teaching practices, enhanced learner engagement, and curriculum innovation. Moreover, government regulations and policy incentives emerged as crucial external enablers that facilitate institutional readiness and adoption. This study contributes to the growing body of knowledge on AI integration in higher education by providing an empirically validated model that highlights the interaction between organisational drivers, innovation characteristics, and environmental enablers. The findings offer practical insights for policymakers, higher education leaders, and system designers seeking to accelerate responsible and effective AI adoption in academic environments.
+C1 [Al-Rahmi, Waleed Mugahed] Dar Al Uloom Univ, Coll Business Adm, Dept Management Informat Syst, Riyadh 13314, Saudi Arabia.
+C3 Dar Al Uloom University
+RP Al-Rahmi, WM (corresponding author), Dar Al Uloom Univ, Coll Business Adm, Dept Management Informat Syst, Riyadh 13314, Saudi Arabia.
+EM waleed.alrahmi@dau.edu.sa
+RI Al-Rahmi, Waleed/W-4086-2019
+FU General Directorate of Scientific Research & Innovation, Dar Al Uloom
+   University, through the Scientific Publishing Funding Program
+FX Acknowledgement: This research was funded by the General Directorate of
+   Scientific Research & Innovation, Dar Al Uloom University, through the
+   Scientific Publishing Funding Program.
+NR 76
+TC 2
+Z9 2
+U1 7
+U2 8
+PU Open Access Publishing Assoc
+PI Launceston
+PA 28a Brisbane St, Launceston, Tasmania, AUSTRALIA
+SN 1449-9789
+J9 J UNIV TEACH LEARN P
+JI J. Univ. Teach. Learn. Pract.
+PY 2026
+VL 23
+IS 2
+AR 39
+DI 10.53761/fskfah39
+PG 32
+WC Education & Educational Research
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research
+GA FT7OO
+UT WOS:001727189600001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Alshouha, B
+   Serrano-Guerrero, J
+   Chiclana, F
+   Romero, FP
+   Olivas, JA
+AF Alshouha, Bashar
+   Serrano-Guerrero, Jesus
+   Chiclana, Francisco
+   Romero, Francisco P.
+   Olivas, Jose A.
+TI Personality Trait Detection via Transfer Learning
+SO CMC-COMPUTERS MATERIALS & CONTINUA
+LA English
+DT Article
+DE Personality trait detection; pre-trained language model; big five model;
+   transfer learning
+ID SOCIAL MEDIA; BIG 5; FACEBOOK; RECOGNITION; SYSTEM; MODEL; TEXT
+AB Personality recognition plays a pivotal role when developing user-centric solutions such as recommender systems or decision support systems across various domains, including education, e-commerce, or human resources. Traditional machine learning techniques have been broadly employed for personality trait identification; nevertheless, the development of new technologies based on deep learning has led to new opportunities to improve their performance. This study focuses on the capabilities of pre-trained language models such as BERT, RoBERTa, ALBERT, ELECTRA, ERNIE, or XLNet, to deal with the task of personality recognition. These models are able to capture structural features from textual content and comprehend a multitude of language facets and complex features such as hierarchical relationships or long-term dependencies. This makes them suitable to classify multilabel personality traits from reviews while mitigating computational costs. The focus of this approach centers on developing an architecture based on different layers able to capture the semantic context and structural features from texts. Moreover, it is able to fine-tune the previous models using the MyPersonality dataset, which comprises 9,917 status updates contributed by 250 Facebook users. These status updates are categorized according to the well-known Big Five personality model, setting the stage for a comprehensive exploration of personality traits. To test the proposal, a set of experiments have been performed using different metrics such as the exact match ratio, hamming loss, zero-one-loss, precision, recall, F1-score, and weighted averages. The results reveal ERNIE is the topperforming model, achieving an exact match ratio of 72.32%, an accuracy rate of 87.17%, and 84.41% of F1-score. The findings demonstrate that the tested models substantially outperform other state-of-the-art studies, enhancing the accuracy by at least 3% and confirming them as powerful tools for personality recognition. These findings represent substantial advancements in personality recognition, making them appropriate for the development of user-centric applications.
+C1 [Alshouha, Bashar; Serrano-Guerrero, Jesus; Romero, Francisco P.; Olivas, Jose A.] Univ Castilla La Mancha, Dept Informat Technol & Syst, Ciudad Real 13071, Spain.
+   [Chiclana, Francisco] De Montfort Univ, Inst Artificial Intelligence, Sch Comp Sci & Informat, The Gateway, Leicester LE1 9BH, England.
+C3 Universidad de Castilla-La Mancha; De Montfort University
+RP Serrano-Guerrero, J (corresponding author), Univ Castilla La Mancha, Dept Informat Technol & Syst, Ciudad Real 13071, Spain.
+EM jesus.serrano@uclm.es
+RI ; Chiclana, Francisco/B-9031-2008; Serrano Guerrero, Jesus/A-4137-2013
+OI Alshouha, Bashar/0000-0001-6475-4248; Chiclana,
+   Francisco/0000-0002-3952-4210; Serrano Guerrero,
+   Jesus/0000-0002-6177-8188
+FU FEDER; State Research Agency (AEI) of the Spanish Ministry of Economy
+   and Competition [SAFER: PID2019-104735RB-C42]; General Subdirection for
+   Gambling Regulation of the Spanish Consumption Ministry [EMO:
+   SUBV23/00010]; MCIN/AEI [PLEC2021-007681]; European Union
+   NextGenerationEU/PRTR
+FX This work has been partially supported by FEDER and the State Research
+   Agency (AEI) of the Spanish Ministry of Economy and Competition under
+   Grant SAFER: PID2019-104735RB-C42 (AEI/FEDER, UE) , the General
+   Subdirection for Gambling Regulation of the Spanish Consumption Ministry
+   under the Grant Detec-EMO: SUBV23/00010, and the Project PLEC2021-007681
+   funded by MCIN/AEI/10.13039/501100011033 and by the European Union
+   NextGenerationEU/PRTR.
+NR 77
+TC 9
+Z9 10
+U1 1
+U2 19
+PU TECH SCIENCE PRESS
+PI HENDERSON
+PA 871 CORONADO CENTER DR, SUTE 200, HENDERSON, NV 89052 USA
+SN 1546-2218
+EI 1546-2226
+J9 CMC-COMPUT MATER CON
+JI CMC-Comput. Mat. Contin.
+PY 2024
+VL 78
+IS 2
+BP 1933
+EP 1956
+DI 10.32604/cmc.2023.046711
+PG 24
+WC Computer Science, Information Systems; Materials Science,
+   Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Materials Science
+GA NG8Q6
+UT WOS:001199394600020
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ieva, S
+   Bilenchi, I
+   Gramegna, F
+   Pinto, A
+   Scioscia, F
+   Ruta, M
+   Loseto, G
+AF Ieva, Saverio
+   Bilenchi, Ivano
+   Gramegna, Filippo
+   Pinto, Agnese
+   Scioscia, Floriano
+   Ruta, Michele
+   Loseto, Giuseppe
+TI Enhancing Last-Mile Logistics: AI-Driven Fleet Optimization, Mixed
+   Reality, and Large Language Model Assistants for Warehouse Operations
+SO SENSORS
+LA English
+DT Article
+DE last-mile logistics; last-mile delivery; fleet optimization; vehicle
+   routing; mixed reality; large language models; conversational
+   assistants; knowledge graphs; process innovation; process optimization
+AB Due to the rapid expansion of e-commerce and urbanization, Last-Mile Delivery (LMD) faces increasing challenges related to cost, timeliness, and sustainability. Artificial intelligence (AI) techniques are widely used to optimize fleet management, while augmented and mixed reality (AR/MR) technologies are being adopted to enhance warehouse operations. However, existing approaches often treat these aspects in isolation, missing opportunities for optimization and operational efficiency gains through improved information visibility across different roles in the logistics workforce. This work proposes the adoption of novel technological solutions integrated in an LMD framework that combines AI-based optimization of shipment allocation and vehicle route planning with a knowledge graph (KG)-driven decision support system. Additionally, the paper discusses the exploitation of relevant recent tools, including large language model (LLM)-powered conversational assistants for managers and operators and MR-based headset interfaces supporting warehouse operators by providing real-time data and enabling direct interaction with the system through virtual contextual UI elements. The framework prioritizes the customizability of AI algorithms and real-time information sharing between stakeholders. An experiment with a system prototype in the Apulia region is presented to evaluate the feasibility of the system in a realistic logistics scenario, highlighting its potential to enhance coordination and efficiency in LMD operations. The results suggest the usefulness of the approach while also identifying benefits and challenges in real-world applications.
+C1 [Ieva, Saverio; Bilenchi, Ivano; Gramegna, Filippo; Pinto, Agnese; Scioscia, Floriano; Ruta, Michele] Polytech Univ Bari, Dept Elect & Informat Engn, Via E Orabona 4, I-70125 Bari, Italy.
+   [Loseto, Giuseppe] LUM Univ Giuseppe Degennaro, Dept Engn, Str Statale 100 Km 18, I-70010 Casamassima, Italy.
+C3 Politecnico di Bari
+RP Scioscia, F (corresponding author), Polytech Univ Bari, Dept Elect & Informat Engn, Via E Orabona 4, I-70125 Bari, Italy.
+EM saverio.ieva@poliba.it; ivano.bilenchi@poliba.it;
+   filippo.gramegna@poliba.it; agnese.pinto@poliba.it;
+   floriano.scioscia@poliba.it; michele.ruta@poliba.it; loseto@lum.it
+RI Bilenchi, Ivano/KPY-7254-2024; Scioscia, Floriano/E-2205-2017; Loseto,
+   Giuseppe/OYE-5733-2025
+OI Bilenchi, Ivano/0000-0001-8294-2445; Ieva, Saverio/0000-0001-8598-5504;
+   RUTA, Michele/0000-0003-2125-327X; Scioscia,
+   Floriano/0000-0002-7859-9602; Gramegna, Filippo/0000-0003-4162-957X;
+   Loseto, Giuseppe/0000-0002-7995-8494
+FU MOST National Research Center for Sustainable Mobility; Italian Ministry
+   of University and Research program under the National Recovery and
+   Resilience Plan [F/310305/01-05/X56]; Italian Ministry of Enterprises
+   and Made in Italy;  [CN00000023]
+FX This research and APC were supported by the MOST National Research
+   Center for Sustainable Mobility (code CN00000023), funded by the Italian
+   Ministry of University and Research program under the National Recovery
+   and Resilience Plan funded by NextGenerationEU, and by project SCIAME
+   (Smart City Integrated Air Mobility Evolution, code F/310305/01-05/X56)
+   funded by the "Partnerships for Innovation" program of the Italian
+   Ministry of Enterprises and Made in Italy.
+NR 63
+TC 14
+Z9 17
+U1 25
+U2 70
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1424-8220
+J9 SENSORS-BASEL
+JI Sensors
+PD APR 24
+PY 2025
+VL 25
+IS 9
+AR 2696
+DI 10.3390/s25092696
+PG 27
+WC Chemistry, Analytical; Engineering, Electrical & Electronic; Instruments
+   & Instrumentation
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Chemistry; Engineering; Instruments & Instrumentation
+GA 2NA6F
+UT WOS:001486538400001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+EF
