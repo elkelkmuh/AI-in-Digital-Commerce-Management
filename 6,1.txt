@@ -1,0 +1,2798 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT C
+AU Das, D
+   Norwood, T
+   Chatterjee, P
+   Ghosh, U
+AF Das, Debashis
+   Norwood, Tenicka
+   Chatterjee, Pushpita
+   Ghosh, Uttam
+GP IEEE
+TI EduCore: A Privacy-Aware LLM-Driven Education Framework with Intelligent
+   Multi-Agent Support
+SO SOUTHEASTCON 2026
+SE IEEE SoutheastCon-Proceedings
+LA English
+DT Proceedings Paper
+CT 2026 SoutheastCon
+CY FEB 20-MAR 15, 2026
+CL Huntsville, AL
+SP Institute of Electrical and Electronics Engineers Inc
+DE Agentic AI; Large Language Models; Multi-Agent Systems; Intelligent
+   Education; Human-in-the-Loop
+AB Educational institutions still depend on manual and disconnected systems for administration, teaching, assessment, and student support. This increases faculty workload, slows academic processes, and limits personalized learning. Most existing digital platforms only store content and do not actively assist teachers or students. Recent advances in Large Language Models (LLMs) make it possible to build intelligent systems that can support and automate routine academic tasks. Therefore, this paper presents the design and implementation of a privacy-preserving, LLM-driven agentic education framework that integrates smart administration, AI-assisted teaching, personalized learning, and workforce-oriented academic advising into a unified system. The framework uses multiple AI agents, each designed for a specific task, and runs on locally deployed LLMs. A retrieval-based approach is used to ensure responses are accurate, relevant, and secure. By keeping data within the institution, the system protects privacy and reduces operational costs. The proposed system also reduces faculty workload, improves efficiency in academic processes, increases student engagement, and provides better personalized support. Overall, this work shows that agent-based AI can modernize education systems practically and securely to support both educators and students without replacing human decision-making.
+C1 [Das, Debashis; Norwood, Tenicka; Chatterjee, Pushpita] Meharry Med Coll, Dept Comp Sci & Data Sci, Nashville, TN 37208 USA.
+C3 Meharry Medical College
+RP Das, D (corresponding author), Meharry Med Coll, Dept Comp Sci & Data Sci, Nashville, TN 37208 USA.
+EM debashis.das@ieee.org; tenicka.norwood@mmc.edu; pushpita.c@ieee.org;
+   ghosh.uttam@ieee.org
+RI Ghosh, Uttam/V-8237-2018; CHATTERJEE, PUSPITA/AAR-3862-2020
+FU National Science Foundation [2334391, 2234326]
+FX This work was supported by the National Science Foundation under Award
+   No. 2334391 and under Award No. 2234326 through the MS-CC Research
+   Catalyst Program (RCP).
+NR 14
+TC 0
+Z9 0
+U1 0
+U2 0
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 1091-0050
+BN 979-8-3315-4643-4; 979-8-3315-4642-7
+J9 IEEE SOUTHEASTCON
+PY 2026
+BP 1905
+EP 1910
+DI 10.1109/SOUTHEASTCON63549.2026.11476261
+PG 6
+WC Computer Science, Artificial Intelligence; Computer Science, Software
+   Engineering; Computer Science, Theory & Methods; Engineering, Electrical
+   & Electronic
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering
+GA BA9ZJ
+UT WOS:001832498200191
+DA 2026-10-31
+ER
+
+PT J
+AU Grumbach, S
+AF Grumbach, Stephane
+TI Cognitive Assemblages: Living with Algorithms
+SO BIG DATA AND COGNITIVE COMPUTING
+LA English
+DT Review
+DE distributed cognition; human-AI interaction; algorithmic mediation;
+   collective intelligence; complex systems governance; hybrid cognitive
+   ecologies
+ID MIND
+AB The rapid expansion of algorithmic systems has transformed cognition into an increasingly distributed and collective enterprise, giving rise to what can be described as cognitive assemblages, dynamic constellations of humans, institutions, data infrastructures, and artificial agents. This paper traces the historical and conceptual evolution that has led to this shift. First, we show how cognition, once conceived as the property of autonomous individuals, has progressively become embedded in socio-technical networks in which algorithmic processes participate as co-agents. Second, we revisit the progressive awareness of human cognitive limits, from bounded rationality to contemporary theories of extended mind. These frameworks anticipate and help explain today's hybrid cognitive ecologies. Third, we assess the philosophical implications for Enlightenment ideals of autonomy, rationality, and self-governance, showing how these concepts must be reinterpreted in light of pervasive algorithmic intermediation. Finally, we examine global initiatives that seek to integrate augmented cognitive capacities into large-scale cybernetic forms of societal coordination, ranging from digital platforms and data spaces to AI-driven governance systems. These developments offer new opportunities for steering complex societies under conditions of globalization, environmental disruption, and the rise of autonomous intelligent systems, yet they also raise profound questions regarding control, accountability, and democratic legitimacy. We argue that understanding cognitive assemblages is essential to designing socio-technical systems capable of supporting collective intelligence while preserving human values in an era of accelerating complexity.
+C1 [Grumbach, Stephane] INRIA, 46 Allee Italie, F-69007 Lyon, France.
+   [Grumbach, Stephane] ENS Lyon, IXXI, 46 Allee Italie, F-69007 Lyon, France.
+C3 Ecole Normale Superieure de Lyon (ENS de LYON); Inria; Ecole Normale
+   Superieure de Lyon (ENS de LYON)
+RP Grumbach, S (corresponding author), INRIA, 46 Allee Italie, F-69007 Lyon, France.; Grumbach, S (corresponding author), ENS Lyon, IXXI, 46 Allee Italie, F-69007 Lyon, France.
+EM stephane.grumbach@ens-lyon.fr
+FU Joint Research Institute for Science and Society, JORISS, ENS Lyon ECNU
+   Shanghai
+FX This research was supported by a cooperation grant from the Joint
+   Research Institute for Science and Society, JORISS, ENS Lyon & ECNU
+   Shanghai, 2025-2026.
+NR 53
+TC 2
+Z9 2
+U1 2
+U2 3
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2504-2289
+J9 BIG DATA COGN COMPUT
+JI Big Data Cogn. Comput.
+PD FEB 16
+PY 2026
+VL 10
+IS 2
+AR 63
+DI 10.3390/bdcc10020063
+PG 23
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Theory & Methods
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA EG5TA
+UT WOS:001700576500001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Xu, JY
+   Li, WJ
+   Yan, X
+   Xu, JP
+   Li, YN
+AF Xu, Jinyang
+   Li, Wenjing
+   Yan, Xin
+   Xu, Junping
+   Li, Yinan
+TI Hierarchical mechanisms of consumer adoption of AI-powered shopping
+   guides: An integrated ISM, fuzzy DEMATEL, and Bayesian Network approach
+SO JOURNAL OF RETAILING AND CONSUMER SERVICES
+LA English
+DT Article
+DE AI-powered shopping guides; Consumer adoption; Bayesian network;
+   ISM-Fuzzy DEMATEL; Psychological autonomy; Human-AI interaction
+ID STRUCTURAL EQUATION MODELS; DECISION-MAKING; GENERATION Y; ACCEPTANCE;
+   SATURATION; INTERVIEWS; IMPACT; RMSEA
+AB The proliferation of AI-powered shopping guides (APSGs) is driving a paradigm shift in e-commerce from active consumer search to algorithm-guided decision pathways. This study explores the hierarchical psychological mechanisms shaping consumer adoption of these intelligent systems. Using a mixed-methods design, this study integrates semi-structured interviews, Interpretive Structural Modeling (ISM), MICMAC analysis, Fuzzy DEMA-TEL, and Bayesian Network (BN) analysis. The BN analysis complements the expert-based structural model by adding a consumer-data-based probabilistic evaluation layer. The results indicate that perceived anthropomorphism functions as an upstream structural antecedent, whereas perceived behavioral control and hedonic motivation are positioned as terminal adoption-related factors in the ISM hierarchy. Furthermore, perceived interactivity, decision-making efficiency, and algorithmic trust emerge as highly central structural nodes. BN scenario analysis suggests that, within the present probabilistic model, the highest posterior probability of high adoption intention is observed under high hedonic motivation combined with low perceived behavioral control. These findings show how consumers balance algorithmic convenience, enjoyable interaction, and psychological autonomy, offering practical implications for the design of user-centric APSGs.
+C1 [Xu, Jinyang; Li, Yinan] Southeast Univ, Sch Arts, Sipailou St, Nanjing 201620, Jiangsu, Peoples R China.
+   [Li, Wenjing; Yan, Xin] Univ Macau, Fac Social Sci, Macau 999078, Peoples R China.
+   [Yan, Xin] Tai Zhou Univ, Acad Fine Arts, Taizhou, Peoples R China.
+   [Xu, Junping] Zhejiang Univ, Coll Media & Int Culture, Hangzhou 310058, Peoples R China.
+   [Xu, Junping] Zhejiang Univ, Innovat Ctr Yangtze River Delta, Future Imaging Lab, Jiaxing 314100, Peoples R China.
+C3 Southeast University - China; University of Macau; Zhejiang University;
+   Zhejiang University
+RP Li, YN (corresponding author), Southeast Univ, Sch Arts, Sipailou St, Nanjing 201620, Jiangsu, Peoples R China.
+EM ynli19@163.com
+OI Xu, Jinyang/0009-0001-6417-6991
+FU The "Theoretical and Practical Innovations for Evaluation Systems of Art
+   Theory" fund - Major Project of the National Social Science Fund (NSSF)
+   of China [21ZD11]
+FX This research was supported by the "Theoretical and Practical
+   Innovations for Evaluation Systems of Art Theory" fund (No. 21ZD11) ,
+   funded by the Major Project of the National Social Science Fund (NSSF)
+   of China.
+NR 138
+TC 0
+Z9 0
+U1 32
+U2 32
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0969-6989
+EI 1873-1384
+J9 J RETAIL CONSUM SERV
+JI J. Retail. Consum. Serv.
+PD AUG
+PY 2026
+VL 93
+AR 104876
+DI 10.1016/j.jretconser.2026.104876
+EA MAY 2026
+PG 20
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA IE8QG
+UT WOS:001770019900001
+DA 2026-10-31
+ER
+
+PT J
+AU Oncioiu, I
+AF Oncioiu, Ionica
+TI AI Transparency and User Behavior in Human-AI Collaboration: Evidence
+   from E-Commerce Recommendation Systems
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE human-AI collaboration; AI transparency; recommendation systems; trust
+   in AI systems; purchase intention; perceived control
+ID AGENTS; DISSONANCE
+AB The growing reliance on artificial intelligence (AI)-based recommendation systems is transforming e-commerce into a space where decision-making is increasingly co-constructed between users and intelligent systems. However, it remains insufficiently understood how the transparency of these systems influences users' trust and purchasing decisions within human-AI collaboration contexts. Addressing this gap, the study develops a conceptual model that explains the role of cognitive mechanisms in the relationship between AI transparency and consumer behavior. Specifically, algorithmic understanding and fairness perception are conceptualized as cognitive processes through which users evaluate AI-generated recommendations, while perceived control is positioned as a key link between these evaluations and trust formation. The model is empirically tested using partial least squares structural equation modeling (PLS-SEM) based on data collected from 312 users of recommender systems. The results highlight the role of cognitive mechanisms and perceived control in explaining the effects of AI transparency on trust and, indirectly, on purchase intention. AI literacy also shapes how users interpret the information provided by the system. The present research provides an integrated perspective on human-AI collaboration in e-commerce, with relevant implications for the design of recommender systems and the optimization of user experience.
+C1 [Oncioiu, Ionica] Titu Maiorescu Univ, Fac Informat, Dept Informat, Bucharest 040051, Romania.
+   [Oncioiu, Ionica] Acad Romanian Scientists, 3 Ilfov, Bucharest 050044, Romania.
+C3 Titu Maiorescu University; Academy of Romanian Scientists (AOSR)
+RP Oncioiu, I (corresponding author), Titu Maiorescu Univ, Fac Informat, Dept Informat, Bucharest 040051, Romania.; Oncioiu, I (corresponding author), Acad Romanian Scientists, 3 Ilfov, Bucharest 050044, Romania.
+EM ionica.oncioiu@prof.utm.ro
+RI Oncioiu, Ionica/J-4335-2019
+FU Titu Maiorescu University
+FX This work was carried out through the PCI-179-AC-TEC project-"Analysis
+   of the contribution of AI, digital platforms and emerging technologies
+   to the success of cyberpreneurs in the e-commerce environment" within
+   the internal research project competition of Titu Maiorescu
+   University-UTM.
+NR 60
+TC 4
+Z9 4
+U1 58
+U2 58
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD MAY 12
+PY 2026
+VL 21
+IS 5
+AR 153
+DI 10.3390/jtaer21050153
+PG 32
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA IL7LQ
+UT WOS:001774682300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Sharma, J
+   Formentini, M
+   Mezzetti, N
+   Apicella, A
+AF Sharma, Janpriy
+   Formentini, Marco
+   Mezzetti, Nicola
+   Apicella, Alfredo
+TI Designing and validating an AI-enabled digital platform to foster
+   circular business models
+SO TECHNOLOGY IN SOCIETY
+LA English
+DT Article
+DE Circular economy; Artificial intelligence; Platform design;
+   Digitalization; Platform ecosystem; Decision-making
+ID FRAMEWORK; BARRIERS; ECONOMY; INNOVATION
+AB The European Union's Circular Economy Action Plan recognises digitalization as a key enabler for fostering Circular Business Models (CBMs). This study aims to design an Artificial Intelligence (AI)-integrated digital platform that orchestrates an industrial ecosystem by connecting relevant stakeholders. The proposed platform incorporates structured data flows, resource-matching capabilities, and modular decision-support components to facilitate the development of CBMs. The study adopts a design science research approach, in which the platform is conceptualized as an artefact developed through iterative cycles of relevance, rigour, and design. Furthermore, the platform leverages a k-means clustering-based AI algorithm to identify potential donor-recipient relationships within CBMs, thereby enhancing decision autonomy. This research integrates orchestration theory with AIenabled decision autonomy to support circular value exchanges within a digital platform ecosystem. The proposed approach is validated through a case study of the Trentino region, using 200 industrial records from the Modello Unico di Dichiarazione Ambientale (MUD) system. The results demonstrate an 88% precision rate in donorrecipient matching, while expert validation indicates a high donor identification capability (approximately 90%) for supporting transition pathway identification. The findings demonstrate strong alignment between the AI functionality and circular resource flows. Overall, the proposed clustering approach enhances ecosystem connectivity across diverse industrial sectors, providing a pathway for the transition from linear to digitally enabled circular business models.
+C1 [Sharma, Janpriy] Malaviya Natl Inst Technol Jaipur, Dept Management Studies, Jaipur, India.
+   [Formentini, Marco; Apicella, Alfredo] Univ Trento, Dept Informat Engn & Comp Sci, Trento, Italy.
+   [Mezzetti, Nicola] Techneos, Trento, Italy.
+C3 National Institute of Technology (NIT System); Malaviya National
+   Institute of Technology Jaipur; University of Trento
+RP Formentini, M (corresponding author), Univ Trento, Dept Informat Engn & Comp Sci, Trento, Italy.
+EM marco.formentini@unitn.it
+FU Fondazione Cassa di Risparmio di Trento e Rovereto CARITRO [RS 2022/23,
+   CUP: E63C23000820002]
+FX This research was funded by Fondazione Cassa di Risparmio di Trento e
+   Rovereto CARITRO (R&S 2022/23, CUP: E63C23000820002)
+NR 109
+TC 0
+Z9 0
+U1 2
+U2 2
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0160-791X
+EI 1879-3274
+J9 TECHNOL SOC
+JI Technol. Soc.
+PD SEP
+PY 2026
+VL 88
+AR 103489
+DI 10.1016/j.techsoc.2026.103489
+EA AUG 2026
+PG 22
+WC Social Issues; Social Sciences, Interdisciplinary
+WE Social Science Citation Index (SSCI)
+SC Social Issues; Social Sciences - Other Topics
+GA ME8HK
+UT WOS:001840547200001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Zhan, YZ
+   Kumar, A
+   Papadopoulos, T
+   Choo, KKR
+AF Zhan, Yuanzhu
+   Kumar, Ajay
+   Papadopoulos, Thanos
+   Choo, Kim-Kwang Raymond
+TI Generative Artificial Intelligence and Digital Platforms: Emerging
+   Transformations, Tensions, and Research Directions
+SO IEEE TRANSACTIONS ON ENGINEERING MANAGEMENT
+LA English
+DT Article
+DE Artificial intelligence; Modeling; Design methodology; Affordances;
+   Investment; Ecosystems; Shape; Technological innovation; Dynamics;
+   Generative AI; Digital platforms; generative artificial intelligence
+   (GenAI); multidimensional framework; platform transformation; technology
+   adoption
+ID TECHNOLOGY; AI; FUTURE
+AB Generative artificial intelligence (GenAI) is rapidly transforming digital platforms. Unlike earlier AI technologies centered on prediction and classification, GenAI's creational capabilities, probabilistic outputs, and iterative learning dynamics reshape how value is created, captured, and governed within platform ecosystems. This editorial synthesizes insights from the special issue (SI) on "The Transformative Power of Generative AI for Digital Platforms," which received 38 submissions and published six articles spanning organizational, technological, strategic, behavioral, and societal perspectives. Drawing on the existing literature, the editorial develops a multidimensional framework that organizes the dimensions of GenAI-driven platform transformation: adoption and organizational embedding; creational affordances and innovation mechanisms; strategic and operational reconfiguration; human and behavioral responses; and governance, risk, and legitimacy. We further conceptualize the dimensions as a recursive generativity-governance cycle linking embedding, affordance actualization, platform reconfiguration, stakeholder responses, and governance feedback. The published articles are subsequently mapped onto this framework, highlighting their contributions to both literature and practice. The editorial concludes by outlining theoretical implications, managerial considerations, and directions for future research, offering a comprehensive understanding of GenAI as a sociotechnical force reconfiguring platform architectures, decision processes, human-AI interaction, and institutional environments.
+C1 [Zhan, Yuanzhu] Univ Birmingham, Birmingham Business Sch, Birmingham B15 2TT, England.
+   [Kumar, Ajay] EMLyon Business Sch, Lyon, France.
+   [Papadopoulos, Thanos] Univ Kent, Kent Business Sch, Canterbury CT2 7FS, England.
+   [Choo, Kim-Kwang Raymond] Univ Texas San Antonio, Dept Informat Syst & Cybersecur, San Antonio, TX USA.
+C3 University of Birmingham; emlyon business school; University of Kent;
+   University of Texas System; University of Texas at San Antonio
+RP Zhan, YZ (corresponding author), Univ Birmingham, Birmingham Business Sch, Birmingham B15 2TT, England.
+EM y.zhan@bham.ac.uk; akumar@em-lyon.com; a.papadopoulos@kent.ac.uk;
+   raymond.choo@utsa.edu
+RI Papadopoulos, Thanos/ABD-5724-2021; KUMAR, AJAY/KIC-8060-2024
+FU National Natural Science Foundation of China [72571143]
+FX This work was supported by the National Natural Science Foundation of
+   China under Grant 72571143.
+NR 38
+TC 0
+Z9 0
+U1 4
+U2 4
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 0018-9391
+EI 1558-0040
+J9 IEEE T ENG MANAGE
+JI IEEE Trans. Eng. Manage.
+PY 2026
+VL 73
+BP 4471
+EP 4481
+DI 10.1109/TEM.2026.3723706
+PG 11
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA PE2WF
+UT WOS:001893127900001
+OA Green Published
+DA 2026-10-31
+ER
+
+PT J
+AU Issa, M
+   Yang, OLV
+   Doeve, J
+   Arcot, S
+   Chang, AMD
+   Amara, S
+   Bhakta, SH
+   Baber, I
+   Shali, K
+   Dweik, Q
+   Hung, TKW
+AF Issa, Mirna
+   Yang, Olivia
+   Doeve, Jeffrey
+   Arcot, Shreya
+   Chang, Amanda
+   Amara, Shriya
+   Bhakta, Shiven Himanshu
+   Baber, Iman
+   Shali, Kawan
+   Dweik, Qaiss
+   Hung, Tony Kin Wai
+TI Development and Evaluation of a Human-in-the-Loop Data Curation Training
+   Program to Support a Digital Clinical Trial Platform: Descriptive
+   Feasibility Study
+SO JMIR FORMATIVE RESEARCH
+LA English
+DT Article
+DE clinical trials; undergraduate students; cancer; LookUpTrials; mobile
+   app
+AB Background: LookUpTrials is a clinician-facing digital platform designed to support point-of-care navigation of institution-specific oncology clinical trials, incorporating artificial intelligence-assisted summarization and search functionalities. While embedding curated trial knowledge tools in community oncology workflows is feasible, the human infrastructure required to sustain high-quality, up-to-date trial data over time remains underexplored. Objective: This study aimed to evaluate the feasibility of a structured training program embedding trainees within a super-vised human-in-the-loop workflow for oncology clinical trial data curation in support of the LookUpTrials digital platform. Methods: We conducted a descriptive feasibility evaluation of a cohort-based training and workflow model. A total of 10 undergraduate trainees curated publicly available trial information from institutional portals and ClinicalTrials.gov across 5 academic medical centers. Trial throughput and participant experiences were summarized descriptively. Results: Over 10 months, trainees curated 2503 oncology clinical trial entries across 5 institutions, with processing rates increasing over time. Participants reported that structured onboarding and peer support facilitated engagement with data curation workflows. Conclusions: Standardized human-in-the-loop workflows for clinical trial data stewardship can be implemented with individuals without prior clinical trials or informatics experience when supported by structured training and quality assurance. This study complements prior feasibility work on embedding trial knowledge tools in community oncology settings by focusing on the sustainability of the underlying content pipeline. Further evaluation is needed to assess scalability across institutions and durability over longer periods of platform maturation.
+C1 [Issa, Mirna; Arcot, Shreya; Bhakta, Shiven Himanshu] Univ Calif Los Angeles, Dept Ecol & Evolutionary Biol, Los Angeles, CA USA.
+   [Yang, Olivia; Chang, Amanda; Dweik, Qaiss] Univ Calif Los Angeles, Dept Microbiol Immunol & Mol Genet, Los Angeles, CA 90089 USA.
+   [Doeve, Jeffrey; Shali, Kawan] Univ Calif Los Angeles, Dept Chem & Biochem, Los Angeles, CA USA.
+   [Amara, Shriya] Univ Calif Los Angeles, Dept Neurosci, Los Angeles, CA USA.
+   [Baber, Iman] Univ Calif Los Angeles, Inst Soc & Genet, Los Angeles, CA USA.
+   [Hung, Tony Kin Wai] Hartford Healthcare Canc Inst, 85 Retreat Ave, Hartford, CT 06106 USA.
+C3 University of California System; University of California Los Angeles;
+   University of California System; University of California Los Angeles;
+   University of California System; University of California Los Angeles;
+   University of California System; University of California Los Angeles;
+   University of California System; University of California Los Angeles
+RP Hung, TKW (corresponding author), Hartford Healthcare Canc Inst, 85 Retreat Ave, Hartford, CT 06106 USA.
+EM Tony.Hung@hhchealth.org
+OI Bhakta, Shiven Himanshu/0009-0007-0345-9166
+FU Memorial Sloan Kettering Cancer Center [P30-CA008748]; Conquer
+   Cancer-Johnson & Johnson Innovative Medicine Career Development Award
+   [AWD00003905]
+FX This work was supported by the Memorial Sloan Kettering Cancer Center
+   support grant (P30-CA008748) and the 2024 Conquer Cancer-Johnson &
+   Johnson Innovative Medicine Career Development Award (AWD00003905) . The
+   LookUpTrials app has benefited from grant and fundingsupport, including
+   the sources listed earlier. The undergraduate student program described
+   in this manuscript did not receive direct financial support. TeamX
+   Health is a nonprofit organization and supported implementation of the
+   undergraduate program through the TeamX Health chapter at University of
+   California, Los Angeles. The funders had no role in the study design;
+   collection, analysis, and interpretation of data; writing of the
+   manuscript; or the decision to submit for publication.
+NR 22
+TC 1
+Z9 1
+U1 0
+U2 0
+PU JMIR PUBLICATIONS, INC
+PI TORONTO
+PA 130 QUEENS QUAY East, Unit 1100, TORONTO, ON M5A 0P6, CANADA
+EI 2561-326X
+J9 JMIR FORM RES
+JI JMIR Form. Res.
+PY 2026
+VL 10
+AR e81257
+DI 10.2196/81257
+PG 8
+WC Health Care Sciences & Services; Medical Informatics
+WE Emerging Sources Citation Index (ESCI)
+SC Health Care Sciences & Services; Medical Informatics
+GA HD1PE
+UT WOS:001751221500049
+PM 41880602
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pontrelli, V
+   Oliva, L
+   Rosa, A
+   Esposito, P
+AF Pontrelli, Vincenzo
+   Oliva, Lara
+   Rosa, Angelo
+   Esposito, Paolo
+TI AI-enabled digital platforms in benefit corporations: orchestrating ESG
+   integration and advancing the SDGs
+SO VINE JOURNAL OF INFORMATION AND KNOWLEDGE MANAGEMENT SYSTEMS
+LA English
+DT Article; Early Access
+DE Digital platform; SDGs; Benefit Corporation; Knowledge management;
+   Artificial intelligence; Stakeholder theory
+ID OPEN INNOVATION; SUSTAINABILITY; AFFORDANCE; SMES
+AB Purpose-This study aims to investigate how an Italian Benefit Corporation (BC) deploys an artificial intelligence (AI)-enabled digital platform to translate its common-benefit purpose into organisational practices and advance the Sustainable Development Goals (SDGs). Focusing on Everywhere SB, the paper examines how AI-enabled functionalities create technological affordances supporting knowledge processes, stakeholder coordination and the enactment of the BC's dual-purpose mission. Design/methodology/approach-A qualitative single-case study design was adopted. Data were collected through two semi-structured interviews with the CEO, direct observation during a seminar and workshops and secondary sources including press materials, the corporate website, the 2023 Impact Report and the Sustainability Report. Data triangulation and systematic qualitative analysis supported the credibility and analytical transferability of the findings. Findings-Results identify four interrelated mechanisms: analytical and personalisation affordances, matching and coordination affordances, knowledge-integration and co-creation affordances and governance and accountability mechanisms shaping their responsible actualisation. These mechanisms support employee wellbeing and knowledge generation; connect workers, firms and municipalities through territorial initiatives; and enable more continuous and data-informed stakeholder coordination. Their sustainability relevance remains contingent on privacy, autonomy, human oversight and accountability, with relevance to SDGs 3, 8 and 11. Originality/value-This study integrates stakeholder theory with a technological affordance perspective to explain how AI-enabled functionalities are translated into stakeholder-oriented organisational practices within a BC. It develops a mechanism-based explanation linking technological functionalities, affordances and actualisation, and shows how their combined actualisation can support a transition from bilateral stakeholder engagement towards more continuous, networked and data-informed stakeholder orchestration. Practical implications are provided for managers and policymakers.
+C1 [Pontrelli, Vincenzo] Gabriele dAnnunzio Univ Chieti & Pescara, Dept Econ, Pescara, Italy.
+   [Oliva, Lara] Univ Molise, Dept Biosci & Terr, Termoli, Italy.
+   [Rosa, Angelo] LUM Giuseppe Degennaro Univ, Dept Management Finance & Technol, Casamassima, Italy.
+   [Esposito, Paolo] Univ Naples Parthenope, Dept Business & Econ Studies, Naples, Italy.
+   [Esposito, Paolo] WSB Merito Univ Gdansk, Gdansk, Poland.
+C3 G d'Annunzio University of Chieti-Pescara; University of Molise;
+   Parthenope University Naples
+RP Pontrelli, V (corresponding author), Gabriele dAnnunzio Univ Chieti & Pescara, Dept Econ, Pescara, Italy.
+EM vincenzo.pontrelli@unich.it; lara.oliva@unimol.it; rosa@lum.it;
+   paolo.esposito@uniparthenope.it
+RI Rosa, Angelo/AAC-1679-2022
+OI Pontrelli, Vincenzo/0009-0004-5623-8808
+NR 89
+TC 0
+Z9 0
+U1 0
+U2 0
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 2059-5891
+EI 2059-5905
+J9 VINE J INF KNOWL MAN
+JI VINE J. INF. KNOWL. MANAG. SYST.
+PD 2026 SEP 28
+PY 2026
+DI 10.1108/VJIKMS-10-2025-0464
+EA SEP 2026
+PG 29
+WC Information Science & Library Science; Management
+WE Emerging Sources Citation Index (ESCI)
+SC Information Science & Library Science; Business & Economics
+GA OT6EU
+UT WOS:001885879000001
+DA 2026-10-31
+ER
+
+PT J
+AU Latos-Milkowska, M
+   Cardiell, L
+AF Latos-Milkowska, Monika
+   Cardiell, Lucas
+TI Digital platform workers, their right to decent remuneration, and
+   artificial intelligence - A European perspective
+SO EUROPEAN LABOUR LAW JOURNAL
+LA English
+DT Article
+DE Decent remuneration; platform workers; vulnerability; artificial
+   intelligence; collective agreements
+AB In this article, we examine working conditions of platform workers, with a particular focus on how their right to decent remuneration is protected. Through the lens of vulnerability, a universal human condition, we analyse how AI-empowered platforms pose risks to the right of decent remuneration in Europe. Our motivation is that these workers often face uncertainty and vulnerable pay conditions. Their vulnerability has recently intensified, particularly with the increased use of AI, where human oversight is often limited, invisible, or difficult to ensure. We analyse how AI-driven digital platforms such as Uber, Bolt, Delivery Hero, and Deliveroo organize work arrangements and how they may undermine working conditions. Our objective is to examine how this right is impacted as a core of economic justice, bringing insights from AI, labour law, and vulnerability. In this article, we identify three principal areas of vulnerability affecting platform workers' right to decent remuneration: (1) uncertainty and low remuneration levels; (2) a lack of transparency in the mechanisms determining remuneration; and (3) the risk of algorithmic errors, discrimination, and unequal treatment. Then we analyse the recent EU directives (Directive (EU) 2024/2831 on improving working conditions in platform work, Directive (EU) 2022/2041 on adequate minimum wages in the European Union, and Directive (EU) 2019/1152 on transparent and predictable working conditions), and examine the extent to which they respond to these vulnerabilities and highlight the areas in which legal protection remains insufficient.
+C1 [Latos-Milkowska, Monika] Kozminski Univ, Law, Warsaw, Poland.
+   [Cardiell, Lucas] European Univ Inst, Fiesole, Italy.
+C3 Kozminski University; European University Institute
+RP Latos-Milkowska, M (corresponding author), Kozminski Univ, Law, Warsaw, Poland.
+EM mlatos@kozminski.edu.pl
+NR 50
+TC 0
+Z9 0
+U1 1
+U2 1
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 2031-9525
+EI 2399-5556
+J9 EUR LABOUR LAW J
+JI Eur. Labour Law J.
+PD SEP
+PY 2026
+VL 17
+IS 3
+BP 318
+EP 330
+DI 10.1177/20319525261465736
+PG 13
+WC Law
+WE Emerging Sources Citation Index (ESCI)
+SC Government & Law
+GA OF9KG
+UT WOS:001876602400006
+DA 2026-10-31
+ER
+
+PT J
+AU Yang, J
+   Guo, JC
+   Gong, LL
+AF Yang, Jin
+   Guo, Jincheng
+   Gong, Lili
+TI Against Techno-Feudalism in Academia: Reclaiming Scholarly Autonomy in
+   the Age of AI
+SO IEEE TRANSACTIONS ON LEARNING TECHNOLOGIES
+LA English
+DT Article
+DE Artificial intelligence; Prediction algorithms; Production; Ethics;
+   Monopoly; Generative AI; Education; Technological innovation;
+   Measurement; Logic; Ethical discipline; generative artificial
+   intelligence (GenAI); scholarly autonomy; techno-feudalism
+AB Generative artificial intelligence, equipped with deep reasoning capabilities, is fundamentally reshaping academic research paradigms. Adopting the perspective of techno-feudalism, this study scrutinizes how digital platforms discipline and erode academic autonomy through mechanisms of data rent extraction, algorithmic behavioral steering, and entrenched path dependence. In response to this challenge, this article explores the potential foundations for maintaining the independence of human intelligence in an algorithmic age. We propose the concept of the "academic nomad" as an ideal subject archetype capable of navigating technology while maintaining a balance between human and machine intelligence. To reclaim academic autonomy, this research develops a synergistic framework for resistance encompassing macro-level institutional provision, meso-level transparent governance, and micro-level individual identity redemption. By establishing clear ethical boundaries for human-machine collaboration, ensuring equitable mechanisms for rights distribution, and enhancing the critical digital literacy of scholars, we aim to foster a new knowledge order grounded in technological negotiation rather than unilateral dependence.
+C1 [Yang, Jin; Guo, Jincheng] North East Normal Univ, Fac Educ, Changchun 130024, Peoples R China.
+   [Gong, Lili] Jilin Univ, Sch Publ Adm, Changchun 130024, Peoples R China.
+C3 Northeast Normal University - China; Jilin University
+RP Gong, LL (corresponding author), Jilin Univ, Sch Publ Adm, Changchun 130024, Peoples R China.
+EM yangj614@nenu.edu.cn; guojc@nenu.edu.cn; gll@jlu.edu.cn
+FU National Social Science Fund of China through the Education Science
+   (General Project): "Research on the Cultivation Mechanism of Aesthetic
+   Values in Adolescents in the Era of Digital Intelligence" [BLA250196]
+FX This work was supported by the National Social Science Fund of China
+   through the Education Science (General Project): "Research on the
+   Cultivation Mechanism of Aesthetic Values in Adolescents in the Era of
+   Digital Intelligence" under Grant BLA250196.
+NR 21
+TC 0
+Z9 0
+U1 17
+U2 23
+PU IEEE COMPUTER SOC
+PI LOS ALAMITOS
+PA 10662 LOS VAQUEROS CIRCLE, PO BOX 3014, LOS ALAMITOS, CA 90720-1314 USA
+SN 1939-1382
+J9 IEEE T LEARN TECHNOL
+JI IEEE Trans. Learn. Technol.
+PY 2026
+VL 19
+BP 249
+EP 254
+DI 10.1109/TLT.2026.3673243
+PG 6
+WC Computer Science, Interdisciplinary Applications; Education &
+   Educational Research
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Education & Educational Research
+GA GG5XM
+UT WOS:001735902000002
+DA 2026-10-31
+ER
+
+PT J
+AU Soltysova, Z
+   Nazarejova, J
+AF Soltysova, Zuzana
+   Nazarejova, Julia
+TI Transformation of the Sharing Economy in the Age of AI: Opportunities
+   and Ethical Challenges
+SO FUTURE INTERNET
+LA English
+DT Article
+DE sharing economy; artificial intelligence; sustainability; ethical
+   challenges
+AB The sharing economy has become a significant phenomenon of the modern economy in recent years, enabling more efficient use of resources through digital platforms. At the same time, the development of generative artificial intelligence (AI) has begun to reshape the functioning of these platforms. This article explores the intersection of sustainability and AI within sharing economy platforms, focusing on environmental, economic and social dimensions. The study adopts a conceptual and exploratory research design combining a literature review with a comparative case study analysis of selected sharing economy platforms, namely Airbnb and BlaBlaCar, complemented by an industrial platform example (Xometry). The analysis examines how generative AI can support sustainable consumption, operational efficiency, and user engagement while raising important ethical concerns related to data usage, trust, bias, and algorithmic governance. The findings suggest that AI integration can improve resource utilization, accessibility, and platform efficiency, but simultaneously introduces new ethical challenges related to transparency, data governance, and algorithmic decision-making. These results highlight the dual role of AI as both a driver of sustainability and a source of emerging ethical risks in digital platform ecosystems.
+C1 [Soltysova, Zuzana; Nazarejova, Julia] Tech Univ Kosice, Fac Mfg Technol, Bayerova 1, Presov 08001, Slovakia.
+C3 Technical University Kosice
+RP Soltysova, Z (corresponding author), Tech Univ Kosice, Fac Mfg Technol, Bayerova 1, Presov 08001, Slovakia.
+EM zuzana.soltysova@tuke.sk; julia.nazarejova@tuke.sk
+RI Soltysova, Zuzana/AAB-4198-2020; Nazarejová, Júlia/AGQ-3909-2022
+NR 44
+TC 0
+Z9 0
+U1 6
+U2 6
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 1999-5903
+J9 FUTURE INTERNET
+JI Future Internet
+PD MAY 19
+PY 2026
+VL 18
+IS 5
+AR 267
+DI 10.3390/fi18050267
+PG 20
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA IM4LZ
+UT WOS:001775156400001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Vowles, S
+   Ruthven, I
+   Saeghe, P
+AF Vowles, Sebastian
+   Ruthven, Ian
+   Saeghe, Pejman
+GP ACM
+TI The Content Authorship-Generation Continuum: A Framework for Classifying
+   AI-Mediated Content
+SO EXTENDED ABSTRACTS OF THE 2026 CHI CONFERENCE ON HUMAN FACTORS IN
+   COMPUTING SYSTEMS, CHI 2026
+LA English
+DT Proceedings Paper
+CT 2026 Conference on Human Factors in Computing Systems-CHI
+CY APR 13-17, 2026
+CL Barcelona, SPAIN
+SP Association for Computing Machinery, ACM SIGCHI
+DE Generative AI; Content moderation; AI authorship; Content governance;
+   Human-AI collaboration; Platform policy; Editorial control
+AB Generative artificial intelligence increasingly creates content at runtime across digital platforms, yet no systematic framework exists for classifying these systems based on content authorship (human versus AI) and generation timing (pre-deployment versus runtime). Platforms, developers, and policymakers lack shared terminology for governance and accountability. We propose the Content Authorship-Generation continuum, a domain-agnostic framework classifying digital experiences into five stages from full human authorship to full AI generation and curation. Organised around editorial control and creative agency principles, the continuum reveals authorship distinctions with direct implications for moderation, design, and transparency. This conceptual framework enables stage-appropriate moderation strategies, design patterns, and accountability models, demonstrating utility through analysis of practical implications for developers, platforms, policymakers, and users.
+C1 [Vowles, Sebastian; Ruthven, Ian] Univ Strathclyde, Comp & Informat Sci, Glasgow, Lanark, Scotland.
+   [Saeghe, Pejman] Univ Strathclyde, Dept Comp & Informat Sci, Glasgow, Lanark, Scotland.
+C3 University of Strathclyde; University of Strathclyde
+RP Vowles, S (corresponding author), Univ Strathclyde, Comp & Informat Sci, Glasgow, Lanark, Scotland.
+EM sebastian.vowles@strath.ac.uk; ian.ruthven@strath.ac.uk;
+   psaeghe@gmail.com
+NR 33
+TC 0
+Z9 0
+U1 0
+U2 0
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 979-8-4007-2281-3
+PY 2026
+DI 10.1145/3772363.3798565
+PG 7
+WC Computer Science, Cybernetics; Computer Science, Interdisciplinary
+   Applications; Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BA8DG
+UT WOS:001792737300326
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Kim, D
+   Kong, J
+AF Kim, Donggyu
+   Kong, Jungwon
+TI Front-end AI vs. Back-end AI: new framework for securing truth in
+   communication during the generative AI era
+SO FRONTIERS IN COMMUNICATION
+LA English
+DT Article
+DE truth; artificial intelligence; privacy; disinformation; communication;
+   ethics; algorithmic transparency; bias detection
+AB The proliferation of artificial intelligence (AI) in digital platforms has complicated the concept of truth in communication studies. The article presents the dichotomic framework of Front-end AI and Back-end AI to tackle the complexity of distinguishing truth. Front-end AI refers to AI technology used up-front, often as the face of a product or service, challenging the authenticity and truthfulness of content. In contrast, Back-end AI refers to AI technology used behind the scenes, which can generate misleading or biased content without disclosing its AI-generated nature. Addressing these challenges requires different approaches, such as verification and ethical guidelines for Front-end AI and algorithmic transparency, bias detection, and human oversight for Back-end AI.
+C1 [Kim, Donggyu] Univ Southern Calif, Annenberg Sch Commun & Journalism, Los Angeles, CA 90007 USA.
+   [Kong, Jungwon] Seoul Natl Univ, Technol Management Econ & Policy Program, Seoul, South Korea.
+C3 University of Southern California; Seoul National University (SNU)
+RP Kim, D (corresponding author), Univ Southern Calif, Annenberg Sch Commun & Journalism, Los Angeles, CA 90007 USA.
+EM donggyuk@usc.edu
+RI kong, jungwon/ACE-9874-2022
+NR 37
+TC 5
+Z9 5
+U1 4
+U2 41
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+EI 2297-900X
+J9 FRONT COMMUN
+JI Front. Commun.
+PD SEP 12
+PY 2023
+VL 8
+AR 1243474
+DI 10.3389/fcomm.2023.1243474
+PG 5
+WC Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Communication
+GA HK0I8
+UT WOS:001159273900001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Chen, YD
+   Wu, J
+AF Chen, Yudi
+   Wu, Jing
+TI How does generative AI impact the platforms' competition strategies? The
+   effects of human-AI interaction and human feedback
+SO ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE Generative AI; Independent value creation; Human-AI interaction quality;
+   Human feedback
+ID CHALLENGES
+AB Digital platforms invest in generative AI (GenAI) for users' value creation. This study distinguishes value co-creation (VCC) and independent value creation (IVC) models, focusing on IVC platform strategies. It innovatively incorporates GenAI's unique features, human-AI interaction quality (HIQ) and post-training based on human feedback (PTHF), into a two-period analytical model in a two-sided market. Employing factors in the AI Device Use Acceptance (AIDUA) model to measure user utility from HIQ and incorporating the effects of PTHF, we consider cross-side network externality and users' participation and analyze the competition between two IVC platforms (the incumbent and the entrant). Findings show the incumbent's GenAI investment is influenced by user expectancies and hedonic motivation; switching costs, PTHF, and the incumbent's investment benefit it but harm the entrant; higher HIQ in GenAI gives the platform an edge in entry accommodation. Our findings enhance understanding of GenAI-enabled IVC platforms.
+C1 [Chen, Yudi; Wu, Jing] Southwestern Univ Finance & Econ, 555 Liutai Ave, Chengdu 611130, Peoples R China.
+C3 Southwestern University of Finance & Economics - China
+RP Wu, J (corresponding author), Southwestern Univ Finance & Econ, 555 Liutai Ave, Chengdu 611130, Peoples R China.
+EM chenyd@smail.swufe.edu.cn; kaitlynwu@swufe.edu.cn
+RI Chen, Yudi/PMF-3597-2026
+FU Humanities and Social Science Fund of Ministry of Education of China
+   [20YJA630071]
+FX Humanities and Social Science Fund of Ministry of Education of China,
+   20YJA630071, Jing Wu
+NR 66
+TC 0
+Z9 0
+U1 25
+U2 36
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 1389-5753
+EI 1572-9362
+J9 ELECTRON COMMER RES
+JI Electron. Commer. Res.
+PD JUN
+PY 2026
+VL 26
+IS 3
+BP 2883
+EP 2911
+DI 10.1007/s10660-026-10105-8
+EA JAN 2026
+PG 29
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA KH5UK
+UT WOS:001705035000001
+DA 2026-10-31
+ER
+
+PT J
+AU Abu Backer, HG
+   El-Shaikh, AMA
+   Abuzaid, AIA
+AF Abu Backer, Hunida Gindil
+   El-Shaikh, Ayman Mohammed Abdelkader
+   Abuzaid, Amel Ibrahim Ahmed
+TI Artificial intelligence in news analysis: social and ethical
+   implications for media practice
+SO FRONTIERS IN COMMUNICATION
+LA English
+DT Article
+DE AI; ethical concerns; human oversight; news analysis; technological
+   determinism; technology and society
+ID AI
+AB Introduction This study examines artificial intelligence (AI) as a socio-technical phenomenon and explores its ethical and social implications for professional news analysis across selected MENA contexts.Methods A qualitative approach was adopted through interviews with 31 experts in news analysis and editorial management. The study investigated the use of AI in digital media production, its potential applications, and associated ethical considerations.Results The findings indicate that AI can enhance analytical processes by supporting text interpretation, theme identification, misinformation detection, and data-driven editorial decision-making. However, experts emphasized that automated content generation and summarization systems cannot fully replicate human interpretive journalism, which requires contextual understanding, cultural awareness, and narrative sensitivity. The results also reveal that traditional media organizations maintain stricter human-in-the-loop oversight standards than digital platforms when implementing AI technologies.Discussion The study highlights key ethical concerns, including transparency, bias, accountability, and public trust. It proposes a framework that positions AI as a supportive tool rather than an autonomous agent and emphasizes the importance of professional training, clear editorial policies, and culturally informed AI adoption strategies to ensure responsible integration in news analysis.
+C1 [Abu Backer, Hunida Gindil] Abu Dhabi Univ, Coll Arts & Sci Media Studies, Abu Dhabi, U Arab Emirates.
+   [El-Shaikh, Ayman Mohammed Abdelkader] Zarqa Univ, Fac Mass Commun, Zarqa, Jordan.
+   [Abuzaid, Amel Ibrahim Ahmed] Univ Khartoum, Coll Arts, Khartoum, Sudan.
+C3 Abu Dhabi University; Zarqa University; University of Khartoum
+RP Abu Backer, HG (corresponding author), Abu Dhabi Univ, Coll Arts & Sci Media Studies, Abu Dhabi, U Arab Emirates.
+EM hunida.ahmadoun@adu.ac.ae
+OI elshaikh, ayman/0009-0002-2537-7704
+NR 46
+TC 0
+Z9 0
+U1 3
+U2 3
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+EI 2297-900X
+J9 FRONT COMMUN
+JI Front. Commun.
+PD AUG 6
+PY 2026
+VL 11
+AR 1894103
+DI 10.3389/fcomm.2026.1894103
+PG 14
+WC Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Communication
+GA MY0WV
+UT WOS:001853622700001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Bostan, I
+AF Bostan, Ionel
+TI System level governance of generative AI risks in cross border
+   e-commerce supply chains
+SO DISCOVER COMPUTING
+LA English
+DT Review
+DE Generative AI; System-level governance; Digital platforms; AI risk;
+   Cross-border e-commerce; AI ethics; Platform governance; Sustainable AI;
+   PRISMA systematic review
+ID FAIRNESS; BIAS
+AB Generative artificial intelligence (GenAI) is increasingly embedded in cross-border e-commerce supply chains, where digital platforms support automated content generation, product recommendation, customer interaction, supplier evaluation, compliance automation, and sustainability reporting. While these applications create opportunities for efficiency and innovation, they also introduce ethical, governance, and sustainability risks that extend beyond individual algorithms or isolated organizational processes. This study conceptualizes system-level risk as risk that emerges and propagates across interconnected data pipelines, model architectures, platform functions, organizational actors, supply-chain relationships, and cross-jurisdictional regulatory environments. Drawing on a PRISMA 2020-based systematic literature review of 66 peer-reviewed and policy-relevant publications, the article develops a structured taxonomy of GenAI-related risks and an integrated conceptual governance framework for cross-border e-commerce supply chains. The review identifies five core risk domains: bias and fairness, privacy and data governance, misinformation and manipulation, accountability and liability, and environmental sustainability. The findings suggest that these risks often interact and reinforce one another across data, model, application, organizational, and regulatory layers, rather than operating as separate technical problems. The study further maps these risk domains to governance mechanisms discussed in the literature, including explainable AI, privacy-preserving and federated learning approaches, auditability mechanisms, human-in-the-loop oversight, regulatory alignment, and green AI strategies. However, the review further indicates that these mechanisms are supported by different levels of evidence and should be understood not as universally validated solutions, but as governance enablers. The proposed framework does not seek to replace existing AI governance models, but rather complements and extends them by focusing on GenAI risk propagation in cross-border platform ecosystems, where technical design, organizational responsibility, regulatory fragmentation, and sustainability obligations intersect. The article contributes to the literature by offering a system-level synthesis of GenAI governance risks and by outlining a diagnostic framework that may support researchers, platform operators, and policymakers in assessing and governing GenAI-enabled cross-border e-commerce infrastructures. The limitations of the study include its conceptual nature, its reliance on English-language indexed literature, and the absence of primary empirical validation.
+C1 [Bostan, Ionel] Stefan cel Mare Univ, 13 Univ, Suceava 720229, Romania.
+C3 Stefan cel Mare University of Suceava
+RP Bostan, I (corresponding author), Stefan cel Mare Univ, 13 Univ, Suceava 720229, Romania.
+EM ionel.bostan@fdsa.usv.ro
+RI BOSTAN, Ionel/H-9484-2012
+NR 66
+TC 0
+Z9 0
+U1 11
+U2 11
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 2948-2984
+EI 2948-2992
+J9 DISCOV COMPUT
+JI Discov. Comput.
+PD AUG 27
+PY 2026
+VL 29
+IS 1
+AR 576
+DI 10.1007/s10791-026-10509-y
+PG 23
+WC Computer Science, Information Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA NK6LF
+UT WOS:001862144900003
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Rathore, BS
+   Chaurasia, S
+AF Rathore, Bhawani Singh
+   Chaurasia, Sandeep
+TI Fine tuning large language models for hate speech detection in Hinglish
+   and code mixed custom dataset through a socially responsible approach
+   for safer digital platforms
+SO DISCOVER SUSTAINABILITY
+LA English
+DT Article
+DE Hate speech detection; Hinglish; Large language models; Fine-tuning;
+   Code-mixed language; Multilingual NLP
+AB This paper presents an extensive review and experimental framework for hate speech detection using large language models (LLMs). We explored traditional machine learning approaches and illustrated how state-of-the-art LLMs, such as BERT variants (DistilBERT and ModernBERT) and recent developments, such as DeepSeek R1, Llama 3, Gemma 3, Mistral, and Phi 3.5, enhance text classification performance. In this study, we evaluated the effectiveness of various large language models (LLMs) for Hindi-English code-mixed hate speech detection. We constructed a custom dataset using Reddit posts on social media, which were auto-labeled and subsequently verified and validated by expert annotators. LoRa adapters were used for model fine-tuning and in-domain performance evaluation of the model, with precision, recall, F1-score, and accuracy as metrics. To ensure a fair comparison, all the models were trained for the same number of epochs under the same training conditions. According to our findings, DeepSeek R1 outperformed larger general-purpose LLMs, such as Llama 3 and Gemma 3, with smaller margins. DeepSeek R1 surpassed the other models with the highest accuracy of 79 percent, demonstrating a better understanding of the complexity of code-mixed hate speech detection. These results indicate that lightweight, responsibly fine-tuned LLMs can strengthen moderation for multilingual, code-mixed communities without prohibitive computing costs. In practice, the approach offers a clear path towards safer, more inclusive platforms by pairing accuracy with bias-aware development and human oversight.
+C1 [Rathore, Bhawani Singh; Chaurasia, Sandeep] Manipal Univ Jaipur, Comp Scince & Engn, Jaipur 302012, Rajasthan, India.
+C3 Manipal University Jaipur
+RP Chaurasia, S (corresponding author), Manipal Univ Jaipur, Comp Scince & Engn, Jaipur 302012, Rajasthan, India.
+EM Bhawani.23fe30scs00002@muj.manipal.edu;
+   sandeep.chaurasia@jaipur.manipal.edu
+RI Chaurasia, Sandeep/AAE-5763-2022
+FU Manipal University Jaipur
+FX Open access funding provided by Manipal University Jaipur.
+NR 50
+TC 3
+Z9 3
+U1 1
+U2 1
+PU SPRINGERNATURE
+PI LONDON
+PA CAMPUS, 4 CRINAN ST, LONDON, N1 9XW, ENGLAND
+EI 2662-9984
+J9 DISCOV SUSTAIN
+JI Discov. Sustain.
+PD DEC 22
+PY 2025
+VL 6
+IS 1
+AR 1409
+DI 10.1007/s43621-025-02190-w
+PG 27
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Emerging Sources Citation Index (ESCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA AD2NB
+UT WOS:001645374700006
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Hamamra, B
+   Soleiman, N
+AF Hamamra, Bilal
+   Soleiman, Noor
+TI Ethical artificial intelligence in higher education under Israeli
+   occupation: a contextual framework for Palestinian universities
+SO ETHICS AND EDUCATION
+LA English
+DT Article
+DE Artificial intelligence ethics; higher education; Palestinian
+   universities; Israeli occupation; algorithmic governance; educational
+   justice
+ID AI ETHICS
+AB Artificial intelligence (AI) is embedded in higher education through learning analytics, automated assessment, academic integrity systems, and generative tools. While global AI ethics frameworks emphasize fairness, transparency, accountability, privacy, and human oversight, we argue that these principles cannot be applied as if ethical risk were evenly distributed across all educational contexts. Focusing on Palestinian universities, we examine how political restriction, infrastructural fragility, and dependence on externally developed digital platforms intensify vulnerabilities related to algorithmic bias, language and epistemic inequality, data privacy, surveillance, technostress, academic freedom, and professional autonomy. We show that decontextualized ethical universalism is inadequate for higher education systems shaped by precarity and constrained institutional capacity. In response, we propose a contextual ethical AI framework grounded in human primacy, rights-based data governance, linguistic inclusion, transparency, contestability, participatory oversight, and institutional accountability. By centering Palestinian higher education, we advance a justice-oriented approach to ethical AI governance in higher education.
+C1 [Hamamra, Bilal; Soleiman, Noor] Annajah Natl Univ, Dept English, POB 7, Nablus, West Bank, Palestine.
+C3 An Najah National University
+RP Hamamra, B (corresponding author), Annajah Natl Univ, Dept English, POB 7, Nablus, West Bank, Palestine.
+EM bilalhamamra@najah.edu
+RI Hamamra, Bilal/AAH-5515-2020
+NR 30
+TC 0
+Z9 0
+U1 10
+U2 10
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 1744-9642
+EI 1744-9650
+J9 ETHICS EDUC
+JI Ethics Educ.
+PD OCT 2
+PY 2026
+VL 21
+IS 4
+SI SI
+BP 694
+EP 715
+DI 10.1080/17449642.2026.2681566
+EA MAY 2026
+PG 22
+WC Education & Educational Research
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research
+GA QA1YQ
+UT WOS:001778317000001
+DA 2026-10-31
+ER
+
+PT C
+AU Yan, XY
+AF Yan, Xiaoyu
+BE Rauterberg, M
+TI AI as Ritual Co-director: Designing Algorithmic Etiquette for Digital
+   Ceremonies
+SO CULTURE AND COMPUTING, HCII 2026, PT II
+SE Lecture Notes in Computer Science
+LA English
+DT Proceedings Paper
+CT 28th International Conference on Human-Computer Interaction, HCII-HCII
+CY JUL 26-31, 2026
+CL Montreal, CANADA
+DE Human-AI collaboration; Digital rituals; Algorithmic etiquette; Ambient
+   interfaces; Trust and oversight; Research through design
+AB Digital and hybrid ceremonies rely on synchronized attention, culturally legitimate authority, and boundary-making between the sacred and the ordinary. Conventional digital platforms and general-purpose AI assistants prioritize responsiveness and task efficiency, creating risks of interruption, cultural mismatch, and overreliance in high-stakes ritual settings. We propose AI as Ritual Co-Director, a design approach that supports ceremonies through algorithmic etiquette: enforceable constraints over (i) role & authority, (ii) temporal choreography, and (iii) modality constraints. We implement a prototype ambient "ritual support device" (ESP32 + WS2812 LEDs + manual controls) with a two-stage control loop: etiquette authorization prior to LLM generation and mandatory human approval prior to actuation. The system uses Qwen via Alibaba Cloud Model Studio/DashScope for suggestion generation. We evaluate the system through two situated deployments: an ancestral memorial ceremony at a heritage-site shrine (N = 12) and a hybrid wedding rehearsal (N = 10). Participants rated legitimacy high and intrusiveness low; thematic analysis identifies hierarchical legitimation, rhythmic attunement via ambient cues, and sacred-boundary negotiation through explicit constraints. We conclude with design implications for etiquette-grounded generative AI in culturally sensitive collective settings.
+C1 [Yan, Xiaoyu] Xian Acad Fine Arts, Xian, Peoples R China.
+C3 Xi'an Academy of Fine Arts
+RP Yan, XY (corresponding author), Xian Acad Fine Arts, Xian, Peoples R China.
+EM xiao1yu21@outlook.com
+NR 48
+TC 0
+Z9 0
+U1 0
+U2 0
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 0302-9743
+EI 1611-3349
+BN 978-3-032-30072-0; 978-3-032-30073-7
+J9 LECT NOTES COMPUT SC
+PY 2026
+VL 16726
+BP 433
+EP 450
+DI 10.1007/978-3-032-30073-7_26
+PG 18
+WC Computer Science, Interdisciplinary Applications; Computer Science,
+   Software Engineering; Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BB2BB
+UT WOS:001869757800026
+DA 2026-10-31
+ER
+
+PT C
+AU Montebello, M
+   Azzopardi, K
+   Borg, G
+   Cini, K
+   Seychell, D
+   Camilleri, V
+AF Montebello, Matthew
+   Azzopardi, Keith
+   Borg, Gabriel
+   Cini, Karl
+   Seychell, Dylan
+   Camilleri, Vanessa
+BE Khalid, MS
+TI Leveraging Generative AI and Audio-Visual Cloning to Democratise Digital
+   Learning
+SO PROCEEDINGS OF THE 24TH EUROPEAN CONFERENCE ON E-LEARNING, ECEL 2025
+SE Proceedings on the European Conference of e-Learning
+LA English
+DT Proceedings Paper
+CT 24th European Conference on e-Learning-ECEL-Annual
+CY OCT 23-24, 2025
+CL Technical University of Denmark, Kongens Lyngby, DENMARK
+HO Technical University of Denmark
+DE Generative AI; Audio-visual cloning; Digital learning; Ethical AI
+AB This paper explores the transformative potential of Generative Artificial Intelligence (GenAI) and audio-visual cloning technologies in reshaping digital education, grounded in the ongoing project ACCLAIMED (Artificial Intelligence Content Cloning of Language-Agnostic Media for Education Democratisation). As education systems increasingly rely on digital platforms, the imperative to ensure accessibility, inclusion, and ethical integrity becomes more pronounced. ACCLAIMED introduces a novel triadic framework, namely, Course Generator, Guardrail, and AI-Renderer, to address e-learning challenges. The Course Generator collaborates with educators to produce comprehensive, pedagogically sound multilingual content. The Guardrail ensures human oversight, reinforcing societal norms, factual accuracy, and ethical alignment. The AI-Renderer transforms materials into realistic, human-like audio-visual formats, delivering engaging, culturally sensitive learning experiences. We discuss how ACCLAIMED advances the state-of-the-art by surpassing conventional AI tutors and adaptive learning systems through deeper pedagogical integration and ethical AI moderation. A key feature is its ability to deliver high-quality content across multiple languages, removing linguistic barriers and fostering educational equity especially for underserved or non-English-speaking populations. The paper also critically addresses broader issues: ethical concerns around AI-generated content, privacy and data protection (GDPR, EU AI Act), and digital sovereignty. Consideration is given to how such innovations can bridge or deepen the digital divide depending on their responsible and inclusive deployment. Ultimately, this paper calls for a reconceptualisation of digital learning, not merely as content delivery but as an inclusive, ethical, and adaptive ecosystem. It positions ACCLAIMED as a forward-looking blueprint for educational technologies prioritising innovation, equity, and societal impact.
+C1 [Montebello, Matthew; Azzopardi, Keith; Borg, Gabriel; Cini, Karl; Seychell, Dylan; Camilleri, Vanessa] Univ Malta, AI Dept, Fcaulty ICT, Msida, Malta.
+C3 University of Malta
+RP Montebello, M (corresponding author), Univ Malta, AI Dept, Fcaulty ICT, Msida, Malta.
+EM matthew.montebello@um.edu.mt
+NR 38
+TC 0
+Z9 0
+U1 0
+U2 0
+PU ACAD  CONFERENCES LTD
+PI NR READING
+PA CURTIS FARM, KIDMORE END, NR READING, RG4 9AY, ENGLAND
+SN 2048-8637
+BN 978-1-917204-66-8; 978-1-917204-67-5
+J9 PROC EUR CONF ELEARN
+PY 2025
+VL 24
+BP 485
+EP 493
+PG 9
+WC Computer Science, Interdisciplinary Applications; Education &
+   Educational Research; Education, Scientific Disciplines
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Computer Science; Education & Educational Research
+GA BA6VC
+UT WOS:001768022900059
+DA 2026-10-31
+ER
+
+PT J
+AU Shapiro, S
+   Lam, V
+AF Shapiro, Sidney
+   Lam, Vinh
+TI Understanding and Deobfuscating Textual Data: Managerial Insights and
+   Computational Challenges
+SO IEEE ENGINEERING MANAGEMENT REVIEW
+LA English
+DT Article
+DE Social networking (online); Business; Training; Filters; Data analysis;
+   Computational efficiency; Censorship; Accuracy; Search engines; Costs;
+   Algorithm complexity; computational challenges; computational
+   efficiency; content moderation; contextual understanding; data analysis;
+   deobfuscation; heuristic approaches; human-in-the-loop systems;
+   linguistic intuition; machine learning; natural language processing;
+   natural language processing (NLP) models; obfuscated words; parallel
+   processing; pattern recognition; social media; text analysis; Twitter;
+   YouTube
+AB This article addresses the business implications of deobfuscating textual data, emphasizing the costs and strategies managers must consider. Obfuscated words, often used to bypass content filters and avoid censorship, create significant challenges for employee and data monitoring, content moderation, and data analysis. While humans excel in this task due to their contextual understanding and pattern recognition abilities, machines face substantial computational hurdles, especially with the exponential growth of possible permutations needed to decode obfuscated words. This article outlines the computational challenges of analyzing corporate text and offers strategies to mitigate costs through heuristic approaches, prefiltering, parallel processing, and machine learning. Comparative analysis highlights humans' and machines' strengths and limitations in deobfuscating text, supported by a case study on analyzing tweets. The findings underscore the need for balanced approaches that combine computational efficiency with accuracy, which is crucial for improving content moderation and data analysis on digital platforms.
+C1 [Shapiro, Sidney; Lam, Vinh] Univ Lethbridge, Dhillon Sch Business, Lethbridge, AB T1K 3M4, Canada.
+C3 University of Lethbridge
+RP Shapiro, S (corresponding author), Univ Lethbridge, Dhillon Sch Business, Lethbridge, AB T1K 3M4, Canada.
+EM sidney.shapiro@uleth.ca
+OI Shapiro, Sidney/0000-0003-4193-1154
+NR 71
+TC 0
+Z9 0
+U1 0
+U2 1
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 0360-8581
+EI 1937-4178
+J9 IEEE ENG MANAG REV
+JI IEEE Eng. Manag. Rev.
+PD DEC
+PY 2025
+VL 53
+IS 6
+BP 204
+EP 220
+DI 10.1109/EMR.2025.3567192
+PG 17
+WC Engineering, Industrial; Management
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering; Business & Economics
+GA AA3CT
+UT WOS:001643383900004
+DA 2026-10-31
+ER
+
+PT J
+AU Cheah, CW
+AF Cheah, Chee Wei
+TI AI-Augmented Netnography: Ethical and Methodological Frameworks for
+   Responsible Digital Research
+SO INTERNATIONAL JOURNAL OF QUALITATIVE METHODS
+LA English
+DT Article
+DE netnography; AI-augmented netnography; research ethics; ethical AI
+   integration; algorithmic bias; human-AI collaboration
+AB The increasing integration of Artificial Intelligence (AI) in social sciences research is reshaping qualitative methodologies, particularly in those studies that employ the netnography method. Although AI provides improved data processing abilities, it also introduces ethical and methodological concerns about privacy, transparency, authenticity, and possible bias. This paper proposes ethical and methodological frameworks for AI-augmented netnography that prioritize responsible AI use without compromising the interpretive depth and cultural sensitivity foundational to traditional netnography. The frameworks address the complexities of informed consent, data minimization, bias mitigation, and accountability, providing a structured approach to balancing AI's efficiency with human-led analysis. Using a case study of online activism, this research illustrates the frameworks' practical application across diverse digital platforms, such as Twitter and Instagram. By combining AI-driven sentiment and pattern recognition with human interpretive oversight, the study captures cultural nuances essential to understanding online social movements. This dual approach highlights AI-augmented netnography's potential to deliver rigorous, ethically grounded insights into digital communities, promoting more nuanced and inclusive research outcomes. The study contributes to the evolving landscape of digital research by offering actionable, ethically robust frameworks applicable to a broad spectrum of qualitative studies, emphasizing socially responsible research practices in the digital age.
+C1 [Cheah, Chee Wei] Shenzhen MSU BIT Univ, Fac Econ, 1 Int Univ Pk Rd, Shenzhen 518172, Peoples R China.
+C3 Shenzhen MSU-BIT University
+RP Cheah, CW (corresponding author), Shenzhen MSU BIT Univ, Fac Econ, 1 Int Univ Pk Rd, Shenzhen 518172, Peoples R China.
+EM henrycheah@smbu.edu.cn
+RI Cheah, Chee Wei, Henry/AAY-9547-2020
+OI Cheah, Chee Wei, Henry/0000-0002-0007-3790
+FU Guangdong Province Innovation Research Grant [2023WTSCX108]
+FX The author disclosed receipt of the following financial support for the
+   research, authorship, and/or publication of this article: This research
+   is part of the Guangdong Province Innovation Research Grant(Project Code
+   2023WTSCX108).
+NR 27
+TC 8
+Z9 11
+U1 11
+U2 37
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 1609-4069
+J9 INT J QUAL METH
+JI Int. J. Qual. Meth.
+PD APR
+PY 2025
+VL 24
+AR 16094069251338910
+DI 10.1177/16094069251338910
+PG 11
+WC Social Sciences, Interdisciplinary
+WE Social Science Citation Index (SSCI)
+SC Social Sciences - Other Topics
+GA 2RD8Q
+UT WOS:001489340800001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Liu, Z
+   Qian, SY
+   Cao, SR
+   Shi, TY
+AF Liu, Zhuang
+   Qian, Shiyao
+   Cao, Shuirong
+   Shi, Tianyu
+TI Mitigating Age-Related Bias in Large Language Models: Strategies for
+   Responsible Artificial Intelligence Development
+SO INFORMS JOURNAL ON COMPUTING
+LA English
+DT Article
+DE large language models; FairLLM; age-related bias; responsible AI;
+   two-stage bias mitigation
+AB The increasing popularity of large language models (LLMs) in digital platforms elevates the urgency to address inherent biases, particularly age-related biases, which can significantly skew the model's fairness and performance. This paper introduces a novel two-stage bias mitigation approach utilizing LLM's empathy ability, reinforcement learning, and human-in-the-loop mechanisms to identify and correct age-related biases without altering model parameters. There are two modes for our bias mitigation strategy. Self-bias mitigation in the loop allows LLMs to self-assess and adjust their outputs autonomously, promoting inherent bias awareness and correction. Alternatively, cooperative bias mitigation in the loop leverages collaborative filtering among multiple LLMs to debate and mitigate biases through consensus. Furthermore, we introduce the empathetic perspective exchange strategy, which can further refine the answers by changing the perspective in the context information given to the LLM. In this way, more suitable responses applicable to different ages are generated. Our comprehensive evaluation across several data sets demonstrates that our trained model, FairLLM, significantly reduces age bias, outperforming existing techniques in fairness metrics. These findings underscore the effectiveness of our proposed framework in fostering the development of more equitable artificial intelligence systems, potentially benefiting a broader demographic spectrum by reducing digital ageism.
+C1 [Liu, Zhuang] Dongbei Univ Finance & Econ, Sch Fintech, Dalian 116025, Peoples R China.
+   [Qian, Shiyao; Shi, Tianyu] Univ Toronto, Dept Comp Sci, Toronto, ON M5S 1A1, Canada.
+   [Cao, Shuirong] Nanjing Univ, Sch Comp Sci, Nanjing 210023, Peoples R China.
+C3 Dongbei University of Finance & Economics; University of Toronto;
+   Nanjing University
+RP Shi, TY (corresponding author), Univ Toronto, Dept Comp Sci, Toronto, ON M5S 1A1, Canada.
+EM liuzhuang@dufe.edu.cn; shiyao.qian@mail.utoronto.ca;
+   shuirongcao@nju.edu.cn; ty.shi@mail.utoronto.ca
+RI Shi, Tianyu/JAZ-0928-2023; Nallanathan, Arumugam/HCH-9017-2022; Chang,
+   Liang/AAV-8402-2021; xiao, jianbiao/AAL-4913-2021; Liu,
+   Zhuang/S-1568-2016; Li, Sixu/GVS-8925-2022
+OI , ShiyaoQian/0009-0004-2876-1343; xiao, jianbiao/0000-0002-7535-4378;
+   Liu, Xiao/0009-0008-9756-7498; Liu, Zhuang/0000-0002-4695-6345; Liu,
+   Jiahao/0000-0002-7776-2439; Li, Sixu/0000-0002-9105-9299; 王,
+   旭/0009-0007-3958-3900; Liu, Qingsong/0000-0002-6689-6407
+FU National Natural Science Foundation of China [71971046, 72172029,
+   72403033, 72272028, 72442025]
+FX Funding: This work was supported by the National Natural Science
+   Foundation of China [Grants 71971046, 72172029, 72403033, 72272028, and
+   72442025] .
+NR 70
+TC 16
+Z9 17
+U1 19
+U2 44
+PU INFORMS
+PI CATONSVILLE
+PA 5521 RESEARCH PARK DR, SUITE 200, CATONSVILLE, MD 21228 USA
+SN 1091-9856
+EI 1526-5528
+J9 INFORMS J COMPUT
+JI INFORMS J. Comput.
+PD JUL-AUG
+PY 2026
+VL 38
+IS 4
+DI 10.1287/ijoc.2024.0645
+EA MAY 2025
+PG 23
+WC Computer Science, Interdisciplinary Applications; Operations Research &
+   Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Operations Research & Management Science
+GA NW3PS
+UT WOS:001494363300001
+DA 2026-10-31
+ER
+
+PT J
+AU Ellis, JR
+AF Ellis, Justin R.
+TI Digiqueer criminology and the new LGBTQ plus visibility
+SO CRIME MEDIA CULTURE
+LA English
+DT Article
+DE Digiqueer criminology; LGBTQ plus; misinformation; disinformation;
+   generative AI; criminalisation; geopolitics
+ID GAY
+AB This article examines the technosocial drivers of partisanship over LGBTQ+ sexual politics. In liberal democracies, disclosure of non-heterosexual identity has grown, and same-sex marriage has been enacted in a growing number of jurisdictions. At the same time, LGBTQ+ people in many jurisdictions are experiencing renewed censure and criminalisation. This new LGBTQ+ visibility is defined by a contradictory connectivity between technology, queer identity, and justice. Contradictory connectivity provides safe online spaces to explore sexual identity, but which are encompassed by ambivalent human and algorithmic decision-making that can repackage LGBTQ+ stereotypes to old and new audiences. The global reach of the convergence of stereotypical media framing with algorithmic discrimination has produced complex, anti-LGBTQ+ threats from a loose coalition of previously disparate, revanchist ideologies who take a very narrow, 'traditional' view of family, sex, procreation, and gender. Creators of this misinformation can amplify its reach through light-touch digital platform moderation under the auspices of unqualified freedom of speech. It is at this intersection that LGBTQ+ identity has become ensnared in the attack on democracy through incoherent and destabilising messaging. Big tech's experiment with generative artificial intelligence is set to further amplify anti-LGBTQ+ misinformation. Digiqueer criminology seeks to deepen understanding of this relationship between digital knowledge, justice for LGBTQ+ people, and geopolitics.
+C1 [Ellis, Justin R.] Univ Newcastle UON, Newcastle, Australia.
+C3 University of Newcastle
+RP Ellis, JR (corresponding author), Univ Newcastle UON, Newcastle Sch Law & Justice, Criminol, 409 Hunter St, Newcastle, NSW 2300, Australia.
+EM justin.ellis@newcastle.edu.au
+RI Ellis, Justin/X-2601-2019
+OI Ellis, Justin/0000-0002-6438-7633
+NR 102
+TC 5
+Z9 5
+U1 2
+U2 9
+PU SAGE PUBLICATIONS LTD
+PI LONDON
+PA 1 OLIVERS YARD, 55 CITY ROAD, LONDON EC1Y 1SP, ENGLAND
+SN 1741-6590
+EI 1741-6604
+J9 CRIME MEDIA CULT
+JI Crime Media Cult.
+PD OCT
+PY 2025
+VL 21
+IS 4
+SI SI
+BP 490
+EP 507
+DI 10.1177/17416590251345748
+EA JUN 2025
+PG 18
+WC Criminology & Penology; Sociology
+WE Social Science Citation Index (SSCI)
+SC Criminology & Penology; Sociology
+GA 8EC1B
+UT WOS:001511394900001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Sebastian, J
+   Vakeel, KA
+   Manikonda, L
+   Ravichandran, T
+AF Sebastian, Joseph
+   Vakeel, Khadija Ali
+   Manikonda, Lydia
+   Ravichandran, T.
+BE Taneja, H
+   Garimella, K
+   Zhang, Y
+   Sun, J
+   Ognyanova, K
+   Weber, M
+TI Navigating Privacy and Engagement in the Digital Age
+SO COMPANION PUBLICATION OF THE 17TH ACM WEB SCIENCE CONFERENCE 2025,
+   WEBSCI COMPANION 2025
+LA English
+DT Proceedings Paper
+CT 17th Web Science Conference-WEBSCI-Annual
+CY MAY 20-23, 2025
+CL New Brunswick, NJ
+SP Association for Computing Machinery
+DE Human-AI Interaction; Customer Experience; Privacy; Cognitive
+   Absorption; Information Sharing
+AB Companies are increasingly adopting digital platforms such as AI chatbots and social media to enhance customer experience. However, AI-driven assistants, often with unclear privacy safeguards, are collecting and processing large volumes of personal data. Understanding how human versus AI-based online platforms shape users' privacy concerns and cognitive absorption is crucial to explaining differences in information sharing behavior. This study addresses this gap by conducting a quantitative analysis on the responses collected via a between-study experiment with users who use online web applications that was launched as a Prolific survey. Through applying privacy and flow theories, we analyze the survey results by considering both numerical and textual responses and using machine learning methods for analysis. Findings reveal that users tend to share more and diverse types of information more freely with AI than with other humans. Even when individuals have privacy concerns, they tend to share more information in the human-AI setting rather than a human-human setting.
+C1 [Sebastian, Joseph; Manikonda, Lydia; Ravichandran, T.] Rensselaer Polytech Inst, Troy, NY 12181 USA.
+   [Vakeel, Khadija Ali] Depaul Univ, Chicago, IL USA.
+C3 Rensselaer Polytechnic Institute; DePaul University
+RP Manikonda, L (corresponding author), Rensselaer Polytech Inst, Troy, NY 12181 USA.
+EM sebasj2@rpi.edu; khadija.vakeel@depaul.com; manikl@rpi.edu;
+   ravit@rpi.edu
+RI Vakeel, Khadija/JCN-9354-2023
+NR 10
+TC 0
+Z9 0
+U1 1
+U2 1
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 979-8-4007-1535-8
+PY 2025
+BP 30
+EP 33
+DI 10.1145/3720554.3735863
+PG 4
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Interdisciplinary Applications; Social
+   Sciences, Interdisciplinary
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Computer Science; Social Sciences - Other Topics
+GA BZ4CT
+UT WOS:001576465500006
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Lee, J
+AF Lee, Juriae
+TI Human-in-the-Loop AI Feedback in Interpreter Training: An ASR-Based
+   Platform Analysis of Instructor Annotations, Comment Functions, and
+   System Constraints
+SO APPLIED SCIENCES-BASEL
+LA English
+DT Article
+DE human-in-the-loop AI; AI-assisted feedback; automatic speech
+   recognition; e-learning; computer-assisted interpreter training;
+   instructor annotation; feedback taxonomy; learning analytics;
+   interpreter training
+AB The use of AI-assisted feedback systems has steadily increased in higher education, yet there has been limited research as to which components of expert feedback can be supported by AI and which require continued human judgment. This issue is particularly important in professional training domains where feedback must rely upon contextual interpretation, source-output comparison, and domain expertise. Accordingly, this study analyzes instructor-generated feedback in TalkTrack, an automatic speech recognition (ASR)-supported digital platform for interpreter training, as a basis for human-in-the-loop AI feedback design. The dataset consists of 44 Korean-Japanese, Japanese-Korean, and Chinese-Korean interpreting performances produced by 12 graduate students and includes 931 feedback tags and 756 substantive qualitative comments manually assigned by 10 instructors. The categories most frequently assigned were expression and translation-error feedback, while corrective feedback was the dominant instructional function. Further, feedback behavior varied substantially by instructor and feedback category, indicating that different types of feedback require different levels of human intervention and system support. Accordingly, this study proposes a human-in-the-loop feedback architecture employing ASR and large language models to support detection, organization, retrieval, and suggestion generation, while instructors retain responsibility for source-text fidelity, discourse coherence, pedagogical judgment, and final feedback validation, from which this study proposes empirical design requirements for scalable AI-supported feedback systems in professional e-learning environments.
+C1 [Lee, Juriae] Ewha Womans Univ, Grad Sch Translat & Interpretat, Seoul 03760, South Korea.
+C3 Ewha Womans University
+RP Lee, J (corresponding author), Ewha Womans Univ, Grad Sch Translat & Interpretat, Seoul 03760, South Korea.
+EM julietlee@ewha.ac.kr
+FU National Research Foundation of Korea [NRF-2021S1A5A2A03062819];
+   Ministry of Education of the Republic of Korea
+FX This work was supported by the Ministry of Education of the Republic of
+   Korea and the National Research Foundation of Korea
+   (NRF-2021S1A5A2A03062819).
+NR 47
+TC 0
+Z9 0
+U1 2
+U2 2
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2076-3417
+J9 APPL SCI-BASEL
+JI Appl. Sci.-Basel
+PD JUL 15
+PY 2026
+VL 16
+IS 14
+AR 7086
+DI 10.3390/app16147086
+PG 22
+WC Chemistry, Multidisciplinary; Engineering, Multidisciplinary; Materials
+   Science, Multidisciplinary; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Chemistry; Engineering; Materials Science; Physics
+GA LR5HP
+UT WOS:001831513400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ma, XM
+   Lin, JX
+AF Ma, Xiumei
+   Lin, Junxi
+TI From Appraisal to Action: The Associations Between Frontline Employees'
+   Challenge and Hindrance Appraisals of AI-Related Work Uncertainty and
+   Service Innovation
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE challenge appraisal; hindrance appraisal; service innovation behavior;
+   work engagement; emotional exhaustion; human-AI collaboration
+ID FIT INDEXES; JOB DEMANDS; RESOURCES; ENGAGEMENT; BEHAVIOR; CONSERVATION;
+   VARIANCE; PERCEPTIONS; VALIDITY; REALITY
+AB The widespread application of artificial intelligence (AI) in electronic commerce platforms has profoundly reshaped frontline employees' service patterns, psychological experiences, and innovation behaviors. This is especially salient in electronic commerce, where AI systems have made human-AI collaboration a defining feature of frontline service work on digital platforms. Existing research has predominantly focused on either the positive or negative effects of AI, failing to fully explain how employees' cognitive appraisals of AI technology influence their service innovation behavior through distinct psychological pathways. To address this research gap, this study integrates the transactional theory of stress and the conservation of resources theory into a dual-path model, investigating how challenge appraisal and hindrance appraisal of AI-related work uncertainty respectively are associated with service innovation behavior through two mediating pathways: work engagement and emotional exhaustion. Using partial least squares structural equation modeling (PLS-SEM) to analyze 317 valid responses collected from frontline employees on electronic commerce platforms in China, the results indicate that challenge appraisal is positively associated with service innovation behavior, with work engagement serving as a significant mediator; conversely, hindrance appraisal is negatively associated with service innovation behavior, with emotional exhaustion acting as a significant mediator. This study provides an integrated perspective on the differentiated pathways through which employees' cognitive appraisals of AI-related work uncertainty are linked to innovation behavior, articulating a complete explanatory chain from cognitive appraisal to psychological resources to behavioral outcomes. The findings offer practical implications for employees, organizations, and governments to foster service innovation in human-AI collaborative environments in electronic commerce platforms.
+C1 [Ma, Xiumei; Lin, Junxi] Sichuan Univ, Sch Publ Adm, Chengdu 610065, Peoples R China.
+C3 Sichuan University
+RP Ma, XM (corresponding author), Sichuan Univ, Sch Publ Adm, Chengdu 610065, Peoples R China.
+EM xiumei.ma@scu.edu.cn; 15244811942@163.com
+FU National Natural Science Foundation of China [72401211]
+FX This study was funded by the National Natural Science Foundation of
+   China (No. 72401211).
+NR 79
+TC 0
+Z9 0
+U1 13
+U2 13
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD AUG 3
+PY 2026
+VL 21
+IS 8
+AR 250
+DI 10.3390/jtaer21080250
+PG 23
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NG1YL
+UT WOS:001859130400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ayeni, OB
+   Musinguzi-Karamukyo, I
+   Onibalusi, OT
+   Omigbodun, OM
+AF Ayeni, Oluwaseyi B.
+   Musinguzi-Karamukyo, Isabella
+   Onibalusi, Oluwakemi T.
+   Omigbodun, Oluwajuwon M.
+TI AI in Everyday Life: How Algorithmic Systems Shape Social Relations,
+   Opportunity, and Public Trust
+SO SOCIETIES
+LA English
+DT Article
+DE algorithmic decision-making; automated judgement; social inequality;
+   datafied citizenship; classification and visibility; procedural justice;
+   public trust
+AB Artificial intelligence is often framed as a neutral technical tool that enhances efficiency and consistency in institutional decision-making. This article challenges that framing by showing that automated systems now operate as social and institutional actors that reshape recognition, opportunity, and public trust in everyday life. Focusing on employment screening, welfare administration, and digital platforms, the study examines how algorithmic systems mediate social relations and reorganise how individuals are evaluated, classified, and legitimised. Drawing on regulatory and policy materials, platform governance documents, technical disclosures, and composite vignettes synthesised from publicly documented evidence, the article analyses how automated judgement acquires institutional authority. It advances three core contributions. First, it develops a sociological framework explaining how delegated authority, automated classification, and procedural opacity transform institutional power and individual standing. Second, it demonstrates a dual logic of inequality: automated systems both reproduce historical disadvantage through patterned data and generate new forms of exclusion through data abstraction and optimisation practices that detach individuals from familiar legal, social, and moral categories. Third, it shows that automation destabilises procedural justice by eroding relational recognition, producing trust deficits that cannot be resolved through technical fairness or explainability alone. The findings reveal that automated systems do not merely support institutional decisions; they redefine how institutions perceive individuals and how individuals interpret institutional legitimacy. The article concludes by outlining governance reforms aimed at restoring intelligibility, accountability, inclusion, and trust in an era where automated judgement increasingly structures social opportunity and public authority.
+C1 [Ayeni, Oluwaseyi B.] Univ Buckingham, Dept Law, Hunter St, Buckingham MK18 1EG, England.
+   [Musinguzi-Karamukyo, Isabella] Imperial Coll London, Imperial Coll Business Sch, Dept Management & Entrepreneurship, London SW7 2AZ, England.
+   [Onibalusi, Oluwakemi T.] Univ Strathclyde, Sch Humanities & Social Sci, Dept Govt & Publ Policy, Glasgow G1 1XQ, Scotland.
+   [Omigbodun, Oluwajuwon M.] Afe Babalola Univ, Dept Law, Ado Ekiti 362101, Nigeria.
+C3 University of Buckingham; Imperial College London; University of
+   Strathclyde
+RP Ayeni, OB (corresponding author), Univ Buckingham, Dept Law, Hunter St, Buckingham MK18 1EG, England.
+EM 1103117@buckingham.ac.uk; musinguzikaramukyoisabella@gmail.com;
+   oluwakemionibalusi@gmail.com; omigbodun.juwon@gmail.com
+RI Ayeni, Oluwaseyi/QIV-7072-2026
+NR 30
+TC 0
+Z9 2
+U1 8
+U2 10
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2075-4698
+J9 SOCIETIES
+JI Societies
+PD FEB 12
+PY 2026
+VL 16
+IS 2
+AR 59
+DI 10.3390/soc16020059
+PG 30
+WC Sociology
+WE Emerging Sources Citation Index (ESCI)
+SC Sociology
+GA EH4FI
+UT WOS:001701149700001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Guedes, TSD
+   Rupprecht, P
+   Rodenas, I
+AF Stingl de Vasconcelos Guedes, Tilia
+   Rupprecht, Patrick
+   Rodenas, Isabel
+TI Managing generative AI as organizational change: evidence from a
+   multi-institutional study in education
+SO JOURNAL OF ORGANIZATIONAL CHANGE MANAGEMENT
+LA English
+DT Article
+DE Generative AI; Education; Human-AI interaction; Competencies;
+   Organizational change
+AB PurposeThis paper presents findings from a 1.5-year multi-institutional study on the integration of Generative Artificial Intelligence (GenAI) into educational institutions under the Vienna Chamber of Commerce and Industry (WKW). Grounded in Luhmann's social systems theory, the study conceptualizes GenAI integration as a challenge of organizational programming, requiring a shift from conditional (rule-based) to purposive (goal-oriented) approaches that accommodate technological uncertainty while fostering competency development. With the rapid rise of GenAI, educational institutions are facing a major organizational change that challenges established structures and routines and requires purposeful adaptation.Design/methodology/approachA mixed-methods design was applied across four institutions spanning secondary, vocational, tertiary, and adult education. The empirical study combined a large-scale learner survey (n = 1,577), educator focus groups (n = 23), and controlled experiments (n = 47) comparing student teams with and without access to GenAI.FindingsSix critical success factors were identified. Beyond technical skills, outcomes depended on: (1) clear communication and role definition, (2) shared responsibility and team cohesion, (3) prior GenAI experience, (4) critical reflection on AI-generated content, (5) intrinsic motivation, and (6) capacity for innovative thinking. Strong teamwork yielded superior results regardless of AI use; unstructured AI adoption consistently weakened outcomes. Findings informed the establishment of a KI-Info-Hub, a centralized digital platform providing educators with access to training materials and evidence-based practices.Originality/valueThis study offers one of the first comprehensive, practice-based evaluations of GenAI in German-speaking vocational and higher education and provides actionable strategies for competency-oriented, human-centered GenAI integration.
+C1 [Stingl de Vasconcelos Guedes, Tilia; Rupprecht, Patrick; Rodenas, Isabel] FHWien WKW, Dept Digital Econ, Vienna, Austria.
+   [Stingl de Vasconcelos Guedes, Tilia] Kazimieras Simonavicius Univ, NSI Next Soc Inst, Vilnius, Lithuania.
+C3 Kazimieras Simonavicius University
+RP Guedes, TSD (corresponding author), FHWien WKW, Dept Digital Econ, Vienna, Austria.; Guedes, TSD (corresponding author), Kazimieras Simonavicius Univ, NSI Next Soc Inst, Vilnius, Lithuania.
+EM tilia1@yahoo.com; patrick.rupprecht@fh-wien.ac.at;
+   isabel.rodenas@fh-wien.ac.at
+NR 23
+TC 3
+Z9 3
+U1 16
+U2 16
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0953-4814
+EI 1758-7816
+J9 J ORGAN CHANGE MANAG
+JI J. Organ. Chang. Manage.
+PD OCT 21
+PY 2026
+VL 39
+IS 6
+SI SI
+BP 1235
+EP 1250
+DI 10.1108/JOCM-01-2026-0095
+EA MAY 2026
+PG 16
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA PY4XG
+UT WOS:001759522300001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Ursavas, ÖF
+   Gurcan, F
+   Durak, HY
+   Yalçin, Y
+   Soylu, A
+AF Ursavas, Omer Faruk
+   Gurcan, Fatih
+   Durak, Hatice Yildiz
+   Yalcin, Yasin
+   Soylu, Ahmet
+TI From E-learning to generative AI: Perspectives on technology acceptance
+   and human behavior in education
+SO COMPUTERS IN HUMAN BEHAVIOR REPORTS
+LA English
+DT Article
+DE Technology acceptance; Human behavior; Human-AI interaction; Topic
+   modeling; BERTopic; Immersive learning technologies
+ID USER ACCEPTANCE; INFORMATION-TECHNOLOGY; MODEL; METAANALYSIS; ADOPTION;
+   CONTEXT; PRESERVICE
+AB This study systematically maps the intellectual structure and thematic evolution of technology acceptance research in education, with a specific focus on how human behavior is represented in technology-mediated learning contexts. Using BERTopic, a neural embedding-based topic modeling approach, we analyzed 4788 journal articles and review papers indexed in Scopus between 1981 and 2025. The analysis identified 42 distinct research topics, which were further examined through contextual taxonomies, topic similarity analysis, hierarchical clustering, and temporal trend analysis. The findings show that technology acceptance research in education has historically concentrated on digital learning environments, particularly e-learning, mobile learning, and learning management systems. However, temporal analyses indicate a relative stabilization in these domains, characterized by a gradual recalibration of their proportional representation within the scholarly literature in recent years. In contrast, emerging topics such as generative artificial intelligence, AI chatbots, ChatGPT, metaverse, and immersive learning technologies exhibit strong upward trends, indicating a clear shift from platform-oriented acceptance toward interaction with intelligent and adaptive systems. From a human behavior perspective, the distinct clustering of AI-related topics suggests that scholarly attention toward their acceptance dynamics is evolving differently than traditional digital platforms. The results indicate that contemporary technology acceptance increasingly involves behavioral and psychological dimensions such as trust formation, ethical judgment, perceived agency, transparency, and experiential engagement, which extend beyond the explanatory scope of classical acceptance constructs such as perceived usefulness and perceived ease of use. By providing a large-scale, data-driven mapping of technology acceptance research in education, this study contributes to the literature on human behavior and human-technology interaction by clarifying how acceptance-related themes have evolved in response to generative AI and immersive learning environments. The findings offer a conceptual roadmap for future research aimed at understanding and modeling human behavior in AI-mediated educational settings.
+C1 [Ursavas, Omer Faruk] Karadeniz Tech Univ, Dept Comp Sci, Trabzon, Turkiye.
+   [Gurcan, Fatih] Karadeniz Tech Univ, Dept Management Informat Syst, Trabzon, Turkiye.
+   [Durak, Hatice Yildiz] Necmettin Erbakan Univ, Dept Educ Sci, Instructional Technol, Konya, Turkiye.
+   [Yalcin, Yasin] Recep Tayyip Erdogan Univ, Dept Comp Engn, Rize, Turkiye.
+   [Soylu, Ahmet] Univ Oslo, Dept Informat, Oslo, Norway.
+C3 Karadeniz Technical University; Karadeniz Technical University;
+   Necmettin Erbakan University; Recep Tayyip Erdogan University;
+   University of Oslo
+RP Soylu, A (corresponding author), Univ Oslo, Dept Informat, Oslo, Norway.
+EM ursavas@ktu.edu.tr; fgurcan@ktu.edu.tr;
+   hatice.yildizdurak@erbakan.edu.tr; yasin.yalcin@erdogan.edu.tr;
+   ahmets@ifi.uio.no
+RI YILDIZ DURAK, Hatice/C-3233-2014; Yalçın, Yasin/Z-2102-2018; Ursavaş,
+   Ömer/OZE-8478-2025; GURCAN, Fatih/AAJ-7503-2021; Soylu,
+   Ahmet/D-9960-2011
+NR 70
+TC 0
+Z9 0
+U1 38
+U2 38
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2451-9588
+J9 COMPUT HUM BEHAV REP
+JI Comput. Hum. Behav. Rep.
+PD MAY
+PY 2026
+VL 22
+AR 101117
+DI 10.1016/j.chbr.2026.101117
+EA MAY 2026
+PG 17
+WC Psychology, Multidisciplinary; Psychology, Experimental
+WE Emerging Sources Citation Index (ESCI)
+SC Psychology
+GA IX1UE
+UT WOS:001782443600001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Albalawi, OH
+AF Albalawi, Omar H.
+TI Smart Innovation Hub: An AI-Enabled Information System for
+   Challenge-Based Innovation and Capstone Project Matching in Higher
+   Education
+SO INFORMATION
+LA English
+DT Article
+DE AI-driven innovation; information systems; artificial intelligence in
+   education; digital transformation; innovation and entrepreneurship
+   education; project-based learning
+ID DESIGN SCIENCE RESEARCH; METHODOLOGY
+AB Artificial intelligence (AI) and digital platforms are increasingly influencing how universities manage experiential learning, interdisciplinary collaboration, and innovation-oriented educational activities. Challenge-based capstone and graduation projects play an important role in this context because they connect technical learning with teamwork, stakeholder engagement, project management, and applied innovation. However, many universities still rely on fragmented and highly manual coordination processes, which can limit scalability, transparency, and effective alignment between project requirements and participant capabilities. This study presents Smart Innovation Hub, an AI-enabled information system developed to support challenge-based innovation and capstone-project coordination in higher education. The platform brings together challenge intake, participant profiling, AI-supported recommendations, mentor coordination, workflow governance, and human review within a shared educational innovation environment. The system operationalizes an Innovation Bridge ecosystem model that connects students, faculty mentors, research centers, and external partners through a data-supported coordination framework. A Design Science Research (DSR) methodology guided the development and pilot evaluation of the platform within a public university environment. The pilot evaluation relied on several evidence sources, including platform logs, coordinator records, stakeholder surveys, milestone documentation, and partner feedback collected during implementation activities. Early pilot observations suggested an approximate 60% reduction in average team-formation cycle time, together with positive stakeholder perceptions regarding workflow usability and recommendation quality. These findings should be interpreted as preliminary implementation indicators within a single-institution pilot environment. The study contributes an AI-enabled educational innovation ecosystem architecture, a hybrid semantic-structured recommendation framework for challenge-based coordination, and a structured workflow model that integrates explainability and human oversight into educational innovation management. The findings further suggest that AI-enabled information systems may improve the transparency and coordination of challenge-based innovation workflows while preserving institutional governance and human decision-making.
+C1 [Albalawi, Omar H.] Univ Tabuk, Fac Engn, Dept Ind Engn, Tabuk 47512, Saudi Arabia.
+   [Albalawi, Omar H.] Univ Tabuk, Innovat & Entrepreneurship Ctr, Tabuk 71491, Saudi Arabia.
+C3 University of Tabuk; University of Tabuk
+RP Albalawi, OH (corresponding author), Univ Tabuk, Fac Engn, Dept Ind Engn, Tabuk 47512, Saudi Arabia.; Albalawi, OH (corresponding author), Univ Tabuk, Innovat & Entrepreneurship Ctr, Tabuk 71491, Saudi Arabia.
+EM oalbalawi@ut.edu.sa
+RI Albalawi, Omar/HSF-0808-2023
+FX This research received no external funding.
+NR 33
+TC 0
+Z9 0
+U1 3
+U2 3
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2078-2489
+J9 INFORMATION
+JI Information
+PD JUN 12
+PY 2026
+VL 17
+IS 6
+AR 588
+DI 10.3390/info17060588
+PG 39
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA KA6LL
+UT WOS:001802432100001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Emmanouilidis, C
+   Pistofidis, P
+   Bertoncelj, L
+   Katsouros, V
+   Fournaris, A
+   Koulamas, C
+   Ruiz-Carcel, C
+AF Emmanouilidis, Christos
+   Pistofidis, Petros
+   Bertoncelj, Luka
+   Katsouros, Vassilis
+   Fournaris, Apostolos
+   Koulamas, Christos
+   Ruiz-Carcel, Cristobal
+TI Enabling the human in the loop: Linked data and knowledge in industrial
+   cyber-physical systems
+SO ANNUAL REVIEWS IN CONTROL
+LA English
+DT Review
+DE Cyber-physical systems; Internet of things; Context information
+   management; Product lifecycle management; Asset lifecycle management;
+   Maintenance; Human in the loop
+ID LIFE-CYCLE MANAGEMENT; RESEARCH ISSUES; INTERNET; METHODOLOGY; FUTURE;
+   THINGS
+AB Industrial Cyber-Physical Systems have benefitted substantially from the introduction of a range of technology enablers. These include web-based and semantic computing, ubiquitous sensing, internet of things (IoT) with multi-connectivity, advanced computing architectures and digital platforms, coupled with edge or cloud side data management and analytics, and have contributed to shaping up enhanced or new data value chains in manufacturing. While parts of such data flows are increasingly automated, there is now a greater demand for more effectively integrating, rather than eliminating, human cognitive capabilities in the loop of production related processes. Human integration in Cyber-Physical environments can already be digitally supported in various ways. However, incorporating human skills and tangible knowledge requires approaches and technological solutions that facilitate the engagement of personnel within technical systems in ways that take advantage or amplify their cognitive capabilities to achieve more effective sociotechnical systems. After analysing related research, this paper introduces a novel viewpoint for enabling human in the loop engagement linked to cognitive capabilities and highlighting the role of context information management in industrial systems. Furthermore, it presents examples of technology enablers for placing the human in the loop at selected application cases relevant to production environments. Such placement benefits from the joint management of linked maintenance data and knowledge, expands the power of machine learning for asset awareness with embedded event detection, and facilitates loT-driven analytics for product lifecycle management. (C) 2019 The Authors. Published by Elsevier Ltd.
+C1 [Emmanouilidis, Christos; Bertoncelj, Luka; Ruiz-Carcel, Cristobal] Cranfield Univ, Cranfield, Beds, England.
+   [Pistofidis, Petros; Katsouros, Vassilis] Athena Res Ctr, Inst Language & Speech Proc, Maroussi, Greece.
+   [Fournaris, Apostolos; Koulamas, Christos] Athena Res Ctr, Ind Syst Inst, Maroussi, Greece.
+C3 Cranfield University; Institute for Language & Speech Processing (ILSP)
+RP Emmanouilidis, C (corresponding author), Cranfield Univ, Cranfield, Beds, England.
+EM christosem@cranfield.ac.uk; pistofid@ceti-athena.innovation.gr;
+   vsk@ilsp.gr; fournaris@isi.gr; koulamas@isi.gr;
+   cruizcarcel@cranfield.ac.uk
+RI ; /AAC-8030-2019; Ruiz-Carcel, Cristobal/AAE-1305-2022; Emmanouilidis,
+   Christos/M-2831-2013
+OI Koulamas, Christos/0000-0001-7172-0628; Pistofidis,
+   Petros/0000-0001-5122-9794; Ruiz-Carcel, Cristobal/0000-0001-9967-7780;
+   Emmanouilidis, Christos/0000-0003-4335-6915
+FU Cranfield University Innovate UK Design Rule KTP grant "IoT and Big Data
+   in PLM" [PR 510841]; ATHENA Research Centre research grant WelCOM -
+   Wireless Sensor Networks for Optimal Asset Lifecycle Management [GSRT
+   09SYN-71-856]; ATHENA Research Centre research grant PALMIS - Product
+   and Asset Life-cycle Management Infrastructure and Services
+   [GSRT/IKY/SIEMENS 2014-2016]
+FX The research was partially supported by the Cranfield University
+   Innovate UK Design Rule KTP (PR 510841) grant "IoT and Big Data in PLM"
+   and the ATHENA Research Centre research grants WelCOM - Wireless Sensor
+   Networks for Optimal Asset Lifecycle Management (GSRT 09SYN-71-856) and
+   PALMIS - Product and Asset Life-cycle Management Infrastructure and
+   Services (GSRT/IKY/SIEMENS 2014-2016). The contribution towards the
+   experimental part of the work of Cranfield University researchers
+   Stefano Tedeschi and Maurizio Bevilacqua (in the Visual Analytics
+   demonstrator), as well as of Mr Angelos Papadopoulos from Kleemann Lifts
+   on the lifts demonstrator, is acknowledged.
+NR 49
+TC 93
+Z9 105
+U1 2
+U2 57
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 1367-5788
+EI 1872-9088
+J9 ANNU REV CONTROL
+JI Annu. Rev. Control
+PY 2019
+VL 47
+BP 249
+EP 265
+DI 10.1016/j.arcontrol.2019.03.004
+PG 17
+WC Automation & Control Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Automation & Control Systems
+GA IH7JP
+UT WOS:000474680200019
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Kotsiopoulos, T
+   Papakostas, G
+   Vafeiadis, T
+   Dimitriadis, V
+   Nizamis, A
+   Bolzoni, A
+   Bellinati, D
+   Ioannidis, D
+   Votis, K
+   Tzovaras, D
+   Sarigiannidis, P
+AF Kotsiopoulos, Thanasis
+   Papakostas, Gerasimos
+   Vafeiadis, Thanasis
+   Dimitriadis, Vasileios
+   Nizamis, Alexandros
+   Bolzoni, Andrea
+   Bellinati, Davide
+   Ioannidis, Dimosthenis
+   Votis, Konstantinos
+   Tzovaras, Dimitrios
+   Sarigiannidis, Panagiotis
+TI Revolutionizing defect recognition in hard metal industry through AI
+   explainability, human-in-the-loop approaches and cognitive mechanisms
+SO EXPERT SYSTEMS WITH APPLICATIONS
+LA English
+DT Article
+DE Defect detection; Defect localization; Deep learning; Explainability AI;
+   Human-in-the-loop; Digital platform; Hard metal industry
+ID ARTIFICIAL-INTELLIGENCE
+AB Defect detection is one of the main areas that Industry 4.0 concepts like automation, IoT, digitization and AI aimed to provide solutions. In this work, a platform that extends the aforementioned concepts with ones coming from Industry 5.0 like reconciliation and collaboration between humans and machines is introduced. The proposed platform provides defect detection and localization services for hard metal industry by extending current AI solutions with exponentially growing technologies such as interpretable and explainable AI (XAI), human-in-the-loop (HITL) approaches and cognitive retraining mechanisms. In particular, the platform, that is built on a micro-service architecture to enable its software sustainability, is powered by machine and deep learning models for defect detection and localization. These models are able to recognize the defects, locate them with high precision and present them to end users so to maximize resiliency in quality inspection processes. Alongside the state-of-the-art AI algorithms that are utilized by the platform, the human in the loop mechanisms and interfaces that enable human experts to inject their knowledge for AI models training are considered as key innovative aspects of this work. To enhance further the human and AI collaboration, XAI mechanisms are included in the platform,to enable the experts to gain useful insights regarding the operation of the AI models in order to be able to provide further feedback that can trigger on-the-fly platform's cognition mechanisms to improve models' accuracy and performance.
+C1 [Kotsiopoulos, Thanasis; Papakostas, Gerasimos; Vafeiadis, Thanasis; Dimitriadis, Vasileios; Nizamis, Alexandros; Ioannidis, Dimosthenis; Votis, Konstantinos; Tzovaras, Dimitrios] Ctr Res & Technol Hellas, Informat Technol Inst, Thessaloniki 57001, Greece.
+   [Kotsiopoulos, Thanasis; Sarigiannidis, Panagiotis] Univ Western Macedonia, Dept Elect & Comp Engn, Karamanli & Ligeris St, Kozani 50100, Greece.
+   [Bolzoni, Andrea; Bellinati, Davide] Bonfiglioli Slovakia sro, Povazska Bystrica 01701, Slovakia.
+C3 Centre for Research & Technology Hellas; University of Western Macedonia
+RP Kotsiopoulos, T (corresponding author), Ctr Res & Technol Hellas, Informat Technol Inst, Thessaloniki 57001, Greece.; Kotsiopoulos, T (corresponding author), Univ Western Macedonia, Dept Elect & Comp Engn, Karamanli & Ligeris St, Kozani 50100, Greece.
+EM kotsiopoulos@iti.gr; gpapakos@iti.gr; thanvaf@iti.gr; dimvasdim@iti.gr;
+   alnizami@iti.gr; andrea.bolzoni@bonfiglioli.com;
+   davide.bellinati@bonfiglioli.com; djoannid@iti.gr; kvotis@iti.gr;
+   dimitrios.tzovaras@iti.gr; p.sarigiannidis@uowm.gr
+RI Tzovaras, Dimitrios/ABB-9576-2021; Ioannidis, Dimosthenis/J-2333-2019
+OI Nizamis, Alexandros/0000-0002-6954-4861; Kotsiopoulos,
+   Thanasis/0000-0001-5178-3840; Dimitriadis, Vasileios/0009-0001-8880-119X
+FU European Union [957331-KNOWLEDGE]
+FX This work has received funding from the European Union's Horizon 2020
+   research and innovation programmes under grant agreement No.
+   957331-KNOWLEDGE. This paper reflects only the authors' views and the
+   Commission is not responsible for any use that may be made of the
+   information it contains.
+NR 47
+TC 16
+Z9 18
+U1 5
+U2 20
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0957-4174
+EI 1873-6793
+J9 EXPERT SYST APPL
+JI Expert Syst. Appl.
+PD DEC 1
+PY 2024
+VL 255
+AR 124839
+DI 10.1016/j.eswa.2024.124839
+EA JUL 2024
+PN D
+PG 22
+WC Computer Science, Artificial Intelligence; Engineering, Electrical &
+   Electronic; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Operations Research & Management Science
+GA A7K6W
+UT WOS:001284293500001
+OA Green Accepted
+DA 2026-10-31
+ER
+
+PT J
+AU Pan, KJ
+   Huang, CH
+   Lin, XY
+   Huang, SQ
+AF Pan, Kaijiang
+   Huang, Caihua
+   Lin, Xinyu
+   Huang, Shengqi
+TI Explainability and Human Oversight for AI-Generated Exercise Guidance in
+   Digital Healthcare: A Governance-Oriented Narrative Review
+SO HEALTHCARE
+LA English
+DT Review
+DE artificial intelligence; generative AI; digital healthcare; exercise
+   prescription; explainable artificial intelligence; patient safety; human
+   oversight; telerehabilitation
+ID ARTIFICIAL-INTELLIGENCE
+AB Background: Large language models and other generative artificial intelligence (AI) tools are increasingly being embedded in digital healthcare services, including mobile health applications, telerehabilitation, remote monitoring, and hybrid care pathways. In this review, digital healthcare refers to technology-mediated healthcare services in which digital platforms, mobile applications, wearables, remote communication, and AI-enabled interfaces support health assessment, self-management, rehabilitation, clinical decision support, or service delivery. When AI-generated exercise guidance moves from general education to individualized recommendations about dose, progression, contraindications, or rehabilitation, it may become directly actionable and safety-relevant. Objectives: This review aimed to clarify when AI-generated exercise guidance in digital healthcare may warrant safety-relevant governance attention and to outline implementation considerations for explainability, human oversight, and service-level governance. It addresses a gap in the literature: general AI-governance and exercise-prescription discussions rarely specify how point-of-use explanations, review thresholds, and escalation safeguards can be organized for directly actionable AI exercise guidance. Methods: We conducted a governance-oriented narrative review of peer-reviewed literature and representative regulatory or guidance documents. This review was not designed as a systematic review, scoping review, or exhaustive evidence map; transparent source mapping was used to support conceptual synthesis. Searches and source mapping focused on generative AI, large language models, explainable AI, clinical decision support, digital health, mobile health, exercise prescription, rehabilitation, trust, automation bias, and human oversight. Sources were included when they informed the safety, explainability, governance, or real-world implementation of patient-facing AI-generated exercise guidance. Extracted material was grouped by evidentiary role and synthesized through framework synthesis and governance mapping to distinguish literature-supported observations, author interpretation, and proposed implementation tools. Results: The included sources were first organized into five thematic groups: digital exercise delivery and exercise-prescription evidence; explainability, trust, and automation bias literature; professional responsibility, ethics, and patient disclosure literature; regulatory and policy documents; and digital literacy, patient/clinician attitudes, and equity literature. The synthesis then proceeded from safety relevance to explanation needs, human oversight and escalation needs, and selected regulatory and policy signals before translating these strands into conceptual and implementation-oriented outputs rather than empirically validated instruments. AI-generated exercise guidance was most safety-relevant in scenarios involving individualized dose, progression, contraindication-sensitive action, or rehabilitation strategy. Across the included sources, generic transparency alone was not sufficient to support reviewable use; relevant explanation elements included evidence sources, risk warnings, reasoning paths, and reasonable alternatives. Oversight considerations varied with embodied risk, clinical ambiguity, user vulnerability, and likelihood of direct enactment. Implementation considerations linked interface design, clinical review, escalation, auditability, and post-deployment monitoring.
+   Conclusions: AI-generated exercise guidance in digital healthcare may warrant governance attention as a patient-safety and accountability issue when it influences actionable exercise decisions. The proposed framework offers a conceptual basis for designing more reviewable and accountable mobile and remote exercise-support services. Future work can validate these outputs in patient-facing services, clinician review workflows, usability studies, implementation pilots, and safety evaluations.
+C1 [Pan, Kaijiang] Xiamen Ocean Vocat Coll, Sch Marxism, Xiamen 361100, Peoples R China.
+   [Huang, Caihua; Huang, Shengqi] Xiamen Univ Technol, Res & Commun Ctr Exercise & Hlth, Xiamen 361024, Peoples R China.
+   [Lin, Xinyu] Xiamen Univ Technol, Sch Film & Commun, Xiamen 361024, Peoples R China.
+C3 Xiamen University of Technology; Xiamen University of Technology
+RP Huang, CH (corresponding author), Xiamen Univ Technol, Res & Commun Ctr Exercise & Hlth, Xiamen 361024, Peoples R China.
+EM kj-pan@foxmail.com; caihua.huang@foxmail.com; xinyulinxmut@outlook.com;
+   shengqi.huang@foxmail.com
+FU Active Health and Technological Response to Population Aging, National
+   Key Research and Development Plan Project [2025YFC3610200]
+FX This study was supported by Active Health and Technological Response to
+   Population Aging, National Key Research and Development Plan Project
+   (No. 2025YFC3610200).
+NR 37
+TC 1
+Z9 1
+U1 11
+U2 11
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2227-9032
+J9 HEALTHCARE-BASEL
+JI Healthcare
+PD JUN 15
+PY 2026
+VL 14
+IS 12
+AR 1716
+DI 10.3390/healthcare14121716
+PG 15
+WC Health Care Sciences & Services; Health Policy & Services
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Health Care Sciences & Services
+GA KA6WV
+UT WOS:001802461700001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, YL
+   Ding, ZB
+   Sun, J
+   Zhao, XF
+   Hu, X
+   Yang, ZJ
+AF Zhang, Yali
+   Ding, Zhenbin
+   Sun, Jun
+   Zhao, Xingfang
+   Hu, Xu
+   Yang, Zhaojun
+TI Optimizing AI strategies in e-commerce customer service: An agent-based
+   simulation
+SO ELECTRONIC MARKETS
+LA English
+DT Article
+DE Platform e-tailer; Online customer service; Human-AI collaboration;
+   Request subjectivity; Time sensitivity; Agent-based simulation; C63;
+   L81; M31
+ID WARMTH; BRANDS; IMPACT
+AB The growing integration of chatbots in e-commerce customer service presents opportunities and challenges for online retailers in shaping effective artificial intelligence (AI) strategies. This study evaluates human-only, AI-only, and human-AI collaboration strategies using an agent-based simulation model across varying levels of task complexity, service volume, and product margin. Results show that the AI-only strategy excels in low-volume, simple tasks due to its cost-effectiveness, while the human-AI collaboration strategy proves superior in managing high-volume or complex inquiries by scaling human involvement to meet demand. For high-margin products, this collaborative approach delivers the best service, whereas the AI-only strategy is optimal for low-margin items. Enhancing chatbots' anthropomorphic qualities could further improve service performance, but only if technological advancements are sufficient. The findings provide actionable insights for optimizing AI deployment and fostering adaptive customer service.
+C1 [Zhang, Yali; Ding, Zhenbin; Zhao, Xingfang] Northwestern Polytech Univ, Sch Management, 1 Dongxiang Rd, Xian 710129, Peoples R China.
+   [Ding, Zhenbin] Natl Univ Singapore, Logist Inst Asia Pacific, 5 Engn Dr 2, Singapore 117579, Singapore.
+   [Sun, Jun] Univ Texas Rio Grande Valley, Coll Business & Entrepreneurship, 1201 West Univ Dr, Edinburg, TX 78539 USA.
+   [Hu, Xu] North China Elect Power Univ, Dept Econ & Management, Baoding Campus,689 Huadian Rd, Baoding 071003, Peoples R China.
+   [Yang, Zhaojun] Xidian Univ, Sch Econ & Management, 266 Xinglong Sect Xifeng Rd, Xian 710126, Peoples R China.
+C3 Northwestern Polytechnical University; National University of Singapore;
+   University of Texas System; University of Texas Rio Grande Valley; North
+   China Electric Power University; Xidian University
+RP Yang, ZJ (corresponding author), Xidian Univ, Sch Econ & Management, 266 Xinglong Sect Xifeng Rd, Xian 710126, Peoples R China.
+EM zhaojunyang@xidian.edu.cn
+RI Yang, Zhaojun/G-7707-2019; /R-8627-2019; Ding, Zhenbin/GQI-0510-2022
+OI Ding, Zhenbin/0000-0003-0346-1649
+NR 71
+TC 2
+Z9 2
+U1 18
+U2 82
+PU SPRINGER HEIDELBERG
+PI HEIDELBERG
+PA TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY
+SN 1019-6781
+EI 1422-8890
+J9 ELECTRON MARK
+JI Electron. Mark.
+PD SEP 4
+PY 2025
+VL 35
+IS 1
+AR 77
+DI 10.1007/s12525-025-00821-8
+PG 22
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 6XA2B
+UT WOS:001564034900001
+DA 2026-10-31
+ER
+
+PT J
+AU Liu, YH
+   Wang, L
+   Yang, S
+   Wang, YW
+AF Liu, Yahui
+   Wang, Lei
+   Yang, Shuai
+   Wang, Yanwen
+TI Artificial Intelligence-Powered Digital Streamers in Online Retail:
+   Empirical Insights and Design Strategies from Experiments
+SO INFORMATION SYSTEMS RESEARCH
+LA English
+DT Article
+DE AI-powered digital streamers; streaming; anthropomorphic design; form
+   realism; behavioral realism; human-AI interaction
+ID PERSPECTIVE; ENGAGEMENT; IMPACT; TOOL
+AB Artificial intelligence (AI)-powered digital streamers are transforming live streaming by autonomously interacting with consumers to promote products in real time. Leveraging advancements in AI, virtual reality, and generative AI, these entities combine human-like visual design (form realism) and interactive capabilities (behavioral realism) to enhance consumer engagement. Despite their growing adoption, the economic impact of digital streamers on product sales and the optimal design strategies remain underexplored. This study addresses two critical questions. (1) What is the economic impact of digital streamers on product sales compared with no live streaming at all? (2) In what ways can form realism (visual appearance) and behavioral realism (verbal communication and human-AI interactions) enhance digital streamers' effectiveness in live streaming commerce? Using a quasi-experiment and a randomized field experiment, we first assess the baseline performance of digital streamers and subsequently evaluate specific design enhancements. Our findings reveal that unlike human streamers, current digital streamers do not significantly boost sales compared with no live streaming. However, incorporating behavioral realism strategies, such as enhanced real-time question and answer (Q&A) and lottery features, increases sales by 25% and 17%, respectively. Human-like voices and improved visual appearances also contribute to sales gains but to a lesser extent. Among all design strategies, only enhanced real-time Q&A enables digital streamers to achieve sales performance on par with human streamers. This research provides empirical evidence on the business value of digital streamers, advances understanding of anthropomorphic design in live commerce, and offers actionable insights for online retailers. By identifying cost-effective design strategies, this study highlights the transformative potential of digital streamers in digital marketing.
+C1 [Liu, Yahui] Nanjing Audit Univ, Sch Business, Nanjing 211815, Peoples R China.
+   [Wang, Lei] Indiana Univ, Kelley Sch Business, Dept Operat & Decis Technol, Bloomington, IN 47405 USA.
+   [Yang, Shuai] Donghua Univ, Glorious Sun Sch Business & Management, Shanghai 200051, Peoples R China.
+   [Wang, Yanwen] Univ British Columbia, Sauder Sch Business, Mkt & Behav Sci Div, Vancouver, BC V6T 1Z2, Canada.
+C3 Nanjing Audit University; Indiana University System; IU Kelley School of
+   Business; Indiana University Bloomington; Donghua University; University
+   of British Columbia
+RP Yang, S (corresponding author), Donghua Univ, Glorious Sun Sch Business & Management, Shanghai 200051, Peoples R China.
+EM yahui.liu@nau.edu.cn; lw84@iu.edu; shuai.yang@dhu.edu.cn;
+   yanwen.wang@sauder.ubc.ca
+OI Yang, Shuai/0000-0002-4707-5136
+FU National Natural Science Foundation of China [72372023, 71972035]
+FX Funding: S. Yang gratefully acknowledges support from the National
+   Natural Science Foundation of China [Grants 72372023 and 71972035] .
+NR 65
+TC 21
+Z9 24
+U1 144
+U2 284
+PU INFORMS
+PI CATONSVILLE
+PA 5521 RESEARCH PARK DR, SUITE 200, CATONSVILLE, MD 21228 USA
+SN 1047-7047
+EI 1526-5536
+J9 INFORM SYST RES
+JI Inf. Syst. Res.
+PD JUN
+PY 2026
+VL 37
+IS 2
+DI 10.1287/isre.2023.0024
+EA AUG 2025
+PG 19
+WC Information Science & Library Science; Management
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science; Business & Economics
+GA KN7VA
+UT WOS:001649272300001
+DA 2026-10-31
+ER
+
+PT J
+AU Qian, C
+AF Qian, Chen
+TI Digital Twin and Constraint-Guided Generative Decision Support for
+   Human-Machine Collaborative Manufacturing under Industry 5.0
+SO EAI ENDORSED TRANSACTIONS ON SCALABLE INFORMATION SYSTEMS
+LA English
+DT Article
+DE industry 5.0; human-machine collaboration; digital twin; generative
+   artificial intelligence; adaptive production decision support
+AB INTRODUCTION: In Industry 5.0 manufacturing systems, adaptive decision support is required to handle demand fluctuations, machine degradation, and operational feasibility constraints under human supervision. However, existing digital twin and data-driven approaches remain primarily focused on monitoring or forecasting, with limited integration into decision-oriented production control and feedback adaptation. OBJECTIVES: This study aims to develop a human-in-the-loop adaptive production decision-support framework that transforms external demand signals into feasible, risk-aware, and reviewable production actions by integrating demand-production state fusion, digital twin-based constraints, structured generative decision decoding, and feedback-driven updates. METHODS: A constrained decision-making system is constructed using Online Retail II and AI4I 2020 datasets. A unified state representation is learned by fusing demand indicators with manufacturing digital twin variables. A constraint-guided policy decoder is designed to generate discrete production actions under feasibility constraints rather than performing demand forecasting. Human feedback is encoded into subsequent decision states to enable iterative adaptation. The model is trained via a unified optimization objective balancing demand alignment, risk control, and explanation consistency. RESULTS: Experimental results on two datasets show that the proposed framework achieves improved demand-production alignment while consistently reducing manufacturing risk exposure and human override rates compared with forecasting-based and decision-oriented baselines. CONCLUSION: The proposed framework demonstrates that integrating digital twin constraints, constrained generative decision-making, and human feedback enables a shift from demand prediction to feasibility-aware production decision optimization, improving safety, interpretability, and human acceptability in Industry 5.0 manufacturing systems.
+C1 [Qian, Chen] Zhejiang Int Studies Univ, Sch Int Business, Hangzhou 310023, Peoples R China.
+C3 Zhejiang International Studies University
+RP Qian, C (corresponding author), Zhejiang Int Studies Univ, Sch Int Business, Hangzhou 310023, Peoples R China.
+EM qianchen@zisu.edu.cn
+NR 39
+TC 0
+Z9 0
+U1 7
+U2 7
+PU European Alliance for Innovation
+PI Gent
+PA Begijnhoflaan 93a, Gent, BELGIUM
+SN 2032-9407
+J9 EAI ENDORSED TRANS S
+JI EAI Endorsed Trans. Scalable Inform. Syst.
+PY 2026
+VL 13
+IS 1
+AR 13777
+DI 10.4108/eetsis.13777
+PG 16
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA MR0LE
+UT WOS:001848829600002
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Zou, WX
+   Wan, F
+AF Zou, Wenxiao
+   Wan, Fei
+TI Can algorithms care? Algorithmic empathy and consumer trust in
+   AI-mediated service encounters
+SO JOURNAL OF RETAILING AND CONSUMER SERVICES
+LA English
+DT Article
+DE Algorithmic empathy; Consumer trust; AI-Mediated service encounters;
+   Service quality; Emotional responsiveness
+AB Artificial intelligence (AI) agents are reshaping service encounters across retail and consumer service industries, yet little is known about whether consumers perceive these systems as emotionally responsive during service interactions. As AI-powered chatbots and virtual assistants increasingly handle customer inquiries, complaints, and service recovery processes, understanding how algorithmic systems communicate empathy has become important for building consumer trust and sustaining long-term service relationships. This study introduces the concept of algorithmic empathy, defined as consumers' perception that an AI-mediated service interface recognizes, understands, and responds appropriately to their emotional states during service interactions. Drawing on service encounter theory and trust formation research, we propose that empathetic design elements embedded within AI communication, including emotion-sensitive language, adaptive response timing, and context-aware acknowledgment of consumer concerns, can substantially influence consumer trust and subsequent service loyalty. Across three empirical studies combining large-scale field data and controlled experimentation, we examine how algorithmic empathy shapes consumer responses in AI-mediated service environments. Study 1 analyzes over 120,000 real customer service interactions from a national online retail platform to identify linguistic and behavioral indicators of empathetic AI responses and their relationship with post-interaction satisfaction and repeat purchase behavior. Study 2 employs a randomized field experiment on an online travel booking platform to test how varying levels of AI empathy influence consumer trust, perceived service quality, and complaint resolution outcomes. Study 3 uses a nationally representative consumer panel survey (N = 1524) with structural equation modeling, confirmatory factor analysis, and reliability testing to examine the psychological mechanisms underlying these effects. The results show that AI systems capable of expressing empathetic cues significantly increase consumer trust, service satisfaction, and repurchase intentions. The effectiveness of algorithmic empathy is particularly pronounced in high-frustration service situations and among consumers with prior negative service experiences. These findings advance understanding of human-AI interaction in consumer service contexts and offer practical guidance for designing emotionally responsive AI service systems.
+C1 [Zou, Wenxiao] Southwest Jiaotong Univ, Sch Econ & Management, Chengdu 610031, Peoples R China.
+   [Wan, Fei] Southern Univ Sci & Technol China, Shenzhen, Peoples R China.
+C3 Southwest Jiaotong University; Southern University of Science &
+   Technology
+RP Zou, WX (corresponding author), Southwest Jiaotong Univ, Sch Econ & Management, Chengdu 610031, Peoples R China.
+EM zouwenxiao999@my.swjtu
+NR 36
+TC 0
+Z9 0
+U1 22
+U2 22
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0969-6989
+EI 1873-1384
+J9 J RETAIL CONSUM SERV
+JI J. Retail. Consum. Serv.
+PD JAN
+PY 2027
+VL 94
+AR 104982
+DI 10.1016/j.jretconser.2026.104982
+EA JUL 2026
+PG 12
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA MB1ML
+UT WOS:001838045500001
+DA 2026-10-31
+ER
+
+PT J
+AU Shao, YH
+   Liu, SY
+   Chen, GY
+   Ma, RF
+   Wang, XB
+   Li, Q
+AF Shao, Yuheng
+   Liu, Shiyi
+   Chen, Gongyan
+   Ma, Ruofei
+   Wang, Xingbo
+   Li, Quan
+TI FashionCook: A Visual Analytics System for Human-AI Collaboration in
+   Fashion E-Commerce Design
+SO IEEE COMPUTER GRAPHICS AND APPLICATIONS
+LA English
+DT Article
+DE Artificial intelligence; Collaboration; Electronic commerce; Predictive
+   models; Interviews; Computational modeling; Visual analytics; Data
+   models; Forecasting; Decision making
+AB Fashion e-commerce design requires the integration of creativity, functionality, and responsiveness to user preferences. While AI offers valuable support, generative models often miss the nuances of user experience, and task-specific models, although more accurate, lack transparency and real-world adaptability-especially with complex multimodal data. These issues reduce designers' trust and hinder effective AI integration. To address this, we present FashionCook, a visual analytics system designed to support human-AI collaboration in the context of fashion e-commerce. The system bridges communication among model builders, designers, and marketers by providing transparent model interpretations, "what-if" scenario exploration, and iterative feedback mechanisms. We validate the system through two real-world case studies and a user study, demonstrating how FashionCook enhances collaborative workflows and improves design outcomes in data-driven fashion e-commerce environments.
+C1 [Shao, Yuheng; Ma, Ruofei; Li, Quan] ShanghaiTech Univ, Shanghai 201210, Peoples R China.
+   [Liu, Shiyi] Arizona State Univ, Tempe, AZ 85281 USA.
+   [Chen, Gongyan] JDTechnology, Beijing 100176, Peoples R China.
+   [Wang, Xingbo] Bosch Res North Amer, Sunnyvale, CA 94085 USA.
+   [Wang, Xingbo] Bosch Ctr Artificial Intelligence, Sunnyvale, CA 94085 USA.
+C3 ShanghaiTech University; Arizona State University; Arizona State
+   University-Tempe
+RP Li, Q (corresponding author), ShanghaiTech Univ, Shanghai 201210, Peoples R China.
+EM shaoyh2024@shanghaitech.edu.cn; jo.liushiyi@outlook.com;
+   chengongyan@jd.com; marf2023@shanghaitech.edu.cn; wangxbzb@gmail.com;
+   liquan@shanghaitech.edu.cn
+RI Liu, Shiyi/PFI-9517-2025; Wang, Xingbo/JHS-6567-2023
+OI Liu, Shiyi/0009-0009-0174-0952; Wang, Xingbo/0000-0001-5693-1128; Ma,
+   Ruofei/0009-0005-0841-7251
+FU National Natural Science Foundation of China [62372298]; Shanghai
+   Engineering Research Center of Intelligent Vision and Imaging, Shanghai
+   Frontiers Science Center of Human-centered Artificial Intelligence
+   (ShangHAI); MoE Key Laboratory of Intelligent Perception and
+   Human-Machine Collaboration (KLIP-HuMaCo)
+FX This work was supported in part by the National Natural Science
+   Foundation of China under Grant 62372298, in part by the Shanghai
+   Engineering Research Center of Intelligent Vision and Imaging, Shanghai
+   Frontiers Science Center of Human-centered Artificial Intelligence
+   (ShangHAI) , and in part by the MoE Key Laboratory of Intelligent
+   Perception and Human-Machine Collaboration (KLIP-HuMaCo). The work was
+   done while Shiyi Liu was at ShanghaiTech University. The authors would
+   like to thank the anonymous reviews for their constructive feedback.
+   Yuheng Shao and Shiyi Liu contributed equally to this work.
+NR 20
+TC 0
+Z9 0
+U1 7
+U2 12
+PU IEEE COMPUTER SOC
+PI LOS ALAMITOS
+PA 10662 LOS VAQUEROS CIRCLE, PO BOX 3014, LOS ALAMITOS, CA 90720-1314 USA
+SN 0272-1716
+EI 1558-1756
+J9 IEEE COMPUT GRAPH
+JI IEEE Comput. Graph. Appl.
+PD NOV
+PY 2025
+VL 45
+IS 6
+BP 61
+EP 75
+DI 10.1109/MCG.2025.3597849
+PG 15
+WC Computer Science, Software Engineering
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA 9WH5B
+UT WOS:001616558700001
+PM 40864590
+DA 2026-10-31
+ER
+
+PT J
+AU Pathirannehelage, SH
+   Shrestha, YR
+   von Krogh, G
+AF Herath Pathirannehelage, Savindu
+   Shrestha, Yash Raj
+   von Krogh, Georg
+TI Design principles for artificial intelligence-augmented decision making:
+   An action design research study
+SO EUROPEAN JOURNAL OF INFORMATION SYSTEMS
+LA English
+DT Article
+DE AI-augmented decision making; artificial intelligence; decision support
+   systems; design principles; action design research
+ID SUPPORT-SYSTEMS DEVELOPMENT; INFORMATION-SYSTEMS; ORGANIZATIONAL DESIGN;
+   SCIENCE RESEARCH; IMPACT; AI; FRAMEWORK; MODEL; PREDICTION; MANAGEMENT
+AB Artificial intelligence (AI) applications have proliferated, garnering significant interest among information systems (IS) scholars. AI-powered analytics, promising effective and low-cost decision augmentation, has become a ubiquitous aspect of contemporary organisations. Unlike traditional decision support systems (DSS) designed to support decisionmakers with fixed decision rules and models that often generate stable outcomes and rely on human agentic primacy, AI systems learn, adapt, and act autonomously, demanding recognition of IS agency within AI-augmented decision making (AIADM) systems. Given this fundamental shift in DSS; its influence on autonomy, responsibility, and accountability in decision making within organisations; the increasing regulatory and ethical concerns about AI use; and the corresponding risks of stochastic outputs, the extrapolation of prescriptive design knowledge from conventional DSS to AIADM is problematic. Hence, novel design principles incorporating contextual idiosyncrasies and practice-based domain knowledge are needed to overcome unprecedented challenges when adopting AIADM. To this end, we conduct an action design research (ADR) study within an e-commerce company specialising in producing and selling clothing. We develop an AIADM system to support marketing, consumer engagement, and product design decisions. Our work contributes to theory and practice with a set of actionable design principles to guide AIADM system design and deployment.
+C1 [Herath Pathirannehelage, Savindu; von Krogh, Georg] Swiss Fed Inst Technol, Dept Management Technol & Econ, Zurich, Switzerland.
+   [Shrestha, Yash Raj] Univ Lausanne, Fac Business & Econ HEC, Lausanne, Switzerland.
+C3 Swiss Federal Institutes of Technology Domain; ETH Zurich; University of
+   Lausanne
+RP Pathirannehelage, SH (corresponding author), Swiss Fed Inst Technol, Dept Management Technol & Econ, Zurich, Switzerland.
+EM sherath@ethz.ch
+RI ; Herath, Savindu/LSL-9788-2024
+OI Herath, Savindu/0000-0001-9364-3096; 
+FU Swiss National Science Foundation [197763]
+FX This work was supported by the Swiss National Science Foundation under
+   Grant [197763].
+NR 123
+TC 50
+Z9 64
+U1 49
+U2 369
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0960-085X
+EI 1476-9344
+J9 EUR J INFORM SYST
+JI Eur. J. Inform. Syst.
+PD MAR 4
+PY 2025
+VL 34
+IS 2
+BP 207
+EP 229
+DI 10.1080/0960085X.2024.2330402
+EA MAR 2024
+PG 23
+WC Computer Science, Information Systems; Information Science & Library
+   Science; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Information Science & Library Science; Business &
+   Economics
+GA 0HX2O
+UT WOS:001188065900001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Ustalov, D
+   Savage, S
+   van Berkel, N
+   Liu, Y
+AF Ustalov, Dmitry
+   Savage, Saiph
+   van Berkel, Niels
+   Liu, Yang
+GP ACM
+TI 4th Crowd Science Workshop - CANDLE: Collaboration of Humans and
+   Learning Algorithms for Data Labeling
+SO PROCEEDINGS OF THE SIXTEENTH ACM INTERNATIONAL CONFERENCE ON WEB SEARCH
+   AND DATA MINING, WSDM 2023, VOL 1
+LA English
+DT Proceedings Paper
+CT 16th International Conference on Web Search and Data Mining
+CY FEB 27-MAR 03, 2023
+CL SINGAPORE
+DE crowdsourcing; data labeling; human-in-the-loop; human-machine
+   collaboration; fairness and inclusion
+AB Crowdsourcing has been used to produce impactful and large-scale datasets for Machine Learning and Artificial Intelligence (AI), such as ImageNET, SuperGLUE, etc. Since the rise of crowdsourcing in early 2000s, the AI community has been studying its computational, system design, and data-centric aspects at various angles. We welcome the studies on developing and enhancing of crowdworker-centric tools, that offer task matching, requester assessment, instruction validation, among other topics. We are also interested in exploring methods that leverage the integration of crowdworkers to improve the recognition and performance of the machine learning models. Thus, we invite studies that focus on shipping active learning techniques, methods for joint learning from noisy data and from crowds, novel approaches for crowd-computer interaction, repetitive task automation, and role separation between humans and machines. Moreover, we invite works on designing and applying such techniques in various domains, including e-commerce and medicine.
+C1 [Ustalov, Dmitry] Toloka, Belgrade, Serbia.
+   [Savage, Saiph] Northeastern Univ, Boston, MA USA.
+   [van Berkel, Niels] Aalborg Univ, Aalborg, Denmark.
+   [Liu, Yang] Univ Calif Santa Cruz, Santa Cruz, CA USA.
+C3 Northeastern University; Aalborg University; University of California
+   System; University of California Santa Cruz
+RP Ustalov, D (corresponding author), Toloka, Belgrade, Serbia.
+EM dustalov@toloka.ai; s.savage@northeastern.edu; nielsvanberkel@cs.aau.dk;
+   yangliu@ucsc.edu
+RI ; Ustalov, Dmitry/P-6307-2014
+OI Savage, Saiph/0000-0001-9020-8929; 
+NR 0
+TC 0
+Z9 0
+U1 0
+U2 1
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 978-1-4503-9407-9
+PY 2023
+BP 1268
+EP 1268
+DI 10.1145/3539597.3572703
+PG 1
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BY3PM
+UT WOS:001426001800168
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pavone, G
+   Meyer-Waarden, L
+   Munzel, A
+AF Pavone, Giulia
+   Meyer-Waarden, Lars
+   Munzel, Andreas
+TI From analytics to empathy and creativity: Charting the AI revolution in
+   marketing practice and education
+SO RECHERCHE ET APPLICATIONS EN MARKETING-ENGLISH EDITION
+LA English
+DT Review
+DE artificial intelligence; consumer behaviors; ethics; hybrid literature
+   review; marketing; scientometrics; TCCM review
+ID BRAVE-NEW-WORLD; ARTIFICIAL-INTELLIGENCE; VOICE ASSISTANTS; SERVICE
+   ROBOTS; PERCEIVED EASE; INTERNET USERS; TECHNOLOGY; ACCEPTANCE; FUTURE;
+   DETERMINANTS
+AB The rapid advancement of artificial intelligence (AI) increasingly demands an understanding of its impact on marketing practice and education. Our hybrid literature review synthesizes 312 peer-reviewed articles on AI in marketing and consumer behavior, using scientometrics and the TCCM (Theory, Context, Characteristics, Methodology) framework. We identify five research areas: human-AI interaction in services, natural language processing (NLP) and computer vision for consumer insights, AI for e-commerce and decision support, marketing automation and creativity, and AI ethics. AI's evolution is marked by a transition from analytical to empathetic and intuitive technologies like affective computing and generative AI. We highlight the changing dynamics between humans and AI, AI integration in marketing practices and education, and the transformed AI-enhanced marketing workplace. We underscore the significance of ethical considerations, the well-being of users, and the integration of generative AI tools. This review provides a comprehensive guide for forthcoming research, practical applications, and educational advancements in AI-enhanced marketing.
+C1 [Pavone, Giulia] Kedge Business Sch, Rue Antoine Bourdelle, F-13009 Marseille, France.
+   [Meyer-Waarden, Lars] Univ Toulouse 1 Capitole, TSM Res, CNRS, UMR 5303, Toulouse, France.
+   [Munzel, Andreas] Vlerick Business Sch, Louvain, Belgium.
+C3 Kedge Business School; Centre National de la Recherche Scientifique
+   (CNRS); Communaute d'universites et etablissements de Toulouse (Comue);
+   CNRS - Institute for Humanities & Social Sciences (INSHS); Universite
+   Toulouse 1 Capitole; Vlerick Business School
+RP Pavone, G (corresponding author), Kedge Business Sch, Rue Antoine Bourdelle, F-13009 Marseille, France.
+EM giulia.pavone@kedgebs.com
+RI Pavone, Giulia/HHM-9243-2022
+OI Pavone, Giulia/0000-0002-0348-443X; Meyer-Waarden,
+   Lars/0000-0001-7875-3481
+NR 157
+TC 5
+Z9 6
+U1 11
+U2 101
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 2051-5707
+J9 RECH APPL MARKET-ENG
+JI Rech. Appl. Market.-Engl. Ed.
+PD MAR
+PY 2025
+VL 40
+IS 1
+BP 92
+EP 120
+DI 10.1177/20515707241283311
+EA NOV 2024
+PG 29
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA Y8X9X
+UT WOS:001354727000001
+OA Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Li, M
+   Liu, SZ
+   Wu, B
+   Zhao, XR
+   Ning, ZH
+AF Li, Miao
+   Liu, Shengzhe
+   Wu, Bin
+   Zhao, Xueru
+   Ning, Zihuan
+TI Research on Simplified Design of Interface Interaction Process Based on
+   TRIZ and Generative AI
+SO INTERNATIONAL JOURNAL OF HUMAN-COMPUTER INTERACTION
+LA English
+DT Article; Early Access
+DE User interface design; TRIZ; process functional analysis; trimming;
+   generative AI
+ID OPTIMIZATION
+AB Digital applications frequently suffer from interaction overhead caused by functional coupling in user interfaces, leading to high cognitive load and complex interaction flows. This study proposes a GAI-TRIZ framework that integrates generative AI with TRIZ (theory of inventive problem solving) methodology under human-centered AI principles to systematically optimize interface interaction processes. Following a "Human-in-the-loop" paradigm, GAI handles automated process functional analysis and trimming candidate generation, while human experts retain validation authority over AI-generated proposals. We applied the framework to a representative e-commerce shopping flow and conducted a within-subjects user study (N = 12). Results demonstrate significant improvements: task completion time reduced by 31.2% (p < 0.01), interaction steps decreased by 42.1% (p < 0.01), and System Usability Scale scores improved from 58.3 to 76.8 (p < 0.05). These findings validate that the GAI-TRIZ framework effectively reduces procedural burden while maintaining user control through structured human-AI collaboration.
+C1 [Li, Miao; Liu, Shengzhe; Wu, Bin; Zhao, Xueru; Ning, Zihuan] South China Univ Technol, Sch Design, Guangzhou 510006, Peoples R China.
+C3 South China University of Technology
+RP Li, M (corresponding author), South China Univ Technol, Sch Design, Guangzhou 510006, Peoples R China.
+EM limiao_itriz@163.com
+RI li, miao/GZM-5292-2022
+FU Guangdong Provincial Education Science Planning Project (Higher
+   Education Special Project) [2023GXJK224]; Double First Class
+   Construction Project of the Ministry of Education [K524196005];
+   Guangdong Provincial Philosophy and Social Science Planning Project
+   [GD25CYS09, GD26CYS17]; South China University of Technology [2025SRP];
+   National Science and Technology Major Project [2017-I-0011-0012]
+FX This work was supported by the Guangdong Provincial Philosophy and
+   Social Science Planning Project (GD25CYS09), the Guangdong Provincial
+   Philosophy and Social Science Planning Project (GD26CYS17), the
+   Guangdong Provincial Education Science Planning Project (Higher
+   Education Special Project) (2023GXJK224), the South China University of
+   Technology 2024 Industrial Software Talent Training Pilot Project, the
+   South China University of Technology 2026 AI-Empowered Undergraduate
+   Teaching Pilot Course Project, the South China University of Technology
+   2026 Undergraduate Curriculum Ideological and Political Demonstration
+   Project, Cooperation Project with China Tobacco Guangdong Industrial
+   Co., Ltd. (2025440000340004) , the National Science and Technology Major
+   Project (2017-I-0011-0012), and the Ministry of Education Double
+   First-Class Construction Project (K524196005).
+NR 63
+TC 0
+Z9 0
+U1 9
+U2 9
+PU TAYLOR & FRANCIS INC
+PI PHILADELPHIA
+PA 530 WALNUT STREET, STE 850, PHILADELPHIA, PA 19106 USA
+SN 1044-7318
+EI 1532-7590
+J9 INT J HUM-COMPUT INT
+JI Int. J. Hum.-Comput. Interact.
+PD 2026 AUG 18
+PY 2026
+DI 10.1080/10447318.2026.2705084
+EA AUG 2026
+PG 39
+WC Computer Science, Cybernetics; Ergonomics
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Engineering
+GA MX1JA
+UT WOS:001852974100001
+DA 2026-10-31
+ER
+
+PT J
+AU Qin, M
+   Zhu, W
+   Zhao, SY
+   Zhao, Y
+AF Qin, Min
+   Zhu, Wei
+   Zhao, Shiyue
+   Zhao, Yu
+TI Is Artificial Intelligence Better than Manpower? The Effects of
+   Different Types of Online Customer Services on Customer Purchase
+   Intentions
+SO SUSTAINABILITY
+LA English
+DT Article
+DE artificial intelligence; service encounter theory; perceived service
+   quality; superposition effect; customer purchase intention; e-commerce
+ID MODEL; TECHNOLOGY; SUPERPOSITION; SATISFACTION; INFORMATION; QUALITY;
+   SEARCH; DESIGN; CUES
+AB Artificial intelligence has been widely applied to e-commerce and the online business service field. However, few studies have focused on studying the differences in the effects of types of customer service on customer purchase intentions. Based on service encounter theory and superposition theory, we designed two shopping experiments to capture customers' thoughts and feelings, in order to explore the differences in the effects of three different types of online customer service (AI customer service, manual customer service, and human-machine collaboration customer service) on customer purchase intention, and analyses the superposition effect of human-machine collaboration customer service. The results show that the consumer's perceived service quality positively influences the customer's purchase intention, and plays a mediating role in the effect of different types of online customer service on customer purchase intention; the product type plays a moderating role in the relationship between online customer service and customer purchase intention, and human-machine collaboration customer service has a superposition effect. This study helped to deepen the understanding of AI developers and e-commerce platforms regarding the application of AI in online business service, and provides reference suggestions for the formulation of more perfect business service strategies.
+C1 [Qin, Min; Zhu, Wei] Jiangxi Normal Univ, Res Ctr Management Sci & Engn, Nanchang 330022, Jiangxi, Peoples R China.
+   [Qin, Min; Zhu, Wei; Zhao, Shiyue; Zhao, Yu] Jiangxi Normal Univ, Sch Software, Nanchang 330022, Jiangxi, Peoples R China.
+C3 Jiangxi Normal University; Jiangxi Normal University
+RP Zhu, W (corresponding author), Jiangxi Normal Univ, Res Ctr Management Sci & Engn, Nanchang 330022, Jiangxi, Peoples R China.; Zhu, W (corresponding author), Jiangxi Normal Univ, Sch Software, Nanchang 330022, Jiangxi, Peoples R China.
+EM minqin@jxnu.edu.cn; zhuwei2020@jxnu.edu.cn; zhaoshiyue0201@163.com;
+   zhaoyu021711@163.com
+RI ; Qin, Min/HPD-0743-2023; Zhao, Shiyue/IXW-7626-2023
+OI Zhu, Wei/0000-0002-9624-0724; Qin, Min/0009-0000-1896-4316; 
+FU National Natural Science Foundation of China [71762018]; Jiangxi
+   University Humanities and Social Science Research Project [GL20132];
+   Jiangxi Province Graduate Education Reform Research Project Key Project
+   [JXYJG-2020-041]
+FX This research was supported by the National Natural Science Foundation
+   of China (Grant No. 71762018), Jiangxi University Humanities and Social
+   Science Research Project (Grant No. GL20132) and Jiangxi Province
+   Graduate Education Reform Research Project Key Project (Grant No.
+   JXYJG-2020-041).
+NR 71
+TC 22
+Z9 29
+U1 11
+U2 328
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR
+PY 2022
+VL 14
+IS 7
+AR 3974
+DI 10.3390/su14073974
+PG 18
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 0K4BX
+UT WOS:000780736500001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Feuerriegel, S
+   Shrestha, YR
+   von Krogh, G
+   Zhang, C
+AF Feuerriegel, Stefan
+   Shrestha, Yash Raj
+   von Krogh, Georg
+   Zhang, Ce
+TI Bringing artificial intelligence to business management
+SO NATURE MACHINE INTELLIGENCE
+LA English
+DT Editorial Material
+ID AUTOMATION
+AB Artificial intelligence (AI) can support managers by effectively delegating management decisions to AI. There are, however, many organizational and technical hurdles that need to be overcome, and we offer a first step on this journey by unpacking the core factors that may hinder or foster effective decision delegation to AI.
+C1 [Feuerriegel, Stefan] Ludwig Maximilians Univ Munchen, LMU Munich Sch Management, Instil Ute AI Management, Munich, Germany.
+   [Shrestha, Yash Raj; von Krogh, Georg] Swiss Fed Inst Technol, Dept Management Technol & Econ, Zurich, Switzerland.
+   [Shrestha, Yash Raj] Univ Lausanne, Fac Business & Econ HEC, Lausanne, Switzerland.
+   [Zhang, Ce] Swiss Fed Inst Technol, Dept Comp Sci, Inst Comp Platforms, Zurich, Switzerland.
+C3 University of Munich; Swiss Federal Institutes of Technology Domain; ETH
+   Zurich; University of Lausanne; Swiss Federal Institutes of Technology
+   Domain; ETH Zurich
+RP von Krogh, G (corresponding author), Swiss Fed Inst Technol, Dept Management Technol & Econ, Zurich, Switzerland.
+EM gvkrogh@ethz.ch
+RI Feuerriegel, Stefan/ABD-6599-2021
+OI Shrestha, Yash Raj/0000-0002-2699-4723
+NR 33
+TC 60
+Z9 90
+U1 9
+U2 164
+PU NATURE PORTFOLIO
+PI BERLIN
+PA HEIDELBERGER PLATZ 3, BERLIN, 14197, GERMANY
+EI 2522-5839
+J9 NAT MACH INTELL
+JI Nat. Mach. Intell.
+PD JUL
+PY 2022
+VL 4
+IS 7
+BP 611
+EP 613
+DI 10.1038/s42256-022-00512-5
+PG 3
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA 3B9IO
+UT WOS:000828248700003
+DA 2026-10-31
+ER
+
+PT J
+AU Deng, KY
+   Zhang, CY
+   Song, ML
+   Hu, X
+AF Deng, Keyun
+   Zhang, Chuyi
+   Song, Mingliang
+   Hu, Xin
+TI Exploring Key Factors Influencing Generation Z Users' Continuous Use
+   Intention on Human-AI Collaboration in Secondhand Fashion E-Commerce
+   Platforms
+SO SUSTAINABILITY
+LA English
+DT Article
+DE human-AI collaboration; secondhand fashion e-commerce platforms; SOR
+   model; generation Z users; continuous use intention
+ID RECOMMENDATION SYSTEM; CONSUMER TRUST; IMPACT; SATISFACTION; ACCEPTANCE;
+   EXPERIENCE; MODEL; TRANSPARENCY; TECHNOLOGY
+AB With the increasing prominence of sustainable consumption and the rising influence of Generation Z in the fashion market, secondhand fashion e-commerce platforms have become essential carriers of green fashion. Although AI-assisted recommendation mechanisms are widely embedded in these platforms, their psychological and behavioral effects on users' continuous use and social engagement remain insufficiently examined. To address this gap, this study incorporates the Stimulus-Organism-Response (SOR) framework to investigate the psychological reaction pathways and behavioral intentions of Generation Z users within Human-AI Collaboration-enabled green e-commerce environments. Three AI-driven service stimuli-Human-AI Collaborative Recommendation Perception, AI Interaction Transparency, and Perceived Personalization-were conceptualized as stimulus variables; Psychological Immersion, Emotional Triggering, Cognitive Engagement, and Platform Trust were modeled as organism variables; and Continuous Use Intention and Social Sharing Intention served as behavioral response variables. Based on 498 valid samples analyzed using Partial Least Squares Structural Equation Modeling (PLS-SEM), the results demonstrate strong empirical support for all proposed hypotheses. Specifically, AI-driven stimuli significantly and positively influence psychological responses, which subsequently strengthen users' continuous usage and social sharing intentions. This research provides theoretical insights for developing Human-AI Collaboration-enabled service systems that balance efficiency and emotional resonance on green e-commerce platforms, and offers practical implications for promoting sustainable fashion values among younger consumers.
+C1 [Deng, Keyun; Zhang, Chuyi; Song, Mingliang] Donghua Univ, Sch Clothing & Art Design, Shanghai 200050, Peoples R China.
+   [Hu, Xin] City Univ Macau, Fac Innovat Design, Macau 999078, Peoples R China.
+C3 Donghua University; City University of Macau
+RP Song, ML (corresponding author), Donghua Univ, Sch Clothing & Art Design, Shanghai 200050, Peoples R China.; Hu, X (corresponding author), City Univ Macau, Fac Innovat Design, Macau 999078, Peoples R China.
+EM 230600327@mail.dhu.edu.cn; 2252113@mail.dhu.edu.cn; sml@dhu.edu.cn;
+   xinhu@cityu.edu.mo
+RI hu, xin/KHT-2406-2024
+NR 144
+TC 4
+Z9 5
+U1 31
+U2 56
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD JAN 17
+PY 2026
+VL 18
+IS 2
+AR 964
+DI 10.3390/su18020964
+PG 36
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA CP6MF
+UT WOS:001671434400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Nan, X
+   Liu, SD
+   Huang, EV
+AF Nan, Xi
+   Liu, Sidong
+   Huang, Eva
+TI Detecting and reporting suspicious activities - AI-assisted compliance
+   management for social e-commerce platforms
+SO ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article; Early Access
+DE AI-assisted compliance management; Social e-commerce platforms; Platform
+   governance; Machine learning in E-commerce
+AB The rapid growth of social e-commerce has transformed retail by enabling transactions to be initiated and negotiated directly through social media platforms. While this model expands market reach, it also intensifies compliance management challenges for platform firms, particularly the need to identify and report suspicious selling activities at scale. Manual monitoring and investigation are increasingly unable to keep pace with the volume, diversity, and multi-modal nature of platform content, creating a critical operational bottleneck in compliance reporting. This study conceptualises and evaluates a prototype of an AI-assisted compliance management system for social e-commerce platforms, guided by the Theory of Constraints. Using an exploratory, case-study approach, we analyse publicly available Instagram posts and identify common textual and visual characteristics associated with suspicious and reportable selling activity. Building on these insights, we develop a proof-of-concept multi-modal deep neural network that jointly learns from image and text features to support automated triage of potential compliance risks. Empirical evaluation shows that the proposed multi-modal model outperforms single-modality baselines, achieving higher overall detection performance (AUC = 0.837; accuracy = 84.1%). The findings demonstrate how AI can elevate a key compliance management constraint by filtering and prioritising high-risk content for human review, while preserving managerial judgment for interpretive and reporting decisions. The study contributes to research on platform governance and compliance management by framing compliance reporting as a constrained operational workflow and illustrating how AI-assisted, human-in-the-loop systems can enhance scalability, accountability, and regulatory responsiveness in social e-commerce ecosystems.
+C1 [Huang, Eva] Univ Sydney, Fac Econ & Business, Business Sch, Darlington, NSW, Australia.
+   [Liu, Sidong] Macquarie Univ, Australian Inst Hlth Innovat, Ctr Hlth Informat, Sydney, Australia.
+   [Nan, Xi] Sch Int Business Logist & Supply Chains, Sydney, Australia.
+   [Nan, Xi] Univ Sydney, Business Sch, Sydney, Australia.
+C3 University of Sydney; Macquarie University; University of Sydney
+RP Huang, EV (corresponding author), Univ Sydney, Fac Econ & Business, Business Sch, Darlington, NSW, Australia.
+EM eva.huang@sydney.edu.au
+OI Liu, Sidong/0000-0002-2371-0713
+FU The University of Sydney
+FX Open Access funding enabled and organized by CAUL and its Member
+   Institutions
+NR 53
+TC 0
+Z9 0
+U1 2
+U2 2
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 1389-5753
+EI 1572-9362
+J9 ELECTRON COMMER RES
+JI Electron. Commer. Res.
+PD 2026 AUG 26
+PY 2026
+DI 10.1007/s10660-026-10177-6
+EA AUG 2026
+PG 38
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NE0PX
+UT WOS:001857681200001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, YF
+AF Zhang, Yufeng
+TI AI-Driven Innovation and Optimization of Packaging Design
+SO INFORMATION RESOURCES MANAGEMENT JOURNAL
+LA English
+DT Article
+DE Artificial Intelligence; AI-Assisted Design; Packaging Design; Human-AI
+   Collaboration; Design Efficiency; Small and Medium-Sized Enterprises
+AB This study proposes a four-in-one AI-assisted model for packaging design and empirically evaluates it using 120 comparative projects. Traditional design models based on experience, templates, functionality, or imitation produce homogenized designs, long development cycles, high costs, and limited ability to meet contemporary demands for personalization, sustainability, and e-commerce. Compatibility analysis mapped AI capabilities to design needs, resulting in a model integrating data-informed generation, human-AI optimization, scalable tools, and blockchain governance. Stratified sampling and regression analyses showed that AI reduced development cycle times by up to 68.3%, doubled creative concepts, increased satisfaction by 1-1.5 points, improved adoption by 12-15 points, halved revisions, reduced costs by 36.9%, and increased ROI by 88%, with SMEs benefiting the most. The findings demonstrate AI's scalable value in packaging design through human collaboration, particularly for smaller firms, highlighting the need for improved cultural modeling, sustainability tools, and IP frameworks to support industry transformation.
+C1 [Zhang, Yufeng] Shangqiu Univ, Shangqiu, Peoples R China.
+RP Zhang, YF (corresponding author), Shangqiu Univ, Shangqiu, Peoples R China.
+EM sqzyf521@163.com
+FU Philosophy and social sciences of Henan province "the Innovative
+   Research on packaging design of agricultural products in eastern Henan
+   under the new media perspective" [2021BYS036]
+FX This research was supported by Philosophy and social sciences of Henan
+   province "the Innovative Research on packaging design of agricultural
+   products in eastern Henan under the new media perspective" [grant number
+   2021BYS036].
+NR 25
+TC 0
+Z9 0
+U1 1
+U2 1
+PU IGI GLOBAL
+PI HERSHEY
+PA 701 E CHOCOLATE AVE, STE 200, HERSHEY, PA 17033-1240 USA
+SN 1040-1628
+EI 1533-7979
+J9 INF RESOUR MANAG J
+JI Inf. Resour. Manag. J.
+PY 2026
+VL 39
+IS 1
+BP 1
+EP 17
+DI 10.4018/IRMJ.416295
+PG 17
+WC Information Science & Library Science
+WE Emerging Sources Citation Index (ESCI)
+SC Information Science & Library Science
+GA LV1DO
+UT WOS:001833945600003
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Lokanan, ME
+   Maddhesia, V
+AF Lokanan, Mark E.
+   Maddhesia, Vikas
+TI Supply chain fraud prediction with machine learning and artificial
+   intelligence
+SO INTERNATIONAL JOURNAL OF PRODUCTION RESEARCH
+LA English
+DT Article
+DE Supply chain fraud; machine learning; artificial intelligence;
+   predictive analytics; supply chain management
+ID CORPORATE FRAUD; MANAGEMENT; PERFORMANCE; COST
+AB As businesses undergo digital transformation, supply chain fraud poses an increasing threat, necessitating more sophisticated detection and prevention methods. This paper explores the application of machine learning (ML) and artificial intelligence (AI) in detecting and preventing supply chain fraud. The research design involves analyzing a dataset of supply chain operations and employing various ML algorithms to detect consumer-based fraud within the supply chain, which occurs when consumers partake in deceptive practices during the order process of e-commerce transactions. We analyzed 180,000 transactions from an international company recorded between 2015 and 2018. This study emphasises the necessity of human oversight in interpreting the results generated by these technologies. The implications of supply chain fraud on financial stability, legal standing, and reputation are discussed, along with the potential for ML technology to identify irregularities indicative of fraud. Descriptive findings highlight the prevalence of fraudulent transactions in specific payment types. The AI sequential and the CatBoost classifiers were the top-performing algorithms across all performance metrics. The top features to detect unusual orders are delivery status, payment type, and late delivery risks. The discussion emphasises the promising predictive capabilities of the ML and AI models and their implications for detecting supply chain fraud.
+C1 [Lokanan, Mark E.; Maddhesia, Vikas] Royal Rd Univ, Fac Management, T 250-391-2600 Ext 4386,2005 Sooke Rd, Victoria, BC V9B 5Y2, Canada.
+RP Lokanan, ME (corresponding author), Royal Rd Univ, Fac Management, T 250-391-2600 Ext 4386,2005 Sooke Rd, Victoria, BC V9B 5Y2, Canada.
+EM Mark.Lokanan@royalroads.ca
+NR 109
+TC 29
+Z9 36
+U1 13
+U2 168
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0020-7543
+EI 1366-588X
+J9 INT J PROD RES
+JI Int. J. Prod. Res.
+PD JAN 2
+PY 2025
+VL 63
+IS 1
+BP 286
+EP 313
+DI 10.1080/00207543.2024.2361434
+EA JUN 2024
+PG 28
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA R0Q7D
+UT WOS:001243183000001
+OA Green Accepted
+DA 2026-10-31
+ER
+
+PT J
+AU Abada, I
+   Lambin, X
+AF Abada, Ibrahim
+   Lambin, Xavier
+TI Unleashing the predators: Autonomous predation and manipulation through
+   algorithms
+SO JOURNAL OF RETAILING
+LA English
+DT Article
+DE Marketing automation; Machine learning; Predation; Manipulation;
+   Algorithmic decision-making; Algorithmic governance
+ID ARTIFICIAL-INTELLIGENCE; CONSUMER PREFERENCES; COMPETITION; ENTRY;
+   PRICE; INFORMATION; REPUTATION; ANTITRUST; OLIGOPOLY; COLLUSION
+AB Algorithms are increasingly prevalent in industries such as e-commerce, enabling rapid price adjustments. We show that reinforcement learning algorithms, widely used in dynamic pricing and retail optimization, can independently engage in predatory pricing without any human guidance. When aggressive price competition is too costly, these algorithms may instead exploit the learning dynamics and rigidity of rivals' pricing systems, shaping competitors' early learning outcomes in ways that sustain high prices after entry. As a result, competition may be softened and entry less effective, despite the absence of explicit exclusionary or manipulative intent. These outcomes emerge from standard algorithmic design choices rather than deliberate strategy and may elude existing regulatory frameworks. We discuss managerial safeguards and regulatory responses aimed at preserving competition in increasingly AI-driven retail markets.
+C1 [Abada, Ibrahim] Grenoble Ecole Management, F-38000 Grenoble, France.
+   [Lambin, Xavier] ESSEC Business Sch, 3 Av Bernard Hirsch, F-95021 Cergy, France.
+   [Lambin, Xavier] THEMA, 3 Av Bernard Hirsch, F-95021 Cergy, France.
+C3 Grenoble Ecole Management; ESSEC Business School; Universite Bourgogne
+   Europe
+RP Abada, I (corresponding author), Grenoble Ecole Management, F-38000 Grenoble, France.
+EM ibrahim.abada@grenoble-em.com; xavier.lambin@essec.edu
+RI Lambin, Xavier/HTQ-3955-2023
+NR 89
+TC 1
+Z9 1
+U1 3
+U2 3
+PU ELSEVIER SCIENCE INC
+PI NEW YORK
+PA 101 Park Avenue, 24th Floor, NEW YORK, NY, UNITED STATES
+SN 0022-4359
+EI 1873-3271
+J9 J RETAILING
+JI J. Retail.
+PD SEP
+PY 2026
+VL 102
+IS 3
+BP 587
+EP 604
+DI 10.1016/j.jretai.2026.02.002
+PG 18
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NW0QR
+UT WOS:001869904400001
+OA Green Accepted, hybrid
+DA 2026-10-31
+ER
+
+EF

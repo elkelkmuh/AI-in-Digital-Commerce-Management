@@ -1,0 +1,2811 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Brohi, S
+   Mastoi, QU
+   Jhanjhi, NZ
+   Pillai, TR
+AF Brohi, Sarfraz
+   Mastoi, Qurat-ul-ain
+   Jhanjhi, N. Z.
+   Pillai, Thulasyammal Ramiah
+TI A Research Landscape of Agentic AI and Large Language Models:
+   Applications, Challenges and Future Directions
+SO ALGORITHMS
+LA English
+DT Review
+DE Agentic AI; large language models (LLMs); GPT-4o; DeepSeek-R1;
+   technical, legal, and ethical challenges; future Agentic AI research;
+   multi-agent systems; next-generation AI
+AB Agentic AI and Large Language Models (LLMs) are transforming how language is understood and generated while reshaping decision-making, automation, and research practices. LLMs provide underlying reasoning capabilities, and Agentic AI systems use them to perform tasks through interactions with external tools, services, and Application Programming Interfaces (APIs). Based on a structured scoping review and thematic analysis, this study identifies that core challenges of LLMs, relating to security, privacy and trust, misinformation, misuse and bias, energy consumption, transparency and explainability, and value alignment, can propagate into Agentic AI. Beyond these inherited concerns, Agentic AI introduces new challenges, including context management, security, privacy and trust, goal misalignment, opaque decision-making, limited human oversight, multi-agent coordination, ethical and legal accountability, and long-term safety. We analyse the applications of Agentic AI powered by LLMs across six domains: education, healthcare, cybersecurity, autonomous vehicles, e-commerce, and customer service, to reveal their real-world impact. Furthermore, we demonstrate some LLM limitations using DeepSeek-R1 and GPT-4o. To the best of our knowledge, this is the first comprehensive study to integrate the challenges and applications of LLMs and Agentic AI within a single forward-looking research landscape that promotes interdisciplinary research and responsible advancement of this emerging field.
+C1 [Brohi, Sarfraz; Mastoi, Qurat-ul-ain] Univ West England, Sch Comp & Creat Technol, Bristol BS16 1QY, England.
+   [Jhanjhi, N. Z.] Taylors Univ, Sch Comp Sci, Subang Jaya 47500, Selangor, Malaysia.
+   [Pillai, Thulasyammal Ramiah] INTI Int Univ, Fac Data Sci & Informat Technol, Nilai 71800, Negeri Sembilan, Malaysia.
+C3 University of West England; Taylor's University; INTI International
+   University
+RP Brohi, S (corresponding author), Univ West England, Sch Comp & Creat Technol, Bristol BS16 1QY, England.
+EM sarfraz.brohi@uwe.ac.uk; qurat-ul-ain.mastoi@uwe.ac.uk;
+   noorzaman.jhanjhi@taylors.edu.my; thulasyammal.rpillai@newinti.edu.my
+RI Brohi, | SFHEA, Sarfraz/LBI-2375-2024; Jhanjhi, NZ/F-3051-2011
+OI Brohi, | SFHEA, Sarfraz/0000-0003-3463-0484; Mastoi,
+   Qurat-ul-ain/0000-0001-8009-6580; Jhanjhi, NZ/0000-0001-8116-4733
+NR 84
+TC 38
+Z9 47
+U1 46
+U2 144
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1999-4893
+J9 ALGORITHMS
+JI Algorithms
+PD AUG 11
+PY 2025
+VL 18
+IS 8
+AR 499
+DI 10.3390/a18080499
+PG 29
+WC Computer Science, Artificial Intelligence; Computer Science, Theory &
+   Methods
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA 6MX7R
+UT WOS:001557176700001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Fan, Y
+   Fan, HZ
+   Zhang, FQ
+   Wang, ZH
+AF Fan, Yu
+   Fan, Haizhou
+   Zhang, Fuqian
+   Wang, Zhenhua
+TI Large language model meets chaos: A new deep learning model for fake
+   review detection
+SO ELECTRONIC COMMERCE RESEARCH AND APPLICATIONS
+LA English
+DT Review
+DE Fake review detection; Chaos computing; Large language model; Deep
+   learning; E-commerce
+AB Detecting fake online reviews is crucial for the e-commerce ecosystem. However, existing studies often fail to mine the intrinsic attributes of reviews, which limits detection performance. In this paper, we introduce a novel fake review detection model, LLMChaos, which investigates reviews from the perspectives of large language models (LLMs) and chaos theory. Specifically, we first propose a method that blends energy selection with LLMs to generate review time series. Second, we construct a space mapping mechanism with multiple chaotic attributes, embracing the intrinsic attributes of reviews. Finally, we design a hierarchical learning network that trains in deep contrastive learning across LLM layers, chaotic attribute layers, and Transformer layers. Extensive experiments demonstrate that LLMChaos is robust and state-of-the-art. For instance, on the Hotel dataset, LLMChaos achieves 94.78% F1, outperforming recent models by 1.42%-19.78%; on the Amazon dataset, LLMChaos achieves 93.15% F1, surpassing recent models by 1.45%-18.39%. Moreover, we contribute novel discoveries, for example, chaotic behaviors of reviews generally exhibit bounded ranges: Lyapunov exponent (0-0.0125), Correlation dimension (0.25-0.5), Kolmogorov entropy (0.75-0.85), Fractal spectrum (0-1.5), and Recurrence rate (0.005-0.015); real and fake reviews display distinct chaotic distributions.
+C1 [Fan, Yu] Anhui Tech Coll Ind & Econ, Hefei, Anhui, Peoples R China.
+   [Fan, Haizhou] Anhui Jianzhu Univ, Sch Publ Policy & Management, Hefei, Anhui, Peoples R China.
+   [Zhang, Fuqian; Wang, Zhenhua] Renmin Univ China, Sch Informat Resource Management, Beijing, Peoples R China.
+C3 Anhui Jianzhu University; Renmin University of China
+RP Wang, ZH (corresponding author), Renmin Univ China, Sch Informat Resource Management, Beijing, Peoples R China.
+EM zhenhua.wang.ai@gmail.com
+FU Key Research Project of Philosophy and Social Sciences in Provincial
+   Universities Research on the Implementation of Digital Jianghuai in Data
+   Center [2022AH052661]; Anhui University Research Major Project
+   [2023AH040035]
+FX This work is supported by the Key Research Project of Philosophy and
+   Social Sciences in Provincial Universities Research on the
+   Implementation of Digital Jianghuai in Data Center (No. 2022AH052661) ,
+   as well as Anhui University Research Major Project (No. 2023AH040035) .
+NR 55
+TC 8
+Z9 8
+U1 4
+U2 44
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 1567-4223
+EI 1873-7846
+J9 ELECTRON COMMER R A
+JI Electron. Commer. Res. Appl.
+PD SEP-OCT
+PY 2025
+VL 73
+AR 101521
+DI 10.1016/j.elerap.2025.101521
+EA JUN 2025
+PG 17
+WC Business; Computer Science, Information Systems; Computer Science,
+   Interdisciplinary Applications
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Computer Science
+GA 4AM0W
+UT WOS:001513376400001
+DA 2026-10-31
+ER
+
+PT J
+AU Zhou, SK
+   Qiu, JT
+   Lin, L
+   Wang, SY
+   Xu, Y
+AF Zhou, Shengkai
+   Qiu, Jiangtao
+   Lin, Ling
+   Wang, Siyu
+   Xu, Yun
+TI ROQuA: A RAG-based opinion question-answering framework for e-commerce
+   reviews
+SO ELECTRONIC COMMERCE RESEARCH AND APPLICATIONS
+LA English
+DT Review
+DE Opinion mining; Opinion question-answering; Retrieval-augmented
+   generation; Large language model
+AB With the rapid development of large language models, retrieval-augmented generation (RAG) has become one of the most representative techniques to enhance the ability of LLMs on generating text contents based on retrieved information. However, applying RAG to opinion question-answering (QA) poses two key challenges: (1) retrieving reviews that are relevant to the question and (2) generating opinion summaries without hallucination. In this study, we propose ROQuA, an RAG-based framework designed to address these challenges in opinion QA. The framework incorporates several techniques, including review enrichment, question rewriting, and a threestage prompting strategy, to improve the performance of ROQuA. We conduct experiments on three datasets-JD, Douyin, and Yelp-containing 182 k, 250 k, and 6 k reviews, respectively. Results demonstrate that ROQuA outperforms state-of-the-art models in opinion QA tasks. In particular, ROQuA achieves a 0.6-point improvement over the second-best model on LSBE, a metric introduced in this study for evaluating opinion QA. In addition, we provide an in-depth analysis of hallucination in RAG-based opinion QA and show that careful review selection and prompt engineering substantially reduce hallucinated content.
+C1 [Zhou, Shengkai] Southwestern Univ Finance & Econ, Sch Business Adm, Chengdu, Peoples R China.
+   [Qiu, Jiangtao] Southwestern Univ Finance & Econ, Sch Comp & Artificial Intelligence, Chengdu, Peoples R China.
+   [Qiu, Jiangtao] Chongqing Inst Engn, Chongqing Engn Res Ctr Intelligent Applicat Financ, Chongqing, Peoples R China.
+   [Wang, Siyu] Gusu Lab Mat, Suzhou, Peoples R China.
+   [Lin, Ling] Chengdu Univ Informat Technol, Coll Artificial Intelligence, CUIT Shuangliu Ind Coll, Chengdu, Peoples R China.
+   [Xu, Yun] Southwestern Univ Finance & Econ, Sch Management Sci & Engn, Chengdu, Peoples R China.
+   [Qiu, Jiangtao] Minist Educ, Engn Res Ctr Intelligent Finance, Chengdu, Peoples R China.
+C3 Southwestern University of Finance & Economics - China; Southwestern
+   University of Finance & Economics - China; Chongqing Institute of
+   Engineering; Gusu Laboratory; Chengdu University of Information
+   Technology; Southwestern University of Finance & Economics - China
+RP Qiu, JT (corresponding author), Southwestern Univ Finance & Econ, Sch Comp & Artificial Intelligence, Chengdu, Peoples R China.; Qiu, JT (corresponding author), Chongqing Inst Engn, Chongqing Engn Res Ctr Intelligent Applicat Financ, Chongqing, Peoples R China.; Qiu, JT (corresponding author), Minist Educ, Engn Res Ctr Intelligent Finance, Chengdu, Peoples R China.
+EM zhousk095@aliyun.com; Qiujt_t@swufe.edu.cn; linling@cuit.edu.cn;
+   wangsiyu2022@gusulab.ac.cn; xuyun@swufe.edu.cn
+RI Lin, Ling/PGF-6316-2026
+FU Engineering Research Center for Intelligent Applications of Financial
+   Big Data [2025KFKT-005]
+FX This work was supported by the Foundation of Chongqing
+NR 37
+TC 0
+Z9 0
+U1 6
+U2 9
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 1567-4223
+EI 1873-7846
+J9 ELECTRON COMMER R A
+JI Electron. Commer. Res. Appl.
+PD MAR-APR
+PY 2026
+VL 76
+AR 101576
+DI 10.1016/j.elerap.2026.101576
+EA JAN 2026
+PG 11
+WC Business; Computer Science, Information Systems; Computer Science,
+   Interdisciplinary Applications
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Computer Science
+GA CU6NG
+UT WOS:001674833500001
+DA 2026-10-31
+ER
+
+PT J
+AU Pasupuleti, M
+   Satapathy, SM
+AF Pasupuleti, Muniraja
+   Satapathy, Shashank Mouli
+TI Unleashing the power of untuned large language models in recommender
+   systems: a thorough investigation of current approaches, challenges, and
+   future research directions
+SO KNOWLEDGE AND INFORMATION SYSTEMS
+LA English
+DT Review
+DE Cold-start problem; Conversational recommender systems (CRS);
+   Fairness-aware algorithms; Human-aligned evaluation; Large language
+   models (LLMs); Multimodal recommendation; Prompt engineering;
+   Recommender systems (RS); Zero-shot learning
+ID HEALTH
+AB The emergence of large language models (LLMs) has fundamentally redefined the landscape of artificial intelligence, offering remarkable capabilities in natural language understanding, generation, and reasoning. In the domain of recommender systems (RS), these advancements present new opportunities for addressing enduring challenges such as the cold-start problem, data sparsity, domain adaptation, explainability, and user engagement. Yet the substantial cost, complexity, and resource demands of fine-tuning these models limit their widespread adoption. This review investigates an alternative paradigm-leveraging untuned LLMs for RS-where general-purpose language models operate without task-specific parameter updates, relying on prompt engineering, zero-shot learning, and in-context learning. By analyzing 41 state-of-the-art articles, we find that untuned LLMs can adeptly generate context-aware, personalized, and human-aligned recommendations at reduced computational overhead, exhibiting notable performance in synthetic user-item interactions, semantic preference inference, zero-shot retrieval, and cross-modality reasoning for text, images, videos, and graph-based data. Our synthesis highlights successful integrations with graph neural networks (GNNs), vision language models (VLMs), and retrieval-augmented frameworks that improve recommendation accuracy, novelty, and user satisfaction, while uncovering key limitations such as hallucination, evaluation inconsistencies, fairness gaps, and inefficiencies in large-scale deployment. To address these concerns, we propose a structured set of future research directions, including scalable model compression (e.g., quantization, LoRA), fairness-aware and human-aligned evaluation metrics, synthetic data quality assurance, and domain adaptation strategies applicable to e-commerce, education, health care, and entertainment. We position untuned LLMs as a transformative force for next-generation RS, offering a scalable, explainable, and adaptive foundation for developing intelligent, user-centric systems in diverse real-world scenarios.
+C1 [Pasupuleti, Muniraja; Satapathy, Shashank Mouli] Vellore Inst Technol, Sch Comp Sci & Engn, Vellore 632014, Tamil Nadu, India.
+C3 Vellore Institute of Technology (VIT); VIT Vellore
+RP Satapathy, SM (corresponding author), Vellore Inst Technol, Sch Comp Sci & Engn, Vellore 632014, Tamil Nadu, India.
+EM pasupuleti.muniraja2020@vitstudent.ac.in; shashankmouli.s@vit.ac.in
+RI PASUPULETI, MUNIRAJA/NQF-6944-2025; Satapathy, Shashank
+   Mouli/I-8359-2014
+OI PASUPULETI, MUNIRAJA/0009-0000-4880-2641; 
+NR 143
+TC 1
+Z9 2
+U1 7
+U2 29
+PU SPRINGER LONDON LTD
+PI LONDON
+PA 236 GRAYS INN RD, 6TH FLOOR, LONDON WC1X 8HL, ENGLAND
+SN 0219-1377
+EI 0219-3116
+J9 KNOWL INF SYST
+JI Knowl. Inf. Syst.
+PD NOV
+PY 2025
+VL 67
+IS 11
+BP 9661
+EP 9737
+DI 10.1007/s10115-025-02539-7
+EA JUL 2025
+PG 77
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA 9LZ2A
+UT WOS:001530157000001
+DA 2026-10-31
+ER
+
+PT J
+AU Ramli, WAW
+   Kadir, RA
+   Amalia, A
+   Choo, AM
+AF Ramli, Wan Azzura Wan
+   Kadir, Rabiah Abdul
+   Amalia, Amalia
+   Choo, Ang Mei
+TI Sentiment and Emotion Analysis in Textual Data: A Recent Systematic
+   Literature Review Method, Model and Application
+SO INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS
+LA English
+DT Review
+DE Sentiment; emotion analysis; textual data; transformer; large language
+   models
+AB The analysis of sentiment and emotion has become an important research topic in Natural Language Processing (NLP) due to the rapid growth of textual data generated on digital platforms. Still, despite significant progress, the existing literature remains fragmented across methods, modalities, and application domains, making it difficult to obtain a comprehensive understanding of current research trends. This study presents a structured literature review that synthesizes recent advances in sentiment and emotion analysis of textual data. The review follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) protocol and systematically examines studies retrieved from the Web of Science (WoS) and Scopus databases. After screening, eligibility evaluation, and Quality Assessment (QA), 50 primary studies published between 2023 and 2025 were selected for analysis. As such, the findings reveal a clear methodological transition from traditional Machine Learning (ML) techniques toward transformer-based architectures and Large Language Models (LLMs). In addition, recent studies increasingly explore multimo dal approaches and context-aware emotion modeling to improve sentiment and emotion detection. Despite these advancements, several challenges remain, including the detection of implicit emotions, dataset imbalance, and domain adaptability. Overall, this review provides a structured synthesis of recent developments in textual sentiment and emotion analysis, identifies key research challenges, and outlines potential directions for future studies.
+C1 [Ramli, Wan Azzura Wan; Kadir, Rabiah Abdul; Choo, Ang Mei] Univ Kebangsaan Malaysia, Inst Visual Informat, Bangi 43600, Malaysia.
+   [Amalia, Amalia] Univ Sumatera Utara, Fac Comp Sci & Informat Technol, Medan 20155, Indonesia.
+C3 Universiti Kebangsaan Malaysia; University of North Sumatra
+RP Ramli, WAW (corresponding author), Univ Kebangsaan Malaysia, Inst Visual Informat, Bangi 43600, Malaysia.
+RI Kadir, Rabiah/ABC-3050-2020; Ang, Mei/G-5520-2010; Daud, Wan
+   Ramli/B-3635-2013; Amalia, Amalia/HMD-1736-2023
+FU Minister of Higher Education Malaysia under Universiti Kebangsaan
+   Malaysia Research Grant [WARISAN-2025-024]
+FX The authors acknowledge the use of AI-assisted tools in supporting the
+   preparation of this manuscript. Scopus AI supported the development of
+   preliminary conceptual maps, ChatGPT (version 5.2) assisted in
+   constructing search strings, matrix tables, and organizing data
+   analysis, and QuillBot was used for precise grammatical refinement and
+   language editing. All outputs were critically reviewed and revised to
+   ensure accuracy, rigor, and originality, and the authors take full
+   responsibility for the final content. The author expresses gratitude for
+   the financial support received from the Minister of Higher Education
+   Malaysia under Universiti Kebangsaan Malaysia Research Grant with a
+   Project Code: WARISAN-2025-024, which enabled this research to be
+   completed.
+NR 76
+TC 1
+Z9 1
+U1 1
+U2 1
+PU SCIENCE & INFORMATION SAI ORGANIZATION LTD
+PI Cleckheaton
+PA Summit House, Woodland Park, Bradford Road, Cleckheaton, ENGLAND
+SN 2158-107X
+EI 2156-5570
+J9 INT J ADV COMPUT SC
+JI Int. J. Adv. Comput. Sci. Appl.
+PY 2026
+VL 17
+IS 3
+BP 157
+EP 173
+PG 17
+WC Computer Science, Theory & Methods
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA GO8GH
+UT WOS:001741491900001
+DA 2026-10-31
+ER
+
+PT J
+AU Saias, J
+AF Saias, Jose
+TI Advances in NLP Techniques for Detection of Message-Based Threats in
+   Digital Platforms: A Systematic Review
+SO ELECTRONICS
+LA English
+DT Review
+DE NLP; threat detection; cybersecurity; social media; AI ethics
+AB Users of all ages face risks on social media and messaging platforms. When encountering suspicious messages, legitimate concerns arise about a sender's malicious intent. This study examines recent advances in Natural Language Processing for detecting message-based threats in digital communication. We conducted a systematic review following PRISMA guidelines, to address four research questions. After applying a rigorous search and screening pipeline, 30 publications were selected for analysis. Our work assessed the NLP techniques and evaluation methods employed in recent threat detection research, revealing that large language models appear in only 20% of the reviewed works. We further categorized detection input scopes and discussed ethical and privacy implications. The results show that AI ethical aspects are not systematically addressed in the reviewed scientific literature.
+C1 [Saias, Jose] Univ Evora, Dept Informat, Escola Ciencias & Tecnol, Rua Romao Ramalho 59, P-7000671 Evora, Portugal.
+   [Saias, Jose] Univ Evora, ALGORITMI Res Ctr, VISTA Lab, LASI, P-7004516 Evora, Portugal.
+C3 University of Evora; University of Evora
+RP Saias, J (corresponding author), Univ Evora, Dept Informat, Escola Ciencias & Tecnol, Rua Romao Ramalho 59, P-7000671 Evora, Portugal.; Saias, J (corresponding author), Univ Evora, ALGORITMI Res Ctr, VISTA Lab, LASI, P-7004516 Evora, Portugal.
+EM jsaias@uevora.pt
+RI Saias, José/AGB-6295-2022
+OI Saias, José/0000-0003-3025-0687
+NR 48
+TC 3
+Z9 4
+U1 2
+U2 7
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 2079-9292
+J9 ELECTRONICS-SWITZ
+JI Electronics
+PD JUN 24
+PY 2025
+VL 14
+IS 13
+AR 2551
+DI 10.3390/electronics14132551
+PG 24
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Physics
+GA 4VJ4A
+UT WOS:001527566800001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Landeta-López, P
+   García, JM
+   Guevara-Vega, C
+   Ruiz-Cortés, A
+AF Landeta-Lopez, Pablo
+   Garcia, Jose Maria
+   Guevara-Vega, Cathy
+   Ruiz-Cortes, Antonio
+TI LLMs applied to web scraping and web crawling: a systematic review
+SO COMPUTING
+LA English
+DT Review
+DE Web scraping; Web crawling; Large language models; Systematic review;
+   Structured output
+AB The integration of Large Language Models (LLMs) with web scraping and crawling techniques is transforming automated web data extraction by enabling semantic understanding and adaptability. This Systematic Literature Review (SLR) synthesizes evidence regarding this integration, focusing on tools, models, challenges, evaluation methods, trends, and applications. Following PRISMA guidelines, we conducted a rigorous search across Scopus, Web of Science, ACM, and IEEE databases (2021-2025). From 976 screened records, 91 high-quality studies (53 conference papers and 38 journal articles) were selected after duplicate removal, screening, and AI-powered quality assessment. The field has experienced explosive growth, with 84% of publications appearing in 2024-2025 alone (36 in 2024, 40 in 2025). Key tools include Scrapy, BeautifulSoup, and Selenium, with emerging LLM-augmented tools like Scrapeghost, Crawl4AI, and ScrapeGraphAI. While transformer-based models dominate (86 of 91 papers), the landscape is diversifying: the BERT family appears in 23 studies, the GPT family in 34, and other LLMs (Llama, Mistral, Claude, Gemini) in 44. Major challenges involve HTML complexity, computational costs, token limits, data biases, and legal risks. Evaluation relies on hybrid frameworks combining task-specific metrics (F1, BLEU, RAGAS), human validation, and operational efficiency measures. Applications span Cybersecurity, Healthcare, Education, E-commerce, Media, Technology, and Finance/Legal, with high thematic specialization. A notable trend is the shift toward efficient Small Language Models (SLMs) for resource-constrained, domain-specific tasks. The findings suggest that LLMs are enabling a decisive transition from rule-based to semantic, agentic approaches in web extraction. Challenges in robustness and efficiency persist, but trends point toward intelligent, domain-specialized, and ethically aware systems. Future work should explore SLM implementation, hybrid pipelines, and standardized evaluation benchmarks.
+C1 [Landeta-Lopez, Pablo; Garcia, Jose Maria; Ruiz-Cortes, Antonio] Univ Seville, Inst I3US, SCORE Lab, Seville, Spain.
+   [Landeta-Lopez, Pablo; Guevara-Vega, Cathy] Univ Tecn Norte, Ibarra, Ecuador.
+C3 University of Sevilla; Universidad Tecnica del Norte (UTN)
+RP Landeta-López, P (corresponding author), Univ Seville, Inst I3US, SCORE Lab, Seville, Spain.; Landeta-López, P (corresponding author), Univ Tecn Norte, Ibarra, Ecuador.
+EM pablanlop@alum.us.es; josemgarcia@us.es; cguevara@utn.edu.ec;
+   aruiz@us.es
+RI GUEVARA VEGA, CATHY/AEA-8480-2022; Cortés, Antonio/B-9056-2008; Landeta,
+   Pablo/S-7033-2019; García, José María/F-1898-2010
+FU Universidad de Sevilla
+FX Funding for open access publishing: Universidad de Sevilla/CBUA
+NR 114
+TC 1
+Z9 2
+U1 17
+U2 17
+PU SPRINGER WIEN
+PI Vienna
+PA Prinz-Eugen-Strasse 8-10, A-1040 Vienna, AUSTRIA
+SN 0010-485X
+EI 1436-5057
+J9 COMPUTING
+JI Computing
+PD MAY 14
+PY 2026
+VL 108
+IS 6
+AR 78
+DI 10.1007/s00607-026-01666-5
+EA MAY 2026
+PG 25
+WC Computer Science, Theory & Methods
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA HZ8TG
+UT WOS:001766632800001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Roumeliotis, KI
+   Margaris, D
+   Spiliotopoulos, D
+   Vassilakis, C
+AF Roumeliotis, Konstantinos I.
+   Margaris, Dionisis
+   Spiliotopoulos, Dimitris
+   Vassilakis, Costas
+TI The Evolution of SEO in the Era of Generative AI: A Business
+   Intelligence Perspective
+SO ELECTRONICS
+LA English
+DT Review
+DE generative AI; search engine optimization (SEO); business intelligence
+   (BI); generative engine optimization (GEO); search generative experience
+   (SGE); large language models (LLMs); explainable AI; digital marketing
+   strategy; integrative literature review; information systems
+AB The rapid paradigm shift from traditional keyword-matching algorithms to AI-driven answer engines has fundamentally disrupted Search Engine Optimization (SEO). As Large Language Models (LLMs) power modern Search Generative Experiences (SGEs), organizations must transition from legacy web analytics to sophisticated Business Intelligence (BI) frameworks to capture visibility. Despite the immense strategic implications of this shift, academic literature remains fragmented across computer science, information systems, and digital marketing management. To bridge this gap, this paper adopts an integrative literature review methodology, synthesizing 70 high-value studies selected from an initial corpus of 11,382 papers filtered to 2962 on-topic studies. Rather than utilizing restrictive systematic protocols (e.g., PRISMA) that isolate empirical data within narrow boundaries, the integrative approach enables a holistic synthesis of emerging, multi-disciplinary concepts necessary to decode a rapidly evolving phenomenon. Through this methodological lens, this study introduces the Signal-Structure-Surface-Score (4S) lifecycle framework, illustrating how AI-BI systems capture conversational search intents (Signal), architect machine-readable, entity-based data (Structure), optimize content for LLM retrieval and Generative Engine Optimization (Surface), and define novel attribution metrics for zero-click environments (Score). Furthermore, the paper maps the critical technical and strategic landscape, systematically evaluating prevailing trends (e.g., zero-click searches, AI-generated content velocity), core organizational challenges (e.g., search data attribution loss, algorithmic opacity), and emerging strategic opportunities (e.g., real-time intent mapping, competitor LLM audit trails). Ultimately, this paper bridges the gap between AI search mechanics and strategic BI measurement, providing a robust future research agenda designed to guide scholars and practitioners in navigating data-driven visibility in the age of generative search.
+C1 [Roumeliotis, Konstantinos I.; Vassilakis, Costas] Univ Peloponnese, Dept Informat & Telecommun, Tripoli 22131, Greece.
+   [Roumeliotis, Konstantinos I.; Spiliotopoulos, Dimitris] Univ Peloponnese, Dept Management Sci & Technol, Sehi Locat Former 4th Shooting Range, Tripoli 22131, Greece.
+   [Margaris, Dionisis] Univ Peloponnese, Dept Digital Syst, Valiotis Bldg, Kladas 23100, Sparta, Greece.
+C3 University of Peloponnese; University of Peloponnese; University of
+   Peloponnese
+RP Roumeliotis, KI; Vassilakis, C (corresponding author), Univ Peloponnese, Dept Informat & Telecommun, Tripoli 22131, Greece.; Roumeliotis, KI; Spiliotopoulos, D (corresponding author), Univ Peloponnese, Dept Management Sci & Technol, Sehi Locat Former 4th Shooting Range, Tripoli 22131, Greece.; Margaris, D (corresponding author), Univ Peloponnese, Dept Digital Syst, Valiotis Bldg, Kladas 23100, Sparta, Greece.
+EM k.roumeliotis@uop.gr; margaris@uop.gr; dspiliot@uop.gr; costas@uop.gr
+RI Spiliotopoulos, Dimitris/AAH-8178-2020; Costas,
+   Vassilakis/AAH-5948-2019; Roumeliotis, Konstantinos I./JVD-9005-2023
+NR 84
+TC 0
+Z9 0
+U1 18
+U2 18
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 2079-9292
+J9 ELECTRONICS-SWITZ
+JI Electronics
+PD AUG 10
+PY 2026
+VL 15
+IS 16
+AR 3541
+DI 10.3390/electronics15163541
+PG 32
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Physics
+GA NF7AR
+UT WOS:001858798200001
+OA Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Oliveira, JA
+   Eskandar, K
+   Kar, E
+   de Oliveira, FR
+   da Silva, AL
+AF Oliveira, Juliana Almeida
+   Eskandar, Karine
+   Kar, Emre
+   de Oliveira, Flavia Ribeiro
+   da Silva Filho, Agnaldo Lopes
+TI Understanding AI's Role in Endometriosis Patient Education and
+   Evaluating Its Information and Accuracy: Systematic Review
+SO JMIR AI
+LA English
+DT Review
+DE endometriosis; gynecology; machine learning; artificial intelligence;
+   large language models; natural language processing; patient-generated
+   health data; health knowledge; information seeking; patient education
+AB Background: Endometriosis is a chronic gynecological condition that affects a significant portion of women of reproductive age, leading to debilitating symptoms such as chronic pelvic pain and infertility. Despite advancements in diagnosis and management, patient education remains a critical challenge. With the rapid growth of digital platforms, artificial intelligence (AI) has emerged as a potential tool to enhance patient education and access to information. Objective: This systematicreview aimsto explore the roleofAI infacilitating education and improving informationaccessibility for individuals with endometriosis. Methods: This review followed the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) guidelines to ensure rigorous and transparent reporting. We conducted a comprehensive search of PubMed; Embase; the Regional Online Information System for Scientific Journals of Latin America, the Caribbean, Spain and Portugal (LATINDEX); Latin American and Caribbean Literaturein Health Sciences (LILACS); Instituteof Electrical and Electronics Engineers (IEEE) Xplore, andthe Cochrane Central Register of Controlled Trials using the terms "endometriosis" and "artificial intelligence." Studies were selected based on their focus on AI applications in patient education or information dissemination regarding endometriosis. We included studies that evaluated AI-driven tools for assessing patient knowledge and addressed frequently asked questions related to endometriosis. Data extraction and quality assessment were conducted independently by 2 authors, with discrepancies resolved through consensus. Results: Out of 400 initial search results, 11 studies met the inclusion criteria and were fully reviewed. We ultimately included 3 studies, 1 of which was an abstract. The studies examined the use of AI models, such as ChatGPT (OpenAI), machine learning, and natural language processing, in providing educational resources and answering common questions about endometriosis. The findings indicated that AI tools, particularly large language models, offer accurate responses to frequently asked questions with varying degrees of sufficiency across different categories. AI's integration with social media platforms also highlights its potential to identify patients' needs and enhance information dissemination. Conclusions: AI holds promise in advancing patient education and information access for endometriosis, providing accurate and comprehensive answers to common queries, and facilitating a better understanding of the condition. However, challenges remain in ensuring ethical use, equitable access, and maintaining accuracy across diverse patient populations. Future research should focus on developing standardized approaches for evaluating AI's impact on patient education and exploring its integration into clinical practice to enhance support for individuals with endometriosis. (JMIRAI2024;3:e64593) doi: 10.2196/64593
+C1 [Oliveira, Juliana Almeida; de Oliveira, Flavia Ribeiro; da Silva Filho, Agnaldo Lopes] Univ Fed Minas Gerais, Dept Womens Hlth, Ave Prof Alfredo Balena 190, BR-30130100 Belo Horizonte, Brazil.
+   [Eskandar, Karine] Pontif Catholic Univ Parana, Dept Med, Curitiba, Brazil.
+   [Kar, Emre] Cam & Sakura City Hosp, Dept Obstet & Gynecol, Istanbul, Turkiye.
+C3 Universidade Federal de Minas Gerais; Pontificia Universidade Catolica
+   do Parana
+RP Oliveira, JA (corresponding author), Univ Fed Minas Gerais, Dept Womens Hlth, Ave Prof Alfredo Balena 190, BR-30130100 Belo Horizonte, Brazil.
+EM julianaoliveira_md@outlook.com
+RI Ribeiro de Oliveira, Flávia/ABG-6084-2021; Silva Filho,
+   Agnaldo/G-8377-2012; Kar, Emre/AAB-6338-2020; Vieira Queiroz Almeida,
+   Juliana/CAG-1260-2022
+OI Ribeiro de Oliveira, Flávia/0000-0001-6282-7781; Kar,
+   Emre/0000-0002-5562-9258; Vieira Queiroz Almeida,
+   Juliana/0000-0002-4704-2318; Eskandar, Karine/0009-0003-2329-8575
+FU Fundacao de Amparo a Pesquisa do Estado de Minas Gerais [133]
+FX Acknowledgments JAO receives financial support from the Fundac &
+   atilde;o de Amparo a Pesquisa do Estado de Minas Gerais (grant 133) .
+   ChatGPT (GPT-4) , developed by OpenAI, was used as a support tool in
+   specific sections of the drafting and revision process of this article.
+   Although it contributed significantly to the enhancement of these
+   sections, all final analyses and interpretations are solely the
+   responsibility of the authors.
+NR 42
+TC 19
+Z9 21
+U1 3
+U2 14
+PU JMIR PUBLICATIONS, INC
+PI TORONTO
+PA 130 QUEENS QUAY East, Unit 1100, TORONTO, ON M5A 0P6, CANADA
+EI 2817-1705
+J9 JMIR AI
+JI JMIR AI
+PY 2024
+VL 3
+AR e64593
+DI 10.2196/64593
+PG 9
+WC Health Care Sciences & Services; Medical Informatics
+WE Emerging Sources Citation Index (ESCI)
+SC Health Care Sciences & Services; Medical Informatics
+GA P0G8R
+UT WOS:001374813000003
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Berlato, M
+   Binni, L
+   Durmus, D
+   Gatto, C
+   Giusti, L
+   Massari, A
+   Toldo, BM
+   Cascone, S
+   Mirarchi, C
+AF Berlato, Michele
+   Binni, Leonardo
+   Durmus, Dilan
+   Gatto, Chiara
+   Giusti, Letizia
+   Massari, Alessia
+   Toldo, Beatrice Maria
+   Cascone, Stefano
+   Mirarchi, Claudio
+TI Digital Platforms for the Built Environment: A Systematic Review Across
+   Sectors and Scales
+SO BUILDINGS
+LA English
+DT Review
+DE cross-sectoral integration; Building Information Modeling (BIM); digital
+   twin; Artificial Intelligence (AI); lifecycle cost management; BIM-GIS
+   integration; participatory governance; sustainable infrastructure
+ID MAINTENANCE; INTEGRATION; INTERNET; FUTURE; TWIN; TRANSFORMATION;
+   CHALLENGES; MANAGEMENT; FRAMEWORK; SERVICES
+AB The digital transformation of the Architecture, Engineering and Construction sector is accelerating the adoption of digital platforms as critical enablers of data integration, stakeholder collaboration and process optimization. This paper presents a systematic review of 125 peer-reviewed journal articles (2015-2025), selected through a PRISMA-guided search using the Scopus database, with inclusion criteria focused on English-language academic literature on platform-enabled digitalization in the built environment. Studies were grouped into six thematic domains, i.e., artificial intelligence in construction, digital twin integration, lifecycle cost management, BIM-GIS for underground utilities, energy systems and public administration, based on a combination of literature precedent and domain relevance. Unlike existing reviews focused on single technologies or sectors, this work offers a cross-sectoral synthesis, highlighting shared challenges and opportunities across disciplines and lifecycle stages. It identifies the functional roles, enabling technologies and systemic barriers affecting digital platform adoption, such as fragmented data sources, limited interoperability between systems and siloed organizational processes. These barriers hinder the development of integrated and adaptive digital ecosystems capable of supporting real-time decision-making, participatory planning and sustainable infrastructure management. The study advocates for modular, human-centered platforms underpinned by standardized ontologies, explainable AI and participatory governance models. It also highlights the importance of emerging technologies, including large language models and federated learning, as well as context-specific platform strategies, especially for applications in the Global South.
+C1 [Berlato, Michele; Toldo, Beatrice Maria] Univ Padua, Dept Management & Engn, I-36100 Vicenza, Italy.
+   [Binni, Leonardo; Durmus, Dilan] Marche Polytech Univ, Dept Construct Civil Engn & Architecture, I-60131 Ancona, Italy.
+   [Gatto, Chiara; Mirarchi, Claudio] Polytech Univ Milan, Dept Architecture Built Environm & Construct Engn, I-20133 Milan, Italy.
+   [Giusti, Letizia; Massari, Alessia] Univ LAquila, Dept Civil Construct Architectural & Environm Eng, I-67100 Laquila, Italy.
+   [Cascone, Stefano] Univ Catania, Dept Civil Engn & Architecture, I-95125 Catania, Italy.
+C3 University of Padua; Marche Polytechnic University; Polytechnic
+   University of Milan; University of L'Aquila; University of Catania
+RP Cascone, S (corresponding author), Univ Catania, Dept Civil Engn & Architecture, I-95125 Catania, Italy.
+EM michele.berlato@phd.unipd.it; l.binni@pm.univpm.it;
+   d.durmus@pm.univpm.it; chiara.gatto@polimi.it;
+   letizia.giusti@graduate.univaq.it; alessia.massari@graduate.univaq.it;
+   beatricemaria.toldo@studenti.unipd.it; stefano.cascone@unirc.it;
+   claudio.mirarchi@polimi.it
+RI Mirarchi, Claudio/AAZ-2948-2020; Cascone, Stefano/J-1927-2019
+OI Cascone, Stefano/0000-0002-6854-937X; Binni,
+   Leonardo/0009-0001-6999-6374; Berlato, Michele/0009-0007-9698-9691;
+   Giusti, Letizia/0009-0001-7768-7504; Toldo, Beatrice
+   Maria/0009-0002-7744-5297
+FU Department of Civil, Construction-Architectural and Environmental
+   Engineering (DICEAA), Dipartimento di Eccellenza MUR 2023-2027,
+   University of L'Aquila; National Recovery and Resilience Plan (NRRP) -
+   European Union-NextGenerationEU-research program named "Sustainable
+   Mobility Center (Centro Nazionale per la Mobility Sostenibile-CNMS)" [4,
+   CN_000023-CUP I33C22001240001]
+FX This research was carried out within the framework of the ISTeA Giovani
+   initiative, promoted by the Italian Society of Science, Technology and
+   Engineering of Architecture (ISTeA), and coordinated by S. Cascone, F.
+   Pittau, and M. Rotilio. The initiative aims to foster collaborative
+   research and knowledge exchange among early-career researchers working
+   on topics related to innovation, sustainability, and digital transition
+   of the built environment. The activities were supported by the
+   Department of Civil, Construction-Architectural and Environmental
+   Engineering (DICEAA), Dipartimento di Eccellenza MUR 2023-2027,
+   University of L'Aquila. L.B. has received funding from Task n. 4
+   "Education and Research" of the National Recovery and Resilience Plan
+   (NRRP) and in particular component 2-investment 1.4, "Strengthening
+   research facilities and creating 'national R&D champions' on some Key
+   Enabling Technologies" funded by the European
+   Union-NextGenerationEU-research program named "Sustainable Mobility
+   Center (Centro Nazionale per la Mobility Sostenibile-CNMS)"-application
+   code CN_000023-CUP I33C22001240001.
+NR 177
+TC 27
+Z9 34
+U1 25
+U2 66
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2075-5309
+J9 BUILDINGS-BASEL
+JI BUILDINGS-BASEL
+PD JUL 10
+PY 2025
+VL 15
+IS 14
+AR 2432
+DI 10.3390/buildings15142432
+PG 38
+WC Construction & Building Technology; Engineering, Civil
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Construction & Building Technology; Engineering
+GA 5HF7B
+UT WOS:001535628100001
+OA Green Submitted, Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pan, KJ
+   Huang, CH
+   Lin, XY
+   Huang, SQ
+AF Pan, Kaijiang
+   Huang, Caihua
+   Lin, Xinyu
+   Huang, Shengqi
+TI Explainability and Human Oversight for AI-Generated Exercise Guidance in
+   Digital Healthcare: A Governance-Oriented Narrative Review
+SO HEALTHCARE
+LA English
+DT Review
+DE artificial intelligence; generative AI; digital healthcare; exercise
+   prescription; explainable artificial intelligence; patient safety; human
+   oversight; telerehabilitation
+ID ARTIFICIAL-INTELLIGENCE
+AB Background: Large language models and other generative artificial intelligence (AI) tools are increasingly being embedded in digital healthcare services, including mobile health applications, telerehabilitation, remote monitoring, and hybrid care pathways. In this review, digital healthcare refers to technology-mediated healthcare services in which digital platforms, mobile applications, wearables, remote communication, and AI-enabled interfaces support health assessment, self-management, rehabilitation, clinical decision support, or service delivery. When AI-generated exercise guidance moves from general education to individualized recommendations about dose, progression, contraindications, or rehabilitation, it may become directly actionable and safety-relevant. Objectives: This review aimed to clarify when AI-generated exercise guidance in digital healthcare may warrant safety-relevant governance attention and to outline implementation considerations for explainability, human oversight, and service-level governance. It addresses a gap in the literature: general AI-governance and exercise-prescription discussions rarely specify how point-of-use explanations, review thresholds, and escalation safeguards can be organized for directly actionable AI exercise guidance. Methods: We conducted a governance-oriented narrative review of peer-reviewed literature and representative regulatory or guidance documents. This review was not designed as a systematic review, scoping review, or exhaustive evidence map; transparent source mapping was used to support conceptual synthesis. Searches and source mapping focused on generative AI, large language models, explainable AI, clinical decision support, digital health, mobile health, exercise prescription, rehabilitation, trust, automation bias, and human oversight. Sources were included when they informed the safety, explainability, governance, or real-world implementation of patient-facing AI-generated exercise guidance. Extracted material was grouped by evidentiary role and synthesized through framework synthesis and governance mapping to distinguish literature-supported observations, author interpretation, and proposed implementation tools. Results: The included sources were first organized into five thematic groups: digital exercise delivery and exercise-prescription evidence; explainability, trust, and automation bias literature; professional responsibility, ethics, and patient disclosure literature; regulatory and policy documents; and digital literacy, patient/clinician attitudes, and equity literature. The synthesis then proceeded from safety relevance to explanation needs, human oversight and escalation needs, and selected regulatory and policy signals before translating these strands into conceptual and implementation-oriented outputs rather than empirically validated instruments. AI-generated exercise guidance was most safety-relevant in scenarios involving individualized dose, progression, contraindication-sensitive action, or rehabilitation strategy. Across the included sources, generic transparency alone was not sufficient to support reviewable use; relevant explanation elements included evidence sources, risk warnings, reasoning paths, and reasonable alternatives. Oversight considerations varied with embodied risk, clinical ambiguity, user vulnerability, and likelihood of direct enactment. Implementation considerations linked interface design, clinical review, escalation, auditability, and post-deployment monitoring.
+   Conclusions: AI-generated exercise guidance in digital healthcare may warrant governance attention as a patient-safety and accountability issue when it influences actionable exercise decisions. The proposed framework offers a conceptual basis for designing more reviewable and accountable mobile and remote exercise-support services. Future work can validate these outputs in patient-facing services, clinician review workflows, usability studies, implementation pilots, and safety evaluations.
+C1 [Pan, Kaijiang] Xiamen Ocean Vocat Coll, Sch Marxism, Xiamen 361100, Peoples R China.
+   [Huang, Caihua; Huang, Shengqi] Xiamen Univ Technol, Res & Commun Ctr Exercise & Hlth, Xiamen 361024, Peoples R China.
+   [Lin, Xinyu] Xiamen Univ Technol, Sch Film & Commun, Xiamen 361024, Peoples R China.
+C3 Xiamen University of Technology; Xiamen University of Technology
+RP Huang, CH (corresponding author), Xiamen Univ Technol, Res & Commun Ctr Exercise & Hlth, Xiamen 361024, Peoples R China.
+EM kj-pan@foxmail.com; caihua.huang@foxmail.com; xinyulinxmut@outlook.com;
+   shengqi.huang@foxmail.com
+FU Active Health and Technological Response to Population Aging, National
+   Key Research and Development Plan Project [2025YFC3610200]
+FX This study was supported by Active Health and Technological Response to
+   Population Aging, National Key Research and Development Plan Project
+   (No. 2025YFC3610200).
+NR 37
+TC 1
+Z9 1
+U1 11
+U2 11
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2227-9032
+J9 HEALTHCARE-BASEL
+JI Healthcare
+PD JUN 15
+PY 2026
+VL 14
+IS 12
+AR 1716
+DI 10.3390/healthcare14121716
+PG 15
+WC Health Care Sciences & Services; Health Policy & Services
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Health Care Sciences & Services
+GA KA6WV
+UT WOS:001802461700001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Lampropoulos, G
+AF Lampropoulos, Georgios
+TI Intelligent Virtual Reality and Augmented Reality Technologies: An
+   Overview
+SO FUTURE INTERNET
+LA English
+DT Review
+DE artificial intelligence; AI; virtual reality; augmented reality;
+   extended reality; mixed reality; metaverse; review; bibliometric
+   analysis; topic modeling; scientific mapping
+ID ARTIFICIAL-INTELLIGENCE; CHALLENGES; INDUSTRY; SYSTEMS; OPPORTUNITIES;
+   METAVERSE; EDUCATION; SCIENCE
+AB The research into artificial intelligence (AI), the metaverse, and extended reality (XR) technologies, such as augmented reality (AR), virtual reality (VR), and mixed reality (MR), has been expanding over the recent years. This study aims to provide an overview regarding the combination of AI with XR technologies and the metaverse through the examination of 880 articles using different approaches. The field has experienced a 91.29% increase in its annual growth rate, and although it is still in its infancy, the outcomes of this study highlight the potential of these technologies to be effectively combined and applied in various domains transforming and enriching them. Through content analysis and topic modeling, the main topics and areas in which this combination is mostly being researched and applied are as follows: (1) "Education/Learning/Training", (2) "Healthcare and Medicine", (3) "Generative artificial intelligence/Large language models", (4) "Virtual worlds/Virtual avatars/Virtual assistants", (5) "Human-computer interaction", (6) "Machine learning/Deep learning/Neural networks", (7) "Communication networks", (8) "Industry", (9) "Manufacturing", (10) "E-commerce", (11) "Entertainment", (12) "Smart cities", and (13) "New technologies" (e.g., digital twins, blockchain, internet of things, etc.). The study explores the documents through various dimensions and concludes by presenting the existing limitations, identifying key challenges, and providing suggestions for future research.
+C1 [Lampropoulos, Georgios] Univ Macedonia, Sch Informat Sci, Dept Appl Informat, Thessaloniki 54636, Greece.
+   [Lampropoulos, Georgios] Univ Nicosia, Sch Educ, Dept Educ, CY-2417 Nicosia, Cyprus.
+C3 University of Macedonia; University of Nicosia
+RP Lampropoulos, G (corresponding author), Univ Macedonia, Sch Informat Sci, Dept Appl Informat, Thessaloniki 54636, Greece.; Lampropoulos, G (corresponding author), Univ Nicosia, Sch Educ, Dept Educ, CY-2417 Nicosia, Cyprus.
+EM glampropoulos@uom.edu.gr
+OI Lampropoulos, Georgios/0000-0002-5719-2125
+NR 95
+TC 28
+Z9 29
+U1 17
+U2 79
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 1999-5903
+J9 FUTURE INTERNET
+JI Future Internet
+PD FEB
+PY 2025
+VL 17
+IS 2
+AR 58
+DI 10.3390/fi17020058
+PG 25
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA Y2Z9N
+UT WOS:001430880700001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Baberwal, SK
+   Shelke, NA
+   Anwar, K
+AF Baberwal, Sumit Kumar
+   Shelke, Nitin Arvind
+   Anwar, Khalid
+TI Systematic review of recent advances in multimodal sentiment analysis
+SO DISCOVER COMPUTING
+LA English
+DT Review
+DE Multimodal sentiment analysis; Modality; Fusion techniques; Text; Audio;
+   Video
+ID CONVOLUTIONAL NEURAL-NETWORK; HYBRID APPROACH; FUSION
+AB Recently, multimodal sentiment analysis (MSA) has gained significant traction due to its wide-range of applications in social media monitoring, healthcare, e-commerce, content creation, and business research. Unlike classical unimodal approaches, MSA integrates verbal and non-verbal characteristics such as text, speech, facial expressions, gestures, and physiological signals to enable a comprehensive understanding of human sentiments, particularly in human-computer interaction systems. Despite several existing reviews, many either focus on limited modalities or overlook the latest advancements, such as transformer-based and large language models (LLMs). This review presents a comprehensive and critical overview of MSA, with an integrated modalities, fusion techniques, classification, and current research in joint embedding and LLMs. It performs a comparative assessment of benchmark corpora, metrics, and model performance. The study also provides a critical analysis of current methods, highlighting their strengths, limitations, and future directions in the field. It also extends the discussion to practical applications and long-standing issues, which will frame the future research agenda in MSA. The Literature was carefully reviewed and selected from top academic databases using systematic search strategies. This survey aims to help researchers, students, and practitioners understand the history of MSA's development over the years and explore current research directions in the rapidly emerging field.
+C1 [Baberwal, Sumit Kumar; Shelke, Nitin Arvind; Anwar, Khalid] Bennett Univ, Sch Comp Sci Engn & Technol, Noida, India.
+   [Baberwal, Sumit Kumar] Univ Delhi, Keshav Mahavidyalaya, Delhi, India.
+C3 University of Delhi
+RP Anwar, K (corresponding author), Bennett Univ, Sch Comp Sci Engn & Technol, Noida, India.
+EM khalid35amu@gmail.com
+RI Anwar, Khalid/JEZ-2650-2023; Shelke, Nitin/JCD-7173-2023
+NR 132
+TC 4
+Z9 4
+U1 7
+U2 27
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 2948-2984
+EI 2948-2992
+J9 DISCOV COMPUT
+JI Discov. Comput.
+PD NOV 19
+PY 2025
+VL 28
+IS 1
+AR 270
+DI 10.1007/s10791-025-09727-7
+PG 61
+WC Computer Science, Information Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA A1400
+UT WOS:001619222100002
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Batmani, S
+   Nasri, M
+   Ren, YL
+   Forouzandeh, S
+   Jalili, M
+   Moradi, P
+AF Batmani, Sahar
+   Nasri, Milad
+   Ren, Yongli
+   Forouzandeh, Saman
+   Jalili, Mahdi
+   Moradi, Parham
+TI An explainable multi-modal recommender system integrating graph neural
+   networks and language models
+SO EXPERT SYSTEMS WITH APPLICATIONS
+LA English
+DT Review
+DE Recommender system; Explainability; Graph neural networks; Pretrained
+   language models; User reviews
+AB Recommender systems play a critical role in digital platforms by providing personalized suggestions based on user preferences and interactions. While Graph Neural Networks (GNNs) have improved recommendation accuracy by modeling complex user-item relationships, existing systems often struggle to integrate heterogeneous data sources, including textual reviews, item attributes, and user profiles, into a unified and explainable framework. To address these limitations, we present ExpLMGCN, an explainable multi-modal recommender system that fuses user-item interactions, review embeddings, item features, and user profiles using GNNs and pre-trained language models. Fine-grained user preferences are captured by extracting opinion-aspect pairs (OAs) from reviews and representing them as User-OA and Item-OA bipartite graphs. A contrastive learning framework aligns multi-modal embeddings into a shared latent space, while explanations are generated by ranking OAs based on preference similarity, sentiment, novelty, and factuality. Multiple candidate explanations are produced via large language models, and the optimal one is selected using semantic alignment, multi-aspect coverage, and a self-consistency feedback loop. Extensive experiments on benchmark datasets demonstrate that ExpLMGCN consistently outperforms state-of-the-art baselines, achieving up to 4.39% improvement in recommendation accuracy across Recall and NDCG metrics. Moreover, ExpLMGCN substantially enhances explanation quality, yielding notable gains across BERTScore, ROUGE, and SBERT, and achieving up to 29.4% improvement in BLEU score. These results highlight the model's ability to provide not only more accurate recommendations but also more coherent and semantically aligned explanations.
+C1 [Batmani, Sahar; Nasri, Milad; Ren, Yongli] Univ Kurdistan, Dept Comp Engn, Sanandaj, Iran.
+   [Ren, Yongli; Forouzandeh, Saman] RMIT Univ, Sch Comp Technol, Melbourne, Australia.
+   [Forouzandeh, Saman; Jalili, Mahdi] RMIT Univ, Sch Engn, Melbourne, Australia.
+   [Moradi, Parham] Victoria Univ, Coll Arts Business Law Educ & Informat Technol, Melbourne, Australia.
+C3 University of Kurdistan; Royal Melbourne Institute of Technology (RMIT);
+   Royal Melbourne Institute of Technology (RMIT); Victoria University
+RP Moradi, P (corresponding author), Victoria Univ, Coll Arts Business Law Educ & Informat Technol, Melbourne, Australia.
+EM s.batmani@uok.ac.ir; milad.nasri@uok.ac.ir; yongli.ren@rmit.edu.au;
+   saman.forouzandeh@rmit.edu.au; mahdi.jalili@rmit.edu.au;
+   parham.moradi@rmit.edu.au
+RI Moradi, Parham/JRZ-1461-2023
+NR 58
+TC 0
+Z9 0
+U1 8
+U2 8
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0957-4174
+EI 1873-6793
+J9 EXPERT SYST APPL
+JI Expert Syst. Appl.
+PD DEC 15
+PY 2026
+VL 331
+AR 133128
+DI 10.1016/j.eswa.2026.133128
+PN B
+PG 15
+WC Computer Science, Artificial Intelligence; Engineering, Electrical &
+   Electronic; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Operations Research & Management Science
+GA KF9AV
+UT WOS:001805993500001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, WX
+   Shi, R
+   Xue, MJ
+   Yin, BQ
+AF Zhang, Wuxin
+   Shi, Rui
+   Xue, Mingjie
+   Yin, Baoquan
+TI Deep Learning for Coffee Leaf Disease Detection: Opportunities and
+   Challenges for Quality Traceability in Agricultural E-Commerce
+SO AGRICULTURE-BASEL
+LA English
+DT Review
+DE coffee leaf diseases; deep learning; agricultural e-commerce; quality
+   traceability; semantic segmentation; multimodal large language models
+AB Coffee leaf diseases impair photosynthesis, thereby degrading the chemical composition and flavor quality of coffee beans. However, these resulting quality defects are often not visible from the appearance of green beans alone, compelling e-commerce quality control to trace back to leaf disease detection at the production origin. This focus on "quality traceability" imposes requirements on computer vision technologies that fundamentally differ from those of conventional pesticide-application-oriented detection: prioritizing high precision over high recall, replacing simple classification with severity grading, and necessitating the integration of variety and origin metadata. This paper conducts a systematic review of 53 relevant studies published from January 2020 to March 2026, examining existing data resources, model architectures, and industrial adaptability through the lens of e-commerce quality traceability. Our review highlights three major findings: (1) existing datasets could be further enriched in variety labeling, severity scoring, and origin metadata; (2) current models, predominantly focused on classification, have room for closer alignment with traceability requirements regarding optimization objectives, task definitions, and output formats; and (3) cutting-edge technologies, including semantic segmentation, multimodal fusion, and visual foundation models, offer viable pathways to bridge these gaps. This review provides standardized technical evaluation criteria and clear optimization directions for origin inspection, batch grading and whole-chain traceability management of coffee agricultural e-commerce platforms.
+C1 [Zhang, Wuxin; Shi, Rui; Xue, Mingjie; Yin, Baoquan] China Agr Univ, Yantai Inst, Yantai 264670, Peoples R China.
+C3 China Agricultural University
+RP Yin, BQ (corresponding author), China Agr Univ, Yantai Inst, Yantai 264670, Peoples R China.
+EM zhangwuxin@cau.edu.cn; shirui@cau.edu.cn; xuemingjie@cau.edu.cn;
+   yinbaoquan@cau.edu.cn
+FU Yunnan Provincial Central Government-Guided Local Science and Technology
+   Development Fund [202507AD040001]
+FX This research was funded by the Yunnan Provincial Central
+   Government-Guided Local Science and Technology Development Fund (Grant
+   No. 202507AD040001).
+NR 96
+TC 0
+Z9 0
+U1 5
+U2 5
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2077-0472
+J9 AGRICULTURE-BASEL
+JI Agriculture-Basel
+PD AUG 2
+PY 2026
+VL 16
+IS 15
+AR 1664
+DI 10.3390/agriculture16151664
+PG 44
+WC Agronomy
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Agriculture
+GA MN7QL
+UT WOS:001846610900001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Baltes, S
+   Speith, T
+   Chiteri, B
+   Mohsenimofidi, S
+   Chakraborty, S
+   Buschek, D
+AF Baltes, Sebastian
+   Speith, Timo
+   Chiteri, Brenda
+   Mohsenimofidi, Seyedmoein
+   Chakraborty, Shalini
+   Buschek, Daniel
+TI On the Need to Rethink Trust in AI Assistants for Software Development:
+   A Critical Review
+SO IEEE TRANSACTIONS ON SOFTWARE ENGINEERING
+LA English
+DT Review
+DE Artificial intelligence; Codes; Software development management;
+   Psychology; Systematic literature review; Software; Philosophical
+   considerations; Information systems; Automation; Source coding; Software
+   engineering; AI assistants; large language models; human-computer
+   interaction; information systems; trust; literature review; critical
+   review
+ID INFORMATION-SYSTEMS; ARTIFICIAL-INTELLIGENCE; SPECIAL-ISSUE; E-COMMERCE;
+   AUTOMATION; WEB; TRUSTWORTHINESS; PERSPECTIVES; COOPERATION; MANAGEMENT
+AB Trust is a fundamental concept in human decision-making and collaboration that has long been studied in philosophy and psychology. However, software engineering (SE) articles often use the term trust informally; providing an explicit definition or embedding results in established trust models is rare. In SE research on AI assistants, this practice culminates in equating trust with the likelihood of accepting generated content, which, in isolation, does not capture the full conceptual complexity of trust. Without a common definition, true secondary research on trust is impossible. The objectives of our research were: (1) to present the psychological and philosophical foundations of human trust, (2) to systematically study how trust is conceptualized in SE and the related disciplines human-computer interaction and information systems, and (3) to discuss limitations of equating trust with content acceptance, outlining how SE research can adopt existing trust models to overcome the widespread informal use of the term trust. We conducted a literature review across disciplines and a critical review of recent SE articles with a focus on trust conceptualizations. We found that trust is rarely defined or conceptualized in SE articles. Related disciplines commonly embed their methodology and results in established trust models, clearly distinguishing, for example, between initial trust and trust formation and between appropriate and inappropriate trust. On a meta-scientific level, other disciplines even discuss whether and when trust can be applied to AI assistants at all. Our study reveals a significant maturity gap of trust research in SE compared to other disciplines. We provide concrete recommendations on how SE researchers can adopt established trust models and instruments to study trust in AI assistants beyond the acceptance of generated software artifacts.
+C1 [Baltes, Sebastian; Speith, Timo; Chiteri, Brenda; Mohsenimofidi, Seyedmoein] Heidelberg Univ, D-69120 Heidelberg, Germany.
+   [Speith, Timo; Chakraborty, Shalini; Buschek, Daniel] Univ Bayreuth, D-95447 Bayreuth, Germany.
+C3 Ruprecht Karls University Heidelberg; University of Bayreuth
+RP Baltes, S (corresponding author), Heidelberg Univ, D-69120 Heidelberg, Germany.
+EM sebastian.baltes@uni-heidelberg.de; timo.speith@uni-bayreuth.de;
+   brenda.chiteri@uni-heidelberg.de; s.mohsenimofidi@uni-heidelberg.de;
+   s.chakraborty@uni-bayreuth.de; daniel.buschek@uni-bayreuth.de
+RI Speith, Timo/AGO-2411-2022
+NR 175
+TC 1
+Z9 2
+U1 10
+U2 10
+PU IEEE COMPUTER SOC
+PI LOS ALAMITOS
+PA 10662 LOS VAQUEROS CIRCLE, PO BOX 3014, LOS ALAMITOS, CA 90720-1314 USA
+SN 0098-5589
+EI 1939-3520
+J9 IEEE T SOFTWARE ENG
+JI IEEE Trans. Softw. Eng.
+PD APR
+PY 2026
+VL 52
+IS 4
+BP 1265
+EP 1281
+DI 10.1109/TSE.2026.3659804
+PG 17
+WC Computer Science, Software Engineering; Engineering, Electrical &
+   Electronic
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA GW6XZ
+UT WOS:001746840800020
+DA 2026-10-31
+ER
+
+PT J
+AU Touloupou, M
+   Kapassa, E
+AF Touloupou, Marios
+   Kapassa, Evgenia
+TI Decentralized AI Agents and Blockchain: Architectures, Coordination
+   Mechanisms, and Governance Frameworks
+SO FUTURE INTERNET
+LA English
+DT Review
+DE decentralized AI agents; multi-agent reinforcement learning; blockchain;
+   smart contracts; decentralized autonomous organizations; token incentive
+   mechanisms; AI governance; verifiable computation; digital platform
+   governance; Internet of Things
+ID REINFORCEMENT; INTELLIGENCE
+AB Autonomous AI agents capable of holding digital assets, signing transactions, and executing smart contracts on public blockchain networks have moved from research prototypes to active deployment over the past two years. Despite this pace of adoption, no systematic treatment of their architecture, coordination protocols, and governance structures exists that spans the full design space. This survey addresses that gap through a systematic review of the literature from 2019 to 2026, covering 177 peer-reviewed publications and 14 system documentation sources, identified through a structured search of IEEE Xplore, the ACM Digital Library, Scopus, and arXiv. We classify deployed and proposed systems along four architectural dimensions: on-chain execution, off-chain agents with on-chain settlement, verifiable off-chain computation, and multi-agent on-chain interaction. Then, we examine the coordination mechanisms through which agents reach collective decisions, covering auction-based protocols, cooperative multi-agent reinforcement learning, token-incentive structures, and gossip-based peer-to-peer coordination. Governance is treated as a distinct dimension, analysed through a technical lens, covering on-chain parameter control, dispute resolution, and DAO structures, and an organizational one, covering accountability, incentive alignment, principal-agent dynamics, and regulatory compatibility. We survey applications across decentralized finance, supply chain, IoT, and agent marketplace domains, and identify six open research problems whose resolution is a prerequisite for broader deployment. The convergence of mechanism design and multi-agent reinforcement learning in asynchronous blockchain environments is identified as the direction of greatest near-term research value.
+C1 [Touloupou, Marios] Cyprus Univ Technol, Dept Elect Engn Comp Sci & Engn, CY-3036 Limassol, Cyprus.
+   [Kapassa, Evgenia] Cyprus Univ Technol, Dept Management Entrepreneurship & Digital Busines, CY-3036 Limassol, Cyprus.
+C3 Cyprus University of Technology; Cyprus University of Technology
+RP Touloupou, M (corresponding author), Cyprus Univ Technol, Dept Elect Engn Comp Sci & Engn, CY-3036 Limassol, Cyprus.
+EM marios.touloupou@cut.ac.cy; evgenia.kapassa@cut.ac.cy
+FX This research received no external funding.
+NR 201
+TC 1
+Z9 1
+U1 3
+U2 3
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 1999-5903
+J9 FUTURE INTERNET
+JI Future Internet
+PD JUL 6
+PY 2026
+VL 18
+IS 7
+AR 352
+DI 10.3390/fi18070352
+PG 52
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA LT8SE
+UT WOS:001833102500001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Aboueid, S
+   Liu, RH
+   Desta, BN
+   Chaurasia, A
+   Ebrahim, S
+AF Aboueid, Stephanie
+   Liu, Rebecca H.
+   Desta, Binyam Negussie
+   Chaurasia, Ashok
+   Ebrahim, Shanil
+TI The Use of Artificially Intelligent Self-Diagnosing Digital Platforms by
+   the General Public: Scoping Review
+SO JMIR MEDICAL INFORMATICS
+LA English
+DT Review
+DE diagnosis; artificial intelligence; symptom checkers; diagnostic self
+   evaluation; self-care
+ID HEALTH-CARE; INTERNET; ERRORS
+AB Background: Self-diagnosis is the process of diagnosing or identifying a medical condition in oneself. Artificially intelligent digital platforms for self-diagnosis are becoming widely available and are used by the general public; however, little is known about the body of knowledge surrounding this technology.
+   Objective: The objectives of this scoping review were to (1) systematically map the extent and nature of the literature and topic areas pertaining to digital platforms that use computerized algorithms to provide users with a list of potential diagnoses and (2) identify key knowledge gaps.
+   Methods: The following databases were searched: PubMed (Medline), Scopus, Association for Computing Machinery Digital Library, Institute of Electrical and Electronics Engineers, Google Scholar, Open Grey, and ProQuest Dissertations and Theses. The search strategy was developed and refined with the assistance of a librarian and consisted of 3 main concepts: (1) self-diagnosis; (2) digital platforms; and (3) public or patients. The search generated 2536 articles from which 217 were duplicates. Following the Tricco et al 2018 checklist, 2 researchers screened the titles and abstracts (n=2316) and full texts (n=104), independently. A total of 19 articles were included for review, and data were retrieved following a data-charting form that was pretested by the research team.
+   Results: The included articles were mainly conducted in the United States (n=10) or the United Kingdom (n=4). Among the articles, topic areas included accuracy or correspondence with a doctor's diagnosis (n=6), commentaries (n=2), regulation (n=3), sociological (n=2), user experience (n=2), theoretical (n=1), privacy and security (n=1), ethical (n=1), and design (n=1). Individuals who do not have access to health care and perceive to have a stigmatizing condition are more likely to use this technology. The accuracy of this technology varied substantially based on the disease examined and platform used. Women and those with higher education were more likely to choose the right diagnosis out of the potential list of diagnoses. Regulation of this technology is lacking in most parts of the world; however, they are currently under development.
+   Conclusions: There are prominent research gaps in the literature surrounding the use of artificially intelligent self-diagnosing digital platforms. Given the variety of digital platforms and the wide array of diseases they cover, measuring accuracy is cumbersome. More research is needed to understand the user experience and inform regulations.
+C1 [Aboueid, Stephanie; Desta, Binyam Negussie; Chaurasia, Ashok] Univ Waterloo, Appl Hlth Sci, 200 Univ Ave West, Waterloo, ON N2L 3G5, Canada.
+   [Liu, Rebecca H.] Univ Ottawa, Fac Hlth Sci, Ottawa, ON, Canada.
+   [Ebrahim, Shanil] McMaster Univ, Fac Hlth Sci, Hamilton, ON, Canada.
+   [Ebrahim, Shanil] Stanford Univ, Meta Res Innovat Ctr Stanford, Santa Clara, CA USA.
+C3 University of Waterloo; University of Ottawa; McMaster University;
+   Stanford University
+RP Aboueid, S (corresponding author), Univ Waterloo, Appl Hlth Sci, 200 Univ Ave West, Waterloo, ON N2L 3G5, Canada.
+EM seaboueid@uwaterloo.ca
+OI Liu, Rebecca/0000-0002-3946-4035; Desta, Binyam
+   Negussie/0000-0002-1814-7487; Aboueid, Stephanie/0000-0001-8115-1940
+FU Canadian Institutes of Health Research
+FX The authors thank Rebecca Hutchinson, librarian at the University of
+   Waterloo, for assisting in creating the search strategy. This study was
+   funded by the Canadian Institutes of Health Research. The funder had no
+   role in study design, study selection, data synthesis, decision to
+   publish, or preparation of the manuscript.
+NR 45
+TC 50
+Z9 59
+U1 3
+U2 34
+PU JMIR PUBLICATIONS, INC
+PI TORONTO
+PA 59 WINNERS CIRCLE, TORONTO, ON M4L 3Y7, CANADA
+EI 2291-9694
+J9 JMIR MED INF
+JI JMIR Med. Inf.
+PD APR-JUN
+PY 2019
+VL 7
+IS 2
+BP 4
+EP 14
+AR e13445
+DI 10.2196/13445
+PG 11
+WC Medical Informatics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Medical Informatics
+GA IG4MN
+UT WOS:000473777800001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mittameedi, SK
+   Dogra, V
+   Sayal, A
+AF Mittameedi, Srinivas Kumar
+   Dogra, Varun
+   Sayal, Anu
+TI Customer Experience in E-Commerce: A Systematic Review of Metrics,
+   Models, and the Role of AI
+SO IEEE ACCESS
+LA English
+DT Review
+DE Electronic commerce; Artificial intelligence; Systematic literature
+   review; Customer satisfaction; Automation; Biological system modeling;
+   Systematics; Mathematical models; Business; Sentiment analysis; Customer
+   experience; e-commerce; trust; user autonomy; personalization; customer
+   satisfaction
+ID MULTIPLE-ITEM SCALE; GRAINED SENTIMENT ANALYSIS; PRODUCT INFORMATION;
+   SATISFACTION; ENGAGEMENT; BEHAVIOR
+AB As digital commerce platforms grow increasingly intelligent and engaging, delivering a superior customer experience (CX) has become a strategic compulsion. Despite expanding interdisciplinary interest, clarity remains limited regarding how CX is conceptualized, measured, and transformed by emerging technologies. This systematic literature review synthesizes findings from 82 peer-reviewed studies published between 1980 and 2025 using the PRISMA 2020 framework to explore four key questions: how CX is defined in e-commerce, which dimensions influence it, what methods are used to evaluate it, and how technologies such as Artificial Intelligence (AI), agentic AI, and automation are used. The review reveals a shift from traditional, transactional, and usability-based interpretations towards dynamic, emotional, and co-created experiences. Trust, system-driven personalization, user autonomy, and customer engagement emerge as the four central influencing factors due to technological advances in AI and Agentic AI. Methodologically, CX research has evolved from survey-based models to structural equation modeling, sentiment analysis, and AI-integrated frameworks. Notably, intelligent systems are increasingly acting as co-creators of customer journeys, shaping real-time personalization and emotional resonance. This review offers a consolidated framework for understanding CX in the modern e-commerce context, provides actionable insights for platform designers, and proposes a future research agenda centered on factors and methods describing AI, agency, and emotional intelligence.
+C1 [Mittameedi, Srinivas Kumar; Dogra, Varun] Lovely Profess Univ, Sch Comp Sci & Engn, Phagwara 144401, India.
+   [Sayal, Anu] Taylors Univ, Fac Business & Law, Sch Accounting & Finance, Subang Jaya 47500, Malaysia.
+C3 Lovely Professional University; Taylor's University
+RP Sayal, A (corresponding author), Taylors Univ, Fac Business & Law, Sch Accounting & Finance, Subang Jaya 47500, Malaysia.
+EM anu.sayal@taylors.edu.my
+RI ; Dogra, Varun/AAA-7574-2022; sayal, anu/AAU-7906-2020
+OI Mittameedi, Srinivas Kumar/0009-0008-7165-1560; Dogra,
+   Varun/0000-0003-3870-5068; sayal, anu/0000-0003-1506-9388
+NR 95
+TC 5
+Z9 6
+U1 23
+U2 68
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2025
+VL 13
+BP 154422
+EP 154437
+DI 10.1109/ACCESS.2025.3600729
+PG 16
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA 7GN1Q
+UT WOS:001570480100038
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Natali, E
+   Hersch, J
+   Freiberg, C
+   Steigele, S
+AF Natali, Eriberto
+   Hersch, Jana
+   Freiberg, Christoph
+   Steigele, Stephan
+TI Advancing large-molecule discovery with a unified digital platform for
+   data analysis and workflow management
+SO MABS
+LA English
+DT Review
+DE Antibody discovery; biologics; data analysis; digital platform; quality
+   control
+ID STRUCTURE PREDICTION; HIGH-THROUGHPUT; ANTIBODY; SELECTION; SUPPORT;
+   DESIGN
+AB The repertoire of large-molecule treatments continues to expand, resulting in diverse discovery and development workflows. This diversity yields a proliferation of software solutions and procedures for molecule registration, material tracking, experiment planning, data analytics, quality control, data sharing, and decision-making. Contrasting with this manual, labor intensive, and error-prone approach, we introduce the concept of a transformative solution: an integrated platform that translates this complexity into a harmonized, open architecture encompassing all workflows and hardware systems, covering the discovery process up to developability assessment. The benefits and complexities of such a platform are evident in examples spanning different use cases and maturity levels, such as developing multi-specific antibodies and antibody-drug conjugates using shared workflows or incorporating artificial intelligence for predictive and generative tasks. This review outlines state-of-the-art concepts behind a digital platform for automating and streamlining the discovery of new large-molecule treatments.
+C1 [Natali, Eriberto; Steigele, Stephan] Genedata AG, Screener Business Unit, Basel, Switzerland.
+   [Hersch, Jana] Genedata AG, Corp Commun, Lexington, MA USA.
+   [Freiberg, Christoph] Genedata AG, Biol Business Unit, Basel, Switzerland.
+RP Steigele, S (corresponding author), Genedata AG, Margarethenstr 38, CH-4053 Basel, Switzerland.
+EM stephan.steigele@genedata.com
+OI Steigele, Stephan/0000-0001-9209-5542
+NR 145
+TC 1
+Z9 1
+U1 0
+U2 2
+PU TAYLOR & FRANCIS INC
+PI PHILADELPHIA
+PA 530 WALNUT STREET, STE 850, PHILADELPHIA, PA 19106 USA
+SN 1942-0862
+EI 1942-0870
+J9 MABS-AUSTIN
+JI mAbs
+PD DEC 31
+PY 2025
+VL 17
+IS 1
+AR 2555346
+DI 10.1080/19420862.2025.2555346
+PG 18
+WC Medicine, Research & Experimental
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Research & Experimental Medicine
+GA 7IP3O
+UT WOS:001571894700001
+PM 40947578
+OA Green Submitted, Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Suprihatiningrum, J
+   Syaripudin, A
+AF Suprihatiningrum, Jamil
+   Syaripudin, Ahmad
+TI Technology for equity: a systematic review of AI, adaptive tools, and
+   digital platforms in differentiated instruction
+SO TEXTO LIVRE-LINGUAGEM E TECNOLOGIA
+LA English
+DT Review
+DE Differentiated instruction; Artificial Intelligence; Adaptive learning
+   systems; Digital platforms; Equity in education
+ID EDUCATION; FRAMEWORK; TEACHERS; IMPACT
+AB This study examines how artificial intelligence (AI), adaptive learning systems, and digital tools enhance differentiated instruction (DI) to advance educational equity in digital classrooms. Using a systematic review of 41 peer-reviewed studies published between 2015 and 2025, the study analyzes how different technologies support the four components of DI, namely content, process, product, and learning environment, under the PRISMA protocol. The synthesis identifies four main themes. Digital tools increase accessibility and foster multimo dal engagement, though their adaptive functions often remain static. AI and adaptive systems enable real-time personalization but face persistent challenges related to algorithmic transparency, data demands, and contextual relevance. Innovative products and immersive environments such as virtual reality labs, educational games, and multimo dal storytelling extend inclusion by providing multiple response formats, text-to-speech, and flexible submission options aligned with Universal Design for Learning principles. Teacher attitudes and institutional support consistently determine whether technological innovations lead to sustainable differentiation. The review demonstrates that technology strengthens DI only when educators integrate it with professional judgment, institutional commitment, and systemic equity frameworks. The findings offer actionable insights for teachers, researchers, and policymakers seeking to design digital learning environments that promote inclusion and educational justice.
+C1 [Suprihatiningrum, Jamil; Syaripudin, Ahmad] State Islamic Univ Sunan Kalijaga, Yogyakarta, Indonesia.
+C3 Sunan Kalijaga State Islamic University
+RP Suprihatiningrum, J (corresponding author), State Islamic Univ Sunan Kalijaga, Yogyakarta, Indonesia.
+EM jamil.suprihatiningrum@uin-suka.ac.id;
+   24204081005@student.uin-suka.ac.id
+RI Syaripudin, Ahmad/NDS-5212-2025; Suprihatiningrum, Jamil/O-9969-2018
+OI Syaripudin, Ahmad/0009-0000-5606-0406; Suprihatiningrum,
+   Jamil/0000-0002-1836-8845
+NR 100
+TC 0
+Z9 0
+U1 2
+U2 2
+PU UNIV FED MINAS GERAIS, FAC LETRAS
+PI BELO HORIZONTE MS
+PA AV ANTONIO CARLOS, 6627 4 ANDAR-4036, BELO HORIZONTE MS, 31270-901,
+   BRAZIL
+SN 1983-3652
+J9 TEXTO LIVRE
+JI Texto Livre
+PY 2026
+VL 19
+AR 61658
+DI 10.1590/1983-3652.2026.61658
+PG 18
+WC Language & Linguistics
+WE Emerging Sources Citation Index (ESCI)
+SC Linguistics
+GA GX4OC
+UT WOS:001747358800001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Haidar, A
+AF Haidar, Ahmad
+TI Ethics Without Teeth? Challenges and Opportunities in AI Declarations
+   for Platform Governance
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Review
+DE artificial intelligence ethics; ethical declarations; ethical framework;
+   ethical guidelines; policy recommendations; e-commerce; digital
+   platforms; platform governance; responsible AI; PRISMA guidelines
+ID METHODOLOGY
+AB The rapid integration of artificial intelligence (AI) into digital platforms has raised critical questions about how AI's ethical declarations influence this sector. This study adopts a mixed-methods approach. First, a descriptive content analysis examined 54 declarations, including 45 national declarations across Africa, Asia, Europe, and the Americas, and 9 from major global actors (MGAs) such as the OECD, G7, and the EU. Ethical principle frequency was examined, and a benchmarking index was developed to compare "dominant principles" cited in over 50% of regional declarations with those cited in over 50% of MGA declarations. The analysis reveals universal adoption of societal well-being, fairness, accountability, and privacy (100%), while transparency and security show regional variation (75%). Second, a semi-systematic literature review following PRISMA guidelines identified four opportunities (e.g., global participation) and seven limitations (e.g., lack of standard frameworks, definitional ambiguities, implementation challenges, and legal enforcement difficulties). The implications of these limitations for digital platforms are then examined, leading to the identification of two dimensions for responsible platform governance: assessment mechanisms (e.g., UNESCO's Ethical Impact Assessment) and governance implementation structures. The study further distinguishes three tiers of enforceability: declarative, procedural, and institutionalized ethics, bridging normative declarations and operational practice in platform governance.
+C1 [Haidar, Ahmad] Univ Evry, Univ Paris Saclay, IMT BS, LITEM, F-91025 Evry Courcouronnes, France.
+C3 Universite Paris Saclay; IMT - Institut Mines-Telecom; Institut
+   Mines-Telecom Business School
+RP Haidar, A (corresponding author), Univ Evry, Univ Paris Saclay, IMT BS, LITEM, F-91025 Evry Courcouronnes, France.
+EM ahmad.haidar@imt-bs.eu
+FU Good in Tech research chair
+FX The APC was funded by Good in Tech research chair.
+NR 137
+TC 0
+Z9 0
+U1 8
+U2 8
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD MAR 26
+PY 2026
+VL 21
+IS 4
+AR 103
+DI 10.3390/jtaer21040103
+PG 33
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA HB0VQ
+UT WOS:001749817600001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Huang, YM
+   Tiao, PH
+   Shiyanbola, O
+AF Huang, Yen-Ming
+   Tiao, Pin-Heng
+   Shiyanbola, Olayinka
+TI A Scoping Review of Digital Behavioral Approaches to Improve Medication
+   Adherence in Type 2 Diabetes
+SO CURRENT DIABETES REPORTS
+LA English
+DT Review
+DE Adherence; Behavioral; Digital; Intervention; Medication; Type 2
+   Diabetes
+ID CONSENSUS REPORT; EUROPEAN ASSOCIATION; GLYCEMIC CONTROL;
+   SELF-MANAGEMENT; INTERVENTIONS; CARE; COMMUNITY; ADULTS; MODEL; ADA
+AB Purpose of Review Consistent medication adherence is fundamental for achieving favorable health outcomes in diabetes care; however, attaining optimal adherence remains a challenge. This review summarized recent evidence on digital behavioral interventions designed to improve medication adherence in type 2 diabetes (T2D) and identified key components commonly incorporated in these interventions.Recent Findings Thirty-two studies evaluating digital strategies to support medication adherence were identified. Interventions were delivered through a range of digital platforms, including mobile apps, short message service messaging, telemedicine systems, conversational artificial intelligence, and remote monitoring technologies. Medication adherence was assessed using a variety of measures, including self-reported adherence questionnaires, medication-taking records, and refill-based measures. Most studies reported improvements in medication adherence, and several also observed improvements in glycemic outcomes, most commonly A1C. Effective interventions frequently combined reminders, educational content, self-monitoring tools, and patient-provider communication.Summary Digital behavioral interventions represent increasingly utilized strategies to promote medication adherence among individuals with T2D. Multifaceted digital approaches that integrate behavioral support, monitoring, and communication may enhance long-term diabetes self-management and treatment engagement. Recent advances have focused on improving personalization, integration across digital platforms, and interactive patient support rather than introducing entirely new digital modalities.
+C1 [Huang, Yen-Ming] Natl Taiwan Univ, Coll Med, Sch Pharm, Taipei City 100025, Taiwan.
+   [Huang, Yen-Ming; Tiao, Pin-Heng] Natl Taiwan Univ, Grad Inst Clin Pharm, Coll Med, Taipei City 100025, Taiwan.
+   [Huang, Yen-Ming] Natl Taiwan Univ Hosp, Dept Pharm, Taipei City 100229, Taiwan.
+   [Shiyanbola, Olayinka] Univ Michigan, Coll Pharm, Dept Clin Pharm, Ann Arbor, MI 48109 USA.
+C3 National Taiwan University; National Taiwan University; National Taiwan
+   University; National Taiwan University Hospital; University of Michigan
+   System; University of Michigan
+RP Shiyanbola, O (corresponding author), Univ Michigan, Coll Pharm, Dept Clin Pharm, Ann Arbor, MI 48109 USA.
+EM yenming927@ntu.edu.tw; r14451006@ntu.edu.tw; yinka@umich.edu
+RI Huang, Yen-Ming/A-8175-2015; /AFP-4946-2022
+OI Huang, Yen-Ming/0000-0001-8673-2269; 
+NR 81
+TC 0
+Z9 0
+U1 0
+U2 0
+PU CURRENT MEDICINE GROUP
+PI PHILADELPHIA
+PA 400 MARKET STREET, STE 700, PHILADELPHIA, PA 19106 USA
+SN 1534-4827
+EI 1539-0829
+J9 CURR DIABETES REP
+JI Curr. Diabetes Rep.
+PD SEP 5
+PY 2026
+VL 26
+IS 1
+AR 27
+DI 10.1007/s11892-026-01642-5
+EA SEP 2026
+PG 20
+WC Endocrinology & Metabolism
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Endocrinology & Metabolism
+GA NS3NE
+UT WOS:001867386500001
+PM 42700349
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Pozo-Burgos, EJ
+   Alpala, LO
+   Heredia-Campaña, AL
+AF Pozo-Burgos, Eduardo Javier
+   Alpala, Luis Omar
+   Heredia-Campana, Argenis Lissander
+TI Electric Mobility Transition, Intelligent Digital Platforms, and
+   Grid-Vehicle Integration Models: A Systematic Review
+SO WORLD ELECTRIC VEHICLE JOURNAL
+LA English
+DT Review
+DE electric mobility transition; intelligent digital platforms;
+   grid-vehicle integration; Industry 4.0 technologies; smart charging
+   infrastructure; vehicle-to-grid (V2G); digital twins
+AB The transition to electric mobility requires the coordinated evolution of vehicles, charging infrastructure, power systems, and intelligent digital platforms. This study examines the role of Industry 4.0 technologies in enabling large-scale electric vehicle (EV) adoption and effective EV grid integration and synthesizes the existing evidence into a coherent analytical framework to support planning and policy decision-making. A systematic review of 27 peer-reviewed studies published between 2018 and 2025 was conducted in accordance with PRISMA 2020 guidelines, capturing the acceleration of electromobility following the consolidation of Industry 4.0 technologies and the emergence of large-scale policy commitments worldwide. The analysis covers six technology families, including the Internet of Things, big data and analytics, artificial intelligence and machine learning, blockchain, digital twins, and extended reality, and examines their applications in smart charging, grid vehicle coordination, fleet optimization, and vehicle-to-grid services. The findings show that analytics and artificial intelligence consistently enhance operational reliability and efficiency, while digital twins are increasingly applied to infrastructure siting, grid impact assessment, and scenario analysis. Building on these results, the study proposes a three-layer analytical framework composed of physical, digital, and decision layers, together with a functional EV grid generation integration model that links technology readiness to system-level deployment. In addition, a transition timeline for the 2025-2040 period and a concise set of key performance indicators are introduced to support evaluation and comparison. Policy implications for Ecuador and Latin America emphasize interoperability, data governance, realistic cost assessment, and a phased approach to vehicle-to-grid deployment.
+C1 [Pozo-Burgos, Eduardo Javier; Alpala, Luis Omar; Heredia-Campana, Argenis Lissander] Univ Politecn Estatal Carchi, Fac Int Trade Integrat Adm & Business Econ FCIIAEE, XR Lab, Tulcan 040102, Ecuador.
+   [Pozo-Burgos, Eduardo Javier; Alpala, Luis Omar; Heredia-Campana, Argenis Lissander] Univ Politecn Estatal Carchi, Fac Int Trade Integrat Adm & Business Econ FCIIAEE, Logist & Transportat Engn Program, LOTCE Res Grp, Tulcan 040102, Ecuador.
+RP Alpala, LO (corresponding author), Univ Politecn Estatal Carchi, Fac Int Trade Integrat Adm & Business Econ FCIIAEE, XR Lab, Tulcan 040102, Ecuador.; Alpala, LO (corresponding author), Univ Politecn Estatal Carchi, Fac Int Trade Integrat Adm & Business Econ FCIIAEE, Logist & Transportat Engn Program, LOTCE Res Grp, Tulcan 040102, Ecuador.
+EM eduardo.pozo@upec.edu.ec; luis.alpala@upec.edu.ec;
+   argenis.heredia@upec.edu.ec
+FU Universidad Politcnica Estatal del Carchi (UPEC), Ecuador [DIIN-2025-E2]
+FX This research was funded by Universidad Politecnica Estatal del Carchi
+   (UPEC), Ecuador, under grant No. DIIN-2025-E2.
+NR 46
+TC 3
+Z9 3
+U1 4
+U2 4
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 2032-6653
+J9 WORLD ELECTR VEHIC J
+JI World Electr. Vehicle J.
+PD FEB 28
+PY 2026
+VL 17
+IS 3
+AR 123
+DI 10.3390/wevj17030123
+PG 27
+WC Engineering, Electrical & Electronic; Transportation Science &
+   Technology
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering; Transportation
+GA FS5ZT
+UT WOS:001726407200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Stifjell, K
+   Sandanger, TM
+   Wien, C
+AF Stifjell, Kristine
+   Sandanger, Torkjel M.
+   Wien, Charlotte
+TI Exploring Online Health Information-Seeking Behavior Among Young Adults:
+   Scoping Review
+SO JOURNAL OF MEDICAL INTERNET RESEARCH
+LA English
+DT Review
+DE health literacy; health communication; digital health; internet; youth
+   health; SPIDER; PRISMA-ScR
+AB Background: The ability to access and evaluate online health information is essential for young adults to manage their physical and mental well-being. With the growing integration of the internet, mobile technology, and social media, young adults (aged 18-30 years) are increasingly turning to digital platforms for health-related content. Despite this trend, there remains a lack of systematic insights into their specific behaviors, preferences, and needs when seeking health information online. Objective: This scoping review aims to understand "What previous studies report regarding young adults' online health information-seeking behavior (OHISB) for health information in terms of the choice of digital platform and platform user interface (UI)?" It attempts to (1) determine which digital platforms young adults tend to use to search for health information and (2) identify characteristics in the UI that apply to young adults' aims and trust. Methods: A literature search was conducted in February 2024 across Embase, Web of Science, and Scopus. The final search identified 4634 publications, with 912 publications screened after removing duplicates. Of these, 32 articles met the inclusion criteria. Qualitative content analysis was used to extract themes related to young adults' OHISB. Studies were selected using predefined eligibility criteria, and data were charted in a structured matrix. Charted data were coded manually and analyzed thematically following the 6-phase framework of Braun and Clarke to identify recurring patterns across the studies. This process was embedded within the Arksey and O'Malley framework for scoping reviews. Results: The findings showed that young adults primarily use search engines and social media, with information drawn from 5 types of internet-based sources. Six key platform characteristics were found to influence their engagement: credible content, user-friendly design, tailored language, interactive features, privacy, and inclusivity. Conclusions: Although young adults are active digital health seekers, the current literature does not adequately capture their evolving behaviors. Many studies lacked details on how specific platform affordances influence trust and usability. This review highlights the need for more targeted research on how to design platforms and provides information on how digital context affects online health seeking and decision-making. Given the rapid changes in technologies and information environments, future research should explore their interactions with emerging tools, such as artificial intelligence; address the needs of those in vulnerable situations; and support health literacy in online contexts. An improved understanding of UI preferences and platform behaviors can inform more inclusive, youth-centered digital health interventions.
+C1 [Stifjell, Kristine; Sandanger, Torkjel M.; Wien, Charlotte] UiT Arctic Univ Norway, Fac Hlth, Dept Community Med, Hansine Hansens Veg 74, N-9019 Tromso, Norway.
+C3 UiT The Arctic University of Tromso
+RP Stifjell, K (corresponding author), UiT Arctic Univ Norway, Fac Hlth, Dept Community Med, Hansine Hansens Veg 74, N-9019 Tromso, Norway.
+EM kristine.stifjell@uit.no
+RI ; Wien, Charlotte/O-9647-2018
+OI Stifjell, Kristine/0000-0002-7611-056X; Wien,
+   Charlotte/0000-0002-3257-2084
+NR 70
+TC 43
+Z9 49
+U1 21
+U2 51
+PU JMIR PUBLICATIONS, INC
+PI TORONTO
+PA 130 QUEENS QUAY East, Unit 1100, TORONTO, ON M5A 0P6, CANADA
+SN 1439-4456
+EI 1438-8871
+J9 J MED INTERNET RES
+JI J. Med. Internet Res.
+PD SEP 9
+PY 2025
+VL 27
+AR e70379
+DI 10.2196/70379
+PG 15
+WC Health Care Sciences & Services; Medical Informatics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Health Care Sciences & Services; Medical Informatics
+GA 8IZ8O
+UT WOS:001589819200002
+PM 40925001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Jeong, SH
+AF Jeong, Sang-Ho
+TI Core Features and Clinical Implications of Digital Platforms for
+   Oncology Patients: A Narrative Review of the Past Decade
+SO INTERNATIONAL SURGERY
+LA English
+DT Review
+DE Neoplasms; Telemedicine; Patient reported outcome measures; Mobile
+   health units; Health literacy
+ID CANCER CARE; HEALTH
+AB Objective: To explore the features, benefits, and challenges of digital health platforms in oncology care based on literature published from 2015 to 2025. Summary of Background Data: Digital health tools, such as mobile applications, wearable devices, and electronic patient-reported outcomes (ePRO) systems, are increasingly used in oncology. These platforms aim to support symptom management, patient education, and communication between patients and providers, particularly in the context of chronic and complex cancer care. The COVID-19 pandemic further accelerated the adoption of digital health technologies, highlighting their role in maintaining continuity of care. Methods: This narrative review synthesized findings from peer-reviewed studies published between 2015 and 2025, focusing on the design, implementation, and clinical impact of digital platforms for cancer patients. Results: Digital health interventions demonstrated improvements in patient quality of life, treatment adherence, and reductions in emergency department visits. Remote monitoring and teleconsultation were particularly effective during the COVID-19 pandemic. However, persistent barriers include digital literacy gaps among older adults, concerns about data privacy and security, and a lack of robust long-term outcome data. Conclusions: Digital platforms offer meaningful benefits in oncology care but face implementation and equity challenges. Future development should prioritize user-centered design, integration of emerging technologies (e.g., artificial intelligence, blockchain, digital twins), and comprehensive policy frameworks. Large-scale studies are needed to evaluate longterm effectiveness, cost-efficiency, and equitable access.
+C1 [Jeong, Sang-Ho] Gyeongsang Natl Univ, Coll Med, Dept Surg, 11 Samjeongja Ro, Changwon Si, Gyeongsangnam D, South Korea.
+   [Jeong, Sang-Ho] Gyeongsang Natl Univ, Changwon Hosp, 11 Samjeongja Ro, Changwon Si, Gyeongsangnam D, South Korea.
+C3 Gyeongsang National University; Gyeongsang National University;
+   Gyeongsang National University Hospital
+RP Jeong, SH (corresponding author), Gyeongsang Natl Univ, Coll Med, Dept Surg, 11 Samjeongja Ro, Changwon Si, Gyeongsangnam D, South Korea.; Jeong, SH (corresponding author), Gyeongsang Natl Univ, Changwon Hosp, 11 Samjeongja Ro, Changwon Si, Gyeongsangnam D, South Korea.
+EM shjeong@gnu.ac.kr
+FU Korean Cancer Survivors Healthcare R&D Project through the National
+   Cancer Center - Ministry of Health & Welfare, Republic of Korea
+   [RS-2023-CC139363]
+FX Acknowledgments This research was supported by a grant from the Korean
+   Cancer Survivors Healthcare R&D Project through the National Cancer
+   Center funded by the Ministry of Health & Welfare, Republic of Korea
+   (RS-2023-CC139363) . Authors have no conflicts of interest or financial
+   ties to disclose.
+NR 47
+TC 1
+Z9 1
+U1 0
+U2 0
+PU INT COLLEGE OF SURGEONS
+PI CHICAGO
+PA 1516 N LAKE SHORE DR, CHICAGO, IL 60610 USA
+SN 0020-8868
+J9 INT SURG
+JI Int. Surg.
+PY 2026
+VL 110
+IS 1
+BP 1
+EP 8
+DI 10.9738/INTSURG-D-25-00032.1
+PG 8
+WC Surgery
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Surgery
+GA ML8HQ
+UT WOS:001845301600001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Vicente, PN
+   Burnay, CD
+AF Vicente, Paulo Nuno
+   Burnay, Catarina Duff
+TI Recommender Systems and Over-the-Top Services: A Systematic Review Study
+   (2010-2022)
+SO JOURNALISM AND MEDIA
+LA English
+DT Review
+DE recommender systems; over-the-top (OTT) services; algorithms; artificial
+   intelligence (AI); Amazon Prime; Disney plus; HBO; Hulu; Netflix
+ID BIG DATA; NETFLIX; TELEVISION; AUDIENCE; AGE
+AB Artificial intelligence (AI) technologies have been increasingly developed and applied in the audiovisual sector. Over-the-top (OTT) services, directly distributed to viewers via the Internet, are associated with a shift towards automation through algorithmic mediation in audiovisual content led by digital platforms. However, scientific knowledge regarding algorithmic recommender systems and automation in OTT services is not yet systemized; researchers, practitioners, and the public thus lack full awareness about the still largely opaque phenomena. To address this gap, we conduct a systematic literature review in the communication domain (2010-2022) and answer four key research questions: What research objectives have been pursued? What concepts have been developed and/or applied? What methodologies have been privileged? Which OTT platforms have received the most research attention? Challenges and opportunities are highlighted, and an agenda for future research is advanced.
+C1 [Vicente, Paulo Nuno] Univ Nova Lisboa, ICNOVA, P-1069061 Lisbon, Portugal.
+   [Burnay, Catarina Duff] Univ Catolica Portuguesa, CECC, P-1649023 Lisbon, Portugal.
+C3 Universidade Nova de Lisboa; Universidade Catolica Portuguesa
+RP Vicente, PN (corresponding author), Univ Nova Lisboa, ICNOVA, P-1069061 Lisbon, Portugal.
+EM pnvicente@fcsh.unl.pt; cburnay@ucp.pt
+RI Duff Burnay, Catarina/JPY-3392-2023; Vicente, Paulo Nuno/AGF-6595-2022
+OI Vicente, Paulo Nuno/0000-0002-1952-6016
+FU Fundacao para a Ciencia e Tecnologia [UIDB/05021/2020, UIDB/00126/2020]
+FX This research was funded by Fundacao para a Ciencia e Tecnologia, grant
+   numbers UIDB/05021/2020 and UIDB/00126/2020. The APC was funded by
+   Fundacao para a Ciencia e Tecnologia.
+NR 92
+TC 3
+Z9 5
+U1 2
+U2 14
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2673-5172
+J9 JOURNAL MEDIA
+JI Journal. Media
+PD SEP
+PY 2024
+VL 5
+IS 3
+BP 1259
+EP 1278
+DI 10.3390/journalmedia5030080
+PG 20
+WC Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Communication
+GA H5Q6A
+UT WOS:001323988300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Monteiro, TA
+   da Silva, AL
+   de Farias, IL
+   Marcelino, JS
+   Gubert, FD
+   Cavalcante, VMV
+   Coelho, MDF
+AF Monteiro, Tiago Araujo
+   da Silva, Aurilene Lima
+   de Farias, Isaque Lima
+   Marcelino, Jairla Sousa
+   Gubert, Fabiane do Amaral
+   Cavalcante, Viviane Mamede Vasconcelos
+   Coelho, Manuela de Mendonca Figueiredo
+TI Digital technologies in wound care: a scoping review
+SO REV RENE
+LA English
+DT Review
+DE Descriptors; Digital Health; Health Systems; Primary Health Care;
+   Nursing Care
+AB Objective: to map the types of digital technologies used in the care of people with wounds, as well as their functionalities and clinical applications. Methods: a scoping review conducted by means of searches in national and international databases, in addition to the grey literature. The materials included were those published between 2015 and 2025. The selection and extraction processes followed the JBI methodological recommendations. Results: a total of 30 studies were included, with predominance of mobile apps, Artificial Intelligence algorithms and intelligent dressings. The studies reported a reduction in wound healing times, over 85% accuracy in tissue classification by means of artificial intelligence and an approximate 2% metrological error in digital measuring apps. Studies for technology development and validation prevailed, especially in outpatient and hospital contexts. Conclusion: mobile apps, artificial intelligence algorithms, digital platforms and intelligent dressings were the main digital technologies identified in wound care, with apps mainly targe-ted at measurement, monitoring, clinical documentation and decision-making support. Contribution to practice: technological integration in the Unified Health System and the priva-te sector requires structural planning, professional training, economic-clinical indicators and intersectoral articulation to ensure efficient, sustainable and egalitarian care.
+C1 [Monteiro, Tiago Araujo; de Farias, Isaque Lima; Marcelino, Jairla Sousa; Gubert, Fabiane do Amaral; Cavalcante, Viviane Mamede Vasconcelos; Coelho, Manuela de Mendonca Figueiredo] Univ Fed Ceara, Fortaleza, CE, Brazil.
+   [da Silva, Aurilene Lima] Hosp Messejana Dr Carlos Alberto Studart Gomes, Fortaleza, CE, Brazil.
+C3 Universidade Federal do Ceara
+RP Coelho, MDF (corresponding author), Figueiredo Rua Alexandre Barauna,1115 Rodolfo Teof, BR-60430160 Fortaleza, CE, Brazil.
+EM manumfc2003@yahoo.com.br
+RI Marcelino, Jairla/PNH-7890-2026; Gubert, Fabiane/HLW-7592-2023; Coelho,
+   Manuela/AAB-3301-2022; Farias, Isaque/PMR-4244-2026
+OI Sousa Marcelino, Jairla/0009-0006-3311-169X
+NR 35
+TC 0
+Z9 0
+U1 2
+U2 2
+PU UNIV FEDERAL CEARA, DEPT ENFERMAGEM
+PI CEARA
+PA AVDA UNIVERSIDADE, CAIXA POSTAL 1000, FORTALEZA, CEARA, 00000, BRAZIL
+SN 1517-3852
+EI 2175-6783
+J9 REV RENE
+JI Rev Rene
+PY 2026
+VL 27
+AR e96790
+DI 10.36517/2175-6783.20262796790
+PG 13
+WC Nursing
+WE Emerging Sources Citation Index (ESCI)
+SC Nursing
+GA LG8WP
+UT WOS:001824295300005
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Westerbeek, H
+   van Schaik, T
+AF Westerbeek, Hans
+   van Schaik, Thomas
+TI Platform power, athlete branding, generative AI, and the future of sport
+   governance-a systematic review
+SO FRONTIERS IN SPORTS AND ACTIVE LIVING
+LA English
+DT Review
+DE athlete branding; self-production; disintermediation; digital platforms;
+   generative AI; emerging business models
+AB This systematic review examines how elite athletes are leveraging digital platforms, generative artificial intelligence (AI), and blockchain to build autonomous brands, bypass traditional sport gatekeepers, and develop athlete-owned business models. Drawing on 47 peer-reviewed studies (2016-2025), we synthesise evidence across five domains: athlete branding and self-production, disintermediation, platform-enabled empowerment, AI-driven content innovation, and emerging commercial structures. The findings reveal a decisive shift in sport's power balance, with athletes acting as media producers, cultural influencers, and entrepreneurial actors. Digital platforms enable direct-to-fan engagement, while AI tools lower content production costs whilst personalising interactions and extend global reach. Blockchain facilitates decentralised monetisation and data sovereignty, supporting ventures such as athlete-owned leagues and non-fungible tokens. However, these developments embed new dependencies on platform algorithms and volatile digital markets. From a platform capitalism perspective, athlete autonomy is constrained by corporate-controlled infrastructures; from a value co-creation lens, fan relationships become participatory spaces for shared cultural and commercial value creation. The review highlights governance challenges, including ethical implications of synthetic media, data ownership, and the regulation of AI-enabled branding ecosystems. We argue that sport governance must evolve from a control-oriented model to one that positions athletes as co-creators of value and strategic partners in decision-making. Future research should address equity in digital visibility and sustainable athlete-led business ecosystems. Governance mechanisms that reconcile technological opportunity with autonomy protection should be explored as well. Athletes are no longer peripheral actors in sport's commercial order, they are emerging as its architects, with significant implications for the future of sport governance.
+C1 [Westerbeek, Hans] Victoria Univ, Inst Sustainable Ind & Liveable Cities ISILC, Melbourne, Vic, Australia.
+   [Westerbeek, Hans] Victoria Univ, Business Sch, Melbourne, Vic, Australia.
+   [van Schaik, Thomas] Athlete Brand, Eindhoven, Netherlands.
+C3 Victoria University; Victoria University
+RP Westerbeek, H (corresponding author), Victoria Univ, Inst Sustainable Ind & Liveable Cities ISILC, Melbourne, Vic, Australia.; Westerbeek, H (corresponding author), Victoria Univ, Business Sch, Melbourne, Vic, Australia.
+EM hans.westerbeek@vu.edu.au
+RI Westerbeek, Hans/K-2338-2017
+OI Westerbeek, Hans/0000-0001-5092-9676
+NR 55
+TC 5
+Z9 7
+U1 10
+U2 38
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+EI 2624-9367
+J9 FRONT SPORTS ACT LIV
+JI Front. Sports Act. Living
+PD SEP 15
+PY 2025
+VL 7
+AR 1642180
+DI 10.3389/fspor.2025.1642180
+PG 11
+WC Sport Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Sport Sciences
+GA 7YV4L
+UT WOS:001582902200001
+OA Green Submitted, Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Chibuike, MC
+   Grobbelaar, SS
+   Botha, A
+AF Chibuike, Mbanefo C.
+   Grobbelaar, Sara S.
+   Botha, Adele
+TI Overcoming Challenges for Improved Patient-Centric Care: A Scoping
+   Review of Platform Ecosystems in Healthcare
+SO IEEE ACCESS
+LA English
+DT Review
+DE Platform ecosystems; healthcare; applications; challenges
+ID VALUE CO-CREATION; INDUSTRY 4.0; INNOVATION; ARCHITECTURE; ENTERPRISE;
+   INTERNET; PERSPECTIVES; DESIGN; THINGS
+AB In recent studies, platform ecosystems, an extension of business ecosystems, have emerged as highly disruptive mechanisms for generating value within various industries. The transformative influence of digital technologies on conventional business landscapes is increasingly evident, facilitating inclusive and sustainable development. However, realizing value co-creation within digital platform ecosystems faces formidable hurdles in healthcare, primarily attributed to the complex challenges surrounding privacy, security, and effective data governance. Following the Joanna Briggs Institute Guidelines for scoping reviews, the study explores the extent literature on the integration of digital platform ecosystems in healthcare. The contribution of this article is to explore the applications of platform ecosystems in healthcare delivery, specifically focusing on electronic healthcare records, smartphones, artificial intelligence, big data, the Internet of Things, and blockchain technologies. The research identifies and discusses the challenges of implementing these technologies in the healthcare industry. Furthermore, the study proposes a healthcare platform ecosystem framework, integrating communication strategies, GDPR compliance, and architectural components. This study synthesizes the extant literature to formulate a theoretical healthcare ecosystem framework for improved patient-centric care. The review and resultant framework is intended to support understanding of digital health dynamics and guides healthcare organizations, technology developers, and policymakers in ensuring data security, compliance and interoperability.
+C1 [Chibuike, Mbanefo C.; Grobbelaar, Sara S.; Botha, Adele] Stellenbosch Univ, Dept Ind Engn, ZA-7600 Stellenbosch, South Africa.
+   [Grobbelaar, Sara S.] Stellenbosch Univ, DSI NRF CoE Scientometr & Sci Technol & Innovat Po, ZA-7600 Stellenbosch, South Africa.
+   [Botha, Adele] Council Sci & Ind Res CSIR, Dept Ind Engn, ZA-0001 Pretoria, South Africa.
+C3 Stellenbosch University; Stellenbosch University
+RP Grobbelaar, SS (corresponding author), Stellenbosch Univ, Dept Ind Engn, ZA-7600 Stellenbosch, South Africa.; Grobbelaar, SS (corresponding author), Stellenbosch Univ, DSI NRF CoE Scientometr & Sci Technol & Innovat Po, ZA-7600 Stellenbosch, South Africa.
+EM ssgrobbelaar@sun.ac.za
+RI ; Botha, Adele/O-5985-2017
+OI Grobbelaar, Sara/0000-0002-2793-9689; Mbanefo,
+   Chibuike/0000-0003-1765-7386; 
+FU DSI-NRF CoE in Scientometrics and Science Technology Policy (sciSTIP),
+   Stellenbosch University, South Africa
+FX No Statement Available
+NR 79
+TC 13
+Z9 16
+U1 6
+U2 54
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2024
+VL 12
+BP 14298
+EP 14313
+DI 10.1109/ACCESS.2024.3356860
+PG 16
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA HF2S7
+UT WOS:001158019200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Halamka, J
+   Cerrato, P
+AF Halamka, John
+   Cerrato, Paul
+TI Understanding the role of digital platforms in technology readiness
+SO REGENERATIVE MEDICINE
+LA English
+DT Review
+DE artificial intelligence; data analytics; industry; intellectual
+   property; machine learning; technology platforms
+AB State-of-the-art digital tools that take advantage of machine learning-derived algorithms and advanced data analytics have the potential to transform regenerative medicine by enabling investigators and clinicians to extract intelligence and actionable insights from published studies, electronic health records, pathology images and a variety of other sources. Used in isolation, however, these tools are not as effective as they can be integrated into a comprehensive strategy - a platform. We discuss the value of a platform strategy by summarizing several initiatives that have been launched at Mayo Clinic, including a clinical data analytics platform, a remote diagnostics and management platform and a virtual care system.
+C1 [Halamka, John] Mayo Clin, Platform, Rochester, MN 55905 USA.
+   [Cerrato, Paul] Mayo Clin, Rochester, MN 55905 USA.
+C3 Mayo Clinic; Mayo Clinic
+RP Halamka, J (corresponding author), Mayo Clin, Platform, Rochester, MN 55905 USA.
+EM Halamka.John@mayo.edu
+OI Cerrato, Paul/0000-0002-5277-0993
+NR 10
+TC 5
+Z9 5
+U1 0
+U2 15
+PU FUTURE MEDICINE LTD
+PI LONDON
+PA UNITEC HOUSE, 3RD FLOOR, 2 ALBERT PLACE, FINCHLEY CENTRAL, LONDON, N3
+   1QB, ENGLAND
+SN 1746-0751
+EI 1746-076X
+J9 REGEN MED
+JI Regen. Med.
+PD MAR
+PY 2021
+VL 16
+IS 03
+BP 207
+EP 213
+DI 10.2217/rme-2020-0135
+EA APR 2021
+PG 7
+WC Cell & Tissue Engineering; Engineering, Biomedical
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Cell Biology; Engineering
+GA RN3MH
+UT WOS:000637016000001
+PM 33820473
+DA 2026-10-31
+ER
+
+PT J
+AU Cioffi, R
+   Travaglioni, M
+   Piscitelli, G
+   Petrillo, A
+   Parmentola, A
+AF Cioffi, Raffaele
+   Travaglioni, Marta
+   Piscitelli, Giuseppina
+   Petrillo, Antonella
+   Parmentola, Adele
+TI Smart Manufacturing Systems and Applied Industrial Technologies for a
+   Sustainable Industry: A Systematic Literature Review
+SO APPLIED SCIENCES-BASEL
+LA English
+DT Review
+DE smart manufacturing system; applied industrial technologies; circular
+   economy; sustainable manufacturing; industrial policy; systematic
+   literature review
+ID FRAMEWORK; MODEL
+AB Smart manufacturing is considered as a new paradigm that makes work smarter and more connected, bringing speed and flexibility through the introduction of digital innovation. Today, digital innovation is closely linked to the "sustainability" of companies. Digital innovation and sustainability are two inseparable principles that are based on the concept of circular economy. Digital innovation enables a circular economy model, promoting the use of solutions like digital platforms, smart devices, and artificial intelligence that help to optimize resources. Thus, the purpose of the research is to present a systematic literature review on what enabling technologies can promote new circular business models. A total of 31 articles were included in the study. Our results showed that realization of the circular economy involved two main changes: (i) managerial changes and (ii) legislative changes. Furthermore, the creation of the circular economy can certainly be facilitated by innovation, especially through the introduction of new technologies and through the introduction of digital innovations.
+C1 [Cioffi, Raffaele; Travaglioni, Marta; Piscitelli, Giuseppina; Petrillo, Antonella] Parthenope Univ, Dept Engn, I-80143 Naples, Italy.
+   [Parmentola, Adele] Parthenope Univ, Dept Business & Quantitat Studies, I-80132 Naples, Italy.
+C3 Parthenope University Naples; Parthenope University Naples
+RP Petrillo, A (corresponding author), Parthenope Univ, Dept Engn, I-80143 Naples, Italy.
+EM raffaele.cioffi@uniparthenope.it; marta.travaglioni@uniparthenope.it;
+   giuseppina.piscitelli@uniparthenope.it;
+   antonella.petrillo@uniparthenope.it; adele.parmentola@uniparthenope.it
+RI TRAVAGLIONI, MARTA/AAZ-8917-2021; Petrillo, Antonella/U-2794-2017
+OI TRAVAGLIONI, MARTA/0000-0003-2214-8279; Petrillo,
+   Antonella/0000-0002-5154-5428; parmentola, adele/0000-0002-2715-2544
+FU Regione Campania within POR FSE
+FX This work was conducted under the framework of the Italian project
+   "Linee Guida per I4.0-Campania"-funded by Regione Campania within POR
+   FSE 2014-2020 Asse IV "Capacita istituzionale e amministrativa"
+   objectives 18 (RA) 11.3 and 21 (RA) 11.
+NR 53
+TC 85
+Z9 98
+U1 3
+U2 171
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2076-3417
+J9 APPL SCI-BASEL
+JI Appl. Sci.-Basel
+PD FEB
+PY 2020
+VL 10
+IS 8
+AR 2897
+DI 10.3390/app10082897
+PG 22
+WC Chemistry, Multidisciplinary; Engineering, Multidisciplinary; Materials
+   Science, Multidisciplinary; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Chemistry; Engineering; Materials Science; Physics
+GA LO0XE
+UT WOS:000533352100261
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Kam, B
+   Ahsan, K
+   Deng, HP
+   Duan, SP
+AF Kam, Booi
+   Ahsan, Kamrul
+   Deng, Hepu
+   Duan, Sophia
+TI Digital platforms in supply chain and logistics management: A systematic
+   literature review
+SO TRANSPORTATION RESEARCH PART E-LOGISTICS AND TRANSPORTATION REVIEW
+LA English
+DT Review
+DE Digital platforms; Supply chains; Logistics; Literature review;
+   Fourth-party logistics service providers
+ID E-COMMERCE; TECHNOLOGY; KNOWLEDGE; INDUSTRY; IMPACT; RISK
+AB Digital platforms (DPs) have dramatically transformed supply chain and logistics management (SCLM). How DPs have contributed to supply chains and logistics operations, however, have not been systematically documented. This study examines the roles DPs play in SCLM. Through a systematic review of 251 peer-reviewed quality journal articles published between 2006 and 2025, this study identifies four key DP roles: service agency, solution incubator, mission-specific outcome shaper, and performance booster. Analyzing the interdependency linkages between the four roles, this study develops an integrated framework, capturing six sets of mutually reinforcing relationships that gives rise to a DP-orchestrated value growth cycle. The theoretical and practical implications of these relationships are discussed, including the converging roles between DPs and conventional fourth-party logistics service providers. This study also identifies the noticeable gaps in the literature and proposes an agenda for future research in a range of areas. Reviewing the interrelationships between the roles DPs have played in the SCLM landscape, this study extends the research horizon in this domain as more artificial intelligence (AI)-powered algorithms continue to propel their ways into different facets of SCLM practices.
+C1 [Kam, Booi; Ahsan, Kamrul; Deng, Hepu] RMIT Univ, Coll Business & Law, Melbourne, Australia.
+   [Duan, Sophia] La Trobe Univ, La Trobe Business Sch, Melbourne, Australia.
+C3 Royal Melbourne Institute of Technology (RMIT); La Trobe University
+RP Ahsan, K (corresponding author), RMIT Univ, Coll Business & Law, Sch Accounting Informat Syst & Supply Chain, RMIT Bldg 80,445 Swanston St, Melbourne, Vic 3000, Australia.
+EM booi.kam@rmit.edu.au; kamrul.ahsan@rmit.edu.au; hepu.deng@rmit.edu.au;
+   Sophia.Duan@latrobe.edu.au
+RI ; Kam, Booi/I-6384-2016
+OI Ahsan, Kamrul/0000-0002-9757-1285; Duan, Sophia/0000-0002-8235-0092; 
+NR 211
+TC 10
+Z9 13
+U1 46
+U2 75
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 1366-5545
+EI 1878-5794
+J9 TRANSPORT RES E-LOG
+JI Transp. Res. Pt. e-Logist. Transp. Rev.
+PD MAY
+PY 2026
+VL 209
+AR 104737
+DI 10.1016/j.tre.2026.104737
+EA MAY 2026
+PG 28
+WC Economics; Engineering, Civil; Operations Research & Management Science;
+   Transportation; Transportation Science & Technology
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering; Operations Research & Management
+   Science; Transportation
+GA DV2OF
+UT WOS:001692883500001
+OA Green Accepted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Alejandra, AL
+   Mariana, BS
+   Alberto, BLD
+   Cesar, ZM
+AF Alejandra, Areiza-Lopez
+   Mariana, Bravo-Sepulveda
+   Alberto, Bedoya-Londono David
+   Cesar, Zapata-Molina
+TI TAXONOMY OF OPERATIONAL RISKS IN FINTECH: A SYSTEMATIC LITERATURE REVIEW
+SO BIBLIOTECAS-ANALES DE INVESTIGACION
+LA Spanish
+DT Review
+DE Fintech; Financial Risks; Operational Risk; Systematic Literature
+   Review; Taxonomy
+ID ARTIFICIAL-INTELLIGENCE; INNOVATION; BUSINESS; IMPACT
+AB Objective: The Fintech industry is beginning to position itself in the financial system clients, thanks to the agility, scope and simplicity of the services offered through digital platforms. This paper aims to describe from the literature, the taxonomy for the identification of Fintech Operational Risks, mapping the current knowledge and identifying gaps in the relevant literature. Design/Methodology/Approach: A systematic literature review is performed based on a bibliometric analysis, using the search equation "Fintech", "Risk", "Credit" in the SCOPUS indexer, obtaining 80 scientific articles, from which a .cvs database is downloaded to perform the keyword co-occurrence study with the VOSviewer (R) software, and subsequently perform a content analysis with the ATLAS.ti (R) tool. Results/Discussion: The review proposes from the point of view of different authors a taxonomy of five codes: Cyber Risk, Model Risk, Business Practice Risk, Customer Knowledge Risk and Data Protection Risk, allowing to identify the risk classification of Fintechs, for their analysis. Conclusions: The analysis is performed by means of scatter diagrams, which evidence the degree of relationship between the different risk variables in Fintechs. Originality/Value: This paper provides a mapping of information and scientific knowledge related to the classification of Operational Risks in Fintechs, their degree of relationship and consequences.
+C1 [Alejandra, Areiza-Lopez; Mariana, Bravo-Sepulveda; Alberto, Bedoya-Londono David] Univ Medellin, Medellin, Colombia.
+   [Cesar, Zapata-Molina] Tecnol Antioquia, Medellin, Colombia.
+C3 Universidad de Medellin
+RP Alejandra, AL (corresponding author), Univ Medellin, Medellin, Colombia.
+EM alejandra.areizal@gmail.com; mabravo@udemedellin.edu.co;
+   dabedoya@udemedellin.edu.co; cesar.zapata@tdea.edu.co
+OI GUERRERO LATORRE, JORGE/0009-0000-0730-2819
+NR 90
+TC 0
+Z9 0
+U1 0
+U2 2
+PU BIBLIOTECA NACL CUBA JOSE MARTI
+PI HAVANA
+PA AVE INDEPENDENCIA & 20 MAYO, PLAZA DE LA REVOLUCION, HAVANA, 00000, CUBA
+SN 0006-176X
+EI 1683-8947
+J9 BIBL-AN INVESTIG
+JI Bibl.-An. Investig.
+PD MAY-AUG
+PY 2024
+VL 20
+IS 2
+BP 113
+EP 137
+PG 25
+WC Information Science & Library Science
+WE Emerging Sources Citation Index (ESCI)
+SC Information Science & Library Science
+GA 2BA1L
+UT WOS:001478375600009
+DA 2026-10-31
+ER
+
+PT J
+AU Kailas, S
+   Roopalakshmi, R
+AF Kailas, Saurabh
+   Roopalakshmi, R.
+TI "Think Before You Click"-Malicious URL Detection in Cybersecurity: A
+   Systematic Review and Research Roadmap
+SO IEEE ACCESS
+LA English
+DT Review
+DE Malicious URL detection; PRISMA model; machine learning; blacklisting
+   techniques; whitelisting techniques; deep learning; feature engineering;
+   URL features
+ID PHISHING DETECTION; MACHINE
+AB Introduction: Thanks to the world wide web (www) revolutions and COVID-19 pandemic, the dependency on digital platforms has tremendously increased and making them essential for day-to-day information access. Although, technological advancements boosted digital platform usage, but also increased user's vulnerability to cyberattacks. Background: For instance, In India, the reported cyber crime complaints increased by 15.3% in Quarter-2 of 2022, totaling 237,658 complaints. Further, Phishing attacks, are responsible for over 90% of data breaches, which are the most common and severe cyber threats. Despite the diversity of cyber-threats, URLs serve as the primary gateway in most attacks, making their detection crucial for protecting users. Methodology: This article provides a comprehensive literature review on malicious URL detection techniques, including Listing, Heuristics, Machine Learning, Feature Engineering and Emerging Methods, by highlighting limitations, feature types, and datasets and thereby presents the broader perspective compared to contemporary single-methodology-based review studies. Further, this article follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) model for a thorough, transparent review process. Results: Based on the research study, this article highlights unexplored research challenges associated with each category of detection techniques, feature types, which play a crucial role in effective malicious URL detection. It also emphasizes on Theoretical, Managerial implications of this study, Real-world deployment constraints, Research Roadmap and thereby encourages the future researchers to address these challenges and develop innovative solutions.
+C1 [Kailas, Saurabh; Roopalakshmi, R.] Manipal Inst Technol, Manipal Acad Higher Educ MAHE, Dept CSE, Manipal 576104, Karnataka, India.
+C3 Manipal Academy of Higher Education (MAHE)
+RP Roopalakshmi, R (corresponding author), Manipal Inst Technol, Manipal Acad Higher Educ MAHE, Dept CSE, Manipal 576104, Karnataka, India.
+EM roopalakshmi.r@manipal.edu
+RI ; R, Roopalakshmi/O-8878-2016
+OI Kailas, Saurabh/0009-0000-5118-0177; R, Roopalakshmi/0000-0001-7931-4608
+NR 68
+TC 6
+Z9 6
+U1 0
+U2 3
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2025
+VL 13
+BP 154305
+EP 154325
+DI 10.1109/ACCESS.2025.3601387
+PG 21
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA 7GN1Q
+UT WOS:001570480100046
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Papadopoulos, CH
+   Karelas, D
+   Floropoulou, C
+   Tzavida, K
+   Oikonomidis, D
+   Tasoulis, A
+   Tatsis, E
+   Kouloulias, I
+   Kadoglou, NPE
+AF Papadopoulos, Constantinos H.
+   Karelas, Dimitris
+   Floropoulou, Christina
+   Tzavida, Konstantina
+   Oikonomidis, Dimitrios
+   Tasoulis, Athanasios
+   Tatsis, Evangelos
+   Kouloulias, Ioannis
+   Kadoglou, Nikolaos P. E.
+TI Artificial Intelligence and Digital Technology in Cardiovascular
+   Imaging: A Narrative Review
+SO BIOTECH
+LA English
+DT Review
+DE artificial intelligence; cardiovascular imaging; echocardiography;
+   cardiac magnetic resonance; computed tomography; nuclear cardiology;
+   machine learning; deep learning; radiomics; digital health
+ID CONSENSUS
+AB The rapid expansion of digital technologies and artificial intelligence (AI) has profoundly transformed cardiovascular imaging, enabling more precise, efficient, and reproducible assessment of cardiac structure and function. This narrative review summarizes recent advances in AI-driven methods across echocardiography, cardiac computed tomography, cardiac magnetic resonance, and nuclear imaging, with emphasis on image acquisition, automated quantification, and diagnostic and prognostic interpretation. We reviewed contemporary literature describing machine-learning and deep-learning applications for image reconstruction, segmentation, radiomics, and multimodal data integration. Current evidence demonstrates that AI improves image quality, reduces acquisition and analysis time, and enables automated, highly reproducible measurements of chamber volumes, function, tissue characterization, coronary anatomy, and myocardial perfusion, while facilitating advanced pattern recognition for differential diagnosis and risk stratification. Furthermore, digital platforms support remote acquisition, tele-echocardiography, and AI-assisted training of non-expert operators. Despite these advances, challenges remain regarding external validation, generalizability across vendors and populations, explainability, data governance, and regulatory compliance. In conclusion, AI and digital technologies are reshaping cardiovascular imaging by enhancing accuracy, efficiency, and accessibility, but their safe and effective clinical integration requires robust multicenter validation, transparent reporting, and ethical-legal frameworks that ensure trust, equity, and accountability.
+C1 [Papadopoulos, Constantinos H.; Karelas, Dimitris; Floropoulou, Christina; Tzavida, Konstantina; Oikonomidis, Dimitrios; Tasoulis, Athanasios; Tatsis, Evangelos; Kouloulias, Ioannis] Korgialeneio Benakeio Red Cross Hosp, Cardiol Dept 2, Echocardiog Lab, Athens 11526, Greece.
+   [Papadopoulos, Constantinos H.; Kadoglou, Nikolaos P. E.] Univ Cyprus, Med Sch, CY-2029 Nicosia, Cyprus.
+C3 University of Cyprus
+RP Kadoglou, NPE (corresponding author), Univ Cyprus, Med Sch, CY-2029 Nicosia, Cyprus.
+EM papcost@gmail.com; kadoglou.nikolaos@ucy.ac.cy
+RI Karelas, Dimitrios/GRS-8906-2022; Kadoglou, Nikolaos/AAA-8639-2021
+OI Karelas, Dimitrios/0000-0002-2924-8793; Oikonomidis,
+   Dimitrios/0000-0003-0697-6656; 
+NR 52
+TC 2
+Z9 2
+U1 2
+U2 2
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2673-6284
+J9 BIOTECH-BASEL
+JI BioTech
+PD MAR 3
+PY 2026
+VL 15
+IS 1
+AR 22
+DI 10.3390/biotech15010022
+PG 17
+WC Biotechnology & Applied Microbiology
+WE Emerging Sources Citation Index (ESCI)
+SC Biotechnology & Applied Microbiology
+GA FR6NY
+UT WOS:001725768100001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mohammadebrahimzadeh, S
+   Khajeheian, D
+   Arbatani, TR
+   Labafi, S
+   Sepasgozar, S
+AF Mohammadebrahimzadeh, Sanee
+   Khajeheian, Datis
+   Arbatani, Taher Roshandel
+   Labafi, Somayeh
+   Sepasgozar, Samad
+TI Sustainable Knowledge-Based Enterprise Products Using AI-Powered Social
+   Media for Enhancing Brand Equity: A Scientometric Review
+SO SUSTAINABILITY
+LA English
+DT Review
+DE brand equity; social media; sustainable products; knowledge-based
+   enterprises; sustainable development goals (SDGs); innovation; digital
+   branding; digital marketing
+AB Sustainability-driven products rely heavily on market success and customer awareness to achieve their intended impact. While knowledge-based enterprises (KBEs) are committed to enhancing the sustainability of their products and services, they often face challenges in building brand equity and raising awareness of what makes their products sustainable, particularly within social media engagement. AI agents transfer social media and enable KBEs to promote sustainable products by enhancing brand equity. However, this requires an effective strategy to enhance brand equity among the new social media generation. This study highlights critical factors identified through a rigorous literature review that influence the enhancement of brand equity in KBEs, with a focus on sustainable development and brand innovation. This research employs a mixed-method approach using VOSviewer and NVivo software. A scientometric review of articles published in the Scopus database and a critical thematic analysis were conducted. Furthermore, Google Trends data were utilized to complement the analysis and propose a set of key factors and future directions. Out of 1552 articles extracted from scientific databases from 1994 until 2024, 33 articles were selected and thoroughly analyzed after a rigorous screening and evaluation process. The review demonstrates that social media enhances brand equity for KBEs by increasing brand awareness, improving their efforts in sustainable development, strengthening brand image, strengthening customer loyalty, and facilitating effective interactions. Moreover, leveraging brand innovation and focusing on sustainable development through social media amplifies these positive impacts, further influencing the brand's perceived quality. This research uniquely identifies the value of sustainability in the brand equity model and the moderating roles of technological complexity and customer environmental sensitivity in this process. The research offers significant insights for managers of science and technology parks, guiding them to adopt effective social media strategies that create sustainable competitive differentiation and strengthen brand positioning in competitive markets. This study also establishes a strong foundation for future studies focusing on AI-powered tools for brand equity within the digital environment by proposing a set of factors that can be used by researchers to develop an initial model.
+C1 [Mohammadebrahimzadeh, Sanee] Univ Tehran, Dept AI & Comp Engn, Knowledge Based Enterprise, Tehran 1417466191, Iran.
+   [Mohammadebrahimzadeh, Sanee] Univ Tehran, Sch Media Management, Tehran 1417466191, Iran.
+   [Khajeheian, Datis] Univ Tehran, Coll Management, Fac Business, Dept Media Management & Business Commun, Tehran 1417466191, Iran.
+   [Arbatani, Taher Roshandel] Univ Tehran, Coll Management, Fac Business Management, Dept Media Management & Business Commun, Tehran 1417466191, Iran.
+   [Labafi, Somayeh] Iranian Res Inst Informat Sci & Technol IranDoc, Dept Soc & Informat, Tehran 1314156545, Iran.
+   [Sepasgozar, Samad] Univ New South Wales, Sch Built Environm, Sydney 2052, Australia.
+C3 University of Tehran; University of Tehran; University of Tehran;
+   University of Tehran; University of New South Wales Sydney
+RP Khajeheian, D (corresponding author), Univ Tehran, Coll Management, Fac Business, Dept Media Management & Business Commun, Tehran 1417466191, Iran.
+EM sanee.sepasgozar@ut.ac.ir; khajeheian@ut.ac.ir; arbatani@ut.ac.ir;
+   labafi@irandoc.ac.ir; dr.samad.sepasgozar@gmail.com
+RI Khajeheian, Datis/Z-3177-2019; M. E. Sepasgozar, Samad/C-1746-2019;
+   /AAH-9303-2019
+OI Khajeheian, Datis/0000-0001-9913-3732; M. E. Sepasgozar,
+   Samad/0000-0003-2568-3111; 
+NR 80
+TC 0
+Z9 2
+U1 11
+U2 31
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 19
+PY 2025
+VL 17
+IS 18
+AR 8427
+DI 10.3390/su17188427
+PG 39
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 7WF3Y
+UT WOS:001581128000001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU da Cunha, WROM
+   Ziviani, F
+   Pereira, FCM
+   Cunha, LADM
+   Bolina, MA
+AF da Cunha, Willey Roney Oliveira Motta
+   Ziviani, Fabricio
+   Pereira, Frederico Cesar Mafra
+   Cunha, Leila Aparecida dos Santos Motta
+   Bolina, Marcia Aparecida
+TI HUMAN-COMPUTER INTERACTION AND ETHICAL ARTIFICIAL INTELLIGENCE: a
+   systematic review and heuristic study in Information Science
+SO INFORMACAO & SOCIEDADE-ESTUDOS
+LA Portuguese
+DT Review
+DE ethics; human-computer interaction; artificial intelligence;
+   transparency; usability
+AB The growing incorporation of Artificial Intelligence into interactive systems has intensified ethical and regulatory concerns related to transparency, algorithmic fairness, and user autonomy, especially in informational contexts mediated by digital platforms. In this scenario, this study aims to analyze how these challenges have been addressed at the intersection of Human Computer Interaction and Information Science, with emphasis on the gap between normative principles of responsible AI and their operationalization in real interfaces. This is an exploratory study adopting a mixed methods approach, developed in two complementary stages: a systematic literature review with bibliometric analysis and thematic categorization, and a heuristic study applied to the algorithmic job recommendation feature of the Gupy platform. The review findings indicate that the field remains fragmented, with a predominance of normative discussions on AI ethics, such as fairness, transparency, and explainability, but with limited practical translation into the design of interactive systems. The heuristic analysis revealed weaknesses related to the visibility of algorithmic functioning, user control, and contestation mechanisms, compromising trust and informational autonomy. It is concluded that the integration of AI, HCI, and Information Science requires methodological tools capable of translating ethical principles into concrete evaluation and design criteria, fostering greater auditability, responsiveness, and fairness in AI based technologies.
+C1 [da Cunha, Willey Roney Oliveira Motta; Ziviani, Fabricio; Pereira, Frederico Cesar Mafra; Cunha, Leila Aparecida dos Santos Motta; Bolina, Marcia Aparecida] Univ Fed Minas Gerais, Belo Horizonte, Brazil.
+C3 Universidade Federal de Minas Gerais
+RP da Cunha, WROM (corresponding author), Univ Fed Minas Gerais, Belo Horizonte, Brazil.
+EM willeymotta@gmail.com; zivianifabricio@gmail.com;
+   professorfredericomafra@gmail.com; leilamottacunha@gmail.com;
+   marciabolina@gmail.com
+RI Mafra Pereira, Frederico Cesar/AAB-8366-2020; Ziviani,
+   Fabricio/AAJ-9724-2021
+NR 27
+TC 0
+Z9 0
+U1 4
+U2 4
+PU UNIV FEDERAL PARAIBA
+PI JOAO PESSOA
+PA CIDADE UNIV, JOAO PESSOA, PB 58059-900, BRAZIL
+SN 0104-0146
+EI 1809-4783
+J9 INFORM SOC-ESTUD
+JI Inf. Soc.-Estud.
+PY 2025
+VL 35
+AR 76660
+DI 10.22478/ufpb.1809-4783.2025v35.76660
+PG 26
+WC Information Science & Library Science
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science
+GA MM2JM
+UT WOS:001845576900002
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Rani, S
+   Dhawan, P
+   Lekhi, R
+   Chadha, S
+AF Rani, Sapna
+   Dhawan, Pankaj
+   Lekhi, Roshni
+   Chadha, Simran
+TI A Narrative Review of the Conventional and Contemporary Components of an
+   Aesthetically Pleasing Smile
+SO JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH
+LA English
+DT Review
+DE Aesthetics; Dental analysis; Digital smile designing; Facial analysis;
+   Gingival analysis; Smile designing
+ID DENTAL PROFESSIONALS; DESIGN; PERCEPTIONS; LAYPERSONS; INCISORS
+AB The personality of a person is reflected by smile of that person. Smile designing encompasses hard tissue and soft-tissue components. The treatment plan includes facial, dental and gingival analysis to execute analysis and formulate treatment plan. The main objective of smile designing is to meet patient expectations and enhance patient's smile with improved quality. Now, smile designing has shifted to digital platform. There has been evolution in smile designing from 2-dimensional (2D) to 3-dimensional (3D) and now further to 4-dimensional (4D). The techniques include veneers and laminates, bonded restorations, modification on tooth form and various prosthetic procedures including Digital Smile Designing (DSD). The artificial intelligence can be applied only when parameters, components and various principles are known to the clinician. Smile designing comprises of aesthetic and cosmetic principles for reconstruction of smile. Certain reference lines are to be considered for designing of aesthetic appealing smile. The present narrative review emphasises on all the factors which should be considered in smile designing and also the new concepts for smile designing.
+C1 [Rani, Sapna; Dhawan, Pankaj; Lekhi, Roshni; Chadha, Simran] Manav Rachna Dent Coll, Dept Prosthodont, Faridabad, Haryana, India.
+   [Rani, Sapna] 144 Ground Floor,1P Colony, Faridabad 121003, Haryana, India.
+C3 Manav Rachna International Institute of Research & Studies
+RP Rani, S (corresponding author), 144 Ground Floor,1P Colony, Faridabad 121003, Haryana, India.
+EM drsapnadaksh@gmail.com
+RI DHAWAN, PANKAJ/GLV-1381-2022; Rani, Sapna/ABF-5919-2021
+NR 37
+TC 0
+Z9 0
+U1 0
+U2 5
+PU PREMCHAND SHANTIDEVI RESEARCH FOUNDATION
+PI DELHI
+PA 71 JAIN COLONY, VEER NAGAR, DELHI, 110 007, INDIA
+SN 2249-782X
+EI 0973-709X
+J9 J CLIN DIAGN RES
+JI J. Clin. Diagn. Res.
+PD JAN
+PY 2024
+VL 18
+IS 1
+BP ZE1
+EP ZE5
+DI 10.7860/JCDR/2024/66859.18877
+PG 5
+WC Medicine, General & Internal
+WE Emerging Sources Citation Index (ESCI)
+SC General & Internal Medicine
+GA EI8K1
+UT WOS:001138385400003
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Beguni, C
+   Zadobrischi, E
+   Cailean, AM
+   Avatamanitei, SA
+   Stoian, FM
+AF Beguni, Catalin
+   Zadobrischi, Eduard
+   Cailean, Alin-Mihai
+   Avatamanitei, Sebastian-Andrei
+   Stoian, Florinel-Madalin
+TI AI-Driven Mobility-as-a-Service: A Review
+SO SUSTAINABILITY
+LA English
+DT Review
+DE AI-based Mobility-as-a-Service; data integration and interoperability;
+   predictive systems and demand forecasting; decision support system;
+   policy and planning; fairness and ethical AI; cybersecurity and privacy
+   protection
+ID MAAS; BARRIERS
+AB Mobility-as-a-Service (MaaS) has emerged as a promising approach to urban transportation by integrating multiple mobility services into a single digital platform for trip planning, booking, and payment. More recently, Artificial Intelligence (AI) has expanded the capabilities of MaaS, enabling more efficient data processing, predictive analytics, personalized services, and intelligent decision support. This narrative review examines the current state of research on AI-enabled MaaS from both technological and socioeconomic perspectives. The analysis covers five major research areas: data integration and interoperability, predictive systems and demand forecasting, AI-enabled decision support for policy and planning, fairness and ethical AI, and cybersecurity and privacy protection. The findings show that successful implementation depends not only on advances in AI algorithms but also on high-quality interoperable data, effective governance, regulatory support, public trust, and collaboration among stakeholders. The review concludes that the main challenges facing AI-enabled MaaS are no longer primarily technical but organizational, institutional, and social. Future research should focus on trustworthy and explainable AI, privacy-preserving learning, standardized evaluation methods, fairness-aware optimization, resilient cybersecurity, and long-term assessments of MaaS impacts on sustainable urban mobility.
+C1 [Beguni, Catalin; Zadobrischi, Eduard; Cailean, Alin-Mihai] Stefan cel Mare Univ Suceava, Dept Comp Elect & Automat, Suceava 720229, Romania.
+   [Beguni, Catalin; Zadobrischi, Eduard; Cailean, Alin-Mihai; Avatamanitei, Sebastian-Andrei] Stefan cel Mare Univ Suceava, Integrated Ctr Res Dev & Innovat Adv Mat Nanotechn, Suceava 720229, Romania.
+   [Stoian, Florinel-Madalin] Proptech Ind, Slatina 230047, Romania.
+C3 Stefan cel Mare University of Suceava; Stefan cel Mare University of
+   Suceava
+RP Cailean, AM (corresponding author), Stefan cel Mare Univ Suceava, Dept Comp Elect & Automat, Suceava 720229, Romania.; Cailean, AM (corresponding author), Stefan cel Mare Univ Suceava, Integrated Ctr Res Dev & Innovat Adv Mat Nanotechn, Suceava 720229, Romania.
+EM catalin.beguni@usm.ro; eduard.zadobrischi@usm.ro; alin.cailean@usm.ro;
+   sebastian.avatamanitei@usm.ro; florinstoian2003@gmail.com
+RI BEGUNI, Catalin/AAQ-3889-2021; Zadobrischi, Eduard/AAV-5117-2020
+FU North-East Regional Programme 2021-2027 [338686]
+FX This research was funded within the project "AI-based IT Platform for
+   Innovative and Sustainable Shared Mobility Solutions" (SMIS Code:
+   338686), implemented by PROPTECH INDUSTRY S.R.L. as project leader. The
+   project is funded through the North-East Regional Programme 2021-2027,
+   Priority PRNE_P1-A more competitive and innovative region, under the
+   call Support for strengthening the innovation capacity of SMEs through
+   RDI projects and investments necessary for the development of innovative
+   products and processes (PR/NE/2024/P1/RSO1.1_RSO1.3/1).
+NR 76
+TC 0
+Z9 0
+U1 0
+U2 0
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 4
+PY 2026
+VL 18
+IS 17
+AR 9109
+DI 10.3390/su18179109
+PG 32
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA OB0UB
+UT WOS:001873303400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Lauria, G
+   Curcio, R
+   Tucci, P
+AF Lauria, Graziantonio
+   Curcio, Rosita
+   Tucci, Paola
+TI A Machine Learning Approach for Highlighting microRNAs as Biomarkers
+   Linked to Amyotrophic Lateral Sclerosis Diagnosis and Progression
+SO BIOMOLECULES
+LA English
+DT Review
+DE ALS; miRNAs; degenerative diseases; clinical markers; prognosis; text
+   mining; digitalization
+ID POTENTIAL BIOMARKERS; CEREBROSPINAL-FLUID; HEXANUCLEOTIDE REPEAT;
+   SKELETAL-MUSCLE; MIRNAS; EXPRESSION; DYSREGULATION; REGENERATION;
+   CRITERIA; C9ORF72
+AB Amyotrophic Lateral Sclerosis (ALS) is a fatal neurodegenerative disease characterized by the progressive loss of motor neurons in the brain and spinal cord. The early diagnosis of ALS can be challenging, as it usually depends on clinical examination and the exclusion of other possible causes. In this regard, the analysis of miRNA expression profiles in biofluids makes miRNAs promising non-invasive clinical biomarkers. Due to the increasing amount of scientific literature that often provides controversial results, this work aims to deepen the understanding of the current state of the art on this topic using a machine-learning-based approach. A systematic literature search was conducted to analyze a set of 308 scientific articles using the MySLR digital platform and the Latent Dirichlet Allocation (LDA) algorithm. Two relevant topics were identified, and the articles clustered in each of them were analyzed and discussed in terms of biomolecular mechanisms, as well as in translational and clinical settings. Several miRNAs detected in the tissues and biofluids of ALS patients, including blood and cerebrospinal fluid (CSF), have been linked to ALS diagnosis and progression. Some of them may represent promising non-invasive clinical biomarkers. In this context, future scientific priorities and goals have been proposed.
+C1 [Lauria, Graziantonio; Curcio, Rosita; Tucci, Paola] Univ Calabria, Dept Pharm Hlth & Nutr Sci, I-87036 Arcavacata Di Rende, Italy.
+C3 University of Calabria
+RP Curcio, R; Tucci, P (corresponding author), Univ Calabria, Dept Pharm Hlth & Nutr Sci, I-87036 Arcavacata Di Rende, Italy.
+EM graziantonio.lauria@unical.it; rosita.curcio@unical.it;
+   paola.tucci@unical.it
+RI curcio, rosita/AAG-7027-2020
+OI curcio, rosita/0000-0002-4077-0101; TUCCI, PAOLA/0000-0002-9349-5203;
+   LAURIA, Graziantonio/0000-0002-6676-0585
+NR 94
+TC 6
+Z9 7
+U1 0
+U2 6
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2218-273X
+J9 BIOMOLECULES
+JI Biomolecules
+PD JAN
+PY 2024
+VL 14
+IS 1
+AR 47
+DI 10.3390/biom14010047
+PG 18
+WC Biochemistry & Molecular Biology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Biochemistry & Molecular Biology
+GA FW2S7
+UT WOS:001148831000001
+PM 38254647
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mavitha, K
+   Shekhar, SK
+AF Mavitha, K.
+   Kushe Shekhar, Suraj
+TI Mapping the landscape of digital transformation and digital technologies
+   in the hotel industry: a comprehensive bibliometric analysis
+SO DIGITAL TRANSFORMATION AND SOCIETY
+LA English
+DT Review; Early Access
+DE Digital transformation; Digitalization; Digital technology; Hospitality;
+   Hotel industry; Biblioshiny; VOS viewer
+ID AIRBNB
+AB Purpose - The study examines the hotel industry's digital transformation, emphasizing its impact on customer interaction, operational efficiency, and competitive advantage. It highlights the vital role of Artificial Intelligence, digital technologies, and digital platforms in maintaining relevance, enhancing service delivery, and increasing profitability. Design/methodology/approach - The study utilized the Scopus database to identify 239 articles related to the keywords "Digital Transformation," "digital technology," "digitalization," and "hotel," or "Hospitality." It used VOS viewer and R studio biblioshiny software to analyze publication and citation patterns, integrating bibliometric factors and bibliographic coupling. Findings - Findings reveal a significant increase in research on digital transformation since 2018, with prominent contributors like Buhalis D and Dwivedi YK. Key research hubs include the UK, US, and India, but collaboration with developing countries remains limited and needs more. The study highlights the integration of digital technologies in fostering sustainable development in the hotel sector. Six main research clusters focus on future study topics Virtual Avatar, Digital platform and sharing economy, Artificial Intelligence and Big Data, Digital travelers and hospitality, IoTs in travel, and Hospitality and Tourism education. Research limitations/implications - This review paper lacks primary data advantage, highlighting limitations in methodology and generalizability. Future research should consider primary data studies to address these limitations. Practical implications - This research offers insights into digital transformation in the hotel industry, which can enhance pricing, guest experiences, and operational efficiency by optimizing pricing, personalizing experiences, and enhancing digital customer engagement through mobile apps, chatbots, and social media platforms highlighting key trends and strategies for improving service delivery and growth, thereby guiding industry stakeholders to stay competitive. Social implications - Digital transformation in hotels can improve service but raises concerns like privacy breaches and environmental impacts. To foster trust, equity, and sustainability, hotels must promote balanced technology use and preserve cultural authenticity, enhancing guest and employee satisfaction. Originality/value - The examination of research from the Scopus database from 2004 to 2024 bibliometric analysis was conducted to highlight the study's contribution. Through a comprehensive assessment of the research clusters in this study, essential trends concerning digital transformation in the hotel sector are revealed. Additionally, recommendations for prospective research avenues are put forth.
+C1 [Mavitha, K.; Kushe Shekhar, Suraj] Vellore Inst Technol, VIT Business Sch, Vellore, India.
+C3 Vellore Institute of Technology (VIT); VIT Vellore
+RP Shekhar, SK (corresponding author), Vellore Inst Technol, VIT Business Sch, Vellore, India.
+EM mavitha.k2022@vitstudent.ac.in; surajk.shekhar@vit.ac.in
+NR 58
+TC 7
+Z9 10
+U1 11
+U2 11
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 2755-0761
+EI 2755-077X
+J9 DIGIT TRANSFORM SOC
+JI Digit. Transform. Soc.
+PD 2025 AUG 25
+PY 2025
+VL 4
+IS 3
+BP 329
+EP 347
+DI 10.1108/DTS-09-2024-0178
+EA AUG 2025
+PG 19
+WC Information Science & Library Science; Social Sciences,
+   Interdisciplinary
+WE Emerging Sources Citation Index (ESCI)
+SC Information Science & Library Science; Social Sciences - Other Topics
+GA HM7PL
+UT WOS:001757739100009
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Bostan, I
+AF Bostan, Ionel
+TI System level governance of generative AI risks in cross border
+   e-commerce supply chains
+SO DISCOVER COMPUTING
+LA English
+DT Review
+DE Generative AI; System-level governance; Digital platforms; AI risk;
+   Cross-border e-commerce; AI ethics; Platform governance; Sustainable AI;
+   PRISMA systematic review
+ID FAIRNESS; BIAS
+AB Generative artificial intelligence (GenAI) is increasingly embedded in cross-border e-commerce supply chains, where digital platforms support automated content generation, product recommendation, customer interaction, supplier evaluation, compliance automation, and sustainability reporting. While these applications create opportunities for efficiency and innovation, they also introduce ethical, governance, and sustainability risks that extend beyond individual algorithms or isolated organizational processes. This study conceptualizes system-level risk as risk that emerges and propagates across interconnected data pipelines, model architectures, platform functions, organizational actors, supply-chain relationships, and cross-jurisdictional regulatory environments. Drawing on a PRISMA 2020-based systematic literature review of 66 peer-reviewed and policy-relevant publications, the article develops a structured taxonomy of GenAI-related risks and an integrated conceptual governance framework for cross-border e-commerce supply chains. The review identifies five core risk domains: bias and fairness, privacy and data governance, misinformation and manipulation, accountability and liability, and environmental sustainability. The findings suggest that these risks often interact and reinforce one another across data, model, application, organizational, and regulatory layers, rather than operating as separate technical problems. The study further maps these risk domains to governance mechanisms discussed in the literature, including explainable AI, privacy-preserving and federated learning approaches, auditability mechanisms, human-in-the-loop oversight, regulatory alignment, and green AI strategies. However, the review further indicates that these mechanisms are supported by different levels of evidence and should be understood not as universally validated solutions, but as governance enablers. The proposed framework does not seek to replace existing AI governance models, but rather complements and extends them by focusing on GenAI risk propagation in cross-border platform ecosystems, where technical design, organizational responsibility, regulatory fragmentation, and sustainability obligations intersect. The article contributes to the literature by offering a system-level synthesis of GenAI governance risks and by outlining a diagnostic framework that may support researchers, platform operators, and policymakers in assessing and governing GenAI-enabled cross-border e-commerce infrastructures. The limitations of the study include its conceptual nature, its reliance on English-language indexed literature, and the absence of primary empirical validation.
+C1 [Bostan, Ionel] Stefan cel Mare Univ, 13 Univ, Suceava 720229, Romania.
+C3 Stefan cel Mare University of Suceava
+RP Bostan, I (corresponding author), Stefan cel Mare Univ, 13 Univ, Suceava 720229, Romania.
+EM ionel.bostan@fdsa.usv.ro
+RI BOSTAN, Ionel/H-9484-2012
+NR 66
+TC 0
+Z9 0
+U1 11
+U2 11
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 2948-2984
+EI 2948-2992
+J9 DISCOV COMPUT
+JI Discov. Comput.
+PD AUG 27
+PY 2026
+VL 29
+IS 1
+AR 576
+DI 10.1007/s10791-026-10509-y
+PG 23
+WC Computer Science, Information Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA NK6LF
+UT WOS:001862144900003
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Aboumejd, F
+   Oualidi, MAE
+   Ahlaqqach, M
+AF Aboumejd, Fatimaezahraa
+   Oualidi, Moulay Ali El
+   Ahlaqqach, Mustapha
+TI HARNESSING ARTIFICIAL INTELLIGENCE IN E-COMMERCE: A CRITICAL REVIEW
+SO LOGFORUM
+LA English
+DT Review
+DE Artificial intelligence; e-commerce; pickup and delivery; parcel
+   sorting; address verification; reverse logistics
+AB Background: The COVID-19 pandemic triggered a sharp increase in demand for online shopping, as traditional distribution channels increasingly gave way to digital platforms in response to changing consumer behavior. This shift created a highly competitive environment for businesses seeking to enter or expand within the online market. Consequently, e-commerce logistics and postal logistics providers were compelled to adapt rapidly to meet evolving e-customers' requirements. Traditional logistics models proved inadequate, prompting scholars and practitioners to explore how emerging technologies-particularly artificial intelligence (AI)-could be integrated into existing processes to enable more adaptive and efficient approaches to urban logistics. The aim of this paper is to synthesize existing literature on AI applications in e-commerce logistics, focusing on four operational clusters: pickup and delivery, parcel sorting, address verification, and reverse logistics. Accordingly, this study provides a comprehensive state-of-the-art review of AI applications, a critical gap analysis, and actionable insights for future AI-driven innovations in e-commerce logistics. Methods: This review adopts a narrative approach, drawing on a targeted selection of relevant and recent literature published between 2019 and 2025. Key insights were identified through academic databases and analyzed to classify AI methods across selected e-commerce logistics operations. The objective is to summarize current trends, identify research gaps, and inform future research directions. Results: The review reveals that many AI methods remain underexplored or unused across several e-commerce logistics operations. In addition, multiple critical operational and performance parameters are insufficiently addressed in the existing literature. Conclusions: This study highlights significant underexplored opportunities for applying artificial intelligence in ecommerce logistics. The findings underscore the need for deeper investigation and novel AI-driven solutions to enhance the efficiency, resilience, and sustainability of e-commerce logistics systems.
+C1 [Aboumejd, Fatimaezahraa; Oualidi, Moulay Ali El; Ahlaqqach, Mustapha] Hassan II Univ, Lab Adv Res Ind & Logist Engn LARILE ENSEM, Casablanca, Morocco.
+C3 Hassan II University of Casablanca
+RP Aboumejd, F (corresponding author), Hassan II Univ, Lab Adv Res Ind & Logist Engn LARILE ENSEM, Casablanca, Morocco.
+EM fatimaezahraa.aboumejd.doc22@ensem.ac.ma; a.eloualidi@ensem.ac.ma;
+   ahlaqqach@gmail.com
+RI ; AHLAQQACH, Mustapha/HJH-5907-2023
+OI EL OUALIDI, MOULAY ALI/0000-0003-4715-9855; 
+NR 33
+TC 0
+Z9 1
+U1 9
+U2 18
+PU POZNAN SCH LOGISTICS
+PI POZNAN
+PA UL E ESTKOWSKIEGO 6, POZNAN, 61-755, POLAND
+SN 1895-2038
+EI 1734-459X
+J9 LOGFORUM
+JI LogForum
+PY 2026
+VL 22
+IS 1
+BP 61
+EP 73
+DI 10.17270/J.LOG.001317
+PG 13
+WC Management
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA AY2EO
+UT WOS:001659587400005
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Taboada-Villamarín, A
+   Torres-Albero, C
+AF Taboada-Villamarin, Alba
+   Torres-Albero, Cristobal
+TI Digital Communication Studies during the Pandemic: A Sociological Review
+   Using Topic Modeling Strategy
+SO SOCIAL SCIENCES-BASEL
+LA English
+DT Review
+DE COVID-19; literature review; machine learning
+AB The health crisis triggered by COVID-19 has exerted a profound influence on both conventional communication methods and the manifestations of interaction within the virtual sphere. Gradually, studies on digital communication have taken on an increasingly prominent role in various social science disciplines that address determinants such as the crisis of misinformation or digital interaction in contemporary societies. This study aims to analyze the key research topics that sociology has addressed in relation to the pandemic, along with the level of innovation in the utilization of digital sources and analytical methodology. The analysis is grounded in the hypothesis that the effects of the pandemic have led the discipline of sociology to reassess and more fully integrate studies on digital communication. On this premise, a systematic review of studies sourced from the Web of Science (WoS) and Scopus databases was executed. Innovative computational methodologies were employed for the categorization of articles and the elucidation of principal research topics. Furthermore, this research scrutinized the principal digital platforms utilized in these investigations and assessed the extent of methodological innovation applied to data analysis. The outcomes unveiled a pronounced ascendancy in the prominence of communication studies during the pandemic. Nevertheless, it is noteworthy that the utilization of digital data sources in research remains surprisingly limited. This observation highlights a potential avenue for further exploration within the domain of sociological research, promising a more profound and contemporaneous comprehension of social phenomena amid times of crisis.
+C1 [Taboada-Villamarin, Alba; Torres-Albero, Cristobal] Autonomous Univ Madrid, Dept Sociol, Madrid 28049, Spain.
+C3 Autonomous University of Madrid
+RP Taboada-Villamarín, A; Torres-Albero, C (corresponding author), Autonomous Univ Madrid, Dept Sociol, Madrid 28049, Spain.
+EM alba.taboada@uam.es; cristobal.torres@uam.es
+RI Taboada, Alba/ABA-9394-2021; /ABG-1518-2020
+OI Taboada, Alba/0000-0001-7649-4412; TORRES ALBERO,
+   CRISTOBAL/0000-0001-5630-9101
+FU Ministry of Science and Innovation and the State Research
+   Agency/10.13039/501100011033/
+FX No Statement Available
+NR 45
+TC 0
+Z9 2
+U1 0
+U2 4
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2076-0760
+J9 SOC SCI-BASEL
+JI Soc. Sci.-Basel
+PD FEB
+PY 2024
+VL 13
+IS 2
+AR 78
+DI 10.3390/socsci13020078
+PG 18
+WC Social Sciences, Interdisciplinary
+WE Emerging Sources Citation Index (ESCI)
+SC Social Sciences - Other Topics
+GA IT1M0
+UT WOS:001168491900001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Phan, TA
+   Tran-Pham, TA
+   Tran, HP
+   Huynh, MK
+   Nguyen, HK
+AF Phan, The Anh
+   Tran-Pham, Tuan Anh
+   Tran, Huu Phuoc
+   Huynh, My Khanh
+   Nguyen, Huu Khang
+TI Artificial advertising faces: Virtual influencers and a systematic
+   research agenda using the Theory-Context-Characteristics-Methodology
+   framework
+SO JOURNAL OF MARKETING COMMUNICATIONS
+LA English
+DT Review; Early Access
+DE Generative AI; virtual influencers; advertising persuasion; parasocial
+   interaction; artificial agents; systematic review
+ID COMMUNICATION
+AB Generative AI is reshaping advertising. Virtual influencers are a salient example, functioning as AI-generated advertising faces across digital platforms. This systematic review synthesized 159 peer-reviewed studies using the Theory - Context - Characteristics - Methodology (TCCM) framework. The literature relied heavily on human-centered persuasion theories, mainly source credibility and parasocial interaction. Virtual influencer effects were largely indirect. They operated through cognitive, emotional, and relational mechanisms and depended on contextual and individual moderators. Short-term quantitative designs dominated the field. The review proposes an integrative framework. It maps a three-stage process from influencer cues, through mediating mechanisms, to behavioral, engagement, and authenticity outcomes, moderated by congruence, consumer, and contextual conditions. The framework also specifies what current persuasion, influencer, and human - computer interaction theories cannot explain about non-human endorsers. The review identifies three tensions: the undertheorized role of CASA theory relative to Parasocial Interaction Theory, the need to distinguish heterogeneous virtual influencer types, and the absence of frameworks addressing algorithmic agency.
+C1 [Phan, The Anh; Tran-Pham, Tuan Anh; Tran, Huu Phuoc; Huynh, My Khanh; Nguyen, Huu Khang] Eastern Int Univ, Binh Duong Ward, Becamex Business Sch, Nam Ky Khoi Nghia St, Ho Chi Minh City 75114, Vietnam.
+C3 Eastern International University
+RP Phan, TA (corresponding author), Eastern Int Univ, Binh Duong Ward, Becamex Business Sch, Nam Ky Khoi Nghia St, Ho Chi Minh City 75114, Vietnam.
+EM anh.phanthe@eiu.edu.vn
+RI Nguyen, Khang/MVT-8355-2025; Tran, Huu Phuoc/OTI-0378-2025; Phan, The
+   Anh/KJL-1996-2024
+OI Huynh, My Khanh/0009-0000-3749-0072; Tran-Pham, Tuan
+   Anh/0009-0005-8923-1108
+NR 96
+TC 0
+Z9 0
+U1 7
+U2 7
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 1352-7266
+EI 1466-4445
+J9 J MARK COMMUN
+JI J. Market. Commun.
+PD 2026 JUL 17
+PY 2026
+DI 10.1080/13527266.2026.2702994
+EA JUL 2026
+PG 34
+WC Business; Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics; Communication
+GA LC6II
+UT WOS:001821415500001
+DA 2026-10-31
+ER
+
+PT J
+AU Lareyre, F
+   Chaptoukaev, H
+   Kiang, SC
+   Chaudhuri, A
+   Behrendt, CA
+   Zuluaga, MA
+   Raffort, J
+AF Lareyre, Fabien
+   Chaptoukaev, Hava
+   Kiang, Sharon C.
+   Chaudhuri, Arindam
+   Behrendt, Christian-Alexander
+   Zuluaga, Maria A.
+   Raffort, Juliette
+TI Telemedicine and Digital Health Applications in Vascular Surgery
+SO JOURNAL OF CLINICAL MEDICINE
+LA English
+DT Review
+DE telemedicine; digital health; telehealth; e-health; m-health; vascular
+   surgery; vascular disease; aortic disease; peripheral artery disease;
+   carotid stenosis
+ID HOME-BASED EXERCISE; PERIPHERAL ARTERY-DISEASE; INTERMITTENT
+   CLAUDICATION; ARTIFICIAL-INTELLIGENCE; PRACTICE GUIDELINES;
+   EUROPEAN-SOCIETY; CARE; PROGRAM; EXPERIENCE; COVID-19
+AB Background: Telemedicine has the potential to revolutionize healthcare. While the development of digital health technologies for the management of patients with cardiovascular diseases has been increasingly reported, applications in vascular surgery have been far less specifically investigated. The aim of this review is to summarize applications related to telemedicine in vascular surgery, highlighting expected benefits, current limits and future directions. Methods: The MEDLINE database was searched using a combination of keywords to identify studies related to telehealth/telemedicine in three main pathologies, including aortic, peripheral artery and carotid disease. A comprehensive literature review was performed to identify the type of digital application, intended use, expected benefits, strengths and limitations. Results: Telemedicine can improve the management of patients through digital platforms allowing teleconsultation, telemonitoring or telecoaching. Intended use involved remote consultation with a vascular surgeon, applications to enhance education, self-management, follow-up or adherence to treatment or lifestyle changes. Conclusion: Telemedicine offers innovative perspectives to improve access to care in distant locations and optimize care through patients' empowerment and personalized follow-up, contributing to the development of precision medicine. Huge efforts remain necessary for its implementation in daily clinical practice and involve ethical, legal, technical, economic and cultural considerations.
+C1 [Lareyre, Fabien] Hosp Antibes Juan le Pins, Dept Vasc Surg, F-06600 Antibes, France.
+   [Lareyre, Fabien; Raffort, Juliette] Univ Cote dAzur, C3M, Inserm U1065, F-06200 Nice, France.
+   [Chaptoukaev, Hava; Zuluaga, Maria A.] EURECOM, Data Sci Dept, F-06410 Biot, France.
+   [Chaptoukaev, Hava] Bodyo, F-06200 Nice, France.
+   [Kiang, Sharon C.] Loma Linda Univ, Dept Surg, Div Vasc Surg, Sch Med, Loma Linda, CA 92350 USA.
+   [Chaudhuri, Arindam] Bedfordshire Hosp NHS Fdn Trust, Bedfordshire Milton Keynes Vasc Ctr, Bedford MK42 9DJ, England.
+   [Behrendt, Christian-Alexander] Brandenburg Med Sch Theodor Fontane, D-16816 Neuruppin, Germany.
+   [Behrendt, Christian-Alexander] Asklepios Med Sch, Dept Vasc & Endovasc Surg, Asklepios Clin Wandsbek, D-20043 Hamburg, Germany.
+   [Zuluaga, Maria A.; Raffort, Juliette] Univ Cote dAzur, Inst 3IA Cote dAzur, F-06204 Nice, France.
+   [Raffort, Juliette] Univ Hosp Nice, Clin Chem Lab, F-06001 Nice, France.
+C3 Universite Cote d'Azur; Institut National de la Sante et de la Recherche
+   Medicale (Inserm); IMT - Institut Mines-Telecom; EURECOM; Loma Linda
+   University; Universite Cote d'Azur; CHU Nice
+RP Lareyre, F (corresponding author), Hosp Antibes Juan le Pins, Dept Vasc Surg, F-06600 Antibes, France.; Lareyre, F (corresponding author), Univ Cote dAzur, C3M, Inserm U1065, F-06200 Nice, France.
+EM fabien.lareyre@gmail.com
+RI Zuluaga, Maria A/W-9106-2019; LAREYRE, Fabien/HPD-1813-2023; Behrendt,
+   Christian-Alexander/M-2952-2017
+OI Zuluaga, Maria A/0000-0002-1147-766X; LAREYRE,
+   Fabien/0000-0002-6765-8021; Behrendt,
+   Christian-Alexander/0000-0003-0406-3319
+FU French government [ANR-19-P3IA-0002]; German Federal Joint Committee
+   [01VSF18035]
+FX This work was supported by the French government, through the 3IA Cote
+   d'Azur Investments in the Future project managed by the National
+   Research Agency (ANR), with the reference number ANR-19-P3IA-0002. CAB
+   received national funds by the German Federal Joint Committee (Grant
+   Number 01VSF18035).
+NR 91
+TC 28
+Z9 30
+U1 0
+U2 16
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2077-0383
+J9 J CLIN MED
+JI J. Clin. Med.
+PD OCT
+PY 2022
+VL 11
+IS 20
+AR 6047
+DI 10.3390/jcm11206047
+PG 18
+WC Medicine, General & Internal
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC General & Internal Medicine
+GA 5P5PL
+UT WOS:000873202600001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Díaz, AE
+   Rivadeneira, R
+   Fuertes, W
+AF Escobar Diaz, Ayme
+   Rivadeneira, Ricardo
+   Fuertes, Walter
+TI Emotional Tone Detection in Hate Speech Using Machine Learning and NLP:
+   Methods, Challenges, and Future Directions-A Systematic Review
+SO APPLIED SCIENCES-BASEL
+LA English
+DT Review
+DE emotional tone; hate speech; machine learning; NLP; PICOS; PRISMA; SLR
+AB Hate speech is a form of communicative expression that promotes or incites unjustified violence. The increase in hate speech on social media has prompted the development of automated tools for its detection, especially those that integrate emotional tone analysis. This study presents a systematic review of the literature, employing a combination of PRISMA and PICOS methodologies to identify the most used Machine Learning techniques and Natural Language Processing emotion classification in hostile messages. It also seeks to determine which models and tools predominate in the analyzed studies. The findings highlight LLaMA 2 and HingRoBERTa, achieving F1 scores of 100% and 98.45%, respectively. Furthermore, key challenges are identified, including linguistic bias, language ambiguity, and the high computational demands of some models. This review contributes an updated overview of the state of the art, highlighting the need for more inclusive, efficient, and interpretable approaches to improve automated moderation on digital platforms. Additionally, it includes techniques, methods, and future directions in this topic.
+C1 [Escobar Diaz, Ayme; Rivadeneira, Ricardo; Fuertes, Walter] Univ Fuerzas Armadas ESPE, Dept Comp Sci, Ave Gen Ruminahui, Quito 171103, Ecuador.
+C3 Universidad de las Fuerzas Armadas ESPE
+RP Fuertes, W (corresponding author), Univ Fuerzas Armadas ESPE, Dept Comp Sci, Ave Gen Ruminahui, Quito 171103, Ecuador.
+EM aaescobar2@espe.edu.ec; rxrivadeneira1@espe.edu.ec;
+   wmfuertes@espe.edu.ec
+RI ; Fuertes, Walter/ACV-8069-2022
+OI Rivadeneira, Ricardo Xavier/0009-0009-9939-7143; 
+FU Universidad de las Fuerzas Armadas ESPE [1563, ESPE-UGIN-2025-1845-M]
+FX The Article Processing Charge (APC) was funded by the Universidad de las
+   Fuerzas Armadas ESPE through the Research Management Unit, under the
+   budget certification No. 1563, as specified in Memorandum No.
+   ESPE-UGIN-2025-1845-M.
+NR 45
+TC 4
+Z9 5
+U1 5
+U2 7
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2076-3417
+J9 APPL SCI-BASEL
+JI Appl. Sci.-Basel
+PD NOV 29
+PY 2025
+VL 15
+IS 23
+AR 12686
+DI 10.3390/app152312686
+PG 22
+WC Chemistry, Multidisciplinary; Engineering, Multidisciplinary; Materials
+   Science, Multidisciplinary; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Chemistry; Engineering; Materials Science; Physics
+GA P8773
+UT WOS:001634026800001
+OA Green Accepted, Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Bharti, J
+AF Bharti, Jaya
+TI The Psychological Impact of Societal Beauty Standards: A Systematic
+   Review of Body Image Issues, Awareness Campaigns and the Role of
+   Palliative Care in the Digital Era
+SO INDIAN JOURNAL OF PALLIATIVE CARE
+LA English
+DT Review
+DE Artificial intelligence-driven beauty; Body image campaigns;
+   Self-objectification; Societal beauty standards; Social media influence
+ID SOCIAL MEDIA; FACEBOOK
+AB This systematic review examines the psychological impact of societal beauty standards on body image and mental health in the digital era. Over the past two decades, evidence demonstrates that unrealistic beauty ideals amplified through social media, AI-generated beauty filters and cosmetic modification cultures contribute to body dissatisfaction, self-objectification and mental health concerns, including low self-esteem, anxiety, depression and disordered eating. Synthesising 18 peer-reviewed studies published between 2004 and 2024, the review highlights heightened vulnerability among adolescents, young adults and individuals undergoing appearance-altering medical treatments such as chemotherapy, amputation or reconstructive surgery. Findings reveal a paradox: while digital platforms reinforce narrow beauty norms, they also provide space for counter-movements such as body positivity and body neutrality, particularly through peer-led campaigns and online communities. In palliative care contexts, illness-related bodily changes often disrupt identity and intensify appearance-related distress. Campaigns incorporating narrative storytelling, digital interventions and peer support were found to enhance self-image and psychological resilience. Despite these benefits, significant gaps remain, particularly in the lack of long-term, theory-driven and cognitive behavioural therapy-based interventions, as well as limited research tailored to chronic illness and end-of-life care. This review underscores the need for inclusive, culturally sensitive and technologically enabled approaches that foster body diversity, resilience and holistic psychosocial well-being across both general and clinical populations.
+C1 [Bharti, Jaya] Chhatrapati Shahu Ji Maharaj Univ, Acharya Narendra Dev Nagar Nigam Mahila Mahavidyal, Dept Psychol, Kanpur, Uttar Pradesh, India.
+RP Bharti, J (corresponding author), Chhatrapati Shahu Ji Maharaj Univ, Acharya Narendra Dev Nagar Nigam Mahila Mahavidyal, Dept Psychol, Kanpur, Uttar Pradesh, India.
+EM jayabharti_kn18@csjmu.ac.in
+RI Bharti, Jaya/AAR-6897-2020
+NR 27
+TC 1
+Z9 1
+U1 10
+U2 10
+PU SCIENTIFIC SCHOLAR LLC
+PI PITTSFORD
+PA 50, WOODGREEN DR, PITTSFORD, NY 14534 USA
+SN 0973-1075
+EI 1998-3735
+J9 INDIAN J PALLIAT CAR
+JI Indian J. Palliat. Care
+PD JAN-MAR
+PY 2026
+VL 32
+IS 1
+BP 26
+EP 32
+DI 10.25259/IJPC_111_2025
+PG 7
+WC Health Care Sciences & Services
+WE Emerging Sources Citation Index (ESCI)
+SC Health Care Sciences & Services
+GA IN1UW
+UT WOS:001775654600002
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Tan, LD
+   Nguyen, N
+   Lopez, E
+   Peverini, D
+   Shedd, M
+   Alismail, A
+   Nguyen, HB
+AF Tan, Laren D.
+   Nguyen, Nolan
+   Lopez, Enrique
+   Peverini, Daniel
+   Shedd, Mathew
+   Alismail, Abdullah
+   Nguyen, H. Bryant
+TI Artificial Intelligence in the Management of Asthma: A Review of a New
+   Frontier in Patient Care
+SO JOURNAL OF ASTHMA AND ALLERGY
+LA English
+DT Review
+DE artificial intelligence; asthma; machine learning; personalized medicine
+AB Asthma, a chronic respiratory condition, impacts over 339 million individuals globally, including 25 million in the United States, contributing to significant morbidity and healthcare costs. Despite advances, challenges persist in managing exacerbations, ensuring medication adherence, and patient education. This narrative review explores the transformative potential of artificial intelligence (AI) in improving asthma management through predictive analytics, personalized treatment, and continuous patient engagement. A search of the United States National Library of Medicine's PubMed database was performed for articles pertaining to asthma and artificial intelligence, machine learning (ML), neural network, or deep learning. The current research on AI applications in asthma care was then reviewed, including algorithms, AI-driven tools for personalized medicine, and digital platforms for patient engagement. Case studies and clinical trials assessing AI's impact on predictive accuracy and treatment adherence were reviewed. AI, particularly ML, enhances asthma management by analyzing data from wearables and patient records to predict exacerbations, stratify risk, and inform personalized treatment. Studies demonstrate AI's capability to recommend tailored interventions, monitor adherence through smart applications, and facilitate real-time treatment adjustments. Ethical challenges include ensuring patient trust, data security, and equitable technology access. In conclusion, AI's integration in asthma care holds significant promise for predictive interventions, personalized regimens, and continuous support, ultimately aiming to improve patient outcomes and reduce healthcare burdens. Continued advancements in AI will bridge current care gaps, fostering a patient-centric, proactive approach in asthma management.
+C1 [Tan, Laren D.; Lopez, Enrique; Alismail, Abdullah; Nguyen, H. Bryant] Loma Linda Univ Hlth, Dept Med, Loma Linda, CA USA.
+   [Tan, Laren D.; Alismail, Abdullah] Loma Linda Univ Hlth, Dept Cardiopulm Sci, Loma Linda, CA USA.
+   [Nguyen, Nolan] Loma Linda Univ Hlth, Sch Med, Loma Linda, CA USA.
+   [Peverini, Daniel] Univ New Mexico Consortium Amer Interdisciplinary, Dept Med, Albuquerque, NM USA.
+   [Alismail, Abdullah] Rush Univ, Dept Cardiopulm Sci, Chicago, IL USA.
+C3 Loma Linda University; Loma Linda University; Loma Linda University;
+   Rush University
+RP Tan, LD (corresponding author), Loma Linda Univ Hlth, Dept Med, 11234 Anderson St, Loma Linda, CA 92354 USA.
+EM LaTan@llu.edu
+RI Alismail, Abdullah/Q-6055-2019
+OI Alismail, Abdullah/0000-0002-7844-8943; Nguyen,
+   Nolan/0009-0004-3284-0132
+NR 52
+TC 14
+Z9 16
+U1 0
+U2 6
+PU DOVE MEDICAL PRESS LTD
+PI ALBANY
+PA PO BOX 300-008, ALBANY, AUCKLAND 0752, NEW ZEALAND
+SN 1178-6965
+J9 J ASTHMA ALLERGY
+JI J. ASTHMA ALLERGY
+PY 2025
+VL 18
+BP 1179
+EP 1191
+DI 10.2147/JAA.S535264
+PG 13
+WC Allergy; Immunology; Respiratory System
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Allergy; Immunology; Respiratory System
+GA 6EU1Z
+UT WOS:001551636600001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+EF

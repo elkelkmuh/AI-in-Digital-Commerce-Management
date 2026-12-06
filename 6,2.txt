@@ -1,0 +1,285 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT C
+AU Gopalakrishnan, K
+   Xu, Q
+   Inan, A
+   Hua, ZG
+   Ma, LY
+   Agarwal, P
+   Yang, S
+   Sehgal, S
+   Wang, H
+   Zhao, K
+   Deldjoo, Y
+   Jin, R
+   Ahmadi, K
+   Simon, L
+AF Gopalakrishnan, Keerthi
+   Xu, Qi
+   Inan, Aysenur
+   Hua, Zhigang
+   Ma, Luyi
+   Agarwal, Prabhat
+   Yang, Shuang
+   Sehgal, Shradha
+   Wang, Hao
+   Zhao, Kai
+   Deldjoo, Yashar
+   Jin, Rong
+   Ahmadi, Kamilia
+   Simon, Luke
+GP ACM
+TI LLM and Agents for Recommendations (LARS)
+SO COMPANION PROCEEDINGS OF THE ACM WEB CONFERENCE 2026, WWW COMPANION 2026
+LA English
+DT Proceedings Paper
+CT 35th Web Conference-WWW
+CY JUN 29-JUL 03, 2026
+CL U ARAB EMIRATES
+SP Association for Computing Machinery, The ACM Special Interest Group on Hypertext and the Web
+DE e-commerce; online marketplaces; intelligent agents; large language
+   models; reinforcement learning; multi-agent systems; recommendation;
+   negotiation; trust and safety
+AB Digital marketplaces spanning e-commerce, content platforms, and service ecosystems are undergoing a fundamental shift from centralized recommendation algorithms to autonomous multi-agent coordination. Intelligent agents now plan, negotiate, and interact emergently across product discovery, personalized recommendations, fulfillment optimization, and conversational commerce. Industry deployment of these agents is accelerating.
+   However, this shift surfaces critical challenges. Current frameworks lack interpretability for emergent coordination when multiple agents interact. Robustness guarantees fail when cascading failures propagate across multi-agent systems. Most critically, evaluation remains anchored in short-term metrics click-through rates, conversions, session engagement that cannot capture coordination quality, long-horizon trust, fairness across populations, or multistakeholder alignment beyond immediate revenue.
+   This workshop brings together researchers and practitioners from recommender systems, information retrieval, multi-agent learning, mechanism design, and platform operations to establish principles for transparent, robust, and trustworthy agent-based systems. We invite contributions on agent architectures, coordination mechanisms, evaluation frameworks, trust and safety, and real-world deployment experiences that advance how autonomous agents can enhance rather than compromise marketplace integrity and user welfare.
+C1 [Gopalakrishnan, Keerthi; Inan, Aysenur] Walmart, Sunnyvale, CA 94086 USA.
+   [Xu, Qi; Hua, Zhigang; Yang, Shuang; Simon, Luke] Meta, Menlo Pk, CA 94025 USA.
+   [Ma, Luyi] Walmart Labs, Sunnyvale, CA USA.
+   [Agarwal, Prabhat] OpenAI, San Francisco, CA USA.
+   [Sehgal, Shradha] Netflix, Los Gatos, CA USA.
+   [Wang, Hao] Rutgers State Univ, New Brunswick, NJ USA.
+   [Zhao, Kai] Workday, Pleasanton, CA USA.
+   [Deldjoo, Yashar] Polytech Inst Bari, Bari, Apulia, Italy.
+   [Jin, Rong] Twitter, San Francisco, CA USA.
+   [Ahmadi, Kamilia] Warner Bros Discovery, Los Altos Hills, CA USA.
+C3 Wal-Mart Stores Inc; OpenAI; Netflix, Inc.; Rutgers University System;
+   Rutgers University New Brunswick; Workday, Inc.; Politecnico di Bari;
+   Twitter, Inc.
+RP Gopalakrishnan, K; Inan, A (corresponding author), Walmart, Sunnyvale, CA 94086 USA.; Xu, Q; Hua, ZG (corresponding author), Meta, Menlo Pk, CA 94025 USA.
+EM k.goppalakrishnan@walmart.com; xuqi0511@gmail.com;
+   aysenur.inan@walmart.com; zhua@meta.com; luyima1993@gmail.com;
+   prabhata@openai.com; shuangyang@meta.com; ssehgal@netflix.com;
+   hw488@cs.rutgers.edu; kaizhaofrank@gmail.com; deldjooy@acm.org;
+   rongjinemail@gmail.com; kamelia.ahmadi@gmail.com; luke.simon@gmail.com
+RI Deldjoo, Yashar/ABB-5753-2020
+NR 8
+TC 0
+Z9 0
+U1 0
+U2 0
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 979-8-4007-2308-7
+PY 2026
+BP 716
+EP 720
+DI 10.1145/3774905.3795718
+PG 5
+WC Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BB2FR
+UT WOS:001873924300120
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Ghane, M
+   Sorooshian, S
+   Ang, MC
+AF Ghane, Mostafa
+   Sorooshian, Shahryar
+   Ang, Mei Choo
+TI Artificial Intelligence agents and autonomous decision-making in
+   business: a review
+SO COGENT BUSINESS & MANAGEMENT
+LA English
+DT Review
+DE Agentic Artificial Intelligence; autonomous decision-making; business
+   management and strategy; AI governance and accountability; scoping
+   review; decision authority
+ID ALLOCATION; FRAMEWORK
+AB Artificial intelligence (AI) agents capable of autonomous decision-making are increasingly transforming business processes and managerial decision structures. Despite growing adoption, research remains fragmented across domains and lacks a unified understanding of how agentic AI is conceptualized, applied, and governed in business contexts. This study conducts a systematic scoping review of literature published between 2020 and 2025 using major academic databases. A total of 875 studies were included for quantitative mapping and thematic analysis, with a representative subset selected for in-depth qualitative synthesis. Findings reveal three dominant conceptual lenses of AI agents (technical, organizational, and hybrid), with applications concentrated in strategy, operations, and human resource management. Reinforcement learning, simulation, and optimization are the most commonly used techniques. While AI agents contribute to efficiency gains and faster decision-making, significant challenges related to accountability, transparency, and system integration remain. We propose an Agentic AI in Business (AAB) integration model and a taxonomy distinguishing decision-support, semi-autonomous, and fully autonomous systems. The study offers conceptual clarity and practical insights for organizations and policymakers regarding governance, trust, and responsible adoption of autonomous AI systems. Policymakers should develop differentiated governance frameworks that calibrate regulatory oversight to the level of AI autonomy, ensuring accountability without impeding innovation.
+C1 [Ghane, Mostafa; Ang, Mei Choo] Univ Kebangsaan Malaysia, Inst Visual Informat IVI, Bangi, Selangor, Malaysia.
+   [Ghane, Mostafa] M5 Solut, AI, Petaling Jaya, Selangor, Malaysia.
+   [Sorooshian, Shahryar] Univ Gothenburg, Dept Business Adm, Gothenburg, Sweden.
+   [Sorooshian, Shahryar] Univ Gavle, Fac Engn & Sustainable Dev, Gavle, Sweden.
+C3 Universiti Kebangsaan Malaysia; University of Gothenburg; University of
+   Gavle
+RP Sorooshian, S (corresponding author), Univ Gothenburg, Dept Business Adm, Gothenburg, Sweden.
+EM shahryar.sorooshian@gu.se
+RI Ghane, Mostafa/AGM-0316-2022; sorooshian, shahryar/J-4660-2016
+NR 78
+TC 2
+Z9 2
+U1 18
+U2 18
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 2331-1975
+J9 COGENT BUS MANAG
+JI Cogent Bus. Manag.
+PD DEC 31
+PY 2026
+VL 13
+IS 1
+AR 2692205
+DI 10.1080/23311975.2026.2692205
+PG 23
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA KF2QN
+UT WOS:001805559100001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Brohi, S
+   Mastoi, QU
+   Jhanjhi, NZ
+   Pillai, TR
+AF Brohi, Sarfraz
+   Mastoi, Qurat-ul-ain
+   Jhanjhi, N. Z.
+   Pillai, Thulasyammal Ramiah
+TI A Research Landscape of Agentic AI and Large Language Models:
+   Applications, Challenges and Future Directions
+SO ALGORITHMS
+LA English
+DT Review
+DE Agentic AI; large language models (LLMs); GPT-4o; DeepSeek-R1;
+   technical, legal, and ethical challenges; future Agentic AI research;
+   multi-agent systems; next-generation AI
+AB Agentic AI and Large Language Models (LLMs) are transforming how language is understood and generated while reshaping decision-making, automation, and research practices. LLMs provide underlying reasoning capabilities, and Agentic AI systems use them to perform tasks through interactions with external tools, services, and Application Programming Interfaces (APIs). Based on a structured scoping review and thematic analysis, this study identifies that core challenges of LLMs, relating to security, privacy and trust, misinformation, misuse and bias, energy consumption, transparency and explainability, and value alignment, can propagate into Agentic AI. Beyond these inherited concerns, Agentic AI introduces new challenges, including context management, security, privacy and trust, goal misalignment, opaque decision-making, limited human oversight, multi-agent coordination, ethical and legal accountability, and long-term safety. We analyse the applications of Agentic AI powered by LLMs across six domains: education, healthcare, cybersecurity, autonomous vehicles, e-commerce, and customer service, to reveal their real-world impact. Furthermore, we demonstrate some LLM limitations using DeepSeek-R1 and GPT-4o. To the best of our knowledge, this is the first comprehensive study to integrate the challenges and applications of LLMs and Agentic AI within a single forward-looking research landscape that promotes interdisciplinary research and responsible advancement of this emerging field.
+C1 [Brohi, Sarfraz; Mastoi, Qurat-ul-ain] Univ West England, Sch Comp & Creat Technol, Bristol BS16 1QY, England.
+   [Jhanjhi, N. Z.] Taylors Univ, Sch Comp Sci, Subang Jaya 47500, Selangor, Malaysia.
+   [Pillai, Thulasyammal Ramiah] INTI Int Univ, Fac Data Sci & Informat Technol, Nilai 71800, Negeri Sembilan, Malaysia.
+C3 University of West England; Taylor's University; INTI International
+   University
+RP Brohi, S (corresponding author), Univ West England, Sch Comp & Creat Technol, Bristol BS16 1QY, England.
+EM sarfraz.brohi@uwe.ac.uk; qurat-ul-ain.mastoi@uwe.ac.uk;
+   noorzaman.jhanjhi@taylors.edu.my; thulasyammal.rpillai@newinti.edu.my
+RI Brohi, | SFHEA, Sarfraz/LBI-2375-2024; Jhanjhi, NZ/F-3051-2011
+OI Brohi, | SFHEA, Sarfraz/0000-0003-3463-0484; Mastoi,
+   Qurat-ul-ain/0000-0001-8009-6580; Jhanjhi, NZ/0000-0001-8116-4733
+NR 84
+TC 38
+Z9 47
+U1 46
+U2 144
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1999-4893
+J9 ALGORITHMS
+JI Algorithms
+PD AUG 11
+PY 2025
+VL 18
+IS 8
+AR 499
+DI 10.3390/a18080499
+PG 29
+WC Computer Science, Artificial Intelligence; Computer Science, Theory &
+   Methods
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA 6MX7R
+UT WOS:001557176700001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Yuan, DH
+AF Yuan, Daohong
+TI Building an intelligent brain platform for small and medium-sized
+   enterprises using ChatGLM and Multi-Agent Systems
+SO PLOS ONE
+LA English
+DT Article
+AB Large language models (LLMs) have demonstrated strong capabilities in semantic understanding and text generation. However, their direct application in the segmented and specialized domains of small and medium-sized enterprises (SMEs) presents several challenges. These include semantic overgeneralization, poor alignment with enterprise-specific knowledge, and insufficient domain expertise. To address these limitations, this study proposes an "Enterprise Intelligent Brain" platform tailored to the business needs of SMEs. The platform is built upon Chat Global Language Model (ChatGLM) and is enhanced through a multi-agent coordination mechanism and structured support from enterprise knowledge graphs. The study centers on improving the platform's semantic adaptability and intelligent responsiveness in real-world enterprise scenarios. It begins by identifying the core semantic demands of typical SME operations-such as policy consultation, customer service, and business process execution-and constructs a triadic system architecture that integrates three key components: semantic parsing, task scheduling, and knowledge support. Methodologically, the platform applies domain-specific fine-tuning to the ChatGLM model to enhance relevance and precision. It also incorporates a multi-agent task allocation framework and utilizes knowledge graph reasoning to improve contextual accuracy and domain knowledge integration. The effectiveness of the proposed system is evaluated using three public datasets: Baidu DuReader-Enterprise, the E-commerce Dialogue Dataset, and the Enterprise Knowledge Graph-Based Q&A Dataset. Experimental results confirmed that the optimized system significantly outperformed the baseline model across multiple metrics. Notably, it achieved a task completion rate of up to 99.904%, an average response time as low as 0.858 seconds, a context retention score of up to 0.953, and a user satisfaction rating of up to 4.767. Additionally, the system demonstrated strong performance in knowledge invocation coverage and error recovery, indicating its robustness in complex and dynamic SME environments. Therefore, this study provides a practical and scalable framework for deploying LLMs in domain-specific SME contexts. It offers both a technical solution and theoretical insights for developing enterprise-grade semantic intelligence platforms capable of supporting intelligent decision-making and service automation.
+C1 [Yuan, Daohong] NongFu Store Dev Grp Co Ltd, Beijing, Peoples R China.
+RP Yuan, DH (corresponding author), NongFu Store Dev Grp Co Ltd, Beijing, Peoples R China.
+EM yuanyuzhou@vip.126.com
+NR 27
+TC 0
+Z9 0
+U1 5
+U2 6
+PU PUBLIC LIBRARY SCIENCE
+PI SAN FRANCISCO
+PA 1160 BATTERY STREET, STE 100, SAN FRANCISCO, CA 94111 USA
+EI 1932-6203
+J9 PLOS ONE
+JI PLoS One
+PD MAR 27
+PY 2026
+VL 21
+IS 3
+AR e0340964
+DI 10.1371/journal.pone.0340964
+PG 19
+WC Multidisciplinary Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics
+GA FU2KW
+UT WOS:001727519900046
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Balaskas, S
+AF Balaskas, Stefanos
+TI From Recommendations to Delegation: A Systematic Review Mapping Agentic
+   AI in E-Commerce and Its Consumer Effects
+SO INFORMATION
+LA English
+DT Review
+DE agentic AI; agentic commerce; decision delegation; conversational
+   commerce; autonomy; perceived control; psychological reactance; trust;
+   privacy risk; transaction capability; trust calibration; systematic
+   review
+ID SIMULATION; BUSINESS
+AB Agentic AI is increasingly framed as enabling consumers to delegate commerce decisions and actions to digital assistants, yet consumer-facing evidence still centers on assistive chatbots and recommender-like systems, with scarce evaluation of execution-level delegation. This study provides an evidence-mapping review of empirical work on agentic commerce and synthesizes determinants and outcomes of delegation across three questions: (RQ1) how systems are operationalized (autonomy, task scope, interaction mode, and transaction capability/evidence realism), (RQ2) what facilitates or inhibits delegation, and (RQ3) what downstream outcomes follow for marketing performance and consumer experience. We searched Scopus and Web of Science for English-language, peer-reviewed primary studies (2015-2026) and applied conservative coding rules that distinguish claimed capability from simulated or demonstrated execution. The mapped literature is concentrated in text-based, low-autonomy assistants focused on recommendation and post-purchase support; coverage drops sharply for workflow-level autonomy, cart building, checkout/payment execution, and negotiation. Across studies, findings cluster into two motifs: a utility/assurance pathway in which performance cues and interaction quality increase perceived usefulness, satisfaction, and trust, and a governance pathway in which autonomy cues and system-initiated control trigger reactance/powerlessness and reduce acceptance unless mitigated by safeguards; urgency can attenuate governance resistance. Because most outcomes are intention- or vignette-based, calibration, verification, and error-recovery behaviors remain under-measured. Overall, delegation appears to depend less on maximizing autonomy than on coupling capability with user governance (consent, oversight, recourse, accountability), and we outline measurement priorities for evaluating execution-capable agents.
+C1 [Balaskas, Stefanos] Univ Patras, Dept Business Adm, eGovt & eCommerce Lab Innovat & Entrepreneurship, Patras 26504, Greece.
+C3 University of Patras
+RP Balaskas, S (corresponding author), Univ Patras, Dept Business Adm, eGovt & eCommerce Lab Innovat & Entrepreneurship, Patras 26504, Greece.
+EM s.balaskas@ac.upatras.gr
+RI Balaskas, Stefanos/OAI-8836-2025
+NR 72
+TC 5
+Z9 5
+U1 50
+U2 56
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2078-2489
+J9 INFORMATION
+JI Information
+PD FEB 25
+PY 2026
+VL 17
+IS 3
+AR 222
+DI 10.3390/info17030222
+PG 51
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA FR5AH
+UT WOS:001725665000001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+EF

@@ -1,0 +1,2700 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Wallace, A
+   Beer, D
+   Burrows, R
+   Ciocanel, A
+   Cussens, J
+AF Wallace, Alison
+   Beer, David
+   Burrows, Roger
+   Ciocanel, Alexandra
+   Cussens, James
+TI Algorithmic tenancies and the ordinal tenant: digital risk-profiling in
+   England's private rented sector
+SO HOUSING STUDIES
+LA English
+DT Article
+DE Private Rented Sector (PRS); England; digital risk profiling; ordinal
+   society; algorithmic systems
+AB This paper examines digital tenant risk-profiling tools in England's Private Rented Sector (PRS) and their influence on housing access and fairness. Based on qualitative data from 50 interviews and a survey of PRS landlords drawn from a larger project, the study analyses adoption patterns, algorithmic biases and the implications for tenant rights. Issues such as data privacy, discrimination, and exclusionary practices affecting marginalised groups are highlighted. The research underscores how digital platforms reshape landlord-tenant relationships and broader housing market dynamics in the light of recent, broader, theorisations of what sociologists Marian Fourcade and Kieran Healy have conceptualised as an emerging ordinal society. In this article, we argue that the logic of such metrics and data-informed algorithmic systems has led to the emergence of an ordinal tenant.
+C1 [Wallace, Alison] Univ York, Sch Business & Soc, York, England.
+   [Beer, David] Univ York, Dept Sociol, York, England.
+   [Burrows, Roger] Univ Bristol, Sch Policy Studies, Bristol, England.
+   [Ciocanel, Alexandra] Univ York, DWP Digital, York, England.
+   [Cussens, James] Univ Bristol, Sch Comp Sci, Bristol, England.
+C3 University of York - UK; University of York - UK; University of Bristol;
+   University of York - UK; University of Bristol
+RP Burrows, R (corresponding author), Univ Bristol, Sch Policy Studies, Bristol, England.
+EM roger.burrows@bristol.ac.uk
+RI ; Burrows, Roger/AAH-1613-2021
+OI Ciocănel, Alexandra/0000-0001-9550-9755; Burrows,
+   Roger/0000-0001-6837-1586; Beer, David Gareth/0000-0002-6926-4595;
+   Wallace, Alison/0000-0001-5088-1895; Cussens, James/0000-0002-1363-2336
+FU Nuffield Foundation
+FX This project was funded by the Nuffield Foundation, but the views
+   expressed are those of th authors and not necessarily those of the
+   Foundation.
+NR 47
+TC 13
+Z9 15
+U1 3
+U2 10
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 0267-3037
+EI 1466-1810
+J9 HOUSING STUD
+JI Hous. Stud.
+PD FEB 1
+PY 2026
+VL 41
+IS 2
+BP 331
+EP 351
+DI 10.1080/02673037.2025.2453005
+EA JAN 2025
+PG 21
+WC Environmental Studies; Regional & Urban Planning; Urban Studies
+WE Social Science Citation Index (SSCI)
+SC Environmental Sciences & Ecology; Public Administration; Urban Studies
+GA CG4KY
+UT WOS:001407084700001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Neri, H
+   Cordeiro, V
+AF Neri, Hugo
+   Cordeiro, Veridiana
+TI Reimagining Sociality in the Digital Age: Transcending the
+   Interaction/Society Dichotomy
+SO SYSTEMS RESEARCH AND BEHAVIORAL SCIENCE
+LA English
+DT Article
+DE algorithmic systems; digital platforms; digital sociology; digital
+   technologies; sociological theory; systems theory
+AB This paper argues that digital technologies have not merely transformed social life but have made visible society's fundamental nature as operating through distinct but interconnected systems of communication. The long-standing interaction/society dichotomy in sociological theory has constrained our understanding of social phenomena, as revealed by digital platforms, algorithmic systems and networked communications. Building on Luhmann's systems theory while engaging with contemporary digital sociology, we develop a theoretical synthesis that reconceptualizes how society operates through autonomous but structurally coupled systems of communication. This framework explains phenomena that resist traditional sociological analysis, from content moderation controversies to algorithmic bias, by showing how different systems process the same events according to distinct operational criteria while remaining interconnected. By moving beyond attempts to bridge micro/macro divisions or reconcile structure/agency dualities, we offer a more fundamental understanding of how society operates in both digital and non-digital contexts, positioning sociology as part of the scientific system developing productive resonances with other social systems.
+C1 [Neri, Hugo] Univ Sao Paulo, Ctr Artificial Intelligence, Sao Paulo, Brazil.
+   [Cordeiro, Veridiana] Univ Sao Paulo, Dept Sociol, Sao Paulo, Brazil.
+C3 Universidade de Sao Paulo; Universidade de Sao Paulo
+RP Cordeiro, V (corresponding author), Univ Sao Paulo, Dept Sociol, Sao Paulo, Brazil.
+EM veridiana.cordeiro@usp.br
+RI Domingos Cordeiro, Veridiana/JMP-5381-2023
+OI Domingos Cordeiro, Veridiana/0000-0001-9666-4386
+NR 103
+TC 4
+Z9 4
+U1 2
+U2 14
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 1092-7026
+EI 1099-1743
+J9 SYST RES BEHAV SCI
+JI Syst. Res. Behav. Sci.
+PD MAR
+PY 2025
+VL 42
+IS 2
+SI SI
+BP 488
+EP 502
+DI 10.1002/sres.3142
+EA FEB 2025
+PG 15
+WC Management; Social Sciences, Interdisciplinary
+WE Social Science Citation Index (SSCI)
+SC Business & Economics; Social Sciences - Other Topics
+GA 0PO2C
+UT WOS:001420157700001
+OA Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Banfi, G
+   Crescentini, N
+AF Banfi, Giulia
+   Crescentini, Noemi
+TI Algorithmic reconfiguration of mental health care: risk, trust and
+   vulnerability in Italian professionals' accounts
+SO HEALTH RISK & SOCIETY
+LA English
+DT Article
+DE Mental Health Care; artificial intelligence; professional risk
+   perception; therapist-patient relationship; qualitative research
+AB The growing integration of generative artificial intelligence (AI) into mental health care raises critical questions for risk studies about how trust, risk perception, and professional responsibility are reconfigured in algorithmically mediated therapeutic contexts. This study examines how Italian mental health professionals negotiate and interpret the introduction of AI into psychological practice, with particular attention to the social construction of risk and the conditions under which trust in algorithmic systems is extended or withheld. Data were collected in Italy between May and July 2025 through semi-structured interviews with 14 practicing psychologists, analysed using reflexive thematic analysis. Three interconnected dimensions emerged. First, professionals actively constructed risk perception through boundary work, distinguishing between acceptable instrumental automation and threatening encroachments on clinical judgement. Second, trust towards algorithmic systems and digital platforms was negotiated selectively and conditionally, shaped by algorithmic opacity and the reorganisation of therapeutic labour within platform economies. Third, vulnerable patients emerged as a site of amplified risk, where structural inequalities in the Italian mental health care system were compounded by unsupervised reliance on low-cost AI tools. These findings suggest that risk and trust in AI-mediated mental health care cannot be addressed through technical or regulatory frameworks alone, but require collective responses attentive to the relational, epistemic, and structural conditions under which care is practiced.
+C1 [Banfi, Giulia] Univ Ferrara, Dept Humanities, Ferrara, Italy.
+   [Crescentini, Noemi] Univ Naples Federico II, Dept Social Sci, Naples, Italy.
+C3 University of Ferrara; University of Naples Federico II
+RP Crescentini, N (corresponding author), Univ Naples Federico II, Dept Social Sci, Naples, Italy.
+EM noemi.crescentini@unina.it
+RI Crescentini, Noemi/GYA-1186-2022
+NR 35
+TC 0
+Z9 0
+U1 1
+U2 1
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 1369-8575
+EI 1469-8331
+J9 HEALTH RISK SOC
+JI Health Risk Soc.
+PD MAY 19
+PY 2026
+VL 28
+IS 3-4
+SI SI
+BP 153
+EP 171
+DI 10.1080/13698575.2026.2663062
+EA APR 2026
+PG 19
+WC Public, Environmental & Occupational Health; Social Sciences, Biomedical
+WE Social Science Citation Index (SSCI)
+SC Public, Environmental & Occupational Health; Biomedical Social Sciences
+GA IN6TT
+UT WOS:001745988400001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Liu, L
+   Zhan, XJ
+   Li, ZQ
+AF Liu, Lei
+   Zhan, Xiaojun
+   Li, Zhaoqi
+TI The Emotional Costs of Algorithmic Management: How AI-Driven Goal
+   Setting Influences Livestream E-Commerce Streamers' Unethical Selling
+   Behavior
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE AI-driven algorithmic goal setting; emotional dissonance; unethical
+   selling behavior; AI transparency
+ID DISSONANCE; IMPACT; LABOR
+AB With the rapid development of artificial intelligence, AI-driven algorithmic goal setting has become an important mechanism of digital platform management. In the livestream e-commerce industry, platforms increasingly use algorithmic systems to assign tasks, monitor performance, and regulate streamers' work. Although this intensive and dynamic form of algorithmic management can improve operational efficiency, it may also be associated with potential ethical risks. Drawing on Conservation of Resources Theory, Emotional Labor Theory, and Sociotechnical Systems Theory, this study examines whether AI-driven algorithmic goal setting is associated with streamers' unethical selling behavior through emotional dissonance and whether AI transparency moderates this relationship. Using a three-wave time-lagged survey design, data were collected from 427 livestream e-commerce streamers in China. SPSS-based hierarchical regression analysis and bootstrapping were employed to test the proposed moderated mediation model. The results showed that AI-driven algorithmic goal setting was significantly and positively associated with streamers' unethical selling behavior and that emotional dissonance partially mediated this relationship. Furthermore, the positive relationship between AI-driven algorithmic goal setting and emotional dissonance, as well as the corresponding indirect relationship with unethical selling behavior, was weaker at higher levels of AI transparency. These findings identify emotional dissonance as an important psychological mechanism linking algorithmic performance demands with unethical selling behavior and indicate the conditional buffering role of AI transparency. This study extends algorithmic management research to the livestream e-commerce context and provides practical implications for enhancing algorithmic transparency and reducing ethical risks in platform governance.
+C1 [Liu, Lei; Zhan, Xiaojun] Jiangxi Univ Finance & Econ, Sch Business Adm, Nanchang 330013, Peoples R China.
+   [Liu, Lei] Commun Univ China, Sch Broadcasting & Hosting, Nanjing 211172, Peoples R China.
+   [Li, Zhaoqi] Gachon Univ, Dept Business, Seongnam 13120, South Korea.
+C3 Jiangxi University of Finance & Economics; Communication University of
+   China Nanjing; Gachon University
+RP Zhan, XJ (corresponding author), Jiangxi Univ Finance & Econ, Sch Business Adm, Nanchang 330013, Peoples R China.
+EM liulei@cucn.edu.cn; xjzhan@163.com; lizhaoqi@gachon.ac.kr
+RI Li, Zhaoqi/OJU-6864-2025
+NR 84
+TC 0
+Z9 0
+U1 4
+U2 4
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD AUG 15
+PY 2026
+VL 21
+IS 8
+AR 274
+DI 10.3390/jtaer21080274
+PG 24
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NG1IR
+UT WOS:001859089400001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ayeni, OB
+   Musinguzi-Karamukyo, I
+   Onibalusi, OT
+   Omigbodun, OM
+AF Ayeni, Oluwaseyi B.
+   Musinguzi-Karamukyo, Isabella
+   Onibalusi, Oluwakemi T.
+   Omigbodun, Oluwajuwon M.
+TI AI in Everyday Life: How Algorithmic Systems Shape Social Relations,
+   Opportunity, and Public Trust
+SO SOCIETIES
+LA English
+DT Article
+DE algorithmic decision-making; automated judgement; social inequality;
+   datafied citizenship; classification and visibility; procedural justice;
+   public trust
+AB Artificial intelligence is often framed as a neutral technical tool that enhances efficiency and consistency in institutional decision-making. This article challenges that framing by showing that automated systems now operate as social and institutional actors that reshape recognition, opportunity, and public trust in everyday life. Focusing on employment screening, welfare administration, and digital platforms, the study examines how algorithmic systems mediate social relations and reorganise how individuals are evaluated, classified, and legitimised. Drawing on regulatory and policy materials, platform governance documents, technical disclosures, and composite vignettes synthesised from publicly documented evidence, the article analyses how automated judgement acquires institutional authority. It advances three core contributions. First, it develops a sociological framework explaining how delegated authority, automated classification, and procedural opacity transform institutional power and individual standing. Second, it demonstrates a dual logic of inequality: automated systems both reproduce historical disadvantage through patterned data and generate new forms of exclusion through data abstraction and optimisation practices that detach individuals from familiar legal, social, and moral categories. Third, it shows that automation destabilises procedural justice by eroding relational recognition, producing trust deficits that cannot be resolved through technical fairness or explainability alone. The findings reveal that automated systems do not merely support institutional decisions; they redefine how institutions perceive individuals and how individuals interpret institutional legitimacy. The article concludes by outlining governance reforms aimed at restoring intelligibility, accountability, inclusion, and trust in an era where automated judgement increasingly structures social opportunity and public authority.
+C1 [Ayeni, Oluwaseyi B.] Univ Buckingham, Dept Law, Hunter St, Buckingham MK18 1EG, England.
+   [Musinguzi-Karamukyo, Isabella] Imperial Coll London, Imperial Coll Business Sch, Dept Management & Entrepreneurship, London SW7 2AZ, England.
+   [Onibalusi, Oluwakemi T.] Univ Strathclyde, Sch Humanities & Social Sci, Dept Govt & Publ Policy, Glasgow G1 1XQ, Scotland.
+   [Omigbodun, Oluwajuwon M.] Afe Babalola Univ, Dept Law, Ado Ekiti 362101, Nigeria.
+C3 University of Buckingham; Imperial College London; University of
+   Strathclyde
+RP Ayeni, OB (corresponding author), Univ Buckingham, Dept Law, Hunter St, Buckingham MK18 1EG, England.
+EM 1103117@buckingham.ac.uk; musinguzikaramukyoisabella@gmail.com;
+   oluwakemionibalusi@gmail.com; omigbodun.juwon@gmail.com
+RI Ayeni, Oluwaseyi/QIV-7072-2026
+NR 30
+TC 0
+Z9 2
+U1 8
+U2 10
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2075-4698
+J9 SOCIETIES
+JI Societies
+PD FEB 12
+PY 2026
+VL 16
+IS 2
+AR 59
+DI 10.3390/soc16020059
+PG 30
+WC Sociology
+WE Emerging Sources Citation Index (ESCI)
+SC Sociology
+GA EH4FI
+UT WOS:001701149700001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Onebunne, AP
+   Nwachukwu, PC
+   Essien, EO
+   Yusuf, ZB
+AF Onebunne, Amaka Peace
+   Nwachukwu, Peace Chinenye
+   Essien, Essien Oku
+   Yusuf, Zaynab B.
+TI Algorithmic visibility and the feedback loop of othering: The case for
+   Africa
+SO AFRICAN JOURNAL OF SCIENCE TECHNOLOGY INNOVATION & DEVELOPMENT
+LA English
+DT Article
+DE algorithmic othering; platform visibility; user engagement; algorithmic
+   bias; TikTok
+ID TRANSPARENCY
+AB Several studies have examined how algorithmic systems shape visibility, particularly in how non-Western regions are represented through inherited biases and colonial narratives. Moving beyond a focus on algorithms alone, especially in the African context, this study examines travel-related content on TikTok to understand how platform curation and user engagement work to shape representation. Using content analysis, the study shows that TikTok frequently foregrounds wildlife and nature-focused portrayals of Africa, reinforcing familiar narratives. It also shows that these portrayals are sustained through feedback loops, where users engage with and create content that aligns with what the platform already promotes, further informing algorithmic recommendations. These findings point to the importance of algorithmic transparency, digital literacy, and more careful attention to representation in shaping how Africa is encountered on digital platforms.
+C1 [Onebunne, Amaka Peace] Temple Univ, Klein Coll Media & Commun, Philadelphia, PA 19122 USA.
+   [Nwachukwu, Peace Chinenye] Ohio Univ, Sch Commun Studies, Athens, OH USA.
+   [Essien, Essien Oku] Drexel Univ, Dept Commun Culture & Media Studies, Philadelphia, PA USA.
+   [Yusuf, Zaynab B.] Wayne State Univ, Dept Commun, Detroit, MI USA.
+C3 Pennsylvania Commonwealth System of Higher Education (PCSHE); Temple
+   University; University System of Ohio; Ohio University; Drexel
+   University; Wayne State University
+RP Onebunne, AP (corresponding author), Temple Univ, Klein Coll Media & Commun, Philadelphia, PA 19122 USA.
+EM amaka.onebunne@temple.edu
+NR 51
+TC 0
+Z9 0
+U1 3
+U2 3
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 2042-1338
+EI 2042-1346
+J9 AFR J SCI TECHNOL IN
+JI Afr. J. Sci. Technol. Innov. Dev.
+PD APR 16
+PY 2026
+VL 18
+IS 3
+BP 308
+EP 315
+DI 10.1080/20421338.2026.2652078
+EA MAY 2026
+PG 8
+WC Multidisciplinary Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Science & Technology - Other Topics
+GA IW1OA
+UT WOS:001764402400001
+DA 2026-10-31
+ER
+
+PT J
+AU Gombar, M
+   Boban, M
+   Bach, MP
+AF Gombar, Marija
+   Boban, Marija
+   Pejic Bach, Mirjana
+TI Digital Trust and Phygital Responsibility: A User-Centered Model for
+   Sustainable Consumer Behavior in Algorithmic Environments
+SO WORLD
+LA English
+DT Article
+DE algorithmic fairness; consumer behavior; digital resilience; phygital
+   environments; platform ethics; sustainable consumption
+ID EXPERIENCES
+AB As digital consumption increasingly unfolds in hybrid phygital environments, algorithmic systems play a growing role in shaping user choices, perceptions of fairness, and sustainability-related behaviour. Prior research has examined sustainable consumption, digital nudging, platform trust, and consumer behaviour in digital settings, but has rarely integrated perceived algorithmic fairness, digital resilience, and algorithmic responsibility perception within a single user-centered framework. Addressing this gap, this study develops and tests a multidimensional model of sustainable platform behavior (SPB). Using a triangulated design that combines bibliometric support analysis, PLS-SEM modelling, multi-group analysis, and cluster-based user segmentation, the study identifies three distinct user types and examines the relationships among the focal constructs. The results show that perceived fairness significantly predicts ARP (beta = 0.493, p < 0.001), while both ARP (beta = 0.427, p < 0.001) and digital resilience (beta = 0.263, p < 0.001) independently contribute to SPB. The findings indicate that sustainable platform behavior is shaped not only by intention, but also by fairness perceptions, adaptive user capacity, and responsibility-based evaluations of platform systems. The study offers a user-centered framework with practical implications for designing more responsible, transparent, and sustainability-oriented digital platforms.
+C1 [Gombar, Marija] Gen Staff Armed Forces Republ Croatia, Zagreb, Croatia.
+   [Boban, Marija] Univ Split, Fac Law, Split 21000, Croatia.
+   [Pejic Bach, Mirjana] Univ Zagreb, Fac Econ & Business, Zagreb 10000, Croatia.
+   [Pejic Bach, Mirjana] IEDC Bled Sch Management, Bled 4260, Slovenia.
+C3 University of Split; University of Zagreb
+RP Gombar, M (corresponding author), Gen Staff Armed Forces Republ Croatia, Zagreb, Croatia.
+EM magombar@unin.hr; marija.boban@pravst.hr; mpejic@net.efzg.hr
+RI /G-9884-2017; Gombar, Marija/QJV-9239-2026
+NR 72
+TC 0
+Z9 0
+U1 4
+U2 4
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2673-4060
+J9 WORLD-BASEL
+JI World
+PD MAY 20
+PY 2026
+VL 7
+IS 5
+AR 86
+DI 10.3390/world7050086
+PG 22
+WC Economics; Political Science; Social Sciences, Interdisciplinary
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics; Government & Law; Social Sciences - Other Topics
+GA IN7QL
+UT WOS:001776051300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Iredale, S
+   Heinze, A
+   Jasimuddin, SM
+AF Iredale, Sophie
+   Heinze, Aleksej
+   Jasimuddin, Sajjad M.
+TI Algorithmic opacity and the distortion of B2B signalling: evidence from
+   digital marketing client-agency services
+SO JOURNAL OF BUSINESS & INDUSTRIAL MARKETING
+LA English
+DT Article
+DE Client-agency; Signalling theory; Accountability; Information asymmetry;
+   Platform governance; Algorithmic opacity
+ID TRUST; ASYMMETRY; CREATION; QUALITY; IMPACT
+AB Purpose-The paper aims to examine how algorithmic opacity in digital platforms reshapes signalling processes within client-agency relationships. While signalling theory assumes that agencies can convey qualities such as expertise, performance outcomes and accountability through costly, observable and reliable signals, digital marketing services are increasingly enacted within platform-mediated environments that distort what information can be produced, accessed and evaluated by the client. Design/methodology/approach-Data were collected through 32 interviews with clients, agency representatives, digital marketing bodies, procurers, trainers and legal professionals. Interviews were thematically analysed in NVivo using Braun and Clarke's (2006) method. Findings-The study identifies three interrelated signalling distortions: Influence, Gatekeeper and Proof, that explain how platform dynamics alter the conditions under which signals are produced, observed and interpreted. Platforms limit pertinent algorithm update information, restrict access to performance data and complicate attribution of outcomes, thereby destabilising the core signalling conditions of costliness, observability and reliability. Signals traditionally used to convey competence and accountability, such as performance reports or case evidence, lose their differentiating power when evaluation is mediated by opaque algorithmic systems. Originality/value-The paper addresses the call of scholars who argue for the use of signalling theory in contemporary contexts, to show how the client-agency signalling environment is now platform-mediated and distorts the informational conditions of signalling. A new algorithmic risk disclosure signal is introduced, outlining a proactive mechanism for agencies to disclose algorithmic risks to clients.
+C1 [Iredale, Sophie] Manchester Metropolitan Univ, Dept Mkt Int Business & Tourism, Manchester, England.
+   [Heinze, Aleksej] Kedge Business Sch, Mkt Dept, Marseille, France.
+   [Jasimuddin, Sajjad M.] Kedge Business Sch, Sustainabil Dept, Strategy, Entrepreneurship, Marseille, France.
+C3 Manchester Metropolitan University; Kedge Business School; Kedge
+   Business School
+RP Jasimuddin, SM (corresponding author), Kedge Business Sch, Sustainabil Dept, Strategy, Entrepreneurship, Marseille, France.
+EM s.iredale@mmu.ac.uk; Aleksej.Heinze@kedgebs.com;
+   sajjad.jasimuddin@kedgebs.com
+RI /U-3180-2018
+OI Iredale, Sophie/0009-0001-3585-2460
+NR 63
+TC 0
+Z9 0
+U1 1
+U2 1
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0885-8624
+EI 2052-1189
+J9 J BUS IND MARK
+JI J. Bus. Ind. Mark.
+PD SEP 29
+PY 2026
+VL 41
+IS 10
+BP 1531
+EP 1544
+DI 10.1108/JBIM-04-2025-0328
+EA JUL 2026
+PG 14
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA OS7XF
+UT WOS:001827748400001
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, YD
+   Di, YF
+   Liu, LX
+AF Zhang, Yudian
+   Di, Yifan
+   Liu, Lixian
+TI Beyond Accuracy: How Algorithm Characteristics and Digital Generational
+   Differences Affect User Interaction and Acceptance in Fashion
+   Recommendation Systems
+SO INTERNATIONAL JOURNAL OF HUMAN-COMPUTER INTERACTION
+LA English
+DT Article
+DE Human-computer interaction; algorithmic interaction; user experience;
+   digital generation; recommendation systems
+ID CONSUMER ACCEPTANCE; TRUST; IMMIGRANTS; NATIVES; ANTECEDENTS; COMMERCE
+AB Algorithm recommendation systems have become core technologies for fashion e-commerce platforms to enhance user experience. However, significant differences exist in interactive behaviors across digital generations. Based on the Technology Acceptance Model (TAM) and Stimulus-Organism-Response (SOR) theory, this study surveyed 560 Chinese fashion e-commerce users and employed Structural Equation Modeling (SEM) to explore how algorithmic recommendation characteristics influence interaction behaviors across digital generations. Results reveal that algorithm accuracy has dual effects: positively associated with perceived usefulness and trust, yet negatively associated with perceived style diversity. Digital generations significantly moderate these effects. Digital Natives rely more on accuracy for trust-building, while Digital Immigrants are more sensitive to transparency and style diversity. This study innovatively introduces "perceived style diversity," revealing cognitive mechanisms underlying generational differences in user-algorithm interaction. It enriches human-computer interaction theory in algorithmic systems and provides guidance for designing adaptive interfaces and differentiated interaction experiences across generations.
+C1 [Zhang, Yudian] Zhejiang Sci Tech Univ, Sch Art & Design, Hangzhou, Zhejiang, Peoples R China.
+   [Di, Yifan; Liu, Lixian] Zhejiang Sci Tech Univ, Sch Fash Design & Engn, Hangzhou, Zhejiang, Peoples R China.
+C3 Zhejiang Sci-Tech University; Zhejiang Sci-Tech University
+RP Liu, LX (corresponding author), Zhejiang Sci Tech Univ, Sch Fash Design & Engn, Hangzhou 310018, Zhejiang, Peoples R China.
+EM adio19831983@163.com
+FU Hangzhou Major Science and Technology Innovation Program [2022AIZD0153];
+   Central Guided Local Science and Technology Development Funding Program
+   [2023ZY1029]
+FX This work was supported by FY2025 Sharp Leader + X Science and
+   Technology Program Projects [2025C03012], Central Guided Local Science
+   and Technology Development Funding Program [2023ZY1029], and Hangzhou
+   Major Science and Technology Innovation Program [2022AIZD0153].
+NR 93
+TC 1
+Z9 1
+U1 14
+U2 23
+PU TAYLOR & FRANCIS INC
+PI PHILADELPHIA
+PA 530 WALNUT STREET, STE 850, PHILADELPHIA, PA 19106 USA
+SN 1044-7318
+EI 1532-7590
+J9 INT J HUM-COMPUT INT
+JI Int. J. Hum.-Comput. Interact.
+PD NOV 2
+PY 2026
+VL 42
+IS 21
+BP 18051
+EP 18074
+DI 10.1080/10447318.2026.2628995
+EA FEB 2026
+PG 24
+WC Computer Science, Cybernetics; Ergonomics
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Engineering
+GA PZ8CR
+UT WOS:001694709800001
+DA 2026-10-31
+ER
+
+PT J
+AU Ebrahimi, S
+   Abdelhalim, E
+   Hassanein, K
+   Head, M
+AF Ebrahimi, Sepideh
+   Abdelhalim, Esraa
+   Hassanein, Khaled
+   Head, Milena
+TI Reducing the incidence of biased algorithmic decisions through feature
+   importance transparency: an empirical study
+SO EUROPEAN JOURNAL OF INFORMATION SYSTEMS
+LA English
+DT Article
+DE Algorithmic bias; fairness; ethics; transparency; trust
+ID MORAL AWARENESS; INFORMATION-TECHNOLOGY; RECOMMENDATION AGENTS;
+   ELECTRONIC COMMERCE; PROCEDURAL JUSTICE; TRUST; IMPACT; FAIRNESS;
+   ORGANIZATIONS; EXPLANATION
+AB As firms move towards data-driven decision-making using algorithmic systems, concerns are raised regarding the lack of transparency of these systems which could have ramifications related to users' trust and the potential for provoking discriminatory decisions. Although previous research has developed methods to improve algorithmic transparency, little empirical evidence exists regarding the extent of the effectiveness of these approaches. Drawing upon Rest's theory of ethical decision-making and the literature on algorithmic transparency and bias, we investigate the effectiveness of feature importance (FI), a common transparency-enhancing approach, which illustrates the nature and the weights of the features utilised by an algorithm. Through an online experiment employing a fictitious tool that provided recommendations for selecting employees for a promotion-related training programme, we find that FI is effective when biased recommendations include direct discrimination (i.e. when individuals are treated less favourably on protected grounds such as gender); but is of little assistance when discrimination is indirect (i.e. when a criterion or practice that is apparently neutral, disadvantages a group of individuals who are of a protected class). Additionally, we propose a new transparency approach, using aggregated demographic information, to accompany FI in indirect discrimination circumstances and report the results of testing its effects.
+C1 [Ebrahimi, Sepideh] Univ Waterloo, Sch Accounting & Finance, Waterloo, ON, Canada.
+   [Abdelhalim, Esraa] Univ Windsor, Odette Sch Business, Windsor, ON, Canada.
+   [Hassanein, Khaled; Head, Milena] McMaster Univ, DeGroote Sch Business, Hamilton, ON, Canada.
+C3 University of Waterloo; University of Windsor; McMaster University
+RP Ebrahimi, S (corresponding author), Univ Waterloo, Sch Accounting & Finance, Waterloo, ON, Canada.
+EM sepideh.ebrahimi@uwaterloo.ca
+RI Abdelhalim, Esraa/MVV-5224-2025; , Khaled/JJC-6629-2023
+FU Social Sciences and Humanities Research Council of Canada
+   [430-2019-00715]
+FX This work was supported by the Social Sciences and Humanities Research
+   Council of Canada [430-2019-00715].
+NR 213
+TC 11
+Z9 15
+U1 17
+U2 135
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 0960-085X
+EI 1476-9344
+J9 EUR J INFORM SYST
+JI Eur. J. Inform. Syst.
+PD JUL 4
+PY 2025
+VL 34
+IS 4
+BP 636
+EP 664
+DI 10.1080/0960085X.2024.2395531
+EA SEP 2024
+PG 29
+WC Computer Science, Information Systems; Information Science & Library
+   Science; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Information Science & Library Science; Business &
+   Economics
+GA 5CM0K
+UT WOS:001302904600001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Akan, T
+AF Akan, Tilbe
+TI Vulnerable by Design: Affective Economies and Feminist Resistance in the
+   Age of Technopatriarchy
+SO FEMINISMO-S
+LA English
+DT Article
+DE technopatriarchy; affect theory; feminist activism; digital spaces;
+   emotional labor; xenofeminism; vulnerability; algorithmic bias
+AB The technopatriarchal universe manipulates not only material structures but also the emotional and affective realms, embedding patriarchal control into the very fabric of digital interactions. This article explores how vulnerabilities and discomforts are produced by affective economies embedded in algorithmic systems through the lens of affect theory. Digital platforms increasingly harvest, commodify, and weaponize emotions, transforming them into tools that sustain and reinforce structural inequalities. These processes disproportionately impact marginalized groups, particularly women and LGBTI+ individuals, who face amplified risks of online harassment, emotional labor exploitation, and psychological harm from surveillance technologies. Drawing on feminist critiques of technopatriarchy, this article examines the role of digital affect in perpetuating gendered power structures. It highlights phenomena such as the emotional labor demanded by social media algorithms, the objectification of bodies through algorithmic bias, and the mental health consequences of navigating toxic digital environments. Methodologically, the article adopts a critical-theoretical approach that synthesizes feminist epistemology, affect theory, and political econ-omy. It mobilizes illustrative case studies, such as Gamergate, #MeToo, and Turkish whistleblowing campaigns, not to generate new empirical data, but to demonstrate how technopatriarchal dynamics materialize across different sociocultural contexts. These cases function as discursive sites that reveal how vulnerability, harassment, and affective exploitation are structurally reproduced within platform infrastructures, allowing the article to trace recurring patterns and mechanisms of patriarchal power in digital environments. In response, it investigates feminist strategies for affective resistance, exploring how practices of mutual care, emotional solidarity, and creative subversion can disrupt technopatriarchal cycles. By mapping the interplay of affect and power in digital spaces, this work contributes to understanding how emotions are shaped and weaponized within patriarchal systems, while offering pathways for collective resistance and empowerment in the digital era.
+C1 [Akan, Tilbe] Kadir Has Univ, Estambul, Turkiye.
+C3 Kadir Has University
+RP Akan, T (corresponding author), Kadir Has Univ, Estambul, Turkiye.
+EM tilbe_akan@hotmail.com
+NR 54
+TC 0
+Z9 0
+U1 1
+U2 1
+PU UNIV ALICANTE
+PI ALICANTE
+PA APARTADO DE CORREOS 99, ALICANTE, SPAIN
+EI 1989-9998
+J9 FEMINISMO-S
+JI Feminismo-s
+PD JUL
+PY 2026
+IS 48
+BP 39
+EP 72
+DI 10.14198/fem.30847
+PG 34
+WC Women's Studies
+WE Emerging Sources Citation Index (ESCI)
+SC Women's Studies
+GA LF0BH
+UT WOS:001823022400001
+OA gold
+DA 2026-10-31
+ER
+
+PT C
+AU Engelmann, S
+   Grossklags, J
+AF Engelmann, Severin
+   Grossklags, Jens
+GP ACM
+TI Setting the Stage: Towards Principles for Reasonable Image Inferences
+SO ADJUNCT PUBLICATION OF THE 27TH CONFERENCE ON USER MODELING, ADAPTATION
+   AND PERSONALIZATION (ACM UMAP '19 ADJUNCT)
+LA English
+DT Proceedings Paper
+CT 27th ACM Conference on User Modeling, Adaptation and Personalization
+   (ACM UMAP)
+CY JUN 09-12, 2019
+CL Larnaca, CYPRUS
+SP Assoc Comp Machinery, Assoc Comp Machinery SIGCHI, Assoc Comp Machinery SIGWEB, UM Inc, myAustrian, Springer, Natl Sci Fdn, RISE, Squirrel AI, Univ Cyprus
+DE Image data; Reasonable inferences; Machine learning
+ID TRUE SELF; FACEBOOK; INSTAGRAM
+AB User modeling has become an indispensable feature of a plethora of different digital services such as search engines, social media or e-commerce. Indeed, decision procedures of online algorithmic systems apply various methods including machine learning (ML) to generate virtual models of billions of human beings based on large amounts of personal and other data. Recently, there has been a call for a "Right to Reasonable Inferences" for Europe's General Data Protection Regulation (GDPR). Here, we explore a conceptualization of reasonable inference in the context of image analytics that refers to the notion of evidence in theoretical reasoning. The main goal of this paper is to start defining principles for reasonable image inferences, in particular, portraits of individuals. Based on an image analytics case study, we use the notions of first- and second-order inferences to determine the reasonableness of predicted concepts. Finally, we highlight three key challenges for the future of this research space: first, we argue for the potential value of hidden quasi-semantics. Second, we indicate that automatic inferences can create a fundamental trade-off between privacy preservation and "model fit" and, third, we end with the question whether human reasoning can serve as a normative benchmark for reasonable automatic inferences.
+C1 [Engelmann, Severin; Grossklags, Jens] Tech Univ Munich, Dept Informat, Chair Cyber Trust, Munich, Germany.
+C3 Technical University of Munich
+RP Engelmann, S (corresponding author), Tech Univ Munich, Dept Informat, Chair Cyber Trust, Munich, Germany.
+EM engelmas@in.tum.de; jens.grossklags@in.tum.de
+NR 51
+TC 7
+Z9 7
+U1 0
+U2 0
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 978-1-4503-6711-0
+PY 2019
+BP 301
+EP 307
+PG 7
+WC Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BO2QU
+UT WOS:000507579500052
+DA 2026-10-31
+ER
+
+PT J
+AU Hastuti, H
+   Maulana, HF
+   Lawelai, H
+   Suherman, A
+AF Hastuti, Hastuti
+   Maulana, Harry Fajar
+   Lawelai, Herman
+   Suherman, Ansar
+TI Algorithmic influence and media legitimacy: a systematic review of
+   social media's impact on news production
+SO FRONTIERS IN COMMUNICATION
+LA English
+DT Review
+DE digital journalism; editorial autonomy; media legitimacy;
+   misinformation; polarization; platform governance; evidence mapping
+ID DIGITAL JOURNALISM; LIBRARIANS; INNOVATION; WEBSITES
+AB Digital platforms and algorithms mediate news production, distribution, and evaluation. This review synthesizes evidence on social media's influence on news judgment, autonomy, commercialization, public trust, and the amplification of polarization and misinformation, noting algorithmic roles in audience development and novel formats. This systematic review searched +Scopus and Web of Science+ (2015-2025; last search 03 Sept 2025) for peer-reviewed empirical studies on digital journalism and algorithms. Search queries combined algorithm- and platform-related terms (e.g., algorithm, recommendation, ranking, news feed, Facebook, X/Twitter, YouTube, TikTok, Instagram). Eligibility criteria focused on empirical studies of algorithmic influence in English, excluding theoretical papers. All steps followed PRISMA 2020 guidelines, with screening performed independently by two reviewers. A total of 78 studies were included, with counts harmonized across sections and visualized in the PRISMA flowchart. Risk of bias was assessed using CASP and Risk-of-Bias frameworks. Results were synthesized via a hybrid thematic analysis (deductive-inductive) structured across four themes. Findings indicate algorithmic systems reconfigure gatekeeping, prioritizing engagement metrics and reframing news values toward "shareworthiness." Platform business models intensify metric dependence, limiting investigative depth. Algorithmic intermediation affects legitimacy; opaque recommenders depress trust, while transparent ones can mitigate skepticism. Optimization for virality correlates with polarization and misinformation, with potential for self-censorship. Newsrooms exhibit bounded agency. An evidence map is presented, summarizing platform types, methodological approaches, geographic scope, and key outcomes. Limitations include a dominance of Western-centric, English-language studies and a scarcity of longitudinal designs. Interpretation highlights that algorithmic curation reshapes journalistic practices, with legitimacy dependent on platform transparency and affordances. A dedicated Limitations section addresses methodological constraints, data extraction subjectivity, and potential exclusion bias. Aligning incentives with public interest requires auditable transparency and quality-rewarding metrics, supported by comparative, cross-regional research. This work was supported by the Competitive Research Grant from the Research Institute at the Universitas Muhammadiyah Buton (Grant Number: B/630/UMB.3.2/PT.01.05/2025). The complete protocol, search strings, and appraisal data are available in the linked repository.
+C1 [Hastuti, Hastuti; Maulana, Harry Fajar; Suherman, Ansar] Univ Muhammadiyah Buton, Dept Commun Sci, Bau Bau, Indonesia.
+   [Lawelai, Herman] Univ Muhammadiyah Buton, Dept Govt Sci, Bau Bau, Indonesia.
+C3 Universitas Muhammadiyah Buton; Universitas Muhammadiyah Buton
+RP Hastuti, H (corresponding author), Univ Muhammadiyah Buton, Dept Commun Sci, Bau Bau, Indonesia.
+EM hastutituo@gmail.com
+RI Suherman, Ansar/N-8284-2018; Lawelai, Herman/AAQ-8062-2021; , Harry
+   Fajar Maulana/N-8344-2018; Hastuti, Hastuti/N-8308-2018
+OI , Harry Fajar Maulana/0000-0001-5024-5784; Hastuti,
+   Hastuti/0000-0001-7689-9284
+FU Competitive Research Grant from the Research Institute at the
+   Universitas Muhammadiyah Buton [B/630/UMB.3.2/PT.01.05/2025]
+FX The author(s) declare that financial support was received for the
+   research and/or publication of this article. This work was supported by
+   the Competitive Research Grant from the Research Institute at the
+   Universitas Muhammadiyah Buton (Grant Number:
+   B/630/UMB.3.2/PT.01.05/2025).
+NR 143
+TC 21
+Z9 29
+U1 29
+U2 70
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+EI 2297-900X
+J9 FRONT COMMUN
+JI Front. Commun.
+PD OCT 14
+PY 2025
+VL 10
+AR 1667471
+DI 10.3389/fcomm.2025.1667471
+PG 22
+WC Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Communication
+GA 8ZQ7G
+UT WOS:001601143000001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Sahin, D
+AF Sahin, Derya
+TI The power of algorithms: how algorithmic trust shapes the "News Finds
+   Me" perception among Gen Z
+SO ONLINE INFORMATION REVIEW
+LA English
+DT Article; Early Access
+DE Social media use; Algorithmic influence; Algorithmic trust; News Finds
+   Me perception; Generation Z; Communication studies
+ID SOCIAL MEDIA; FIT INDEXES; EXPOSURE
+AB Purpose -This study examines how habitual social media use and perceived algorithmic influence shape algorithmic trust, and how algorithmic trust in turn relates to the three components of the "News Finds Me" (NFM) perception among Generation Z. It conceptualises social media as an everyday information environment and positions algorithmic trust as the psychological mechanism linking platform engagement to passive news orientations. Design/methodology/approach-A cross-sectional online survey was conducted with Gen Z college students in T & uuml;rkiye (N=592). Data were analysed with structural equation modelling in R (lavaan). Construct validity was established through exploratory and confirmatory factor analyses on split samples. Measurement invariance across gender was confirmed, and indirect effects were tested using bias-corrected bootstrapped confidence intervals (5,000 resamples). Findings-Both social media use and perceived algorithmic influence are positively related to algorithmic trust, which strongly predicts all three NFM dimensions: feeling informed without actively seeking news, reduced motivation for intentional news consumption, and reliance on peers for news exposure. Indirect effects from both antecedents to all three NFM dimensions through algorithmic trust were confirmed, and the findings held when NFM was modelled as a higher-order construct. Research limitations/implications-This study advances the literature by positioning algorithmic trust as a key mechanism underlying the News Finds Me (NFM) perception. The findings highlight the need for future research to further explore platform-driven factors in news ws consumption, particularly the role of algorithmic awareness and transparency. Additionally, future studies should employ longitudinal and cross-cultural designs to better understand the dynamics of algorithmic trust across different contexts. Practical implications Digital platforms and content designers should consider how algorithmic systems shape users trust and passive news consumption, particularly among younger audiences in high-avoidance, low-trust media environments. Social implications The study highlights how algorithmic trust redistributes the responsibility for staying informed, reinforcing passive news consumption in algorithmically mediated environments. Originality/value -The study identifies algorithmic trust as a key psychological mechanism underlying the NFM perception and provides empirical evidence from T & uuml;rkiye, extending NFM research beyond Anglo-American contexts. Peer review -The peer review history for this article is available at: https://publons.com/publon/10.1108/OIR-03-2026-0309
+C1 [Sahin, Derya] Istanbul Aydin Univ, Dept Commun, Istanbul, Turkiye.
+C3 Istanbul Aydin University
+RP Sahin, D (corresponding author), Istanbul Aydin Univ, Dept Commun, Istanbul, Turkiye.
+EM deryasahin2@aydin.edu.tr
+NR 68
+TC 0
+Z9 0
+U1 1
+U2 1
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1468-4527
+EI 1468-4535
+J9 ONLINE INFORM REV
+JI Online Inf. Rev.
+PD 2026 SEP 18
+PY 2026
+DI 10.1108/OIR-03-2026-0309
+EA SEP 2026
+PG 19
+WC Computer Science, Information Systems; Information Science & Library
+   Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Information Science & Library Science
+GA OI1GK
+UT WOS:001878085300001
+OA Green Accepted
+DA 2026-10-31
+ER
+
+PT J
+AU Zou, WX
+   Wan, F
+AF Zou, Wenxiao
+   Wan, Fei
+TI Can algorithms care? Algorithmic empathy and consumer trust in
+   AI-mediated service encounters
+SO JOURNAL OF RETAILING AND CONSUMER SERVICES
+LA English
+DT Article
+DE Algorithmic empathy; Consumer trust; AI-Mediated service encounters;
+   Service quality; Emotional responsiveness
+AB Artificial intelligence (AI) agents are reshaping service encounters across retail and consumer service industries, yet little is known about whether consumers perceive these systems as emotionally responsive during service interactions. As AI-powered chatbots and virtual assistants increasingly handle customer inquiries, complaints, and service recovery processes, understanding how algorithmic systems communicate empathy has become important for building consumer trust and sustaining long-term service relationships. This study introduces the concept of algorithmic empathy, defined as consumers' perception that an AI-mediated service interface recognizes, understands, and responds appropriately to their emotional states during service interactions. Drawing on service encounter theory and trust formation research, we propose that empathetic design elements embedded within AI communication, including emotion-sensitive language, adaptive response timing, and context-aware acknowledgment of consumer concerns, can substantially influence consumer trust and subsequent service loyalty. Across three empirical studies combining large-scale field data and controlled experimentation, we examine how algorithmic empathy shapes consumer responses in AI-mediated service environments. Study 1 analyzes over 120,000 real customer service interactions from a national online retail platform to identify linguistic and behavioral indicators of empathetic AI responses and their relationship with post-interaction satisfaction and repeat purchase behavior. Study 2 employs a randomized field experiment on an online travel booking platform to test how varying levels of AI empathy influence consumer trust, perceived service quality, and complaint resolution outcomes. Study 3 uses a nationally representative consumer panel survey (N = 1524) with structural equation modeling, confirmatory factor analysis, and reliability testing to examine the psychological mechanisms underlying these effects. The results show that AI systems capable of expressing empathetic cues significantly increase consumer trust, service satisfaction, and repurchase intentions. The effectiveness of algorithmic empathy is particularly pronounced in high-frustration service situations and among consumers with prior negative service experiences. These findings advance understanding of human-AI interaction in consumer service contexts and offer practical guidance for designing emotionally responsive AI service systems.
+C1 [Zou, Wenxiao] Southwest Jiaotong Univ, Sch Econ & Management, Chengdu 610031, Peoples R China.
+   [Wan, Fei] Southern Univ Sci & Technol China, Shenzhen, Peoples R China.
+C3 Southwest Jiaotong University; Southern University of Science &
+   Technology
+RP Zou, WX (corresponding author), Southwest Jiaotong Univ, Sch Econ & Management, Chengdu 610031, Peoples R China.
+EM zouwenxiao999@my.swjtu
+NR 36
+TC 0
+Z9 0
+U1 22
+U2 22
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0969-6989
+EI 1873-1384
+J9 J RETAIL CONSUM SERV
+JI J. Retail. Consum. Serv.
+PD JAN
+PY 2027
+VL 94
+AR 104982
+DI 10.1016/j.jretconser.2026.104982
+EA JUL 2026
+PG 12
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA MB1ML
+UT WOS:001838045500001
+DA 2026-10-31
+ER
+
+PT J
+AU Tabaghdehi, SAH
+   Ayaz, O
+AF Hosseini Tabaghdehi, Seyedeh Asieh
+   Ayaz, Oezlem
+TI AI ethics in action: a circular model for transparency, accountability
+   and inclusivity
+SO JOURNAL OF MANAGERIAL PSYCHOLOGY
+LA English
+DT Article; Early Access
+DE Artificial intelligence; Digital ethics; Social inclusivity; Fairness;
+   Accountability; Responsible digital transformation
+ID ARTIFICIAL-INTELLIGENCE; TECHNOLOGY; AUTOMATION; GOVERNANCE; MANAGEMENT;
+   REVOLUTION; INNOVATION; IMPACT; FUTURE; ECOSYSTEMS
+AB Purpose - Drawing upon a circular model proposition, Kantian ethics is employed to explore how ethical considerations within AI translate into concrete actions that prioritize transparency, privacy, inclusivity and equality. Additionally, agency theory is applied to understand the relevance of fairness in the interactions between agents, principals and algorithmic systems, particularly in the creation of value through digital platforms. Design/methodology/approach - A review of literature on ethical concerns within the AI ecosystem is conducted, proposing a unifying ethical principle and standards. The circular model for ethics in action is then developed, emphasising the responsible use of AI and its role in capturing and creating social value, ultimately contributing to sustainable organizational outcomes. The model also highlights key drivers that shape the ethical framing of AI, as well as the influence of the institutional context on its adoption and effectiveness. Findings - Responsible use of AI positively affects organizational performance and the digital ecosystem via the psychological mechanism of ethical identity. Ethical standards and regulations are the global requirements for the AI ecosystem that are required for achieving a sustainable digital society. Research limitations/implications - This study contributes to a comprehensive understanding of the responsible use of AI's and its practical and theoretical implications for organizations in the current digital ecosystem. Lack of global understanding, awareness and implementation of ethical practice in the AI ecosystem is not yet developed and practice. Future researchers can design a cross-border ethical framework to overcome these limitations. Organizations targeting to increase responsible digital interactions can benefit from maintaining ethical principles through responsible labourers, leaders and all stakeholders involved in the ecosystem. Practical implications - This study offers practical guidance for businesses, policymakers and AI practitioners on the ethical use of AI. It emphasizes the need for robust data governance, a "human-first" approach focusing on privacy and accountability and alignment with ethical standards. Given AI's global reach, international cooperation and standard-setting are essential to navigate diverse regulatory and cultural contexts. The paper also highlights the importance of ethics education for AI developers and practitioners. Investing in training that integrates technical skills with ethical awareness will help build a responsible AI workforce capable of addressing societal impacts and maintaining public trust. Social implications - This study underscores the urgent need for responsible AI adoption, highlighting risks such as bias, lack of transparency and privacy concerns. As AI reshapes work, decision-making and governance, its social impact grows - potentially deepening inequalities if left unchecked. The study calls for explainable, fair and inclusive AI systems guided by ethical frameworks that respect human dignity. A "human-first" approach ensures AI supports-not replaces-human agency. By fostering transparency, accountability and cultural sensitivity, organizations can build public trust, empower diverse communities and contribute to a more equitable digital future. Ethical leadership and inclusive design are essential to avoid reinforcing systemic harms.
+   Originality/value - This study presents an original approach to integrating ethical considerations into the development and deployment of artificial intelligence, by conceptualizing how transparency, accountability and inclusivity can be embedded throughout the AI ecosystem, fostering trust and responsible innovation. Through a comprehensive examination of ethical principles and requirements, we recommend a set of tools and strategies needed to promote ethical AI practices, mitigate risks and maximize societal benefit. Furthermore, this study serves as a roadmap for building AI systems that prioritize human collaboration and uphold fundamental values in the digital age.
+C1 [Hosseini Tabaghdehi, Seyedeh Asieh; Ayaz, Oezlem] Brunel Univ London, Uxbridge, England.
+C3 Brunel University
+RP Tabaghdehi, SAH (corresponding author), Brunel Univ London, Uxbridge, England.
+EM Asieh.Tabaghdehi@brunel.ac.uk; ozlem.ayaz@brunel.ac.uk
+RI Hosseini Tabaghdehi, Seydeh Asieh/AAU-3624-2020; Ayaz, Özlem/S-7788-2017
+OI Hosseini Tabaghdehi, Seydeh Asieh/0000-0002-6650-766X; Ayaz,
+   Özlem/0000-0002-2836-6317
+NR 129
+TC 22
+Z9 32
+U1 45
+U2 175
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0268-3946
+EI 1758-7778
+J9 J MANAGE PSYCHOL
+JI J. Manage. Psychol.
+PD 2025 JUN 27
+PY 2025
+DI 10.1108/JMP-03-2024-0177
+EA JUN 2025
+PG 25
+WC Psychology, Applied; Management
+WE Social Science Citation Index (SSCI)
+SC Psychology; Business & Economics
+GA 4GA9F
+UT WOS:001517154700001
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Prodan, V
+   Berch, V
+   Shved, I
+AF Prodan, Victoria
+   Berch, Veronica
+   Shved, Ivan
+TI ECONOMIC SOVEREIGNTY OF THE INDIVIDUAL AS A COMPONENT OF THE FIFTH
+   GENERATION OF HUMAN RIGHTS
+SO BALTIC JOURNAL OF ECONOMIC STUDIES
+LA English
+DT Article
+DE digitalisation; platform economy; algorithmic governance; personal data
+   protection; digital identity; data governance; financial autonomy;
+   platform employment; algorithmic discrimination; privacy; cross-border
+   data flows; digital taxation; legal regulation; digital infrastructure;
+   human-centric legal policy
+AB This article examines the concept of individual economic sovereignty in the context of the fifth generation of human rights, taking into account the changes brought about by the spread of digitalisation and algorithmic governance. It argues that past human rights frameworks, especially second-generation socioeconomic rights, do not adequately address how individuals participate in the modern economy. Digital platforms, algorithms, and data processing systems are reshaping markets, financial services, businesses, and jobs. The focus is on the transition from formal recognition of rights to their substantive enforcement. This article examines the complex legal status of individual economic sovereignty, including the management of income, assets, and labour potential, as well as the independent development and implementation of economic strategies. In addition, the economic value of intangible resources in the digital age is highlighted, especially the control of digital identity and personal data. Practicability is assessed. This category highlights the complexity of the system and reflects the shift from a state-based model of rights enforcement to one that includes private technological actors and infrastructure. This study draws its theoretical framework from human rights thinking that originated in the work of Karel Vasak and evolved in contemporary doctrinal developments, distinguishing between fourth and fifth-generation rights. Challenges associated with the platform economy include protecting labour rights, control over data as an economic resource, access to digital infrastructure, ensuring privacy as a requirement for autonomous economic behaviour, tackling algorithmic discrimination, and ensuring cross-border data processing and digital tax.The essence of economic sovereignty is carefully examined.This study shows that legal standards, technological system design, and the effectiveness of institutional protective measures are closely linked. In the case of Ukraine, the dissent argues that the protection of economic rights and freedoms is becoming more complex due to the digital economy, financial technologies, and increased integration into the European legal system. It concludes that the country's legislation needs to be amended to account for algorithmic governance. This includes improving the protection of personal data, simplifying the process of challenging automated decisions, and creating special protections for those who engage in non-standard activities. Finally, it is important to note that the concept of personal economic sovereignty has theoretical and practical advantages that redefine human rights in the high technology era. The subject of this study is the economic sovereignty of the individual as a legal and theoretical construct within the fifth-generation human rights framework, including its content, structural elements, and implementation mechanisms in the context of digitalisation, platform-based economic relations, and algorithmic governance. Methodology. In this study, we investigated the digital economy elements of individual economic sovereignty using a multifaceted legal framework combining general scientific and legal methods. Within this theoretical model, both doctrinal and legal methods were used to examine the role of individual economic sovereignty. The fifth generation of human rights thinkers belongs to this generation.
+   We were able to compare Ukrainian laws with those of other regions and countries regulating digital rights, personal data protection, algorithmic governance, and employment practices on platforms using similar legislative frameworks. The EU, the UN, the ILO, and the OSCE have responsibility for these regions and countries. We were able to assess the extent to which the Ukrainian legal system adapts to the challenges posed by the growth of the digital economy and identify relevant institutional differences. The analytical method allowed us to identify key elements of personal economic sovereignty, such as data ownership, financial independence, access to digital infrastructure, protection of labour rights in the platform economy, and algorithmic systems that ensure privacy and non-discrimination. Traditional socio-economic rights were integrated with a modern digital legal framework to create an integrated theoretical and legal model of economic sovereignty. An inductive approach was used to summarise current trends in digital platforms, algorithmic governance, and cross-border data processing, while a deductive approach was used to identify general trends in the transformation of human rights in the digital economy. The systems approach allows us to recognise that individual economic sovereignty is only one element of a complex legal and economic system in which state bodies, private digital platforms, and international regulatory mechanisms interact. In addition, a functional approach was used to examine how effectively legal norms ensure individuals' actual economic autonomy and how effectively legal protection systems influence decision-making algorithms. Thus, important decisions were made on improving legal policy, including incorporating digital elements into human rights frameworks and adapting legal regulation to modern technological needs. This article aims to develop a comprehensive theoretical and legal understanding of economic sovereignty of the individual as a fifth-generation element of human rights, defining its content, structural dimensions and distinctiveness in the context of digitalisation, platform economy and algorithmic management, in the Ukrainian legal order, to ensure effectiveness. Implementing individual economic autonomy in the digital economy. The results. Given the changing nature of economic relations in the era of digitalisation, the platform economy, and algorithmic governance, research demonstrates the importance of personal economic sovereignty as a conceptually important component. Digital infrastructure and algorithmic solutions enhance access to economic opportunities, which means that traditional socioeconomic rights cannot fully guarantee genuine individual autonomy. According to proponents, economic sovereignty entails an improved legal position and the ability to independently implement economic strategies, control resources, and manage digital identity and personal data as valuable economic assets. Its key features are described as financial independence, privacy, non-discrimination in algorithmic systems, protection of platform economy workers' rights, and access to digital infrastructure. While laws are important, economic sovereignty also depends on technological conditions, commercial platforms, and the effectiveness of legislative guarantees. Strengthening data protection, ensuring automated judicial decisions, and regulating platform labour procedures all demonstrate that Ukrainian legislation must adapt to the digital economy.
+   Clearly, concepts of personal economic sovereignty are crucial to rethinking human rights in the digital age and developing a human-centred legal order. Conclusion. As human rights evolve in the digital economy, one significant legal concept is individual economic sovereignty. Data control, algorithmic governance, and access to digital infrastructure are some of the newer topics included in this material, which expands beyond more conventional socioeconomic rights. Recognising rights formally is only half the battle; technological systems and legal protection mechanisms must also be in working order for this sovereignty to be enforced. One way to make sense of the new kinds of digital reliance and freedom restrictions is to include individual economic sovereignty in the human rights discourse of the fifth generation. Here, existing legal institutions should be adapted to contemporary technological circumstances, and new legal regulations should strive to guarantee people's true economic autonomy.
+C1 [Prodan, Victoria; Berch, Veronica; Shved, Ivan] Uzhgorod Natl Univ, Uzhgorod, Ukraine.
+C3 Ministry of Education & Science of Ukraine; State University Uzhhorod
+   National University
+RP Prodan, V (corresponding author), Uzhgorod Natl Univ, Uzhgorod, Ukraine.
+EM viktoria.prodan@uzhnu.edu.ua; veronyka.kotskulych@uzhnu.edu.ua
+RI Berch, Veronika/PKG-4935-2026; Prodan, Viktoriia/KIC-7463-2024
+NR 19
+TC 0
+Z9 0
+U1 1
+U2 1
+PU Baltija Publishing
+PI Riga
+PA Valdeku str. 62-156, Riga, Latvia, Riga, LATVIA
+SN 2256-0742
+EI 2256-0963
+J9 BALT J ECON STUD
+JI Balt. J. Econ. Stud.
+PY 2026
+VL 12
+IS 3
+BP 267
+EP 273
+DI 10.30525/2256-0742/2026-12-3-267-273
+PG 7
+WC Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA KX9YG
+UT WOS:001818268700025
+OA gold
+DA 2026-10-31
+ER
+
+PT C
+AU Janusko, T
+   Bochnia, R
+   Harnisch, M
+   Krauss, AM
+   Richter, D
+   Hempel, G
+   Tomschke, S
+   Anke, J
+   Thiele, M
+AF Janusko, Tamas
+   Bochnia, Ricardo
+   Harnisch, Moritz
+   Krauss, Anna-Magdalena
+   Richter, Daniel
+   Hempel, Gunnar
+   Tomschke, Steffen
+   Anke, Jurgen
+   Thiele, Maik
+BE Maglogiannis, I
+   Iliadis, L
+   Andreou, A
+   Papaleonidas, A
+TI Toward Safer and Trustworthy Chatbots in E-Commerce: An LLM-as-a-Judge
+   Approach for Ethical Evaluation
+SO ARTIFICIAL INTELLIGENCE APPLICATIONS AND INNOVATIONS, AIAI 2025, PT IV
+SE IFIP Advances in Information and Communication Technology
+LA English
+DT Proceedings Paper
+CT 21st International Conference on Artificial Intelligence Applications
+   and Innovations-AIAI-Annual
+CY JUN 26-29, 2025
+CL Limassol, CYPRUS
+AB The integration of chatbots and generative AI in e-commerce enhances engagement and efficiency but introduces ethical risks such as bias, toxicity, and inconsistencies. This paper presents an LLM-as-a-Judge framework to evaluate chatbot responses across five key dimensions, derived from interviews with stakeholders of one of the world's largest online retailers. Our analysis of models like GPT-4o and Prometheus shows that while larger models offer more reliable assessments, optimized prompting enables cost-effective alternatives. Strong metric correlations suggest a streamlined evaluation approach, and log probability-based scoring improves robustness. These findings provide a foundation for deploying ethical AI in e-commerce while balancing accuracy, efficiency, and trustworthiness.
+C1 [Janusko, Tamas; Bochnia, Ricardo; Harnisch, Moritz; Krauss, Anna-Magdalena; Richter, Daniel; Hempel, Gunnar; Anke, Jurgen; Thiele, Maik] Hsch Tech & Wirtschaft Dresden, Friedrich List Pl 1, D-01069 Dresden, Germany.
+   [Tomschke, Steffen] Otto Grp OneO, Freiberger Str 35, D-01067 Dresden, Germany.
+RP Thiele, M (corresponding author), Hsch Tech & Wirtschaft Dresden, Friedrich List Pl 1, D-01069 Dresden, Germany.
+EM maik.thiele@tw-dresden.de
+RI Anke, Jürgen/H-6535-2019
+NR 14
+TC 0
+Z9 0
+U1 0
+U2 2
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 1868-4238
+EI 1868-422X
+BN 978-3-031-96237-0; 978-3-031-96235-6; 978-3-031-96234-9
+J9 IFIP ADV INF COMM TE
+PY 2025
+VL 758
+BP 417
+EP 430
+DI 10.1007/978-3-031-96235-6_30
+PG 14
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications; Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BZ2OR
+UT WOS:001554251400028
+DA 2026-10-31
+ER
+
+PT J
+AU Hamamra, B
+   Soleiman, N
+AF Hamamra, Bilal
+   Soleiman, Noor
+TI Ethical artificial intelligence in higher education under Israeli
+   occupation: a contextual framework for Palestinian universities
+SO ETHICS AND EDUCATION
+LA English
+DT Article
+DE Artificial intelligence ethics; higher education; Palestinian
+   universities; Israeli occupation; algorithmic governance; educational
+   justice
+ID AI ETHICS
+AB Artificial intelligence (AI) is embedded in higher education through learning analytics, automated assessment, academic integrity systems, and generative tools. While global AI ethics frameworks emphasize fairness, transparency, accountability, privacy, and human oversight, we argue that these principles cannot be applied as if ethical risk were evenly distributed across all educational contexts. Focusing on Palestinian universities, we examine how political restriction, infrastructural fragility, and dependence on externally developed digital platforms intensify vulnerabilities related to algorithmic bias, language and epistemic inequality, data privacy, surveillance, technostress, academic freedom, and professional autonomy. We show that decontextualized ethical universalism is inadequate for higher education systems shaped by precarity and constrained institutional capacity. In response, we propose a contextual ethical AI framework grounded in human primacy, rights-based data governance, linguistic inclusion, transparency, contestability, participatory oversight, and institutional accountability. By centering Palestinian higher education, we advance a justice-oriented approach to ethical AI governance in higher education.
+C1 [Hamamra, Bilal; Soleiman, Noor] Annajah Natl Univ, Dept English, POB 7, Nablus, West Bank, Palestine.
+C3 An Najah National University
+RP Hamamra, B (corresponding author), Annajah Natl Univ, Dept English, POB 7, Nablus, West Bank, Palestine.
+EM bilalhamamra@najah.edu
+RI Hamamra, Bilal/AAH-5515-2020
+NR 30
+TC 0
+Z9 0
+U1 10
+U2 10
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 1744-9642
+EI 1744-9650
+J9 ETHICS EDUC
+JI Ethics Educ.
+PD OCT 2
+PY 2026
+VL 21
+IS 4
+SI SI
+BP 694
+EP 715
+DI 10.1080/17449642.2026.2681566
+EA MAY 2026
+PG 22
+WC Education & Educational Research
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research
+GA QA1YQ
+UT WOS:001778317000001
+DA 2026-10-31
+ER
+
+PT J
+AU Soltysova, Z
+   Nazarejova, J
+AF Soltysova, Zuzana
+   Nazarejova, Julia
+TI Transformation of the Sharing Economy in the Age of AI: Opportunities
+   and Ethical Challenges
+SO FUTURE INTERNET
+LA English
+DT Article
+DE sharing economy; artificial intelligence; sustainability; ethical
+   challenges
+AB The sharing economy has become a significant phenomenon of the modern economy in recent years, enabling more efficient use of resources through digital platforms. At the same time, the development of generative artificial intelligence (AI) has begun to reshape the functioning of these platforms. This article explores the intersection of sustainability and AI within sharing economy platforms, focusing on environmental, economic and social dimensions. The study adopts a conceptual and exploratory research design combining a literature review with a comparative case study analysis of selected sharing economy platforms, namely Airbnb and BlaBlaCar, complemented by an industrial platform example (Xometry). The analysis examines how generative AI can support sustainable consumption, operational efficiency, and user engagement while raising important ethical concerns related to data usage, trust, bias, and algorithmic governance. The findings suggest that AI integration can improve resource utilization, accessibility, and platform efficiency, but simultaneously introduces new ethical challenges related to transparency, data governance, and algorithmic decision-making. These results highlight the dual role of AI as both a driver of sustainability and a source of emerging ethical risks in digital platform ecosystems.
+C1 [Soltysova, Zuzana; Nazarejova, Julia] Tech Univ Kosice, Fac Mfg Technol, Bayerova 1, Presov 08001, Slovakia.
+C3 Technical University Kosice
+RP Soltysova, Z (corresponding author), Tech Univ Kosice, Fac Mfg Technol, Bayerova 1, Presov 08001, Slovakia.
+EM zuzana.soltysova@tuke.sk; julia.nazarejova@tuke.sk
+RI Soltysova, Zuzana/AAB-4198-2020; Nazarejová, Júlia/AGQ-3909-2022
+NR 44
+TC 0
+Z9 0
+U1 6
+U2 6
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 1999-5903
+J9 FUTURE INTERNET
+JI Future Internet
+PD MAY 19
+PY 2026
+VL 18
+IS 5
+AR 267
+DI 10.3390/fi18050267
+PG 20
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA IM4LZ
+UT WOS:001775156400001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Vitkovic, B
+   Dasic, D
+   Kostadinovic, G
+   Kostadinovic, MI
+AF Vitkovic, Biljana
+   Dasic, Dejan
+   Kostadinovic, Gruja
+   Kostadinovic, Marija Ilievska
+TI Digital Communication Platforms for Institutional Branding: A Conceptual
+   Review of Learning, Digital Literacy, and AI/Ml Integration
+SO INTERNATIONAL JOURNAL OF COGNITIVE RESEARCH IN SCIENCE ENGINEERING AND
+   EDUCATION-IJCRSEE
+LA English
+DT Review
+DE digital communication platform; institutional branding; learning;
+   digital literacy; artificial intelligence; machine learning
+ID HIGHER-EDUCATION; TECHNOLOGY
+AB This paper examines the role of digital communication platforms in institutional branding in higher education, with particular attention to learning processes, digital literacy, and the integration of artificial intelligence (AI) and machine learning (ML). Based on a structured review and theoretical synthesis of interdisciplinary literature, the study conceptualizes institutional branding as a dynamic and relational process shaped by digitally mediated interactions among multiple stakeholders.The analysis integrates three interrelated dimensions: digital communication platforms and institutional strategies, stakeholders' digital literacy as a mediating factor in engagement and trust formation, and the role of AI/ML systems in personalizing content, shaping visibility, and quantifying engagement, including their ethical implications. The paper argues that digital platforms function as infrastructural spaces for the co-creation of institutional reputation, while digital literacy enables meaningful engagement and trust. At the same time, AI/ML systems enhance communicative efficiency but introduce reputational and ethical risks. The study proposes a conceptual framework to support future empirical research and the development of responsible communication strategies in higher education.
+C1 [Vitkovic, Biljana] Univ Union Nikola Tesla, Fac Sport, Belgrade, Serbia.
+   [Dasic, Dejan] Univ Union Nikola Tesla, Belgrade Fac Sport, Informat Technol Sch, Belgrade, Serbia.
+   [Kostadinovic, Gruja; Kostadinovic, Marija Ilievska] MB Univ, Business & Law Fac, Belgrade, Serbia.
+RP Vitkovic, B (corresponding author), Univ Union Nikola Tesla, Fac Sport, Belgrade, Serbia.
+EM biljana.vitkovic@fzs.edu.rs; dejan.dasic@its.edu.rs;
+   gruja.kostadinovic@konstantinveliki.edu.rs;
+   marija.ilievska@konstantinveliki.edu.rs
+RI Dašić, Dejan/GPK-5470-2022; Ilievska, Marija/MIU-6081-2025;
+   Kostadinovic, Gruja/MGT-8139-2025; Vitkovic, Biljana/LIC-1080-2024
+NR 40
+TC 0
+Z9 1
+U1 1
+U2 1
+PU ASSOC DEVELOPMENT SCIENCE ENGINEERING & EDUCATION
+PI VRANJE
+PA PRVI MAJ 18, VRANJE, SERBIA
+SN 2334-847X
+EI 2334-8496
+J9 INT J COGNITIVE RES
+JI Int. J. Cogn. Res. Sci. Eng. Educ.
+PD MAY
+PY 2026
+VL 14
+IS 1
+BP 125
+EP 133
+DI 10.23947/2334-8496-2026-14-1-125-133
+PG 9
+WC Education & Educational Research
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research
+GA ID8TD
+UT WOS:001769348600001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Rajan, M
+   Ramteke, SP
+   Ramteke, NS
+   Valarmathi, IR
+AF Rajan, Murugadoss
+   Ramteke, Surendra P.
+   Ramteke, Nilima Surendra
+   Valarmathi, I. R.
+TI ASHA: exploring image authenticity in the era of AI
+SO SIGNAL IMAGE AND VIDEO PROCESSING
+LA English
+DT Article
+DE Artificial intelligence; AI generated images; Adaptive scalable hybrid
+   architecture; Adaptive lion hunting strategy optimization;
+   EfficientNet-B3 and deepfakes detection
+AB The rise of AI-generated images brings challenges such as misinformation, privacy violations, security risks, and reputational damage. Developing efficient models to distinguish real from AI-generated content is crucial for addressing these issues and maintaining trust in digital media. This research aims to develop an efficient model capable of identifying real and AI-generated images, leading to the development of the Adaptive Scalable Hybrid Architecture (ASHA) for distinguishing between real and AI-generated images. The ASHA model is developed by integrating the newly derived Adaptive Lion Hunting Strategy Optimization (ALHSO), inspired by the cooperative and dynamic hunting behaviors of lions, to optimize the hyperparameters of the EfficientNet-B3 model for identifying the hyperparameters of the traditional EfficientNet-B3 model. The results demonstrate the significant performance of ASHA in distinguishing real and AI-generated images compared to state-of-the-art techniques. The ASHA model achieves 98.5% accuracy in distinguishing real from AI-generated images, outperforming state-of-the-art techniques. Its dynamic adaptability, efficient hyperparameter optimization, and robust architecture make it a faster, more accurate, and cost-effective solution for detecting AI-generated content. This research has the potential to significantly impact the protection against the misuse of AI-generated imagery, ensuring authenticity and maintaining trust in digital platforms.
+C1 [Rajan, Murugadoss] VSB Coll Engn Tech Campus, Artificial Intelligence & Data Sci, Coimbatore, India.
+   [Ramteke, Surendra P.] SSBTs Coll Engn & Technol, Dept Comp Engn, Jagaon, India.
+   [Ramteke, Nilima Surendra] MIT Art Design & Technol, Dept Comp Engn, Pune, India.
+   [Valarmathi, I. R.] RYGOT Technol, Dept Artificial Intelligence & Data Sci, Chennai, India.
+C3 SSBT'S College of Engineering & Technology
+RP Rajan, M (corresponding author), VSB Coll Engn Tech Campus, Artificial Intelligence & Data Sci, Coimbatore, India.
+EM drrmdccse@gmail.com
+RI Ramteke, Nilima/PXB-0789-2026
+NR 34
+TC 0
+Z9 0
+U1 4
+U2 4
+PU SPRINGER LONDON LTD
+PI LONDON
+PA 236 GRAYS INN RD, 6TH FLOOR, LONDON WC1X 8HL, ENGLAND
+SN 1863-1703
+EI 1863-1711
+J9 SIGNAL IMAGE VIDEO P
+JI Signal Image Video Process.
+PD MAY
+PY 2026
+VL 20
+IS 6
+AR 329
+DI 10.1007/s11760-026-05396-1
+EA MAY 2026
+PG 10
+WC Engineering, Electrical & Electronic; Imaging Science & Photographic
+   Technology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Imaging Science & Photographic Technology
+GA IB1FY
+UT WOS:001767482400010
+DA 2026-10-31
+ER
+
+PT J
+AU Nie, FH
+   Xu, C
+   Huang, YJ
+   Li, J
+   Lu, J
+AF Nie, Fanghong
+   Xu, Cheng
+   Huang, Yijun
+   Li, Jing
+   Lu, Jie
+TI Reframing Person-Centered Fundamental Care in the Age of Artificial
+   Intelligence, Robotics and Posthumanization: A Theory-Informed Narrative
+   Review
+SO JOURNAL OF MULTIDISCIPLINARY HEALTHCARE
+LA English
+DT Review
+DE person-centered care; fundamental care; artificial intelligence;
+   robotics; posthumanization; relational augmentation
+AB Population aging, chronic illness, workforce shortages, and rapid adoption of artificial intelligence (AI), robotics, virtual nursing, remote monitoring, and digital platforms are reshaping fundamental care. Yet existing literature focuses mainly on technical performance, implementation, and ethical risk, with limited attention to how technology alters the relational conditions of personcentered care. This theory-informed narrative review synthesized multidisciplinary literature identified through PubMed, CINAHL, Scopus, and Web of Science, supplemented by reference-list screening and purposive inclusion of seminal works. Seventy-eight empirical, review, conceptual, ethical, policy, and methodological sources informed the synthesis. The review reconceptualizes personcentered fundamental care through posthumanization in nursing-a socio-technical condition in which care practices, judgment, and relationships are increasingly co-produced by human and technological actors-and proposes relational augmentation as an evaluative framework. The synthesis indicates that task substitution is inadequate because it privileges efficiency, standardization, and replacement over interpretation, dignity, and relationship. Relational augmentation instead asks whether technologies strengthen relationship support, integrated recognition of need, and a supportive care context. Across monitoring and prediction, documentation and workflow, communication and education, social robotics, and virtual nursing, the framework identifies both functional benefits and relational risks. It provides a practical basis for evaluating whether technological innovation preserves trust, dignity, equity, contextual understanding, and professional judgment in person-centered fundamental care.
+C1 [Nie, Fanghong; Xu, Cheng; Huang, Yijun; Li, Jing; Lu, Jie] Shanghai Jiao Tong Univ, Shanghai Peoples Hosp 6, Dept Anesthesiol, Sch Med, Shanghai, Peoples R China.
+C3 Shanghai Jiao Tong University
+RP Li, J; Lu, J (corresponding author), Shanghai Jiao Tong Univ, Shanghai Peoples Hosp 6, Dept Anesthesiol, Sch Med, Shanghai, Peoples R China.
+EM kaixinmama777@163.com; alex1814@126.com
+NR 78
+TC 1
+Z9 1
+U1 4
+U2 4
+PU DOVE MEDICAL PRESS LTD
+PI ALBANY
+PA PO BOX 300-008, ALBANY, AUCKLAND 0752, NEW ZEALAND
+SN 1178-2390
+J9 J MULTIDISCIP HEALTH
+JI J. Multidiscip. Healthc.
+PY 2026
+VL 19
+AR 625965
+DI 10.2147/JMDH.S625965
+PG 13
+WC Health Care Sciences & Services
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Health Care Sciences & Services
+GA MT0DV
+UT WOS:001850166800001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Soltani, A
+   Bafarasat, AZ
+   Bibri, SE
+   Ramezani, L
+   RoohaniQadikolaei, M
+AF Soltani, Ali
+   Bafarasat, Abbas Ziafati
+   Bibri, Simon Elias
+   Ramezani, Laleh
+   RoohaniQadikolaei, Mohsen
+TI Between algorithm and agora: Ethical challenges in AI-assisted city
+   planning - A systematic review and conceptual framework
+SO PROGRESS IN PLANNING
+LA English
+DT Article
+DE Artificial intelligence; Urban planning; Algorithmic bias; Governance;
+   Digital divide; Data sovereignty; Ethics; Anglophone
+ID ARTIFICIAL-INTELLIGENCE; SMART CITIES; URBAN; PARTICIPATION;
+   TECHNOLOGIES; GOVERNANCE; KNOWLEDGE; OPPORTUNITIES; METHODOLOGY
+AB Artificial intelligence (AI) is increasingly embedded in urban planning through predictive analytics, digital platforms, and algorithmic decision-support. While these tools can enhance analytical capacity, they also introduce ethical risks that are often only addressed implicitly by existing frameworks. This study conducts a systematic literature review of 85 studies on AI-assisted planning scholarship to synthesize five interrelated ethical challenges: algorithmic redlining, digital exclusion, data sovereignty, algorithmic opacity (addressed through AI governance and algorithmic transparency), and professional ethical responsibility. The synthesis reveals that algorithmic redlining and digital exclusion are the most extensively theorised challenges in the existing literature, whereas data sovereignty and professional ethical responsibility remain comparatively underdeveloped; indicating a significant gap between the governance demands of AI-assisted planning and the profession-specific frameworks available to address them. The synthesis shows that these risks are mutually reinforcing, as participation inequalities and biased training data interact to produce unfair outcomes, while opaque vendor systems can weaken accountability and public trust. Building on these findings, the paper proposes a profession-facing ethical framework grounded in the shared professional conduct principles of planning bodies across Australia, the United Kingdom, the United States, and Canada. It argues that planners must act as ethically informed stewards of algorithmic governance by strengthening algorithmic literacy, documenting data provenance, demanding explainability, and maintaining inclusive engagement pathways. The framework is designed to be transferable across comparable Western planning systems. The findings have important implications for urban planners and planning professionals, as well as for researchers, by highlighting the need to strengthen ethical competencies, develop context-specific governance approaches, and further advance interdisciplinary research on AI-assisted urban planning.
+C1 [Soltani, Ali] Univ New England, Sch Humanities Arts & Social Sci, Sydney, Nsw 2150, Australia.
+   [Soltani, Ali] Univ New South Wales, City Futures Res Ctr, Sydney, Nsw 2052, Australia.
+   [Bafarasat, Abbas Ziafati; Ramezani, Laleh] Oxford Brookes Univ, Sch Built Environm, Headington Campus, Oxford, England.
+   [Bibri, Simon Elias] Swiss Fed Inst Technol Lausanne, Inst Comp & Commun Sci IINFCOM, Sch Architecture Civil & Environm Engn ENAC, EPFL,Media & Design Lab LDM, Route Canontale, CH-1015 Lausanne, Switzerland.
+C3 University of New England; University of New South Wales Sydney; Oxford
+   Brookes University; Swiss Federal Institutes of Technology Domain; Ecole
+   Polytechnique Federale de Lausanne
+RP Bafarasat, AZ (corresponding author), Oxford Brookes Univ, Sch Built Environm, Headington Campus, Oxford, England.
+EM asoltani@une.edu.au; aziafati-bafarasat@brookes.ac.uk;
+   simon.bibri@epfl.ch; l.ramezani@brookes.ac.uk; mroohani@phd.guilan.ac.ir
+RI RouhaniGhadikolaei, Mohsen/CAE-9622-2022; soltani, ali/P-2651-2018
+OI Ramezani, Laleh/0009-0005-4546-7055
+NR 257
+TC 0
+Z9 0
+U1 0
+U2 0
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0305-9006
+EI 1873-4510
+J9 PROG PLANN
+JI Prog. Plan.
+PD JUN
+PY 2026
+VL 203
+IS 2
+AR 101043
+DI 10.1016/j.progress.2026.101043
+EA SEP 2026
+PG 39
+WC Environmental Studies; Regional & Urban Planning
+WE Social Science Citation Index (SSCI)
+SC Environmental Sciences & Ecology; Public Administration
+GA OZ7PE
+UT WOS:001890055000001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Tytska, Y
+   Anisimov, V
+   Matvieiev, O
+AF Tytska, Yana
+   Anisimov, Vitalii
+   Matvieiev, Oleksii
+TI ECONOMIC SYSTEMS IN THE CONTEXT OF DIGITALISATION AND AI: THEORETICAL
+   AND LEGAL MODELLING
+SO BALTIC JOURNAL OF ECONOMIC STUDIES
+LA English
+DT Article
+DE artificial intelligence; digital economy; data economy; platform
+   markets; algorithmic governance; labour market transformation; legal
+   regulation; EU law; Ukrainian law
+AB The present article examines four interrelated elements of the economy: namely, markets, labour, production, and distribution. These elements thus function as principles and laws. This approach is predicated on the premise that laws exert their influence on the economy from within rather than as extrinsic forces. The permitting of data and algorithms, the financial implications of compliance, the risk of legal action, and the equitable distribution of the benefits of digital transformation are all challenging within regulatory frameworks. It is therefore incumbent upon regulatory bodies to ensure that all individuals have access to data, support platform markets, and that artificial intelligence redistributes wealth among the owners of capital, data and labour. An additional chapter is devoted to an examination of the legal systems of Ukraine and the EU. The European Union has established standards for the digital economy and has fully embraced artificial intelligence. The scope of these regulations encompasses platform usage, digital goods liability, data protection (GDPR), and artificial intelligence (AI). However, the majority of the laws adopted in Ukraine are based on extant structures and systems. The cultural and procedural differences between Europe and Ukraine are of particular relevance to business and legal matters. These factors pertain to regulatory stability, the cost of innovation, data accessibility, the balance of market power, and guarantees for consumers and employees. It is recommended that the development of comprehensive rules for the digital economy be pursued, with these rules being adapted to suit the requirements of national institutions and with inspiration being drawn from European models. Moreover, the analysis indicates that the proliferation of digital technologies necessitates a recalibration of the equilibrium between legal certainty and technological innovation. In the absence of explicit legislation pertaining to the utilisation of digital data and artificial intelligence, the economic potential of these technologies may remain unexplored, whilst concomitantly resulting in increased market concentration, inequality, and the risk of personal information being misused. It is imperative that future research endeavours concentrate on conducting empirical assessments of the economic ramifications of artificial intelligence. This is particularly salient in the context of enhancing productivity, restructuring the labour market, and ensuring equitable income distribution. The subject of the present study is the transformation of modern economic systems as a result of digitalisation and the introduction of artificial intelligence, as well as the legal mechanisms that regulate these processes. Methodology. The study was conducted using standard scientific methods. A comparative approach was employed to analyse and synthesise various theoretical perspectives on the study of digitalisation and artificial intelligence within economic systems. In the context of technological transformation, this analysis identified key structural elements of the digital economy, including the market, labour relations, productivity dynamics and income distribution. Through this process of synthesis, a theoretical and legal model of the economic system was developed, combining economic mechanisms with the regulatory parameters that govern the use of digital platforms, algorithms, and data. Using inductive and deductive methods, the main patterns of interaction between legal regulation and technological development were identified.
+   General decisions were also made about how legal frameworks govern the digital economy. Furthermore, a comparative approach was employed to analyse regulatory strategies for the digital economy and artificial intelligence governance in the EU and Ukraine. This allowed the study to highlight significant institutional differences between these legal systems and evaluate their potential influence on economic growth and innovation. This article aims to examine the impact of digitalisation and artificial intelligence on changes to the economic system, and to develop a theoretical and legal model that explains the interaction between technological development, economic processes, and regulatory frameworks. The study seeks to understand the influence of laws governing the use of data, algorithms, digital platforms and artificial intelligence on labour relations, productivity dynamics, income distribution and market functioning. It also examines regulatory approaches to the digital economy and artificial intelligence in the European Union and Ukraine, identifying institutional differences and assessing their impact on innovation and economic development. The results of the study show that the rise of digital technologies and artificial intelligence will dramatically improve the way existing economic systems function. Digitalisation is making data and algorithmic systems increasingly important economic resources, thereby changing the way markets operate, how labour is organised, how productivity is measured and how income is distributed. Conclusion. A study of the transformation of economic systems in the context of digitalisation and artificial intelligence has revealed that technological innovations, monetary policy and legislative measures are having an increasingly significant impact on the performance of modern economies. The proposed theoretical and legal model considers law to be an integral part of the economic system that influences income distribution, labour relations, market structure and productivity dynamics. This distinguishes it from traditional approaches. It can explain how data, artificial intelligence, digital platforms and competition laws shape the institutional conditions for developing the digital economy. A comparison of the Ukrainian and EU legal and regulatory frameworks revealed significant differences in their respective regulatory and institutional development patterns. The European Union has already established a comprehensive legal and regulatory framework for the digital economy and artificial intelligence. This includes special legislation governing data management, the platform economy, labour conditions and product liability in the digital environment. The existing Ukrainian legislation on personal data protection, electronic communications, competition policy, cybersecurity and digital sector incentives essentially forms the legal basis for the developing digital economy. However, there are some institutional gaps in the governance of digital technologies due to the absence of a unified regulatory system designed specifically for artificial intelligence. This study's practical significance lies in broadening the theoretical basis of the digital economy and artificial intelligence from economic and legal standpoints.
+   The results of this comparative analysis and the proposed conceptual model could inform the development of more effective regulatory policies to ensure balanced interaction between technological innovation, economic growth and the protection of socioeconomic rights in the context of rapid digital transformation.
+C1 [Tytska, Yana; Anisimov, Vitalii; Matvieiev, Oleksii] Int Humanitarian Univ, Odesa, Ukraine.
+C3 Ministry of Education & Science of Ukraine; International Humanitarian
+   University
+RP Tytska, Y (corresponding author), Int Humanitarian Univ, Odesa, Ukraine.
+EM yana1maslova@gmail.com; remid.evg@gmail.com; avmatveev87@gmail.com
+RI Tytska, Yana/KVY-4158-2024
+NR 20
+TC 1
+Z9 1
+U1 3
+U2 3
+PU Baltija Publishing
+PI Riga
+PA Valdeku str. 62-156, Riga, Latvia, Riga, LATVIA
+SN 2256-0742
+EI 2256-0963
+J9 BALT J ECON STUD
+JI Balt. J. Econ. Stud.
+PY 2026
+VL 12
+IS 2
+BP 210
+EP 217
+DI 10.30525/2256-0742/2026-12-2-210-217
+PG 8
+WC Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA HR3TI
+UT WOS:001760871000006
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Avanesyan, N
+   Erfan, V
+   Rudenko, O
+   Mylnichenko, S
+   Dovha, A
+   Petrynskyi, D
+AF Avanesyan, Narine
+   Erfan, Vitalii
+   Rudenko, Oksana
+   Mylnichenko, Serhii
+   Dovha, Anna
+   Petrynskyi, Dmytro
+TI AGRICULTURAL ENTERPRISES IN THE CONDITIONS OF TRANSFORMATIONAL CHANGES:
+   INNOVATIVE STRATEGIES AND FINANCIAL SOLUTIONS FOR REGIONAL DEVELOPMENT
+SO FINANCIAL AND CREDIT ACTIVITY-PROBLEMS OF THEORY AND PRACTICE
+LA English
+DT Article
+DE innovation strategy, financial support, mechanism, public
+   administration, national image, region; state and regional programs,
+   digitalization, agricultural enterprises
+AB In conditions of rapid change, the strategic stability of agricultural enterprises and the ability to innovate are key factors in ensuring regional economic stability and food security. The purpose of the article is to study the features of the functioning of agricultural enterprises in conditions of transformation when choosing innovative strategies and financial solutions for regional development. In the article, the features of the functioning of agricultural enterprises in conditions of transformational changes are examined, in particular, the key components of the organizational support of such transformations are analyzed, which allows for a structured assessment of strategic planning, institutional support, digitalization, and innovative development of enterprises. It is established that the effective implementation of innovative activity and the implementation of digital solutions is carried out based on the public management mechanism that integrates methods, approaches, tools, and tasks for the activation of agricultural enterprises as a component of regional development. An analysis of state and regional programs to support small and medium-sized businesses aimed at stimulating the development of the agricultural sector was conducted, and their significance for the restoration of production processes, modernization of infrastructure, and increasing the financial capacity of enterprises was shown. Particular attention was paid to the digital component of agribusiness transformations: it was demonstrated that the integration of digital platforms, machine learning technologies, automation of workflows, and big data processing systems allows for increasing the efficiency of management decisions, ensuring transparency of financial accounting, optimizing logistics and production processes, and also promoting the development of innovative strategies of enterprises. Based on the conducted research, the choice of innovative strategies for agricultural enterprises was substantiated, taking into account security risks, resource capacity, and opportunities for using digital solutions, which contribute to increasing the competitiveness of businesses and the development of territorial communities.
+C1 [Avanesyan, Narine] Natl Polytech Univ Armenia, Dept Engn Econ, Yerevan, Armenia.
+   [Erfan, Vitalii] Uzhgorod Natl Univ, Econ Sci, Uzhgorod, Ukraine.
+   [Erfan, Vitalii] Uzhgorod Natl Univ, Dept Econ Entrepreneurship & Trade, Uzhgorod, Ukraine.
+   [Rudenko, Oksana; Mylnichenko, Serhii] Cherkasy State Technol Univ, Dept Management & Business Adm, Cherkassy, Ukraine.
+   [Dovha, Anna; Petrynskyi, Dmytro] Chernihiv Polytech Natl Univ, Dept Management & Adm, Chernihiv, Ukraine.
+C3 National Polytechnic University of Armenia; Ministry of Education &
+   Science of Ukraine; State University Uzhhorod National University;
+   Ministry of Education & Science of Ukraine; State University Uzhhorod
+   National University; Ministry of Education & Science of Ukraine;
+   Cherkasy State Technological University; Ministry of Education & Science
+   of Ukraine; Chernihiv Polytechnic National University
+RP Rudenko, O (corresponding author), Cherkasy State Technol Univ, Dept Management & Business Adm, Cherkassy, Ukraine.
+EM o.rudenko@chdtu.edu.ua
+RI erfan, vitalii/MCJ-8941-2025; Rudenko, Oksana/AAG-9839-2021
+NR 36
+TC 0
+Z9 0
+U1 3
+U2 3
+PU FINTECHALIANCE
+PI Kyiv
+PA Highway Kharkivska, bldg 180/21, Kyiv, UKRAINE
+SN 2306-4994
+EI 2310-8770
+J9 FINANC CREDIT ACT
+JI Financ. Credit Act.
+PY 2026
+VL 2
+IS 67
+BP 503
+EP 520
+DI 10.55643/fcaptp.2.67.2026.5201
+PG 18
+WC Business, Finance
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA HO7BA
+UT WOS:001759062400035
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Qian, JL
+   Wang, K
+   Harnpornchai, N
+AF Qian, Jianlei
+   Wang, Kun
+   Harnpornchai, Napat
+TI Smart Platform for Matching and Optimizing Barter Using Artificial
+   Intelligence and Blockchain
+SO SENSORS AND MATERIALS
+LA English
+DT Article
+DE artificial intelligence; enhanced matching recommended transaction
+   algorithm; blockchain; barter transactions
+ID ALGORITHM; SYSTEM; MODEL
+AB Monitoring transaction histories and the flow of commodities is complicated with increasing transaction risks and disputes. Although a variety of technological solutions are available in the market, they often operate in isolation, lacking effective integration. In addition, the traditional barter trade model, with its inefficiency, lack of transparency, and security risks, hinders the efficient development of trade. Therefore, a smart barter platform is required to create a system where multiple technologies, such as artificial intelligence, blockchain, near-field communication, and IoT, are integrated to enhance transaction efficiency and user experience. In this study, we developed deep learning and machine learning algorithms for the smart barter platform, which accurately identify market demand, optimize supply chains, and predict demand trends. Blockchain technology was employed to ensure the transparency, security, and traceability of transactions. The core function of the developed smart barter platform is to accurately predict and intelligently match market supply and demand while ensuring transaction transparency and temporality through blockchain technology. E-commerce platform companies confirmed the advantages of the smart barter platform in improving transaction success rates and transaction security. The companies using the developed AI and blockchain increased the successful search rate for merchandise by 15.5%. The developed innovative technological solution for smart barter transactions is a new business model for the digital economy.
+C1 [Qian, Jianlei] Chiang Mai Univ, Int Coll Digital Innovat, Chiang Mai, Thailand.
+   [Qian, Jianlei; Wang, Kun] Shandong Univ Finance & Econ, Jinan 250014, Peoples R China.
+   [Harnpornchai, Napat] Chiang Mai Univ, Fac Econ, Ctr Excellence Econometr, Chiang Mai, Thailand.
+C3 Chiang Mai University; Shandong University of Finance & Economics;
+   Chiang Mai University
+RP Harnpornchai, N (corresponding author), Chiang Mai Univ, Fac Econ, Ctr Excellence Econometr, Chiang Mai, Thailand.
+EM napateconcmu@gmail.com
+RI /ABD-5757-2020; Qian, Jianlei/IXN-7870-2023
+NR 42
+TC 1
+Z9 1
+U1 4
+U2 9
+PU MYU, SCIENTIFIC PUBLISHING DIVISION
+PI TOKYO
+PA 1-23-3-303 SENDAGI, TOKYO, 113-0022, JAPAN
+SN 0914-4935
+J9 SENSOR MATER
+JI Sens. Mater.
+PY 2025
+VL 37
+IS 10
+BP 4499
+EP 4518
+DI 10.18494/SAM5667
+PG 20
+WC Instruments & Instrumentation; Materials Science, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Instruments & Instrumentation; Materials Science
+GA 9IN7B
+UT WOS:001607187400001
+OA gold
+DA 2026-10-31
+ER
+
+PT C
+AU Liu, ZR
+   Larson, M
+AF Liu, Zhuoran
+   Larson, Martha
+GP ACM
+TI Adversarial Item Promotion: Vulnerabilities at the Core of Top-N
+   Recommenders that Use Images to Address Cold Start
+SO PROCEEDINGS OF THE WORLD WIDE WEB CONFERENCE 2021 (WWW 2021)
+LA English
+DT Proceedings Paper
+CT 30th World Wide Web Conference (WWW)
+CY APR 12-23, 2021
+CL ELECTR NETWORK
+SP Assoc Comp Machinery
+AB E-commerce platforms provide their customers with ranked lists of recommended items matching the customers' preferences. Merchants on e-commerce platforms would like their items to appear as high as possible in the top-N of these ranked lists. In this paper, we demonstrate how unscrupulous merchants can create item images that artificially promote their products, improving their rankings. Recommender systems that use images to address the cold start problem are vulnerable to this security risk. We describe a new type of attack, Adversarial Item Promotion (AIP), that strikes directly at the core of Top-N recommenders: the ranking mechanism itself. Existing work on adversarial images in recommender systems investigates the implications of conventional attacks, which target deep learning classifiers. In contrast, our AIP attacks are embedding attacks that seek to push features representations in a way that fools the ranker (not a classifier) and directly leads to item promotion. We introduce three AIP attacks insider attack, expert attack, and semantic attack, which are defined with respect to three successively more realistic attack models. Our experiments evaluate the danger of these attacks when mounted against three representative visually-aware recommender algorithms in a framework that uses images to address cold start. We also evaluate potential defenses, including adversarial training and find that common, currently-existing, techniques do not eliminate the danger of AIP attacks. In sum, we show that using images to address cold start opens recommender systems to potential threats with clear practical implications.
+C1 [Liu, Zhuoran; Larson, Martha] Radboud Univ Nijmegen, Nijmegen, Netherlands.
+C3 Radboud University Nijmegen
+RP Liu, ZR (corresponding author), Radboud Univ Nijmegen, Nijmegen, Netherlands.
+EM z.liu@cs.ru.nl; m.larson@cs.ru.nl
+RI Liu, Zhuoran/PII-1949-2026; Larson, Martha/E-9983-2014
+FU SURF Cooperative
+FX Part of this work was carried out on the Dutch national e-infrastructure
+   with the support of SURF Cooperative.
+NR 48
+TC 19
+Z9 20
+U1 0
+U2 3
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 978-1-4503-8312-7
+PY 2021
+BP 3590
+EP 3602
+DI 10.1145/3442381.3449891
+PG 13
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Interdisciplinary Applications; Computer
+   Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BS5MC
+UT WOS:000733621803055
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mai, WZ
+   Ambashe, MS
+   Ohueri, CC
+AF Mai, Wenzhen
+   Ambashe, Mohamud Saeed
+   Ohueri, Chukwuka Christian
+TI Ethically Embedding AI in E-Commerce Defense: An Empirical
+   Gamified-Training Framework for Human-Centric Card-Not-Present Fraud
+   Detection
+SO INTERNATIONAL JOURNAL OF TECHNOETHICS
+LA English
+DT Article
+DE e-commerce; Artificial Intelligence; Human Resource Management;
+   Workforce Upskilling; Gamification
+AB Existing human resources training programs in most e-commerce companies fail to adequately prepare employees to use emerging technologies effectively against the growing sophistication of card-not-present (CNP; a type of fraud in which a stolen credit card or debit card is used for transactions conducted without the physical card) fraud. To fill the gap, this study proposes an artificial intelligence-enabled gamified training framework (AI-GTF; a system combining AI techniques with gamified learning methods to improve user engagement) to enhance the capabilities of e-commerce workforces for CNP fraud detection. A mixed-method research design is applied to achieve the research aim. Questionnaire data collected from 295 e-commerce workforces across Asia were analyzed using exploratory factor analysis. As a result, key components of AI-GTF were established to effectively detect CNP fraud in e-commerce. Afterwards, an interview was conducted with 10 e-commerce human resources personnel, ascertaining relevance, usability, and perceived usefulness of the proposed AI-GTF in terms of enhancing the capabilities of e-commerce workforces for CNP fraud detection. This study advances human resources practices that enhance the ability to detect sophisticated CNP fraud activities in timely manner, addressing critical organizational risks in e-commerce.
+C1 [Mai, Wenzhen] Guangzhou Huali Coll, Guangzhou, Peoples R China.
+   [Ambashe, Mohamud Saeed] Emirates Aviat Univ, Dubai, U Arab Emirates.
+   [Ohueri, Chukwuka Christian] Univ Sains Malaysia, George Town, Malaysia.
+C3 Guangzhou Huali College; Emirates Aviation University; Universiti Sains
+   Malaysia
+RP Mai, WZ (corresponding author), Guangzhou Huali Coll, Guangzhou, Peoples R China.
+EM maiwenzhen310@163.com
+FU The 2025 Social Science Projects of Guangzhou Huali University titled
+   "The Impact of VAT Rate Adjustment on Corporate Innovation"; The 2024
+   University-level Teaching Quality and Teaching Reform Project titled
+   "Research on the Improvement of Engineering Teaching in Private
+   Universities from the Perspective of ASIIN Professional Accreditation"
+FX This research was supported by Research Grants from 2025 Social Science
+   Projects of Guangzhou Huali University titled "The Impact of VAT Rate
+   Adjustment on Corporate Innovation" and from 2024 University-level
+   Teaching Quality and Teaching Reform Project titled "Research on the
+   Improvement of Engineering Teaching in Private Universities from the
+   Perspective of ASIIN Professional Accreditation"
+NR 45
+TC 0
+Z9 0
+U1 0
+U2 0
+PU IGI GLOBAL
+PI HERSHEY
+PA 701 E CHOCOLATE AVE, STE 200, HERSHEY, PA 17033-1240 USA
+SN 1947-3451
+EI 1947-346X
+J9 INT J TECHNOETHICS
+JI Int. J. Technoethics
+PY 2026
+VL 17
+IS 1
+AR 412671
+DI 10.4018/IJT.412671
+PG 16
+WC Ethics
+WE Emerging Sources Citation Index (ESCI)
+SC Social Sciences - Other Topics
+GA JZ0JP
+UT WOS:001801343800001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Anuswethaa, S
+   Hariharan, A
+   Puthalath, Y
+   Jothi, U
+AF Anuswethaa, S.
+   Hariharan, Akshaya
+   Puthalath, Yash
+   Jothi, Uma
+BE Tripathi, AK
+   Saha, AP
+   Shrivastava, V
+TI SCARF: Smart Contract Analysis and Risk Framework for Detecting
+   Vulnerabilities Using Advanced Deep Learning Hybrid Model
+SO PROCEEDINGS OF WORLD CONFERENCE ON ARTIFICIAL INTELLIGENCE: ADVANCES AND
+   APPLICATIONS, WCAIAA 2025, VOL 4
+SE Lecture Notes in Networks and Systems
+LA English
+DT Proceedings Paper
+CT 2025 World Conference on Artificial Intelligence: Advances and
+   Applications-WCAIAA
+CY MAY 17-18, 2025
+CL INDIA
+SP Sardar Patel University, Soft Computing Research Society
+DE Smart Contract Vulnerability Detection; E-commerce; Blockchain-based
+   Security Solutions; Smart Contract Code-based Vulnerabilities; Real-time
+   Vulnerability Detection
+AB As blockchain technology becomes more popular, smart contracts are gaining traction in fields like IoT, finance, e-commerce and healthcare. It brings security risks, with vulnerabilities that result in financial losses. Current tools rely on strict rules, which slow down the detection process as contracts grow in complexity. This research evaluates three key traditional tools which uses static analysis and symbolic execution to detect smart contract vulnerabilities. The tools performances and efficiency are evaluated and compared on various performance metrics and a detailed study is presented on it. This study introduces a hybrid deep learning model combining CNNs and transformer features to detect the vulnerabilities. The model utilizes CNN for feature extraction and Transformers for contextual awareness and achieves efficient and accurate vulnerability detection on Ethereum smart contract datasets. Multi-head attention mechanism in transformers enhances its ability to capture diverse features and relationships, which can lead to better generalization and performance. The results prove that the model performs better in efficiency through various performance metrics such as accuracy, precision, recall, runtime thereby enhancing the overall security of blockchain network. Additionally, this research emphasize the importance of smart contracts in web3 E-commerce by deploying a decentralized network. Experiments were conducted on how the smart contract is deployed and vulnerabilities are detected to have better understanding on the backend of the efficient blockchain network. A real time detection and mitigation of vulnerabilities through alert system has been observed and recorded.
+C1 [Anuswethaa, S.; Hariharan, Akshaya; Puthalath, Yash; Jothi, Uma] Amrita Vishwa Vidyapeetham, Dept Comp Sci & Engn, Amrita Sch Comp, Coimbatore, Tamil Nadu, India.
+C3 Amrita Vishwa Vidyapeetham; Amrita Vishwa Vidyapeetham Coimbatore
+RP Jothi, U (corresponding author), Amrita Vishwa Vidyapeetham, Dept Comp Sci & Engn, Amrita Sch Comp, Coimbatore, Tamil Nadu, India.
+EM cb.en.u4cse21049@cb.students.amrita.edu;
+   cb.en.u4cse21123@cb.students.amrita.edu;
+   cb.en.u4cse21270@cb.students.amrita.edu; j_uma@cb.amrita.edu
+NR 22
+TC 0
+Z9 0
+U1 0
+U2 0
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 2367-3370
+EI 2367-3389
+BN 978-3-032-13805-7; 978-3-032-13806-4
+J9 LECT NOTE NETW SYST
+PY 2026
+VL 1766
+BP 343
+EP 354
+DI 10.1007/978-3-032-13806-4_28
+PG 12
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BA9KR
+UT WOS:001818927100028
+DA 2026-10-31
+ER
+
+PT J
+AU Sungkarungsri, P
+   Kiattisin, S
+AF Sungkarungsri, Pichit
+   Kiattisin, Supaporn
+TI When Advice Isn't Trusted: Privacy, Transparency, and Accountability
+   Risks Driving AI Mistrust and Consumer Resistance in Financial Advisory
+   Services
+SO SUSTAINABILITY
+LA English
+DT Article
+DE artificial intelligence; AI financial advisory services; AI mistrust;
+   innovation resistance; social influence; negative word of mouth;
+   customer disloyalty; innovation resistance theory;
+   Stimulus-Organism-Behavior-Consequence; S-O-B-C
+ID INFORMATION-TECHNOLOGY; USER ACCEPTANCE; ROBO-ADVISERS; E-COMMERCE;
+   ADOPTION; GUIDELINES
+AB The application of AI in financial planning services has the potential to enhance universal access to financial services. However, AI still faces common consumer mistrust and resistance, hindering the long-term sustainability of AI-powered financial planning. This research aims to explain why consumers resist AI in financial planning and the mechanisms that lead to this resistance and negative customer behavior. This research developed a conceptual model by integrating the S-O-B-C framework with Innovation Resistance Theory, AI ethical risks, and social influence that influence AI mistrust and intention to resist, which lead to negative outcomes such as negative word-of-mouth and customer disloyalty in the context of digital financial planning services in Thailand. The research collected data from a sample of 420 persons and the data was analyzed using PLS-SEM. The research identified social influence and the risks associated with AI transparency and accountability as primary factors contributing to AI mistrust, whereas privacy risk serves as a more fundamental catalyst for resistance. This resistance contributes to negative word-of-mouth and leads to customer disloyalty. It emphasizes that developing sustainable AI financial advisors must go beyond technically secure design to transparent, accountable, and socially legitimate governance to maintain long-term relationships with customers in the digital financial system.
+C1 [Sungkarungsri, Pichit; Kiattisin, Supaporn] Mahidol Univ, Fac Engn, Technol Informat Syst Management Div, Nakhon Pathom 73170, Thailand.
+C3 Mahidol University
+RP Kiattisin, S (corresponding author), Mahidol Univ, Fac Engn, Technol Informat Syst Management Div, Nakhon Pathom 73170, Thailand.
+EM pichit.chin@gmail.com; supaporn.kit@mahidol.ac.th
+NR 72
+TC 1
+Z9 1
+U1 17
+U2 24
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD JAN 29
+PY 2026
+VL 18
+IS 3
+AR 1354
+DI 10.3390/su18031354
+PG 41
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA DO5BW
+UT WOS:001688302100001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Sgambaro, L
+   Chiaroni, D
+   Urbinati, A
+AF Sgambaro, Lucrezia
+   Chiaroni, Davide
+   Urbinati, Andrea
+TI The role of digital platforms to enable industrial symbiosis: unveiling
+   outcomes, drivers and barriers
+SO TECHNOLOGY IN SOCIETY
+LA English
+DT Article
+DE Circular economy; Industrial symbiosis; Digital platforms; Artificial
+   intelligence; Blockchain
+ID QUALITATIVE RESEARCH; DESIGN PROCESS
+AB This paper focuses on the intersection of digital platforms and industrial symbiosis, a collaborative circular economy paradigm that brings together actors who exchange resources in mutually beneficial relationships. While scholars have acknowledged that digital platforms are one of the main enablers of circular economy and industrial symbiosis, literature on the role of digital platforms in enabling industrial symbiosis is scarce, and the factors that affect their use remain unclear. Scholars have called for more empirical evidence on this matter, which has been mainly investigated through theoretical and quantitative approaches. In the present paper, we deploy a two-step methodology. First, we review existing literature to identify three typologies of digital platforms as industrial symbiosis enablers; namely, digital platforms per se, those enhanced by artificial intelligence, and those enhanced by blockchain. Second, we conduct an exploratory empirical analysis to characterise their use. As a result, this paper reveals the outcomes generated by the identified typologies of digital platforms, together with the barriers and drivers that need to be overcome or leveraged to promote their use. We note that environmental and economic aspects need to be considered together to promote the use of digital platforms to enable industrial symbiosis. We highlight that managerial commitment is key to support the use of digital platforms. We also provide contrasting evidence on the effectiveness of digital platforms in building trust among the actors implementing industrial symbiosis. Finally, we encourage managers to use digital platforms and consider them as relevant tools to enable industrial symbiosis and improve environmental as well as economic performance.
+C1 [Sgambaro, Lucrezia; Chiaroni, Davide] Politecn Milan, Dept Management Econ & Ind Engn, Piazza Leonardo da Vinci 32, I-20133 Milan, Italy.
+   [Urbinati, Andrea] LIUC Univ Cattaneo, Sch Ind Engn, Corso G Matteotti 22, I-21053 Castellanza, Varese, Italy.
+C3 Polytechnic University of Milan; Universita Carlo Cattaneo - Liuc
+RP Sgambaro, L (corresponding author), Politecn Milan, Dept Management Econ & Ind Engn, Piazza Leonardo da Vinci 32, I-20133 Milan, Italy.
+EM lucrezia.sgambaro@polimi.it
+RI Sgambaro, Lucrezia/KIH-7923-2024
+NR 65
+TC 0
+Z9 0
+U1 3
+U2 3
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0160-791X
+EI 1879-3274
+J9 TECHNOL SOC
+JI Technol. Soc.
+PD DEC
+PY 2026
+VL 89
+AR 103544
+DI 10.1016/j.techsoc.2026.103544
+EA SEP 2026
+PG 14
+WC Social Issues; Social Sciences, Interdisciplinary
+WE Social Science Citation Index (SSCI)
+SC Social Issues; Social Sciences - Other Topics
+GA OK6OA
+UT WOS:001879802400001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Amrollahi, A
+   Yang, JQ
+   Fazal-e-Hasan, SM
+   Badreddine, B
+AF Amrollahi, Alireza
+   Yang, Jiaqi
+   Fazal-e-Hasan, Syed Muhammad
+   Badreddine, Basma
+TI Knowledge workers' trust and reception of generative AI's advice in
+   complex tasks
+SO INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT
+LA English
+DT Article
+DE Generative AI; Algorithm appreciation; Advice-taking; Reception theory;
+   Trust; Innovativeness
+ID QUALITATIVE COMPARATIVE-ANALYSIS; PRODUCT RECOMMENDATION AGENTS;
+   ALGORITHM AVERSION; E-COMMERCE; PERSONAL INNOVATIVENESS; INITIAL TRUST;
+   PERSPECTIVE; TECHNOLOGY; SYSTEMS; APPRECIATION
+AB Building on the prior literature that suggests knowledge workers are generally averse to algorithmic advice, this study explores the differences in reception of and trust in generative AI (GAI) advice compared to human advice, particularly among various reception groups engaged in complex and professional tasks, such as software development. Studies 1 and 2 explore preferences between human and GAI advice sources and assess the impact of users' reception to GAI. The findings reveal that programmers appreciate GAI advice more than the equivalent advice from human experts. Furthermore, the reception type significantly influences advice-taking behaviour; programmers with a dominant reception of GAI exhibit greater acceptance, while those with an oppositional reception show less acceptance. In Study 3, we develop a nomological model through survey data to verify the complex relationships among technological innovativeness, various forms of trust in GAI, and advice-taking behaviour, noting variations among the different reception groups. We also conduct a complementary configurational analysis to examine how users' trust in GAI is influenced by factors outside the main domain of study, such as task complexity, perceived security risks, and past exposure to GAI. Our research challenges the widely held belief of algorithm aversion among knowledge workers and contributes to information systems literature by highlighting the impact of the critical factors such as individual reception, past exposure, and innovativeness on knowledge workers' advice-taking from GAI. Practically, it offers insights for organisations to develop humancentric GAI implementation strategies that embrace individual differences.
+C1 [Amrollahi, Alireza; Badreddine, Basma] Macquarie Univ, Macquarie Business Sch, 4 Eastern Rd, N Ryde, NSW 2109, Australia.
+   [Yang, Jiaqi] Univ New South Wales, Sch Informat Syst & Technol Management, Sydney, Australia.
+   [Fazal-e-Hasan, Syed Muhammad] Australian Catholic Univ, ACU Peter Faber Business Sch, Sydney, Australia.
+C3 Macquarie University; University of New South Wales Sydney; Australian
+   Catholic University
+RP Amrollahi, A (corresponding author), Macquarie Univ, Macquarie Business Sch, 4 Eastern Rd, N Ryde, NSW 2109, Australia.
+EM ali.amrollahi@mq.edu.au; jack.yang2@unsw.edu.au;
+   syed.fazal-e-hasan@acu.edu.au; basma.badreddine@hdr.mq.edu.au
+RI Amrollahi, Alireza/AGH-6513-2022
+NR 138
+TC 9
+Z9 10
+U1 79
+U2 130
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0268-4012
+EI 1873-4707
+J9 INT J INFORM MANAGE
+JI Int. J. Inf. Manage.
+PD JUN
+PY 2026
+VL 88
+AR 103031
+DI 10.1016/j.ijinfomgt.2026.103031
+EA JAN 2026
+PG 19
+WC Information Science & Library Science
+WE Social Science Citation Index (SSCI)
+SC Information Science & Library Science
+GA CK3TN
+UT WOS:001667859400001
+OA hybrid
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Song, Y
+   Zhang, LM
+   Zhang, RY
+   Zhan, HY
+   Dai, MY
+   Hu, XY
+   Chen, RR
+   Li, MZ
+AF Song, Yang
+   Zhang, Liman
+   Zhang, Ruoyun
+   Zhan, Haoyuan
+   Dai, Mingyuan
+   Hu, Xinyi
+   Chen, Ranran
+   Li, Manzhou
+TI MSF-Net: A Data-Driven Multimodal Transformer for Intelligent Behavior
+   Recognition and Financial Risk Reasoning in Virtual Live-Streaming
+SO ELECTRONICS
+LA English
+DT Article
+DE data-driven artificial intelligence; cross-signal alignment mechanism;
+   multimodal transformer fusion; lightweight deep learning deployment;
+   real-time risk assessment
+AB With the rapid advancement of virtual human technology and live-streaming e-commerce, virtual anchors have increasingly become key interactive entities in the digital economy. However, emerging issues such as fake reviews, abnormal tipping, and illegal transactions pose significant threats to platform financial security and user privacy. To address these challenges, a multimodal emotion-finance fusion security recognition framework (MSF-Net) is proposed, which integrates visual, audio, textual, and financial transaction signals to achieve cross-modal feature alignment and multi-signal risk modeling. The framework consists of three core modules: the multimodal alignment transformer (MAT), the fake review detection (FRD) module, and the multi-signal fusion decision module (MSFDM), enabling deep integration of semantic consistency modeling and emotion-behavior collaborative recognition. Experimental results demonstrate that MSF-Net achieves superior performance in virtual live-streaming financial security detection, reaching a precision of 0.932, a recall of 0.924, an F1-score of 0.928, an accuracy of 0.931, and an area under curve (AUC) of 0.956, while maintaining a real-time inference speed of 60.7 FPS, indicating outstanding precision and responsiveness. The ablation experiments further verify the necessity of each module, as the removal of any component leads to an F1-score decrease exceeding 4%, confirming the structural validity of the model's hierarchical fusion design. In addition, a lightweight version of MSF-Net was developed through parameter distillation and quantization pruning techniques, achieving real-time deployment on mobile devices with an average latency of only 19.4 milliseconds while maintaining an F1-score of 0.923 and an AUC of 0.947. The results indicate that MSF-Net exhibits both innovation and practicality in multimodal deep fusion and security risk recognition, offering a scalable solution for intelligent risk control in data-driven artificial intelligence applications across financial and virtual interaction domains.
+C1 [Song, Yang] Guangzhou Coll Technol & Business, Sch Management, Guangzhou 510850, Peoples R China.
+   [Song, Yang; Zhang, Liman; Zhang, Ruoyun; Zhan, Haoyuan; Dai, Mingyuan; Hu, Xinyi; Chen, Ranran; Li, Manzhou] Peking Univ, Natl Sch Dev, Beijing 100871, Peoples R China.
+   [Dai, Mingyuan] China Agr Univ, Beijing 100083, Peoples R China.
+C3 Guangzhou College of Technology & Business; Peking University; China
+   Agricultural University
+RP Li, MZ (corresponding author), Peking Univ, Natl Sch Dev, Beijing 100871, Peoples R China.
+EM limanzhou_pku@163.com
+RI dai, mingyuan/MTE-4409-2025
+FU National Natural Science Foundation of China [61202479]
+FX This research was funded by National Natural Science Foundation of China
+   grant number 61202479.
+NR 45
+TC 1
+Z9 1
+U1 1
+U2 5
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 2079-9292
+J9 ELECTRONICS-SWITZ
+JI Electronics
+PD DEC 4
+PY 2025
+VL 14
+IS 23
+AR 4769
+DI 10.3390/electronics14234769
+PG 23
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Physics, Applied
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Physics
+GA Q1864
+UT WOS:001634336500001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mirghaderi, L
+   Sziron, M
+   Hildt, E
+AF Mirghaderi, Leilasadat
+   Sziron, Monika
+   Hildt, Elisabeth
+TI Ethics and Transparency Issues in Digital Platforms: An Overview
+SO AI
+LA English
+DT Review
+DE platformization; transparency; accountability; governance; AI ethics
+AB There is an ever-increasing application of digital platforms that utilize artificial intelligence (AI) in our daily lives. In this context, the matters of transparency and accountability remain major concerns that are yet to be effectively addressed. The aim of this paper is to identify the zones of non-transparency in the context of digital platforms and provide recommendations for improving transparency issues on digital platforms. First, by surveying the literature and reflecting on the concept of platformization, choosing an AI definition that can be adopted by different stakeholders, and utilizing AI ethics, we will identify zones of non-transparency in the context of digital platforms. Second, after identifying the zones of non-transparency, we go beyond a mere summary of existing literature and provide our perspective on how to address the raised concerns. Based on our survey of the literature, we find that three major zones of non-transparency exist in digital platforms. These include a lack of transparency with regard to who contributes to platforms; lack of transparency with regard to who is working behind platforms, the contributions of those workers, and the working conditions of digital workers; and lack of transparency with regard to how algorithms are developed and governed. Considering the abundance of high-level principles in the literature that cannot be easily operationalized, this is an attempt to bridge the gap between principles and operationalization.
+C1 [Mirghaderi, Leilasadat; Sziron, Monika; Hildt, Elisabeth] IIT, Dept Humanities, Chicago, IL 60616 USA.
+C3 Illinois Institute of Technology
+RP Hildt, E (corresponding author), IIT, Dept Humanities, Chicago, IL 60616 USA.
+EM lmirghaderi@hawk.iit.edu; msziron@hawk.iit.edu; ehildt@iit.edu
+OI Mirghaderi, Leilasadat/0000-0002-7045-7271; Hildt,
+   Elisabeth/0000-0003-1314-5527
+NR 59
+TC 19
+Z9 25
+U1 1
+U2 38
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2673-2688
+J9 AI-BASEL
+JI AI
+PD DEC
+PY 2023
+VL 4
+IS 4
+BP 831
+EP 843
+DI 10.3390/ai4040042
+PG 13
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA DG2W2
+UT WOS:001130820200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Kumar, A
+   Khan, DA
+   Amin, R
+AF Kumar, Amardeep
+   Khan, Danish Ali
+   Amin, Ruhul
+TI Ensuring secure conversational commerce: Anomaly detection in chatbot
+   interactions
+SO EXPERT SYSTEMS WITH APPLICATIONS
+LA English
+DT Article
+DE Chatbot security (CS); Artificial intelligence (AI); Anomaly
+   detection(AD); Fraud detection(FD); Machine learning (ML)
+AB With the rise of conversational commerce and the use of chatbots in e-commerce transactions, ensuring secure interactions between customers and chatbots has become a critical concern. Artificial communication systems known as chatbots are gaining popularity, but not all security concerns associated with them have been fully addressed. People utilise chatbots for various activities, including shopping, banking, meal delivery, healthcare, cars, etc. Despite the benefits that conversational AI brings, it also poses additional security risks and presents serious challenges that must be addressed. As the field continues to evolve and expand, it is crucial for the conversational AI community to remain vigilant of any potential vulnerabilities in existing architectures and to proactively address them to prevent attackers from exploiting them. This research paper presents a novel approach to improving the security of chatbot interactions using anomaly detection techniques. By analysing the patterns and behaviours of chatbot interactions, We proposed an ensemble learning model called Forest Light Ensemble (FLE), using machine learning, which can detect and flag potentially malicious activities in chatbot using Ensemble learning-based chatbot security detection framework(EL-CSDF), such as phishing attempts, malware attempts, spam attempts, fraudulent transactions and defacement attempts. The ISCX-URL2016 dataset demonstrates the attacks that can quickly happen in the chatbot. After using machine learning classifiers and the Forest Light Ensemble method, we got the precision for all these attempts, in which the highest accuracy is 98%. AI and chatbots have become increasingly prevalent in various domains, including e-commerce transactions. However, with this rise comes the need for increased attention to the security concerns associated with them.
+C1 [Kumar, Amardeep; Khan, Danish Ali] Natl Inst Technol Jamshedpur, Dept Comp Sci & Engn, Jamshedpur 831014, Jharkhand, India.
+   [Amin, Ruhul] Dr Shyama Prasad Mukherjee Int Inst Informat Techn, Dept Comp Sci & Engn, Naya Raipur 493661, Chhattisgarh, India.
+C3 National Institute of Technology (NIT System); National Institute of
+   Technology Jamshedpur
+RP Amin, R (corresponding author), Dr Shyama Prasad Mukherjee Int Inst Informat Techn, Dept Comp Sci & Engn, Naya Raipur 493661, Chhattisgarh, India.
+EM amin_ruhul@live.com
+RI KHAN, DANISH ALI/AAA-2936-2019; /AAQ-3893-2020
+OI KHAN, DANISH ALI/0000-0002-6669-0900; kumar,
+   Amardeep/0009-0009-4828-8633; 
+NR 38
+TC 1
+Z9 1
+U1 5
+U2 23
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0957-4174
+EI 1873-6793
+J9 EXPERT SYST APPL
+JI Expert Syst. Appl.
+PD JAN 1
+PY 2026
+VL 295
+AR 128769
+DI 10.1016/j.eswa.2025.128769
+EA JUL 2025
+PG 11
+WC Computer Science, Artificial Intelligence; Engineering, Electrical &
+   Electronic; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Operations Research & Management Science
+GA 4WX0I
+UT WOS:001528603500001
+DA 2026-10-31
+ER
+
+PT J
+AU Kaur, J
+   Garg, U
+   Bathla, G
+AF Kaur, Jasleen
+   Garg, Urvashi
+   Bathla, Gourav
+TI Detection of cross-site scripting (XSS) attacks using machine learning
+   techniques: a review
+SO ARTIFICIAL INTELLIGENCE REVIEW
+LA English
+DT Review
+DE Web vulnerabilities; Cyber-attacks; Web-security; Machine learning; XSS
+   attack; Deep learning; Neural networks
+ID ENSEMBLE; MODEL; ALGORITHM; SECURITY
+AB With the rising demand for E-commerce, Social Networking websites, it has become essential to develop security protocols over the World Wide Web that can provide security and privacy to Internet users all over the globe. Several traditional encryption techniques and attack detection protocols can secure the data transmitted over public networks. However, hackers can effortlessly exploit them to acquire access to the users' sensitive information such as user ID, session ID, cookies, passwords, bank account details, contact numbers, private PINs, database information, etc. Researchers have continuously innovated new techniques to build a secure and robust system that cannot be easily hacked and manipulated. Still, there is much scope for novelty to provide security against contemporary techniques used by intruders. The motivation of this survey is to observe the recent developments in Cross-Site Scripting attacks and techniques used by researchers to secure confidential information. Cross-Site Scripting (XSS) has been recognized as one of the top 10 online application security risks by the Open Web Application Security Project (OWASP) for decades. Therefore, dealing with this security flaw in web applications has become essential to avoid further personal and financial damage to Internet users and business organizations. There is a need for an extensive survey of recent XSS attack detection techniques that can provide the right direction to researchers and security professionals. We present a complete overview of recent machine learning and neural network-based XSS attack detection techniques in this paper, covering deep neural networks, decision trees, web-log-based detection models, and many more. This paper also highlights the research gaps that must be addressed while designing attack detection models. Further, challenges researchers face during the development of recent techniques are also discussed. Finally, future directions are provided to reflect on new concepts that can be used in forthcoming research works to improve XSS attack detection techniques.
+C1 [Kaur, Jasleen; Garg, Urvashi] Chandigarh Univ, Ajitgarh, Punjab, India.
+   [Bathla, Gourav] Univ Petr & Energy Studies, Dehra Dun, India.
+C3 Chandigarh University; University of Petroleum & Energy Studies (UPES)
+RP Bathla, G (corresponding author), Univ Petr & Energy Studies, Dehra Dun, India.
+EM jasleenkaur2136@gmail.com; urvashi.mittal80@gmail.com;
+   gouravbathla@gmail.com
+RI Bathla, Gourav/HQZ-2734-2023; Garg, urvashi/AAV-2021-2021; Kaur,
+   Jasleen/IYS-6102-2023
+OI Bathla, Gourav/0000-0003-4198-9647; Kaur, Jasleen/0000-0002-1947-9360
+NR 121
+TC 45
+Z9 54
+U1 2
+U2 57
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 0269-2821
+EI 1573-7462
+J9 ARTIF INTELL REV
+JI Artif. Intell. Rev.
+PD NOV
+PY 2023
+VL 56
+IS 11
+BP 12725
+EP 12769
+DI 10.1007/s10462-023-10433-3
+EA MAR 2023
+PG 45
+WC Computer Science, Artificial Intelligence
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA S4WT3
+UT WOS:000983502500001
+DA 2026-10-31
+ER
+
+PT J
+AU Zeqiri, A
+   Ben Youssef, A
+   Zahar, TM
+AF Zeqiri, Adelina
+   Ben Youssef, Adel
+   Zahar, Teja Maherzi
+TI The Role of Digital Tourism Platforms in Advancing Sustainable
+   Development Goals in the Industry 4.0 Era
+SO SUSTAINABILITY
+LA English
+DT Article
+DE digital platforms; tourism; sustainability; Industry 4.0; sustainable
+   travel
+ID CAPABILITIES; INNOVATION; ECONOMY; TRAVEL; RISE
+AB The intersection of digitalization and sustainability is reshaping the tourism industry, with digital platforms playing a transformative role in optimizing travel experiences while simultaneously influencing economic inclusivity, labor dynamics, and environmental responsibility. This paper explores how Industry 4.0 technologies-such as artificial intelligence (AI), big data, blockchain, virtual reality (VR), and the Internet of Things (IoT)-are integrated into digital tourism platforms, assessing their dual impact on sustainability and market structures. The study develops a conceptual framework around five key dimensions: market power and digital dependency, AI-driven automation and workforce transformation, innovation and digital inclusion, sustainability innovations, and data security and governance. While digital platforms enhance personalization, operational efficiency, and eco-conscious travel, they also reinforce economic disparities, monopolization, and regulatory challenges, raising concerns related to SDGs such as SDG 1 (No Poverty), SDG 5 (Gender Equality), SDG 8 (Decent Work and Economic Growth), SDG 9 (Industry, Innovation and Infrastructure), SDG 10 (Reduced Inequalities), SDG 12 (Responsible Consumption, and Production), SDG 13 (Climate Action), and SDG 16 (Peace, Justice, and Strong Institutions). The study highlights the need for equitable governance frameworks to mitigate risks associated with AI-driven monopolization, algorithmic bias, and data privacy violations while ensuring digital accessibility for small and medium-sized enterprises (SMEs). The findings contribute to ongoing discussions on platform economics, digital governance, and sustainable tourism transformation, offering policy and managerial implications for fostering an inclusive and environmentally responsible tourism industry.
+C1 [Zeqiri, Adelina; Ben Youssef, Adel] Univ Cote Azur, Ctr Natl Rech Sci CNRS, Grp Rech Droit Econ Gest GREDEG, EUR ELMI 24, Ave Diables Bleus, F-06300 Nice, France.
+   [Zahar, Teja Maherzi] Univ Tunis, Tunis Higher Inst Management, Tunis 1007, Tunisia.
+C3 Universite Cote d'Azur; Centre National de la Recherche Scientifique
+   (CNRS); Universite de Tunis
+RP Zeqiri, A (corresponding author), Univ Cote Azur, Ctr Natl Rech Sci CNRS, Grp Rech Droit Econ Gest GREDEG, EUR ELMI 24, Ave Diables Bleus, F-06300 Nice, France.
+EM adelina.zeqiri@univ-cotedazur.fr; adel.ben-youssef@univ-cotedazur.fr;
+   tejamaherzi@gmail.com
+RI BEN YOUSSEF, Adel/KHT-6378-2024
+OI BEN YOUSSEF, Adel/0000-0003-1905-2663; Zeqiri,
+   Adelina/0000-0002-8255-3033
+NR 84
+TC 60
+Z9 70
+U1 44
+U2 154
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR 14
+PY 2025
+VL 17
+IS 8
+AR 3482
+DI 10.3390/su17083482
+PG 24
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 1XB5U
+UT WOS:001475700400001
+OA gold
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Suherman, A
+   Maulana, HF
+   Hasrullah, H
+AF Suherman, Ansar
+   Maulana, Harry Fajar
+   Hasrullah, Hasrullah
+TI Sustaining hyperlocal journalism with generative AI: Business model
+   innovation and ethical tensions in Indonesian digital newsrooms
+SO JOURNAL OF INFORMATION COMMUNICATION & ETHICS IN SOCIETY
+LA English
+DT Article; Early Access
+DE Hyperlocal journalism; Generative AI; Business model innovation;
+   Human-AI collaboration; Media ethics; Transparency
+AB Purpose This study aims to examine how generative AI (GenAI) reshapes revenue logics, newsroom collaboration, ethical risks and audience trust in six Indonesian hyperlocal newsrooms operating under tight financial and governance constraints.Design/methodology/approach The authors use an explanatory-sequential mixed-methods design that combines a 24-month newsroom-month financial panel analysed with staggered difference-in-differences; workflow logs and ethnographic shadowing of human-AI collaboration; a survey experiment on GenAI disclosure and procedural transparency (n = 600); and a structured ethical content audit.Findings GenAI adoption is associated with modest gains in advertising and membership income and substantial reductions in routine production time, mainly through a dominant "draft-augment" pattern in which journalists revise and localise model outputs. Hyperlocal outlets use GenAI to open narrow but non-trivial diversification "side doors" such as data-as-a-service products, rather than transforming structural precarity. The audit identifies recurring representational bias, partial plagiarism and factual errors, especially in low-stakes genres, but also indicates that simple safeguards can mitigate some risks. In the audience experiment, procedural transparency that briefly explains human oversight for GenAI-assisted stories performs as well as or better than, no disclosure in sustaining trust and willingness-to-pay.Research limitations/implications The study draws on a small number of outlets in one country and relies on proxies for complex constructs; findings are context-bound rather than universal.Practical implications The study offers a concrete roadmap for small newsrooms to integrate GenAI without losing control of ethics or trust. It highlights the need to prioritise "draft-augment" workflows, second-pair-of-eyes review and simple internal dashboards that track revenue, risk and audience responses together. Donors, regulators and platform partners are encouraged to fund measurement infrastructures and capacity building, rather than only headline "AI innovation" projects.Social implications The findings show that GenAI can modestly strengthen hyperlocal information ecosystems when combined with human oversight and context-sensitive transparency. In settings marked by news deserts, information scarcity and scepticism towards national media, procedural disclosure about AI use can support, rather than erode, community trust. At the same time, uneven capacity and governance frameworks risk widening gaps between well-resourced and fragile outlets, underscoring the need for equity-focused AI policy in the Global South.Originality/value By embedding GenAI into the Digital Business Model Canvas and linking financial, workflow, ethical and audience layers, the article offers rare Global South evidence and a "revenue and risk cockpit" heuristic for capacity-sensitive GenAI governance in hyperlocal journalism.
+C1 [Suherman, Ansar; Maulana, Harry Fajar] Univ Muhammadiyah Buton, Dept Commun Sci, Baubau, Indonesia.
+   [Hasrullah, Hasrullah] Univ Hasanuddin, Dept Commun Sci, Makassar, Indonesia.
+C3 Universitas Muhammadiyah Buton; Universitas Hasanuddin
+RP Suherman, A (corresponding author), Univ Muhammadiyah Buton, Dept Commun Sci, Baubau, Indonesia.
+EM ansar.suherman@umbuton.ac.id; harryfajarmaulana@umbuton.ac.id;
+   hassullah07@gmail.com
+RI Suherman, Ansar/N-8284-2018; Maulana, Harry/N-8344-2018
+NR 67
+TC 0
+Z9 1
+U1 9
+U2 9
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1477-996X
+EI 1758-8871
+J9 J INF COMMUN ETHICS
+JI J. Inf. Commun. Ethics Soc.
+PD 2026 JUL 6
+PY 2026
+DI 10.1108/JICES-07-2025-0162
+EA JUL 2026
+PG 28
+WC Ethics
+WE Emerging Sources Citation Index (ESCI)
+SC Social Sciences - Other Topics
+GA KM0CE
+UT WOS:001810132900001
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, CL
+   Wang, YC
+   Zhang, J
+AF Zhang, Changlu
+   Wang, Yuchen
+   Zhang, Jian
+TI Risk Assessment of Live-Streaming Marketing Based on Hesitant Fuzzy
+   Multi-Attribute Group Decision-Making Method
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE live-streaming marketing risk; risk assessment; hesitant fuzzy
+   multi-attribute group decision-making method; digital marketing; AI
+   anchors
+ID ENTROPY; FRAMEWORK; SETS
+AB (1) Background: With the deep integration of e-commerce and video technology, live-streaming marketing has emerged globally and maintained rapid growth. However, most of the current research on live-streaming e-commerce marketing focuses on merchants' sales strategies and consumers' purchase intentions, and there is relatively little research related to the risks of live-streaming e-commerce marketing. Nevertheless, with the development of live-streaming e-commerce marketing and its integration with technologies such as artificial intelligence and virtual reality (VR), live-streaming e-commerce marketing still faces challenges such as unclear subject responsibility, difficulty in verifying the authenticity of marketing information, and uneven product quality. It also harbors problems such as the ethical misbehavior of AI anchors and the excessive beautification of products by VR technology. (2) Methods: This study systematically analyzes the scenarios of live-streaming marketing to elucidate the mechanisms of risk formation. Utilizing fault tree analysis (FTA) and risk checklist methods, risks are identified based on the three core elements of live-streaming marketing: "people-products-scenes". Subsequently, the Delphi method is employed to refine the initial risk indicator system, resulting in the construction of a comprehensive risk indicator system comprising three first-level indicators, six second-level indicators, and 16 third-level indicators. A hesitant fuzzy multi-attribute group decision-making method (HFMGDM) is then applied to calculate the weights of the risk indicators and comprehensively assess the live-streaming marketing risks in live broadcast rooms of three prominent celebrity anchors in China. Furthermore, a detailed analysis is conducted on the risks associated with the six secondary indicators. Based on the risk evaluation results, targeted recommendations are proposed. This study aims to enhance consumers' awareness of risk prevention when conducting live-streaming transactions and pay attention to related risks, thereby safeguarding consumer rights and fostering the healthy and sustainable development of the live-streaming marketing industry. (3) Conclusions: The results show that the top five risk indicators in terms of weight ranking are: Ethical Risk of the AI Anchor (A4), VR Technology Promotion Risk (F3), Anchor Reputation (A1), Product Quality (D1), and Logistics Distribution Service Quality (D2). The comprehensive live-streaming marketing risk of each live broadcast room is Y > L > D. Based on the analysis results, targeted recommendations are provided for anchors, MCN institutions, merchants, supply chains, and live-streaming platforms to improve consumer satisfaction and promote sustainable development of the live-streaming marketing industry.
+C1 [Zhang, Changlu; Wang, Yuchen; Zhang, Jian] Beijing Informat Sci & Technol Univ, Sch Management Sci & Engn, Beijing 100192, Peoples R China.
+   [Zhang, Changlu; Wang, Yuchen; Zhang, Jian] Beijing Key Lab Big Data Decis Making Green Dev, Beijing 100192, Peoples R China.
+C3 Beijing Information Science & Technology University
+RP Wang, YC (corresponding author), Beijing Informat Sci & Technol Univ, Sch Management Sci & Engn, Beijing 100192, Peoples R China.; Wang, YC (corresponding author), Beijing Key Lab Big Data Decis Making Green Dev, Beijing 100192, Peoples R China.
+EM 20151935@bistu.edu.cn; wangyuchen10216@163.com; zhangjian@bistu.edu.cn
+OI 张, 健/0000-0002-8824-8574
+FU Characteristics of Illegal Online Transactions and Intelligent
+   Supervision Mode; Beijing Key Lab of Big Data Decision Making for Green
+   Development;  [2023YFC3304901]
+FX This research was funded by Characteristics of Illegal Online
+   Transactions and Intelligent Supervision Mode [Grant Number: No.
+   2023YFC3304901] and Beijing Key Lab of Big Data Decision Making for
+   Green Development.
+NR 53
+TC 4
+Z9 6
+U1 12
+U2 56
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD JUN 1
+PY 2025
+VL 20
+IS 2
+AR 120
+DI 10.3390/jtaer20020120
+PG 30
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 5QX0A
+UT WOS:001542189300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pereira, MD
+   de Castro, BS
+   Cordeiro, BA
+   de Castro, BS
+   Peixoto, MGM
+   da Silva, ECM
+   Gonçalves, MC
+AF Pereira, Matheus de Sousa
+   de Castro, Beatriz Schmitt
+   Cordeiro, Brenda Alves
+   de Castro, Bruno Schmitt
+   Peixoto, Maria Gabriela Mendonca
+   da Silva, Eugenia Cornils Monteiro
+   Goncalves, Marcelo Carneiro
+TI Factors of Customer Loyalty and Retention in the Digital Environment
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE customer loyalty; bibliometric analysis; biblioshiny; digital platforms;
+   customer retention
+ID INNOVATION; MANAGEMENT; BUSINESS; NETWORK; TOOL
+AB Customer loyalty and retention are crucial for digital platforms, yet systematic studies integrating technological innovation and loyalty strategies remain scarce. This study addresses this gap by conducting a bibliometric analysis of key factors influencing customer retention in the digital environment. Our research employs a quantitative bibliometric approach using the Biblioshiny and Bibliometrix tools (RStudio 2022.02), analyzing 300 scientific articles from the Web of Science database (2021-2024). This study applies bibliometric techniques such as descriptive metrics, bibliographic coupling, co-citation, and scientific collaboration mapping to identify trends and thematic clusters. Our findings indicate that emerging technologies, including artificial intelligence and big data, significantly impact customer experience, trust, and engagement. Personalization and digital innovation emerge as fundamental drivers of customer retention, offering strategic insights for companies aiming to strengthen competitiveness in the global digital market.
+C1 [Pereira, Matheus de Sousa; de Castro, Beatriz Schmitt; Cordeiro, Brenda Alves; de Castro, Bruno Schmitt; Peixoto, Maria Gabriela Mendonca; da Silva, Eugenia Cornils Monteiro; Goncalves, Marcelo Carneiro] Univ Brasilia, Ind & Syst Engn Dept, BR-70910900 Brasilia, Brazil.
+C3 Universidade de Brasilia
+RP Gonçalves, MC (corresponding author), Univ Brasilia, Ind & Syst Engn Dept, BR-70910900 Brasilia, Brazil.
+EM matheussousa197@gmail.com; sbiacastro@gmail.com;
+   brendacordeirounb@gmail.com; brunocastro2@live.com;
+   maria.peixoto@unb.br; eugenia.silva@unb.br; marcelo.goncalves@unb.br
+RI ; Silva, Eugenia Cornils Monteiro da/JFJ-3838-2023
+OI Carneiro Gonçalves, Marcelo/0000-0002-4957-6057; Silva, Eugenia Cornils
+   Monteiro da/0000-0002-1359-3250
+FU Fundacao de Apoio a Pesquisa do Distrito Federal FAPDF; Universidade de
+   Brasilia UnB
+FX This research was funded by Fundacao de Apoio a Pesquisa do Distrito
+   Federal FAPDF and Universidade de Brasilia UnB.
+NR 66
+TC 14
+Z9 25
+U1 9
+U2 47
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD APR 12
+PY 2025
+VL 20
+IS 2
+AR 71
+DI 10.3390/jtaer20020071
+PG 21
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 4FI6O
+UT WOS:001516679500001
+OA Green Accepted, Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Vieru, D
+   Plugge, A
+AF Vieru, Dragos
+   Plugge, Albert
+BE Bui, TX
+TI Overcoming the AI opacity in ESG reporting: A Digital Platform-based
+   Knowledge Boundary-Spanning Perspective
+SO PROCEEDINGS OF THE 58TH HAWAII INTERNATIONAL CONFERENCE ON SYSTEM
+   SCIENCES
+SE Hawaii International Conference on System Sciences
+LA English
+DT Proceedings Paper
+CT 58th Hawaii International Conference on System Sciences
+CY JAN 07-10, 2025
+CL HI
+SP National Security Agency
+DE ESG; XAI; Digital Platform; Knowledge boundary-spanning mechanisms;
+   Boundary spanner; Boundary object; Boundary practice; Boundary discourse
+ID EXPLAINABLE ARTIFICIAL-INTELLIGENCE; INFORMATION-SYSTEMS
+AB Environmental, Social, and Governance (ESG) reporting has become increasingly important for organizations after the introduction of EU directives. The development of ESG platform functionality is impeded by the scattered knowledge across different stakeholders and the absence of crisp regulatory standards. Artificial intelligence-based systems, such as algorithms integrated with ESG training, can transform investment by providing precise and relevant information. Adopting an Action Design Research methodology, we use four effective knowledge boundary-spanning (EKBS) mechanisms to illuminate the practices of a team of three actors (a platform owner, a complementor, and a platform user) co-designing an explainable artificial intelligence (XAI) tool for ESG reporting in the context of a multi-boundary digital platform. Our data analysis suggests that using EKBS mechanisms is essential for ensuring explainability and trust in AI-based tools.
+C1 [Vieru, Dragos] TELUQ Univ, Quebec City, PQ, Canada.
+   [Plugge, Albert] Nyenrode Univ, Breukelen, Netherlands.
+C3 University of Quebec; Universite TELUQ
+RP Vieru, D (corresponding author), TELUQ Univ, Quebec City, PQ, Canada.
+EM dragos.vieru@teluq.ca; a.plugge@nyenrode.nl
+NR 46
+TC 0
+Z9 0
+U1 2
+U2 2
+PU HICSS
+PI Honolulu
+PA Dept IT Mgmt, Shidler College of Business, Univ Hawaii at Manoa 2404
+   Maile Way D307, Honolulu, Hawaii, UNITED STATES
+BN 978-0-9981331-8-8
+J9 Hawaii Int Con Sys S
+PY 2025
+BP 6340
+EP 6349
+PG 10
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Interdisciplinary Applications; Computer
+   Science, Software Engineering
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BY4KB
+UT WOS:001443246900742
+DA 2026-10-31
+ER
+
+PT J
+AU Taherdoost, H
+AF Taherdoost, Hamed
+TI Insights into Cybercrime Detection and Response: A Review of Time Factor
+SO INFORMATION
+LA English
+DT Article
+DE cybersecurity; digital platforms; phishing detection; machine learning;
+   threat intelligence
+ID SECURITY; ATTACKS
+AB Amidst an unprecedented period of technological progress, incorporating digital platforms into diverse domains of existence has become indispensable, fundamentally altering the operational processes of governments, businesses, and individuals. Nevertheless, the swift process of digitization has concurrently led to the emergence of cybercrime, which takes advantage of weaknesses in interconnected systems. The growing dependence of society on digital communication, commerce, and information sharing has led to the exploitation of these platforms by malicious actors for hacking, identity theft, ransomware, and phishing attacks. With the growing dependence of organizations, businesses, and individuals on digital platforms for information exchange, commerce, and communication, malicious actors have identified the susceptibilities present in these systems and have begun to exploit them. This study examines 28 research papers focusing on intrusion detection systems (IDS), and phishing detection in particular, and how quickly responses and detections in cybersecurity may be made. We investigate various approaches and quantitative measurements to comprehend the link between reaction time and detection time and emphasize the necessity of minimizing both for improved cybersecurity. The research focuses on reducing detection and reaction times, especially for phishing attempts, to improve cybersecurity. In smart grids and automobile control networks, faster attack detection is important, and machine learning can help. It also stresses the necessity to improve protocols to address increasing cyber risks while maintaining scalability, interoperability, and resilience. Although machine-learning-based techniques have the potential for detection precision and reaction speed, obstacles still need to be addressed to attain real-time capabilities and adjust to constantly changing threats. To create effective defensive mechanisms against cyberattacks, future research topics include investigating innovative methodologies, integrating real-time threat intelligence, and encouraging collaboration.
+C1 [Taherdoost, Hamed] Univ Canada West, Dept Arts Commun & Social Sci, Vancouver, BC V6B 1V9, Canada.
+   [Taherdoost, Hamed] Global Univ Syst, GUS Inst, London EC1N 2LX, England.
+RP Taherdoost, H (corresponding author), Univ Canada West, Dept Arts Commun & Social Sci, Vancouver, BC V6B 1V9, Canada.; Taherdoost, H (corresponding author), Global Univ Syst, GUS Inst, London EC1N 2LX, England.
+EM hamed.taherdoost@gmail.com
+RI Taherdoost, Hamed/A-1270-2015
+NR 66
+TC 11
+Z9 13
+U1 2
+U2 10
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2078-2489
+J9 INFORMATION
+JI Information
+PD MAY
+PY 2024
+VL 15
+IS 5
+AR 273
+DI 10.3390/info15050273
+PG 18
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA SE6A8
+UT WOS:001232809400001
+OA Green Submitted, Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Bouchareb, N
+   Balbal, H
+   Sahnoune, F
+   Khelfi, R
+AF Bouchareb, Nasser
+   Balbal, Hasnaoui
+   Sahnoune, Farouk
+   Khelfi, Rafik
+TI The mirror of desires: AI as a reflection and distortion of consumer
+   motivations in digital platforms
+SO COGNITION TECHNOLOGY & WORK
+LA English
+DT Article; Early Access
+DE AI ethics; Algorithmic mediation; Cognitive systems; Extended self
+   theory; Human-technology interaction; Motivational sovereignty
+ID ARTIFICIAL-INTELLIGENCE; ENGAGEMENT; DECISION
+AB The integration of artificial intelligence (AI) into digital platforms has transformed consumer psychology, positioning algorithms as active architects of desire and identity. This conceptual synthesis interrogates the dual role of artificial intelligence (AI) in digital platforms as both a reflector and distorter of human motivation. We propose that AI systems construct "algorithmic selves" by operationalizing fragmented behavioral data, a process we term the Algorithmic Extended Self (AES). This socio-technical process prioritizes corporate objectives over psychological coherence, leading to systemic distortions: "algorithmic alchemy" (the opaque transformation of data into motivational leverage within black-box systems) and "desire dysmorphia" (a failure in sensemaking where users struggle to distinguish authentic desires from algorithmically amplified impulses). Drawing on a synthesis of existential philosophy, consumer psychology, and cognitive systems literature, the paper critiques the quantified self-fallacy and examines the cognitive-work consequences of these mechanisms, such as volitional atrophy and identity fragmentation. Our framework bridges existential concerns with the analysis of recommendation algorithms, highlighting implications for the design of interactive systems. We argue for redefining motivational sovereignty and advocate for coherence-by-design frameworks to address algorithmic interpellation and the commodification of identity in digital capitalism. This work contributes to literature by connecting philosophical critiques of autonomy to concrete issues in human-technology interaction and cognitive work design.
+C1 [Bouchareb, Nasser; Balbal, Hasnaoui; Sahnoune, Farouk; Khelfi, Rafik] Ferhat Abbas Univ Set 1, Fac Econ & Management, Bez Campus, Setif 19137, Algeria.
+RP Bouchareb, N (corresponding author), Ferhat Abbas Univ Set 1, Fac Econ & Management, Bez Campus, Setif 19137, Algeria.
+EM nbouchareb@univ-setif.dz
+RI Bouchareb, Nasser/JEF-5102-2023; Khelfi, Rafik/PXA-7664-2026
+OI Khelfi, Rafik/0009-0004-5493-5204
+NR 127
+TC 0
+Z9 0
+U1 3
+U2 3
+PU SPRINGER LONDON LTD
+PI LONDON
+PA 236 GRAYS INN RD, 6TH FLOOR, LONDON WC1X 8HL, ENGLAND
+SN 1435-5558
+EI 1435-5566
+J9 COGN TECHNOL WORK
+JI Cogn. Technol. Work
+PD 2026 APR 24
+PY 2026
+DI 10.1007/s10111-026-00876-3
+EA APR 2026
+PG 16
+WC Engineering, Industrial; Ergonomics
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Engineering
+GA GW8IP
+UT WOS:001746936000001
+DA 2026-10-31
+ER
+
+PT J
+AU Sakharov, A
+   Shelepov, A
+AF Sakharov, A.
+   Shelepov, A.
+TI China's Digital Platforms Regulation Policy
+SO VESTNIK MEZHDUNARODNYKH ORGANIZATSII-INTERNATIONAL ORGANISATIONS
+   RESEARCH JOURNAL
+LA Russian
+DT Article
+DE People's Republic of China; digital platforms; regulation of digital
+   platforms; personal data protection
+AB With the increasing importance of digital platforms as an infrastructure for the digital modernization of industry, the People's Republic of China (PRC) is moving a comprehensive, but more flexible, model for their regulation. The distinctive features of this model include the requirement to ensure interoperability of large platforms, interoperability of social networks and mobile payments, the use of artificial intelligence (AI) by platforms, and three-way interaction between AI developers, platform operators, and inspection authorities. This article presents the results of monitoring the key decisions of the Chinese leadership in changing the regulatory model for digital platforms in recent years, as well as analyzing the PRC's policy of regulating digital platforms in three key areas - competition protection, ex ante regulation, and consumer and personal data protection.
+C1 [Sakharov, A.; Shelepov, A.] Russian Presidential Acad Natl Econ & Publ Adm RAN, Ctr Int Inst Res, Inst Appl Econ Res, 11 Prechistenskaya Naberezhnaya, Moscow 119034, Russia.
+C3 Russian Presidential Academy of National Economy & Public Administration
+RP Sakharov, A (corresponding author), Russian Presidential Acad Natl Econ & Publ Adm RAN, Ctr Int Inst Res, Inst Appl Econ Res, 11 Prechistenskaya Naberezhnaya, Moscow 119034, Russia.
+EM sakharov-ag@ranepa.ru; shelepov-av@ranepa.ru
+RI Shelepov, Andrey/V-9555-2017; /T-3620-2017
+FX Acknowledgements: the article was written on the basis of the RANEPA
+   state assignment research programme.
+NR 20
+TC 1
+Z9 3
+U1 1
+U2 8
+PU NATL RESEARCH UNIV HIGHER SCH ECONOMICS
+PI MOSCOW
+PA SHABOLOVKA, 26, MOSCOW, 119049, RUSSIA
+SN 1996-7845
+J9 VESTN MEZHDUNARODNYK
+JI Vestn. Mezhdunarodnykh Organ.
+PY 2024
+VL 19
+IS 2
+BP 145
+EP 160
+DI 10.17323/1996-7845-2024-02-08
+PG 16
+WC International Relations
+WE Emerging Sources Citation Index (ESCI)
+SC International Relations
+GA H6K7D
+UT WOS:001324513200008
+OA Bronze
+DA 2026-10-31
+ER
+
+PT C
+AU Thummadi, BV
+AF Thummadi, Babu Veeresh
+BE Dennehy, D
+   Griva, A
+   Pouloudi, N
+   Dwivedi, YK
+   Pappas, I
+   Mantymaki, M
+TI Artificial Intelligence (AI) Capabilities, Trust and Open Source
+   Software Team Performance
+SO RESPONSIBLE AI AND ANALYTICS FOR AN ETHICAL AND INCLUSIVE DIGITIZED
+   SOCIETY, I3E 2021
+SE Lecture Notes in Computer Science
+LA English
+DT Proceedings Paper
+CT 20th IFIP WG 6.11 Conference on e-Business, e-Services, and e-Society
+   (I3E)
+CY SEP 01-03, 2021
+CL Galway, IRELAND
+SP Int Federat Automat Control
+DE Open source; Artificial intelligence (AI); AI capabilities; OSS team
+   performance; Trust
+ID INNOVATION; ISSUES
+AB In recent years, Artificial Intelligence (AI) has become a key element in digital platforms for improving performance. Despite vast body of knowledge it is yet unclear on how AI can be successfully integrated into platforms and what are the key mechanisms that drive the performance in digital platforms such as open source. To investigate this phenomena a survey has been conducted to understand how AI capabilities (i.e., capabilities associated with AI resources/usage) on Open Source Software (OSS) team performance. The analysis highlights the role of trust in driving OSS team performance and suggests that designers need to pay more attention to cognition when dealing with AI technologies and opportunities.
+C1 [Thummadi, Babu Veeresh] Cork Univ, Business Sch, Sci Fdn Res Ctr Software, Lero,Univ Coll Cork, Cork, Ireland.
+C3 University College Cork
+RP Thummadi, BV (corresponding author), Cork Univ, Business Sch, Sci Fdn Res Ctr Software, Lero,Univ Coll Cork, Cork, Ireland.
+EM vthummadi@ucc.ie
+OI Thummadi, Babu Veeresh/0000-0002-9964-074X
+NR 18
+TC 1
+Z9 1
+U1 1
+U2 30
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 0302-9743
+EI 1611-3349
+BN 978-3-030-85446-1; 978-3-030-85447-8
+J9 LECT NOTES COMPUT SC
+PY 2021
+VL 12896
+BP 629
+EP 640
+DI 10.1007/978-3-030-85447-8_52
+PG 12
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Interdisciplinary Applications; Computer
+   Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BX9WU
+UT WOS:001352263900065
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Romero, MIS
+   Erazo, EJV
+   Arandes, JT
+   Gavilanes, JEA
+AF Romero, Maria Irlanda Suarez
+   Erazo, Edwin Joselito Vasquez
+   Arandes, Jaime Tinto
+   Gavilanes, Juan Edmundo alvarez
+TI DATA PROTECTION IN THE DIGITAL ENVIRONMENT AND ITS IMPLICATIONS FOR
+   USERS' PRIVACY
+SO REVISTA UNIVERSIDAD Y SOCIEDAD
+LA Spanish
+DT Article; Data Paper
+DE Artificial intelligence; Inflation; Digitization; Digitalization;
+   Privacy; Digital platform
+AB Data protection seeks to safeguard the privacy and security of personal information. The objective is to evaluate how data protection practices in the digital environment impact user privacy and its implications on trust and security in the mass consumption sector in the city of Azogues. A mixed methodology was used, combining qualitative and quantitative approaches, with surveys conducted with 81 participants. The results indicate that a high perception of security is correlated with the importance given to data protection, with 80.25% of respondents recognizing its positive influence on trust towards digital platforms. However, there is a lack of commitment to reviewing protection policies. The findings suggest that data protection education and awareness are crucial to improve user trust. Likewise, economic challenges and lack of resources are highlighted as significant barriers to the effective implementation of these practices in Ecuador.
+C1 [Romero, Maria Irlanda Suarez; Erazo, Edwin Joselito Vasquez; Arandes, Jaime Tinto; Gavilanes, Juan Edmundo alvarez] Univ Catolica Cuenca, Cuenca, Ecuador.
+C3 Universidad Catolica de Cuenca
+RP Romero, MIS (corresponding author), Univ Catolica Cuenca, Cuenca, Ecuador.
+EM maria.suarez.29@est.ucacue.edu.ec; evasqueze@ucacue.edu.ec;
+   jtinto@ucacue.edu.ec; juan.alvarezg@ucacue.edu.ec
+NR 20
+TC 0
+Z9 0
+U1 1
+U2 1
+PU UNIV CIENFUEGOS
+PI CIENFUEGOS
+PA CARRETERA RODAS KM 4, CUATRO CAMINOS, CIENFUEGOS, 00000, CUBA
+SN 2218-3620
+J9 REV UNIV SOC
+JI Rev. Univ. Soc.
+PD DEC
+PY 2024
+VL 16
+SU 2
+BP 342
+EP 352
+PG 11
+WC Social Sciences, Interdisciplinary
+WE Emerging Sources Citation Index (ESCI)
+SC Social Sciences - Other Topics
+GA Z5L9E
+UT WOS:001439330000038
+DA 2026-10-31
+ER
+
+PT S
+AU Goyanes, M
+   Rodríguez-Castro, M
+   Campos-Freire, F
+AF Goyanes, Manuel
+   Rodriguez-Castro, Marta
+   Campos-Freire, Francisco
+BE Vazquez-Herrero, J
+   Direito-Rebollal, S
+   Silva-Rodriguez, A
+   Lopez-Garcia, X
+TI Value and Intelligence of Business Models in Journalism
+SO JOURNALISTIC METAMORPHOSIS: MEDIA TRANSFORMATION IN THE DIGITAL AGE
+SE Studies in Big Data
+LA English
+DT Article; Book Chapter
+DE Business model; Added value; News companies; Digital platforms
+ID WILLINGNESS-TO-PAY; ONLINE NEWS; SOCIAL MEDIA; INNOVATION; FUTURE; NO
+AB Added value and intelligence, both in strategies as well as in operating and technical applications, are essential to reinforce trust and sustainability of business models of old and new media. This chapter addresses these two areas in the main conceptual and structural elements of business models in press, audiovisual and digital platforms, taking into account the diversity of expressions: payment systems of physical, digital and mobile contents, premium, open access, bundle, native and programmatic advertising, sponsorship, bartering, membership, crowdfunding, foundations, events, YouTubers, influencers, data, augmented reality and artificial intelligence, gamification, Internet of things and blockchain. The study of business models also addresses different forms of creativity, innovation, entrepreneurship and structure of organizations, funding systems, associations and relations with receivers.
+C1 [Goyanes, Manuel] Univ Carlos III Madrid, Dept Media & Commun, Madrid, Spain.
+   [Rodriguez-Castro, Marta] Univ Santiago de Compostela, Santiago De Compostela, Spain.
+   [Campos-Freire, Francisco] Univ Santiago de Compostela, Fac Commun Sci, Santiago De Compostela, Spain.
+C3 Universidad Carlos III de Madrid; Universidade de Santiago de
+   Compostela; Universidade de Santiago de Compostela
+RP Goyanes, M (corresponding author), Univ Carlos III Madrid, Dept Media & Commun, Madrid, Spain.
+EM mgoyanes@hum.uc3m.es; m.rodriguez.castro@usc.es; francisco.campos@usc.es
+RI Goyanes, Manuel/ABG-1225-2020; Freire, Francisco/O-6427-2019;
+   Rodríguez-Castro, Marta/GLV-1011-2022
+FU Spanish State Program R+ Doriented to the challenges of society from the
+   Ministry of Science, Innovation and Universities (MCIU)
+   [RTI2018-096065B-I00]; Agencia Estatal de Investigacion (AEI)
+   [RTI2018-096065B-I00]; European Regional Development Fund (ERDF)
+   [RTI2018-096065B-I00]
+FX The chapter belongs to the activities of the research project
+   RTI2018-096065B-I00, from the Spanish State Program R+ Doriented to the
+   challenges of society from the Ministry of Science, Innovation and
+   Universities (MCIU), Agencia Estatal de Investigacion (AEI) and the
+   European Regional Development Fund (ERDF) on New values, governance,
+   funding and public media services for the Internet society: European and
+   Spanish contrasts.
+NR 65
+TC 0
+Z9 1
+U1 1
+U2 11
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 2197-6503
+EI 2197-6511
+BN 978-3-030-36315-4; 978-3-030-36314-7
+J9 STUD BIG DATA
+PY 2020
+VL 70
+BP 171
+EP 184
+DI 10.1007/978-3-030-36315-4_13
+D2 10.1007/978-3-030-36315-4
+PG 14
+WC Business; Communication; Computer Science, Interdisciplinary
+   Applications
+WE Book Citation Index – Social Sciences & Humanities (BKCI-SSH); Book Citation Index – Science (BKCI-S)
+SC Business & Economics; Communication; Computer Science
+GA BT6MF
+UT WOS:000842515300014
+DA 2026-10-31
+ER
+
+PT J
+AU Ramírez-Salina, CA
+   Jimenez-Barbosa, WG
+   Vitery, FC
+AF Ramirez-Salina, Carlos Alberto
+   Jimenez-Barbosa, Wilson Giovanni
+   Cala Vitery, Favio
+TI From framing to emotion: evolving narratives in Ibero-American political
+   mediatization (2008-2019)
+SO FRONTIERS IN COMMUNICATION
+LA English
+DT Review
+DE political communication; media narratives; digital platforms; framing;
+   microsegmentation; democracy
+ID NEWS MEDIA; COMMUNICATION; INFORMATION
+AB This review examines the relationship between media and politics in the Ibero-American context during the decade preceding the COVID-19 pandemic (2008-2019). Its primary objective is to identify the dominant research themes and prevailing methodological approaches in order to contribute to broader theoretical reflections on the evolution of political communication in the region. Based on the PRISMA-ScR framework, a sample of 32 publications was identified and selected for analysis. The findings reveal a clear predominance of qualitative studies, particularly those grounded in framing theory and discourse analysis. These works document how the rise of digital platforms, especially Twitter and Facebook, reshaped political communication by emphasizing emotionality, personalization, and media spectacle. The review also highlights the hybrid interaction between traditional and digital media, as well as the role of media narratives in shaping public opinion and institutional trust. In contrasting these findings with developments after 2019, the review identifies the growing impact of big data, algorithmic amplification, and AI-driven microtargeting as key factors reconfiguring political discourse. These dynamics expose critical research gaps and point to the need for methodological innovation and theoretical renewal.
+C1 [Ramirez-Salina, Carlos Alberto; Jimenez-Barbosa, Wilson Giovanni; Cala Vitery, Favio] Univ Bogota Jorge Tadeo Lozano, Bogota, Colombia.
+C3 Universidad de Bogota Jorge Tadeo Lozano
+RP Ramírez-Salina, CA (corresponding author), Univ Bogota Jorge Tadeo Lozano, Bogota, Colombia.
+EM carlosal.ramirezs@utadeo.edu.co
+RI ; Jiménez-Barbosa, Wilson Giovanni/P-8098-2018
+OI Ramírez-Salina, Carlos Alberto/0000-0001-5812-8523; Jiménez-Barbosa,
+   Wilson Giovanni/0000-0002-0467-0365; Cala-Vitery,
+   Favio/0000-0001-8953-9034
+NR 66
+TC 2
+Z9 2
+U1 3
+U2 8
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1005, SWITZERLAND
+EI 2297-900X
+J9 FRONT COMMUN
+JI Front. Commun.
+PD JUL 3
+PY 2025
+VL 10
+AR 1616465
+DI 10.3389/fcomm.2025.1616465
+PG 8
+WC Communication
+WE Emerging Sources Citation Index (ESCI)
+SC Communication
+GA 4YR6Q
+UT WOS:001529823500001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Verbytska, L
+   Babii, I
+   Konivitska, T
+   Kulchytska, M
+   Khlypavka, H
+AF Verbytska, Lidiia
+   Babii, Iryna
+   Konivitska, Tetiana
+   Kulchytska, Maryna
+   Khlypavka, Halyna
+TI Rhetoric and communication in interactions with the civilian population
+   in emergency contexts: the role of specialists
+SO INTERACCION Y PERSPECTIVA
+LA English
+DT Article
+DE crisis communication; rhetorical strategies; digital platforms;
+   artificial intelligence; civil protection
+AB This study examines rhetorical and communicative strategies employed by civil protection specialists during emergency situations, focusing on the role of digital platforms and artificial intelligence in shaping public trust, behavioral responses, and information resilience. The research is based on a comparative analysis of official statistical indicators and institutional reports from Ukraine, Poland, and Lithuania for the period 2021-2024. Quantitative indicators of crisis communication effectiveness, including response time, use of digital channels, clarification rates, and disinformation incidents, were combined with qualitative content analysis of international policy documents and academic literature on crisis rhetoric, digital communication, and AI-assisted information management. The findings show that higher levels of digital integration correlate with faster response times and lower rates of clarification requests and disinformation. Nevertheless, communication effectiveness is determined primarily by message clarity, standardization, and rhetorical structure rather than by message volume. Digital platforms and artificial intelligence enhance crisis communication only when integrated with coherent rhetorical strategies and ethical governance principles, emphasizing the need for unified communicative guidelines and targeted professional training.
+C1 [Verbytska, Lidiia; Kulchytska, Maryna] Lviv State Univ Life Safety, Fac Psychol & Social Protect, Philol Scienses, Lvov, Ukraine.
+   [Verbytska, Lidiia; Babii, Iryna; Konivitska, Tetiana; Kulchytska, Maryna; Khlypavka, Halyna] Lviv State Univ Life Safety, Fac Psychol & Social Protect, Ukrainian Studies & Intercultural Commun Dept, Lvov, Ukraine.
+   [Babii, Iryna; Konivitska, Tetiana; Khlypavka, Halyna] Lviv State Univ Life Safety, Fac Psychol & Social Protect, Pedag Sci, Lvov, Ukraine.
+C3 Ministry of Education & Science of Ukraine; Lviv State University of
+   Life Safety; Ministry of Education & Science of Ukraine; Lviv State
+   University of Life Safety; Ministry of Education & Science of Ukraine;
+   Lviv State University of Life Safety
+RP Verbytska, L (corresponding author), Lviv State Univ Life Safety, Fac Psychol & Social Protect, Philol Scienses, Lvov, Ukraine.; Verbytska, L (corresponding author), Lviv State Univ Life Safety, Fac Psychol & Social Protect, Ukrainian Studies & Intercultural Commun Dept, Lvov, Ukraine.
+EM lidaverbitska2017@gmail.com; iryna280878babij@gmail.com;
+   tvitska@gmail.com; krymmaryna@gmail.com; khlypavka.halyna@gmail.com
+RI Konivitska, Tetiana/HTM-3929-2023; Babii, Iryna/ODK-1386-2025;
+   Kulchytska, Maryna/MYQ-5482-2025; Khlypavka, Halyna/OGR-0521-2025;
+   Verbytska, Lidiia/HTO-8554-2023
+OI Konivitska, Tetiana/0000-0002-2905-9191; Kulchytska,
+   Maryna/0000-0003-1344-9264; Khlypavka, Halyna/0000-0001-9707-0336;
+   Verbytska, Lidiia/0000-0003-0329-4553
+NR 30
+TC 0
+Z9 0
+U1 2
+U2 2
+PU UNIV ZULIA, FAC CIENCIAS JURIDICAS & POLITICAS
+PI MARACAIBO
+PA AV 4 BELLAVISTA CON CALLE 74, EDIF FUNDALUZ, PISOS 10 & 4, MARACAIBO,
+   4002, VENEZUELA
+SN 2244-808X
+J9 INTERACCION PERSPECT
+JI Interaccion Perspect.
+PD MAY-AUG
+PY 2026
+VL 16
+IS 2
+BP 733
+EP 749
+DI 10.5281/zenodo.19255801
+PG 17
+WC Social Work
+WE Emerging Sources Citation Index (ESCI)
+SC Social Work
+GA GG9TO
+UT WOS:001736162700026
+DA 2026-10-31
+ER
+
+EF
