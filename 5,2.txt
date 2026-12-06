@@ -1,0 +1,2812 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Zheng, QY
+   Lin, JB
+   Luo, X
+AF Zheng, Qinyao
+   Lin, Jiabao
+   Luo, Xin
+TI How Does Digital Platform Use Strengthen Organizational Resilience? The
+   Role of Business Model Innovation and Entrepreneurial Orientation
+SO IEEE TRANSACTIONS ON ENGINEERING MANAGEMENT
+LA English
+DT Article
+DE Modeling; Resilience; Body mass index; Entrepreneurship; Business;
+   Supply chains; Technological innovation; Learning (artificial
+   intelligence); Measurement; Transmission electron microscopy; Business
+   model innovation (BMI); digital platform use (DPU); entrepreneurial
+   orientation; organizational learning theory; proactive resilience;
+   reactive resilience
+ID BIG DATA ANALYTICS; TRANSFORMATION; PERFORMANCE; IMPACT; FIRMS
+AB While digital platform use is acknowledged to hold potential for boosting organizational resilience, the intrinsic mechanisms and contextual conditions shaping this relationship remain poorly understood. Drawing on organizational learning theory, this study investigates how digital platform use shapes organizational resilience, analyzing the mediating role of business model innovation (BMI) as well as the moderating effect of entrepreneurial orientation. Paired survey data from 178 agricultural firms are analyzed using partial least squares structural equation modeling and hierarchical ordinary least squares regression analysis. Results demonstrate that digital platform use significantly enhances BMI, which subsequently fosters proactive resilience and reactive resilience. BMI acts as a full mediator in the association of digital platform use with both proactive resilience and reactive resilience. While entrepreneurial orientation fails to moderate the association of BMI with reactive resilience, it significantly reinforces the association of BMI with proactive resilience, thus amplifying the mediating role of BMI in the link between digital platform use and proactive resilience. This study advances existing literature by providing theoretical elaborations and empirical validation on how digital platform use enables organizational resilience, and provides implications for enterprises to use digital platforms for the sake of developing organizational resilience.
+C1 [Zheng, Qinyao; Lin, Jiabao] South China Agr Univ, Coll Econ & Management, Guangzhou 510642, Peoples R China.
+   [Lin, Jiabao] South China Agr Univ, Rural Revitalizat Lab, Key Lab Philosophy & Social Sci Guangdong Prov, Guangzhou 510642, Peoples R China.
+   [Luo, Xin] Hong Kong Metropolitan Univ, Lee Shau Kee Sch Business & Adm, Hong Kong 999077, Peoples R China.
+C3 South China Agricultural University; South China Agricultural
+   University; Hong Kong Metropolitan University
+RP Lin, JB (corresponding author), South China Agr Univ, Rural Revitalizat Lab, Key Lab Philosophy & Social Sci Guangdong Prov, Guangzhou 510642, Peoples R China.
+EM 747745759@qq.com; linjb@scau.edu.cn; xinluo@unm.edu
+FU National Natural Science Foundation of China [72371105]; Guangzhou Basic
+   and Applied Basic Research Foundation [2025A04J7146]
+FX This work was supported in part by the National Natural Science
+   Foundation of China under Grant 72371105 and in part by the Guangzhou
+   Basic and Applied Basic Research Foundation under Grant 2025A04J7146.
+NR 85
+TC 0
+Z9 0
+U1 20
+U2 20
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 0018-9391
+EI 1558-0040
+J9 IEEE T ENG MANAGE
+JI IEEE Trans. Eng. Manage.
+PY 2026
+VL 73
+BP 4310
+EP 4325
+DI 10.1109/TEM.2026.3699417
+PG 16
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA MX3WW
+UT WOS:001853145300001
+DA 2026-10-31
+ER
+
+PT J
+AU Pisareva, OM
+   Belousova, MN
+   Stefanovsky, D
+AF Pisareva, O. M.
+   Belousova, M. N.
+   Stefanovsky, D., V
+TI Modern trends in digital transformation of Russian full-cycle
+   agricultural enterprises
+SO ROSSIISKII ZHURNAL MENEDZHMENTA-RUSSIAN MANAGEMENT JOURNAL
+LA Russian
+DT Article
+DE agriculture; artificial Intelligence; digital platform; digital
+   standards; sustainable development; environmental issues
+AB Purpose: to assess key trends and prioritize the areas for further development and implementation of digital platforms to support production and management technologies in smart agriculture. Methodology: the study used the methods of content and logical analysis of scientific publications on the topic of digital transformation of the agro-industrial complex in Russia and abroad, methods of statistical analysis of data from official reports of Rosstat and the World Food Organization. Findings: the study provides an up-to-date description of the implementation of the digital transformation process in the agriculture sector. Critical problems have been identified and the key objectives have been formulated to increase the effectiveness of the development and application of domestic digital platforms supporting production technologies and management of smart agricultural enterprises. The paper presents the concept of designing the architecture and forming the functionality of a digital platform in the precision farming paradigm. Originality and contribution: the prioritization of the areas for improving the development and implementation of digital platforms in the domestic agro-industrial complex was carried out with regard to the principle of national technological independence in the critical areas of the economy. When designing and creating digital solutions for smart agricultural production, it is recommended to account for the following aspects: the implementation of a complex of socioeconomic relations of different in scale agribusiness enterprises and specificity of the territory of their economic activity, the use of closed-cycle technologies and the specialization of an economic entity in the agro-industrial complex sub-sector when pairing its intelligent information system with a state digital platform for regulating agriculture.
+C1 [Pisareva, O. M.; Belousova, M. N.; Stefanovsky, D., V] State Univ Management, Moscow, Russia.
+C3 State University of Management
+RP Pisareva, OM (corresponding author), State Univ Management, Moscow, Russia.
+RI /J-5196-2018; Pisareva, Olga/NDR-9342-2025
+FU Ministry of Science and Higher Education of the Russian Federation
+   [075-15-2024-542]
+FX The article was carried out with the financial support of the Ministry
+   of Science and Higher Education of the Russian Federation. Agreement no.
+   075-15-2024-542.
+NR 41
+TC 1
+Z9 3
+U1 0
+U2 1
+PU ST PETERSBURG UNIV PRESS
+PI ST PETERSBURG
+PA 6TH LINE VO, 11, ST PETERSBURG, 199004, RUSSIA
+SN 1729-7427
+EI 2618-6977
+J9 ROSS ZH MENEDZH
+JI Ross. Zh. Menedzhm.
+PY 2024
+VL 22
+IS 3
+BP 541
+EP 572
+DI 10.21638/spbul8.2024.308
+PG 32
+WC Management
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA R1Q6M
+UT WOS:001389286600008
+DA 2026-10-31
+ER
+
+PT J
+AU Alaskar, TH
+AF Alaskar, Thamir Hamad
+TI From AI-CRM to Firm Resilience: The Role of AI-Driven Decision Making
+   (AIDDM) and Digital Platform Capabilities
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Article
+DE AI-customer relationship management (AI-CRM); artificial
+   intelligence-driven decision making (AIDDM); firm resilience; digital
+   platform capabilities
+ID CUSTOMER RELATIONSHIP MANAGEMENT; BIG DATA ANALYTICS;
+   ARTIFICIAL-INTELLIGENCE; DYNAMIC CAPABILITIES; INFORMATION; SYSTEMS;
+   PATH; INNOVATION; FRAMEWORK; BUSINESS
+AB The AI-customer relationship management (AI-CRM) presents opportunities to reshape how firms engage, enhance their analysis of large volumes of customer data, and develop processes that improve their resilience. To bridge this gap, the present study investigates the relationship between AI-CRM and Artificial Intelligence-Driven Decision Making (AIDDM), with digital platform capabilities as a mediating factor. Furthermore, it examines whether AIDDM contributes to transformative resilience within firms by mediating the association between AI-CRM and firm resilience. A conceptual model was developed and empirically tested using survey data collected from 262 experts working in Saudi Arabian enterprises. The Partial Least Squares Structural Equation Modeling (PLS-SEM) was used to assess the hypothesized relationships and mediation effects. The results confirmed the influence of AI-CRM on AIDDM and digital platform capabilities, which significantly enhance firm resilience. Furthermore, the analysis demonstrates that AIDDM and digital platform capabilities mediate the effects of AI-CRM on resilience. This underscores the potential of AI-CRM adoption to support adaptive capabilities within organizational systems. This research advances the theories of RBV and DCV by highlighting how AI-CRM advances capabilities that support resilience in dynamic environments. It positions AI-CRM and AIDDM as capabilities associated with organizational adaptation and innovation in dynamic environments. Additionally, it offers managers theoretically grounded guidance on aligning their AI-CRM and AIDDM to enhance overall firm resilience and support socio-economic objectives, thereby enabling firms to make meaningful contributions to digital innovation.
+C1 [Alaskar, Thamir Hamad] Imam Mohammad Ibn Saud Islamic Univ IMSIU, Coll Business, Business Adm Dept, Riyadh 11564, Saudi Arabia.
+C3 Imam Mohammad Ibn Saud Islamic University (IMSIU)
+RP Alaskar, TH (corresponding author), Imam Mohammad Ibn Saud Islamic Univ IMSIU, Coll Business, Business Adm Dept, Riyadh 11564, Saudi Arabia.
+EM talaskar@imamu.edu.sa
+FU Imam Mohammad ibn Saud Islamic University [IMSIU-DDRSP2604]
+FX This work was supported and funded by the Deanship of Scientific
+   Research at Imam Mohammad Ibn Saud Islamic University (IMSIU) (grant
+   number IMSIU-DDRSP2604).
+NR 117
+TC 0
+Z9 0
+U1 0
+U2 0
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD SEP 3
+PY 2026
+VL 21
+IS 9
+AR 301
+DI 10.3390/jtaer21090301
+PG 32
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA OZ3YK
+UT WOS:001889807900001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Masuda, Y
+   Zimmermann, A
+   Viswanathan, M
+   Bass, M
+   Nakamura, O
+   Yamamoto, S
+AF Masuda, Yoshimasa
+   Zimmermann, Alfred
+   Viswanathan, Murlikrishna
+   Bass, Matt
+   Nakamura, Osamu
+   Yamamoto, Shuichiro
+TI Adaptive Enterprise Architecture for the Digital Healthcare Industry: A
+   Digital Platform for Drug Development
+SO INFORMATION
+LA English
+DT Article
+DE digital transformation; enterprise architecture; digital platform;
+   digital healthcare; knowledge management; cloud computing; artificial
+   intelligence
+ID BIG DATA; COMMUNICATION; MODEL
+AB Enterprise architecture (EA) is useful for effectively structuring digital platforms with digital transformation in information societies. Moreover, digital platforms in the healthcare industry accelerate and increase the efficiency of drug discovery and development processes. However, there is the lack of knowledge concerning relationships between EA and digital platforms, in spite of the needs of it. In this paper, we investigated and analyzed the process of drug design and development within the healthcare industry, together with related work in using an enterprise architecture framework for the digital era named the Adaptive Integrated Digital Architecture Framework (AIDAF), specifically supporting the design of digital platforms there. Based on this analysis, we evaluate a method and propose a new reference architecture for promoting digital platforms in the healthcare industry, with future specific aspects of them making effective use of Artificial Intelligence (AI). The practical and theoretical contributions include: (1) Streamlined processes through digital platforms in organizations. (2) Informal knowledge supply and sharing among organizational members through digital platforms. (3) Efficiency and effectiveness in planning production and business for drug development. The findings indicate that EA with digital platforms using the AIDAF contribute to digital transformation with effectiveness for new drugs in the healthcare industry.
+C1 [Masuda, Yoshimasa; Bass, Matt] Carnegie Mellon Univ, Sch Comp Sci, Pittsburgh, PA 15213 USA.
+   [Masuda, Yoshimasa; Nakamura, Osamu] Keio Univ, Grad Sch Media & Governance, Yokohama, Kanagawa 1088345, Japan.
+   [Masuda, Yoshimasa] NTT Data Inst Management Consulting, Global Digital Strategy Grp, Tokyo 1020093, Japan.
+   [Zimmermann, Alfred] Reutlingen Univ, ESB Business Sch, D-72762 Reutlingen, Germany.
+   [Viswanathan, Murlikrishna] Carnegie Mellon Univ Australia, Heinz Sch Informat Syst, Adelaide, SA 5000, Australia.
+   [Yamamoto, Shuichiro] Nagoya Univ, Grad Sch Informat Sci, Nagoya, Aichi 4648601, Japan.
+C3 Carnegie Mellon University; Keio University; Reutlingen University;
+   Carnegie Mellon University; Nagoya University
+RP Masuda, Y (corresponding author), Carnegie Mellon Univ, Sch Comp Sci, Pittsburgh, PA 15213 USA.; Masuda, Y (corresponding author), Keio Univ, Grad Sch Media & Governance, Yokohama, Kanagawa 1088345, Japan.; Masuda, Y (corresponding author), NTT Data Inst Management Consulting, Global Digital Strategy Grp, Tokyo 1020093, Japan.
+EM ymasuda@andrew.cmu.edu; alfred.zimmermann@reutlingen-university.de;
+   mviswanathan@australia.cmu.edu; mbass@cmu.edu; osamu@wide.ad.jp;
+   yamamotosui@icts.nagoya-u.ac.jp
+RI Masuda, Yoshimasa/P-8828-2019
+OI Masuda, Yoshimasa/0000-0001-6186-3158
+FU Carnegie Mellon University
+FX The APC was funded by Carnegie Mellon University.
+NR 88
+TC 18
+Z9 24
+U1 0
+U2 47
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2078-2489
+J9 INFORMATION
+JI Information
+PD FEB
+PY 2021
+VL 12
+IS 2
+AR 67
+DI 10.3390/info12020067
+PG 26
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA QN6OZ
+UT WOS:000622577500001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Donnelly, J
+   John, A
+   Mirlach, J
+   Osberghaus, K
+   Rother, S
+   Schmidt, C
+   Voucko-Glockner, H
+   Wenninger, S
+AF Donnelly, Julia
+   John, Andreas
+   Mirlach, Jonas
+   Osberghaus, Kilian
+   Rother, Silvia
+   Schmidt, Christian
+   Voucko-Glockner, Hannes
+   Wenninger, Simon
+BE Herberger, D
+   Hubner, M
+TI Enabling The Smart Factory - A Digital Platform Concept For Standardized
+   Data Integration
+SO PROCEEDINGS OF THE CONFERENCE ON PRODUCTION SYSTEMS AND LOGISTICS, CPSL
+   2021
+SE Conference on Production Systems and Logistics
+LA English
+DT Proceedings Paper
+CT 2021 Conference on Production Systems and Logistics-CPSL-Annual
+CY AUG 10-11, 2021
+CL ELECTR NETWORK
+DE Smart Factory; Data Integration; Digital Transformation; Industry 4.0;
+   Digital Platform
+ID DESIGN SCIENCE
+AB The digital transformation of industrial manufacturing companies is still seen as a challenge on the path to the smart factory and efficient and transparent production. Companies have already been dealing with concepts such as Industry 4.0 and the associated tasks of digitization and process automation for years. More recently, data-driven methods of machine learning and artificial intelligence, have increased the demands on data integration in industrial applications and the need for seamless and automated communication within information systems. This facilitates the creation of entirely new business models or the adaption of new approaches such as predictive analytics (e.g. for predictive maintenance) or data mining methods (e.g. for anomaly detection) to increase productivity. A multitude of partly proprietary standards for communication between machines and systems, and interface definitions complicates the integration of systems and data. To minimize the challenges of system and data integration, we have developed a digital platform concept as a solution to standardized data integration issues. In a first step, through literature research and expert interviews, we identified current industrial trends and key relevant standards and processes. In a second step, we developed a concept for a digital platform - a Service Hub - through which the identified standards and integration processes can be marketed. The Service Hub supports companies in their digital transformation and offers providers of various integration solutions an opportunity for individualized marketing of frequently used (integration) processes.
+C1 [Donnelly, Julia] Univ Augsburg, FIM Res Ctr, Project Grp Business & Informat Syst Engn, Fraunhofer FIT, Augsburg, Germany.
+   [John, Andreas; Schmidt, Christian] Soffico GmbH, Augsburg, Germany.
+   [Mirlach, Jonas; Osberghaus, Kilian; Voucko-Glockner, Hannes] Univ Augsburg, FIM Res Ctr, Augsburg, Germany.
+   [Rother, Silvia] Univ Augsburg, Augsburg, Germany.
+   [Wenninger, Simon] Univ Appl Sci Augsburg, Project Grp Business & Informat Syst Engn, FIM Res Ctr, Fraunhofer FIT, Augsburg, Germany.
+C3 University of Augsburg; Fraunhofer Gesellschaft; Fraunhofer Germany;
+   Fraunhofer Institute Center Schloss Birlinghoven; University of
+   Augsburg; University of Augsburg; Fraunhofer Gesellschaft; Fraunhofer
+   Germany; Fraunhofer Institute Center Schloss Birlinghoven
+RP Donnelly, J (corresponding author), Univ Augsburg, FIM Res Ctr, Project Grp Business & Informat Syst Engn, Fraunhofer FIT, Augsburg, Germany.
+NR 29
+TC 0
+Z9 0
+U1 1
+U2 1
+PU Inst Production and Logistics Research GbR Herberger & Hubner
+PI Offenburg
+PA Senator-Burda-Strasse 31a, Offenburg, GERMANY
+SN 2701-6277
+J9 Con Prod Sys Logisti
+PY 2021
+BP 234
+EP 243
+DI 10.15488/11275
+PG 10
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Engineering; Operations Research & Management Science
+GA BZ1QF
+UT WOS:001544492600023
+DA 2026-10-31
+ER
+
+PT C
+AU Secundo, G
+   Spilotro, C
+   Del Vecchio, P
+AF Secundo, Giustina
+   Spilotro, Claudia
+   Del Vecchio, Pasquale
+BE Morales-Alonso, G
+   Schiuma, G
+TI AI-Driven Digital Platforms Powering Innovation Ecosystems: A Systematic
+   Literature Review for a Research Framework
+SO 19TH INTERNATIONAL FORUM ON KNOWLEDGE ASSET DYNAMICS, IFKAD 2024
+SE Proceedings IFKAD
+LA English
+DT Proceedings Paper
+CT 19th International Forum on Knowledge Assets Dynamics-IFKAD
+CY JUN 12-14, 2024
+CL Madrid, SPAIN
+DE Innovation ecosystems; startups; digital technologies; artificial
+   intelligence; digital platforms
+ID ENTREPRENEURSHIP
+AB In the age of digital transformation, the potential for collaboration is significantly enhanced by technologies that optimize decision-making processes, especially with the deployment of Artificial Intelligence (AI) technologies. This implies the value of constructing an AI-based innovation ecosystem. Thus, this study aims to explore how AI-based digital platforms and technologies are shaping innovation ecosystems, with a particular focus on startups. Employing a systematic literature review methodology, the study examines 244 relevant publications collected from the Scopus database. The findings of the study are synthesized into three main clusters: "Digital Technologies in the Innovation Ecosystem for generating Digital Entrepreneurship", "Digital Technologies in Innovation Ecosystems for addressing Circular Economy and Sustainability", and "Digital Tech and AI for Innovation Ecosystems: Implications for Business Models". Findings suggest that startups at the forefront of adopting AI, IoT, and blockchain are not just transforming their business models but are also leading the way in promoting a sustainable and interconnected digital future. The paper concludes with managerial implications, suggesting that a profound understanding and strategic implementation of digital platforms and advanced technologies within innovation ecosystems are crucial for optimizing decision-making processes in startups. It highlights the promise of these technologies in empowering startups to navigate complex ecosystems and create value that goes beyond economic gains, aligning with societal benefits and environmental sustainability.
+C1 [Secundo, Giustina; Spilotro, Claudia; Del Vecchio, Pasquale] Univ LUM Giuseppe Degennaro, Dept Engn, Str Statale 100, I-70010 Casamassima, BA, Italy.
+RP Spilotro, C (corresponding author), Univ LUM Giuseppe Degennaro, Dept Engn, Str Statale 100, I-70010 Casamassima, BA, Italy.
+RI DEL VECCHIO, PASQUALE/S-6616-2016; Spilotro, Claudia/LWI-9161-2024
+FU PNRR grants [CUP E53D23016450001]
+FX This paper provides a contribution to the research related to the
+   on-going research project "PRIN INSPIRE Digital Innovation EcoSystem
+   Development for the Circular Economy" (CUP E53D23016450001) funded by
+   PNRR grants.
+NR 36
+TC 0
+Z9 0
+U1 2
+U2 10
+PU IKAM-INST KNOWLEDGE ASSET MANAGEMENT
+PI MATERA
+PA VIA D SCHIAVONE 1, MATERA, MT 75100, ITALY
+SN 2280-787X
+BN 978-88-96687-17-8
+J9 PR IFKAD
+PY 2024
+BP 2068
+EP 2080
+PG 13
+WC Business; Computer Science, Interdisciplinary Applications; Information
+   Science & Library Science
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Business & Economics; Computer Science; Information Science & Library
+   Science
+GA BZ0FK
+UT WOS:001524978800139
+DA 2026-10-31
+ER
+
+PT J
+AU Artomova, A
+   Kazarian, O
+   Zrybnieva, I
+   Pavlova, I
+   Tsymbalenko, N
+AF Artomova, Anastasiia
+   Kazarian, Oleksandra
+   Zrybnieva, Iryna
+   Pavlova, Irina
+   Tsymbalenko, Nataliia
+TI Digital Platforms as a Catalyst for Logistics Development and Process
+   Optimization
+SO INTERNATIONAL JOURNAL OF CONTEMPORARY ECONOMICS AND ADMINISTRATIVE
+   SCIENCES
+LA English
+DT Article
+DE digital platforms; logistics processes; digital transformation; supply
+   chains; competitiveness
+AB The development of enterprise competitiveness is strongly influenced by the digitalization of business processes and the integration of advanced information technologies. The purpose of this study was to analyze digital management tools and assess their impact on the efficiency and adaptive capacity of Ukrainian enterprises during 2023-2025. The research employed analytical and economic methods, comparative analysis, systematization, generalization, synthesis, and classification and correlation approaches. The information base included data on business process digitalization, performance indicators of ERP and CRM systems, digital platforms, and analytical materials on the application of IoT, blockchain technologies, artificial intelligence, cloud solutions, and Big Data. The results demonstrate a positive relationship between business process digitalization and enterprise competitiveness. The implementation of digital platforms integrating production, financial, marketing, and logistics functions, along with automated analytics and AI-driven tools, enables faster managerial decision-making, greater operational transparency, and cost reduction. These factors contribute to enhanced business flexibility, the development of innovative staff competencies, and increased adaptive potential. Enterprises with a high level of digital transformation show higher productivity, lower operating costs, improved product and service quality, and stronger customer interaction. Case examples from Ukrainian companies, including Myronivskyi Hliboproduct, Nova Poshta, Foxtrot, Varus, and Aurora, confirm the practical effectiveness of digitalization. Overall, digital transformation is a strategic instrument for strengthening enterprise competitiveness in a dynamic global environment. .
+C1 [Artomova, Anastasiia; Tsymbalenko, Nataliia] State Univ Trade & Econ, Econ, Kiev, Ukraine.
+   [Kazarian, Oleksandra] Odesa Inst Private Joint Stock Co Interreg Acad Pe, Kyiv, Ukraine.
+   [Zrybnieva, Iryna] Yuriy Fedkovych Chernivtsi Natl Univ, Chernovtsy, Ukraine.
+   [Pavlova, Irina] Lutsk Natl Tech Univ, Lutsk, Ukraine.
+C3 State University of Trade & Economics; Ministry of Education & Science
+   of Ukraine; Yuriy Fedkovych Chernivtsi National University; Ministry of
+   Education & Science of Ukraine; Lutsk National Technical University
+RP Artomova, A (corresponding author), State Univ Trade & Econ, Econ, Kiev, Ukraine.
+EM anastasiasavenko@gmail.com; kazaranoleksandra@gmail.com;
+   i.zrybneva@chnu.edu.ua; Iruna_Pavlova@ukr.net;
+   n.tsimbalenko@knute.edu.ua
+RI Artomova, Anastasiia/NVM-4180-2025; ZRYBNIEVA, IRYNA/D-3438-2016
+OI ZRYBNIEVA, IRYNA/0000-0003-4156-4702; Kazarian,
+   Oleksandra/0000-0002-5720-5168
+NR 46
+TC 0
+Z9 0
+U1 3
+U2 3
+PU INT JOURNAL CONTEMPORARY ECONOMICS & ADMINISTRATIVE SCIENCES
+PI SHERBROOKE
+PA C/O PAUL LEONARD GALLINA, WILLIAMS SCH BUSINESS, SHERBROOKE, QC J1M 1Z7,
+   CANADA
+SN 1925-4423
+J9 INT J CONTEMP ECON A
+JI Int. J. Contemp. Econ. Adm. Sci.
+PD JAN-JUN
+PY 2026
+VL 16
+IS 1
+BP 98
+EP 118
+DI 10.5281/zenodo.20518223
+PG 21
+WC Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA KT5BS
+UT WOS:001815227200006
+DA 2026-10-31
+ER
+
+PT J
+AU Shonubi, OA
+AF Shonubi, Ololade A.
+TI The role of digital B2B platforms with industry 4.0 technological
+   ecosystems(integration of cloud computing, artificial intelligence and
+   internet of things) as a growth lever
+SO SUSTAINABLE FUTURES
+LA English
+DT Article
+DE Digital Platforms; Digital B2B Platforms; Industry 4.0 ecosystems; Cloud
+   computing; AI; IOT; Innovation adoption; Digital Marketing
+ID USER ACCEPTANCE; ADOPTION; TRANSFORMATION; PERFORMANCE; FUTURE; MODEL;
+   ORCHESTRATION; ARCHITECTURE; PERSPECTIVE; DEVELOPERS
+AB This study investigates how digital business-to-business (B2B) platforms transform manufacturing industries through Industry 4.0 ecosystems and emerging digital technologies such as AI, Cloud Computing, and IoT. Employing methodological triangulation, the research provides comprehensive insights into platform-enabled digital transformation pathways through systematic literature review, case study analysis, and secondary data examination. The research applies the Technology-Organisation-Environment (TOE) framework to develop the Growth Lever Framework for Digital B2B Platforms, using Alibaba.com as a comprehensive case study. By analysing digital transformation mechanisms, the study reveals critical insights into the orchestration of global digital platforms as technological ecosystems. Key findings highlight the complex dynamics of digital platform evolution; Technological integration success is contingent upon platform governance structures, with users prioritising efficient supplier communication and comparison systems. Resource optimisation emerges as a critical mechanism, enabling manufacturers to strategically allocate digital transformation investments while maintaining operational capabilities. Significant regional variations emerge between emerging markets (Pakistan, Brazil, India) and developed markets (UK, Canada), revealing the profound impact of regulatory environments on platform success. The Growth Lever Framework and Digital Platform Ecosystem Technological Readiness Model (DPETRM) created within this study contribute theoretical perspectives by conceptualising how B2B platforms drive manufacturing transformation. By examining the interplay of technological capabilities, organisational structures, and environmental factors, the research offers strategic guidance for stakeholders navigating increasingly complex and emerging digital technological ecosystems.
+C1 [Shonubi, Ololade A.] Univ Wolverhampton, Wolverhampton, England.
+C3 University of Wolverhampton
+RP Shonubi, OA (corresponding author), Univ Wolverhampton, Wolverhampton, England.
+EM o.shonubi@wlv.ac.uk
+RI ; Shonubi, Dr Ololade/PLC-2490-2026
+OI Shonubi, Ololade/0000-0002-4980-5390; 
+NR 211
+TC 3
+Z9 5
+U1 6
+U2 13
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2666-1888
+J9 SUSTAIN FUTURES
+JI Sustain. Futures
+PD DEC
+PY 2025
+VL 10
+AR 101041
+DI 10.1016/j.sftr.2025.101041
+EA AUG 2025
+PG 23
+WC Environmental Sciences; Operations Research & Management Science
+WE Emerging Sources Citation Index (ESCI)
+SC Environmental Sciences & Ecology; Operations Research & Management
+   Science
+GA 5VE7X
+UT WOS:001545111800004
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Zeqiri, A
+   Ben Youssef, A
+   Zahar, TM
+AF Zeqiri, Adelina
+   Ben Youssef, Adel
+   Zahar, Teja Maherzi
+TI The Role of Digital Tourism Platforms in Advancing Sustainable
+   Development Goals in the Industry 4.0 Era
+SO SUSTAINABILITY
+LA English
+DT Article
+DE digital platforms; tourism; sustainability; Industry 4.0; sustainable
+   travel
+ID CAPABILITIES; INNOVATION; ECONOMY; TRAVEL; RISE
+AB The intersection of digitalization and sustainability is reshaping the tourism industry, with digital platforms playing a transformative role in optimizing travel experiences while simultaneously influencing economic inclusivity, labor dynamics, and environmental responsibility. This paper explores how Industry 4.0 technologies-such as artificial intelligence (AI), big data, blockchain, virtual reality (VR), and the Internet of Things (IoT)-are integrated into digital tourism platforms, assessing their dual impact on sustainability and market structures. The study develops a conceptual framework around five key dimensions: market power and digital dependency, AI-driven automation and workforce transformation, innovation and digital inclusion, sustainability innovations, and data security and governance. While digital platforms enhance personalization, operational efficiency, and eco-conscious travel, they also reinforce economic disparities, monopolization, and regulatory challenges, raising concerns related to SDGs such as SDG 1 (No Poverty), SDG 5 (Gender Equality), SDG 8 (Decent Work and Economic Growth), SDG 9 (Industry, Innovation and Infrastructure), SDG 10 (Reduced Inequalities), SDG 12 (Responsible Consumption, and Production), SDG 13 (Climate Action), and SDG 16 (Peace, Justice, and Strong Institutions). The study highlights the need for equitable governance frameworks to mitigate risks associated with AI-driven monopolization, algorithmic bias, and data privacy violations while ensuring digital accessibility for small and medium-sized enterprises (SMEs). The findings contribute to ongoing discussions on platform economics, digital governance, and sustainable tourism transformation, offering policy and managerial implications for fostering an inclusive and environmentally responsible tourism industry.
+C1 [Zeqiri, Adelina; Ben Youssef, Adel] Univ Cote Azur, Ctr Natl Rech Sci CNRS, Grp Rech Droit Econ Gest GREDEG, EUR ELMI 24, Ave Diables Bleus, F-06300 Nice, France.
+   [Zahar, Teja Maherzi] Univ Tunis, Tunis Higher Inst Management, Tunis 1007, Tunisia.
+C3 Universite Cote d'Azur; Centre National de la Recherche Scientifique
+   (CNRS); Universite de Tunis
+RP Zeqiri, A (corresponding author), Univ Cote Azur, Ctr Natl Rech Sci CNRS, Grp Rech Droit Econ Gest GREDEG, EUR ELMI 24, Ave Diables Bleus, F-06300 Nice, France.
+EM adelina.zeqiri@univ-cotedazur.fr; adel.ben-youssef@univ-cotedazur.fr;
+   tejamaherzi@gmail.com
+RI BEN YOUSSEF, Adel/KHT-6378-2024
+OI BEN YOUSSEF, Adel/0000-0003-1905-2663; Zeqiri,
+   Adelina/0000-0002-8255-3033
+NR 84
+TC 60
+Z9 70
+U1 44
+U2 154
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR 14
+PY 2025
+VL 17
+IS 8
+AR 3482
+DI 10.3390/su17083482
+PG 24
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 1XB5U
+UT WOS:001475700400001
+OA gold
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Lee, SH
+AF Lee, Seung-Hyun
+TI Digital Transformation of Legal Service Distribution Channels: A Text
+   Mining and Semantic Network Analysis of Legal Policy Literature
+SO JOURNAL OF DISTRIBUTION SCIENCE
+LA English
+DT Article
+DE Legal Service Distribution; LegalTech; Digital Transformation; Text
+   Mining; Semantic Network Analysis
+ID DOMINANT LOGIC
+AB Purpose: The present study examines how digital transformation is reshaping legal service distribution channels by identifying structural relationships among LegalTech, artificial intelligence, digital platforms, providers, consumers, and value creation. Research design, data and methodology: A corpus of 61 documents was analyzed using a keyword-based approach. Keywords were normalized into a binary document-keyword matrix. Document frequency and keyword co-occurrence analyses were used to construct an undirected semantic network, followed by degree and betweenness centrality analyses. Results: Artificial Intelligence had the highest document frequency and centrality. The network contained 48 nodes and 215 edges, with an average degree of 8.958 and density of 0.191. LegalTech and Digital Platforms showed connectivity, while Consumers and Value Creation occupied bridging positions, indicating channel-, consumer-, and value-related dimensions beyond technological capability. Conclusions: The findings support a distribution-science interpretation in which digital platforms function as intermediary channels connecting providers and consumers. The proposed framework is a theoretically informed synthesis rather than an empirically tested causal pathway. Digital channels can create time, place, and possession value by reducing temporal and geographical constraints and facilitating access to and use of legal services. The study shows how digital intermediation reorganizes when, where, and how knowledge-intensive professional services become accessible to consumers.
+C1 [Lee, Seung-Hyun] Dongguk Univ, Coll Law, Seoul, South Korea.
+C3 Dongguk University
+RP Lee, SH (corresponding author), Dongguk Univ, Coll Law, Seoul, South Korea.
+EM dltmdguswnddkd@aol.com
+NR 24
+TC 0
+Z9 0
+U1 0
+U2 0
+PU KODISA Foundation
+PI Seongnam City
+PA HANSHIN OFFICETEL STE 1030, 2463-4, SHINHEUNG-DONG SUJEONG-GU,  Seongnam
+   City, Gyeonggi-do, SOUTH KOREA
+SN 1738-3110
+EI 2093-7717
+J9 J DISTRIB SCI
+JI J. Distrib. Sci.
+PY 2026
+VL 24
+IS 9
+BP 131
+EP 148
+DI 10.15722/jds.24.09.202609.131
+PG 18
+WC Business; Management
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA PF8MC
+UT WOS:001894188800009
+DA 2026-10-31
+ER
+
+PT J
+AU Alaskar, TH
+AF Alaskar, Thamir Hamad
+TI Integrated AI and Business Analytics for Sustaining Data-Driven and
+   Technological Innovation: The Mediating Role of Integration Capabilities
+   and Digital Platform
+SO SUSTAINABILITY
+LA English
+DT Article
+DE integrated artificial intelligence and business analytics (AI-BA);
+   data-driven innovation; technological Innovation; digital platforms;
+   integration capabilities
+ID SUPPLY CHAIN INTEGRATION; FIRM PERFORMANCE; BIG DATA; DYNAMIC
+   CAPABILITIES; SEM GUIDELINES; PLS-SEM; PATH; PERSPECTIVE; SELECTION;
+   NETWORK
+AB While integrated Artificial Intelligence and Business Analytics (AI-BA) represents a significant advancement in marketing analytics and greatly influences firms' innovations, there is a considerable gap in current research regarding its impact on technological innovation. This study addresses this gap by exploring how AI-BA affects data-driven and technological innovation, considering the mediating roles of integration capabilities and digital platforms. A theoretical model has been developed based on the dynamic capability view (DCV) and organizational information processing theory (OIPT). The model has been validated using data from enterprises in Saudi Arabia, and Partial Least Squares Structural Equation Modeling (PLS-SEM) has been employed for analysis. The findings demonstrate that AI-BA directly enhances both technological and data-driven innovation. Additionally, it was discovered that data-driven innovation, integration capabilities, and digital platforms mediate these effects, thereby enhancing technological innovation within the respective industries. These findings provide both theoretical and practical insights into the relationship between AI-BA, data-driven innovation, and technological innovation. They enrich the existing literature and provide actionable guidance for practitioners aiming to align their AI-BA with improved technological innovation outcomes.
+C1 [Alaskar, Thamir Hamad] Imam Mohammad Ibn Saud Islamic Univ, Coll Business, Business Adm Dept, Riyadh 11564, Saudi Arabia.
+C3 Imam Mohammad Ibn Saud Islamic University (IMSIU)
+RP Alaskar, TH (corresponding author), Imam Mohammad Ibn Saud Islamic Univ, Coll Business, Business Adm Dept, Riyadh 11564, Saudi Arabia.
+EM talaskar@imamu.edu.sa
+OI Alaskar, Thamir/0000-0002-5715-6693
+FU Deanship of Scientific Research at Imam Mohammad Ibn Saud Islamic
+   University (IMSIU);  [IMSIU-DDRSP2504]
+FX This work was supported and funded by the Deanship of Scientific
+   Research at Imam Mohammad Ibn Saud Islamic University (IMSIU) (grant
+   number IMSIU-DDRSP2504).
+NR 101
+TC 6
+Z9 6
+U1 20
+U2 43
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 29
+PY 2025
+VL 17
+IS 19
+AR 8749
+DI 10.3390/su17198749
+PG 30
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 8OZ8E
+UT WOS:001593894900001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Jia, YB
+   Cui, L
+   Su, JQ
+   Wu, L
+   Akter, S
+   Kumar, A
+AF Jia, Yibo
+   Cui, Li
+   Su, Jingqin
+   Wu, Lin
+   Akter, Shahriar
+   Kumar, Ajay
+TI Digital servitization in digital enterprise: Leveraging digital platform
+   capabilities to unlock data value
+SO INTERNATIONAL JOURNAL OF PRODUCTION ECONOMICS
+LA English
+DT Article
+DE Digital servitization; Digital enterprise; Digital platform capability;
+   Data value; Artificial intelligence
+ID BIG DATA ANALYTICS; DYNAMIC CAPABILITIES; SERVICE INNOVATION; FIRM
+   PERFORMANCE; BUSINESS MODELS; CO-CREATION; DIGITIZATION; INTERNET;
+   ROLES; FIELD
+AB Existing research has not clearly defined digital platform capabilities or explained how they unlock data value, limiting the understanding of digital servitization in digital enterprises. Therefore, our study draws upon the Dynamic Capability Theory and employs an exploratory, in-depth single case study approach to bridge this research gap. We identify three key digital platform capabilities: data integration capability, data analytics capability, and data productization capability. Our results demonstrate that these capabilities function as "reservoirs," "catalysts," and "pipelines" in a specific iterative sequence to unlock data value, thereby facilitating the successful implementation of digital servitization in digital enterprises. Furthermore, these capabilities are interconnected, collectively forming a dynamic capability-digital platform capability-that unlocks data value by integrating and reconfiguring data resources. Additionally, we delineate the differences in digital servitization between digital enterprises and traditional manufacturers across three dimensions: motivation, key service design activities, and benefits. Our findings enrich the existing literature on digital platform capabilities and data value while expanding the research scope of digital servitization from the perspective of digital enterprises.
+C1 [Jia, Yibo; Su, Jingqin] Dalian Univ Technol, Sch Econ & Management, Dalian, Peoples R China.
+   [Cui, Li] Dalian Univ Technol, Business Sch, Panjin, Peoples R China.
+   [Wu, Lin] Univ Nottingham, Nottingham Univ Business Sch, Nottingham, England.
+   [Akter, Shahriar] Univ Wollongong, Fac Business & Law, Wollongong, Australia.
+   [Kumar, Ajay] EMLYON Business Sch, Lyon, France.
+C3 Dalian University of Technology; Dalian University of Technology;
+   University of Nottingham; University of Wollongong; emlyon business
+   school
+RP Akter, S (corresponding author), Univ Wollongong, Fac Business & Law, Wollongong, Australia.
+EM jiayibo@dlut.edu.cn; cuili@dlut.edu.cn; jingqin@dlut.edu.cn;
+   lin.wu@nottingham.ac.uk; sakter@uow.edu.au; akumar@em-lyon.com
+RI Cui, Li/AFK-5732-2022; KUMAR, AJAY/KIC-8060-2024; Jia,
+   Yibo/JJD-1357-2023; Akter, Shahriar/S-2888-2019
+OI Wu, Lin/0000-0001-9873-6435; Akter, Shahriar/0000-0002-2050-9985
+FU National Natural Science Foundation of China [72102029,72402024]
+FX This study is supported by National Natural Science Foundation of China
+   (72102029,72402024) .
+NR 89
+TC 38
+Z9 42
+U1 42
+U2 331
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0925-5273
+EI 1873-7579
+J9 INT J PROD ECON
+JI Int. J. Prod. Econ.
+PD DEC
+PY 2024
+VL 278
+AR 109434
+DI 10.1016/j.ijpe.2024.109434
+EA OCT 2024
+PG 15
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA J8P2A
+UT WOS:001339618600001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Alvarez-Icaza, I
+   Huerta, O
+AF Alvarez-Icaza, Ines
+   Huerta, Omar
+TI Augmented intelligence for open education: bridging the digital gap with
+   inclusive design methods
+SO FRONTIERS IN EDUCATION
+LA English
+DT Article
+DE educational innovation; higher education; design methods; inclusive
+   design; augmented intelligence
+ID SYSTEM
+AB Artificial Intelligence (AI) development with an inclusive vision will not happen without the design theory and committed practice, but neither can it be carried out from a biased in-a-silo design vision. Having as its primary goal to augment human capacities, it is crucial to overcome the bias produced by human fuzziness. The application of the DM4O design methodology enables the envisioning of different scenarios to conceptualize inclusive digital education platforms as key resources to bridge the digital gap for learners in a global context. Aligned with Sustainable Development Goal (SDG) number 4, the objective of this study is to identify potential higher education (Hi-Ed) students' limitations when interacting with an open education digital platform (OE-DP), to propose a set of inclusive design guidelines. Following a mixed methods approach, this article sets the state of the art across a systematic literature review; then presents the DM4O design method as the data gathering tool; and finally reports the results of a survey application to capture the perceived limitations experienced by Hi-Ed students as users of an OE-DP. This study marks valuable insights for designers, educators, and institutional administrators, toward a digital transformation that promotes inclusive OE-DPs innovation in three dimensions: (a) inclusive guidelines for digital platforms; (b) a comprehensive list of interaction tasks suitable for digital platforms; and (c) the potential limitations that these platforms must cover during the design process.
+C1 [Alvarez-Icaza, Ines] Tecnol Monterrey, Inst Future Educ, Mexico City, Mexico.
+   [Huerta, Omar] Univ Leeds, Sch Mech Engn, Prod Design Dept, Leeds, England.
+C3 Tecnologico de Monterrey; University of Leeds
+RP Alvarez-Icaza, I (corresponding author), Tecnol Monterrey, Inst Future Educ, Mexico City, Mexico.
+EM i.alvarezicaza@tec.mx
+RI Huerta Cardoso, Omar Ivan/KYR-9333-2024; Alvarez-Icaza Longoria,
+   Inés/AAW-3137-2021
+OI Huerta Cardoso, Omar Ivan/0000-0003-1494-7556; Alvarez-Icaza Longoria,
+   Inés/0000-0002-6605-8833
+FU Tecnologico de Monterrey through the "Challenge-Based Research Funding
+   Program [2022, 1004 - IFE001-C2-T3-T]
+FX The author(s) declare financial support was received for the research,
+   authorship, and/or publication of this article. The work was supported
+   by the Tecnologico de Monterrey through the "Challenge-Based Research
+   Funding Program 2022." Project ID #1004 - IFE001-C2-T3-T.r The author(s)
+   declare financial support was received for the research, authorship,
+   and/or publication of this article. The work was supported by the
+   Tecnologico de Monterrey through the "Challenge-Based Research Funding
+   Program 2022." Project ID #1004 - IFE001-C2-T3-T.
+NR 21
+TC 8
+Z9 9
+U1 2
+U2 39
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+EI 2504-284X
+J9 FRONT EDUC
+JI Front. Educ.
+PD FEB 21
+PY 2024
+VL 9
+AR 1337932
+DI 10.3389/feduc.2024.1337932
+PG 6
+WC Education & Educational Research
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research
+GA JX6Q7
+UT WOS:001176502600001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, ZG
+   Kang, YC
+   Lu, YS
+   Li, PL
+AF Zhang, Zhengang
+   Kang, Yichen
+   Lu, Yushu
+   Li, Peilun
+TI The Role of Artificial Intelligence in Business Model Innovation of
+   Digital Platform Enterprises
+SO SYSTEMS
+LA English
+DT Article
+DE artificial intelligence (AI); business model innovation; digital
+   platform enterprises; grounded theory (GT)
+ID COMPETITIVE ADVANTAGE; DYNAMIC CAPABILITIES; GROUNDED THEORY; VALUE
+   CREATION; ENTREPRENEURSHIP; MANAGEMENT; SYSTEMS; AI
+AB The advancement of artificial intelligence (AI) offers new opportunities for business model innovation in digital platform enterprises. Despite growing interest in AI applications, the specific mechanisms through which digital platform firms leverage AI to drive business model innovation remain insufficiently explored, particularly from the integrated perspective of resource mobilization and organizational capability reconfiguration. To address this gap, this study conducts a single-case analysis of a highly successful digital platform enterprise in China. This study explores how digital platform enterprises can effectively utilize AI technologies to support business model innovation. The findings reveal that AI technologies enable digital platform enterprises to develop organizational capabilities in intelligent connectivity, intelligent development, and intelligent governance. AI-enabled organizational capabilities in digital platform enterprises evolve through three progressive stages: AI-assisted, AI-augmented, and AI-integrated. At each stage, these capabilities are shaped through different types of resource actions-namely, entry-oriented resource patchwork, depth-oriented resource arrangements, and coordination-oriented resource orchestration. This study offers practical insights for digital platform enterprises seeking to leverage AI technologies for business model innovation. By integrating the concepts of resource actions and organizational capabilities, it provides a dynamic explanation of how AI drives innovation in digital platform business models. The research contributes to the theoretical advancement of human-AI integration and resource action frameworks, offering actionable intelligence for the broader industry.
+C1 [Zhang, Zhengang; Kang, Yichen; Lu, Yushu; Li, Peilun] South China Univ Technol, Sch Business Adm, Guangzhou 510640, Peoples R China.
+   [Zhang, Zhengang; Kang, Yichen; Lu, Yushu; Li, Peilun] Guangzhou Digital Innovat Res Ctr, Guangzhou 510640, Peoples R China.
+C3 South China University of Technology
+RP Zhang, ZG (corresponding author), South China Univ Technol, Sch Business Adm, Guangzhou 510640, Peoples R China.; Zhang, ZG (corresponding author), Guangzhou Digital Innovat Res Ctr, Guangzhou 510640, Peoples R China.
+EM adgzhang@scut.edu.cn
+FU Key Program of National Fund of Philosophy and Social Science of China; 
+   [24AZD068]
+FX This research was funded by the Key Program of National Fund of
+   Philosophy and Social Science of China grant number No. 24AZD068.
+NR 106
+TC 9
+Z9 12
+U1 42
+U2 146
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2079-8954
+J9 SYSTEMS-BASEL
+JI Systems-Basel
+PD JUN 24
+PY 2025
+VL 13
+IS 7
+AR 507
+DI 10.3390/systems13070507
+PG 33
+WC Social Sciences, Interdisciplinary
+WE Social Science Citation Index (SSCI)
+SC Social Sciences - Other Topics
+GA 5QM5R
+UT WOS:001541918000001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Björkdahl, J
+   Holgersson, M
+   Teece, D
+AF Bjorkdahl, Joakim
+   Holgersson, Marcus
+   Teece, David
+TI Digital Platform Grafting: Strategies for Entering Established
+   Ecosystems
+SO CALIFORNIA MANAGEMENT REVIEW
+LA English
+DT Article
+DE artificial intelligence; business model innovation; digitalization,
+   dynamic capabilities; ecosystems; governance; innovation
+ID DYNAMIC CAPABILITIES; MICROFOUNDATIONS; INNOVATION
+AB Digital platforms are often characterized as enablers of new ecosystems. However, platforms are sometimes introduced into pre-existing ecosystems, where a platform's ability to harmonize with the ecosystem is critical for its success. This article draws on the case of digital healthcare platforms and introduces the concept of platform grafting, which denotes the process of integrating a new platform into a pre-existing ecosystem, leading to a coevolutionary process of adapting both the platform and the surrounding ecosystem. Dynamic capabilities are critical for successfully integrating the platform into the ecosystem, and this article provides a capabilities framework for understanding platform grafting.
+C1 [Bjorkdahl, Joakim] Chalmers Univ Technol, Strateg Management & Innovat, Gothenburg, Sweden.
+   [Holgersson, Marcus] Chalmers Univ Technol, Ind Management & Econ, Gothenburg, Sweden.
+   [Teece, David] Univ Calif Berkeley, Berkeley, CA USA.
+C3 Chalmers University of Technology; Chalmers University of Technology;
+   University of California System; University of California Berkeley
+RP Björkdahl, J (corresponding author), Chalmers Univ Technol, Strateg Management & Innovat, Gothenburg, Sweden.
+EM joakim.bjorkdahl@chalmers.se; marhol@chalmers.se; teece@thinkbrg.com
+RI ; Teece, David/A-2868-2013
+OI İNAN, Yusuf Deniz/0000-0001-6651-3528; 
+FU Vinnova [2022-00292]; Vinnova [2022-00292] Funding Source: Vinnova
+FX The author(s) disclosed receipt of the following financial support for
+   the research, authorship, and/or publication of this article: Joakim
+   Bjorkdahl and Marcus Holgersson acknowledge the support of Vinnova
+   (Grant No. 2022-00292).
+NR 49
+TC 19
+Z9 21
+U1 14
+U2 173
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 0008-1256
+EI 2162-8564
+J9 CALIF MANAGE REV
+JI Calif. Manage. Rev.
+PD MAY
+PY 2024
+VL 66
+IS 3
+BP 27
+EP 46
+DI 10.1177/00081256241238453
+EA APR 2024
+PG 20
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA OL2M0
+UT WOS:001196202500001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Krupenev, D
+   Komendantova, N
+   Boyarkin, D
+   Iakubovskii, D
+AF Krupenev, Dmitry
+   Komendantova, Nadejda
+   Boyarkin, Denis
+   Iakubovskii, Dmitrii
+TI Digital platform of reliability management systems for operation of
+   microgrids
+SO ENERGY REPORTS
+LA English
+DT Review
+DE Microgrids; Power supply reliability; Digital transformation;
+   Reliability systems management; Digital platform; Prosumers; Machine
+   learning
+ID GENERATION; SHADOW
+AB This paper deals with the issue of ensuring the reliability of microsystems in the modern-day development of digital control technologies. The use of digital technologies to manage the reliability of microsystems stems from the development of various modern energy technologies with complex structures that require enhanced management systems to ensure their reliability. In this paper, we propose the use of digital platforms to manage the reliability of microsystems. The way digital platforms function makes it possible to automate the process of collecting, processing, and storing the necessary information about both power equipment and the operating modes of distribution networks and, in so doing, to assess and ensure the reliability of microsystems at all stages of the life cycle. In this paper, we present the main operational characteristics and principles of digital platforms. To analyze the reliability of microsystems within the framework of the functioning of digital platforms, we propose the use of machine learning methods. We suggest two algorithms for assessing the reliability of microsystems. In the first algorithm, the model is trained to analyze the regime indicators of the microsystem and, on the basis of these, to determine the reliability indicators. In the second algorithm, the model is trained to immediately determine the reliability indicators of the microsystem. Practical results have shown the effectiveness of the proposed algorithms in terms of the speed of assessing the reliability of microsystems while maintaining the required accuracy of calculations.(c) 2023 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+C1 [Krupenev, Dmitry; Boyarkin, Denis; Iakubovskii, Dmitrii] Russian Acad Sci ESI SB RAS, Melentiev Energy Syst Inst, Siberian Branch, Irkutsk, Russia.
+   [Komendantova, Nadejda] Int Inst Appl Syst Anal IIASA, Laxenburg, Austria.
+C3 International Institute for Applied Systems Analysis (IIASA)
+RP Komendantova, N (corresponding author), Int Inst Appl Syst Anal IIASA, Laxenburg, Austria.
+EM krupenev@isem.irk.ru; komendan@iiasa.ac.at; denisboyarkin@isem.irk.ru;
+   dmitrii_iakubovskii@isem.irk.ru
+RI Komendantova, Nadejda/AAI-1536-2021; Boyarkin, Denis/J-6326-2018
+OI Komendantova, Nadejda/0000-0003-2568-6179; Krupenev,
+   Dmitry/0000-0002-3093-4483; Iakubovskii, Dmitrii/0000-0001-8331-6200;
+   Boyarkin, Denis/0000-0002-7048-2848
+FU Russian Foundation of Basic Research; Ministry of Science and Higher
+   Education of the Russian Federa-tion [FWEU-2021-0003]; Fundamental
+   Research Program of Russian Federation [FWEU-2021-0003]; Russian
+   Foundation of Basic Research; Ministry of Science and Higher Education
+   of the Russian Federation [13.CKP.21.0038]
+FX The research was carried out under the State Assignment Project (no.
+   FWEU-2021-0003) of the Fundamental Research Program of Russian
+   Federation 2021-2030 and partly supported by the Russian Foundation of
+   Basic Research, using the resources of the High-Temperature Circuit
+   Multi-Access Research Center (Ministry of Science and Higher Education
+   of the Russian Federation, project no 13.CKP.21.0038) .
+NR 29
+TC 7
+Z9 7
+U1 0
+U2 6
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2352-4847
+J9 ENERGY REP
+JI Energy Rep.
+PD NOV
+PY 2023
+VL 10
+BP 2486
+EP 2495
+DI 10.1016/j.egyr.2023.09.048
+EA SEP 2023
+PG 10
+WC Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Energy & Fuels
+GA T7OW7
+UT WOS:001079849900001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Hautamäki, P
+   Heikinheimo, M
+AF Hautamaki, Pia
+   Heikinheimo, Minna
+TI Transforming mindsets toward open industry platforms: The role of AI in
+   business model innovation
+SO JOURNAL OF ENGINEERING AND TECHNOLOGY MANAGEMENT
+LA English
+DT Article
+DE Artificial intelligence; Business model innovation; Digital platform
+   evolution; Dynamic managerial capability; Mindset; Industry platform;
+   Platform ecosystem
+ID CAPABILITIES; ORCHESTRATION; MANAGERIAL; COGNITION; MICROFOUNDATIONS
+AB Many traditional business-to-business (B2B) firms across industries have introduced digital platforms to enhance joint value creation and productivity, using artificial intelligence (AI) for platform development. Platform owners play a critical role in such platforms' governance and in designing platform-based business models (BMs) to foster value creation within platform ecosystems. Given the complex architecture of B2B platforms, platform owners must continuously renew their capabilities and shift their mindset throughout the platform lifecycle to innovate new platform-based BMs, and they increasingly use AI tools for this purpose. However, little research on business model innovation (BMI) has focused on how managers can shift their mindsets to support the evolution of digital platforms or how AI can support these shifts. Therefore, this study investigates how AI is advancing BMI in the platform context and what mindset shifts must occur in managers. We focused on nine traditional firms that are B2B platform owners and interviewed 15 managers. Our findings show that AI plays three distinct roles in the evolution of a digital platform's BMI: AI as Optimizer, as Expander, and as Creator. Our findings emphasize that AI-powered BMI in platform ecosystems is not solely technology driven but also requires significant shifts in managers' mindsets. We also provide practical insights, demonstrating how AI's capacity to process vast amounts of data can empower platform owners to develop more sophisticated BMI. Furthermore, we encourage managers in traditional firms to reflect on their own mindsets during digital platform evolution.
+C1 [Hautamaki, Pia] LUT Univ, Business Sch, Mukkulankatu 19, FI-15210 Lahti, Finland.
+   [Heikinheimo, Minna] Tampere Univ Appl Sci, Fac Business & Media, Kuntokatu 3, Tampere 33520, Finland.
+C3 Tampere University; Tampere University of Applied Sciences TAMK
+RP Hautamäki, P (corresponding author), LUT Univ, Business Sch, Mukkulankatu 19, FI-15210 Lahti, Finland.
+EM pia.hautamaki@lut.fi; minna.heikinheimo@tuni.fi
+RI Heikinheimo, Minna/KYQ-2445-2024; Hautamäki, Pia/ABE-6042-2021
+OI Heikinheimo, Minna/0000-0002-8821-4921; Hautamäki,
+   Pia/0000-0003-0100-6386
+NR 67
+TC 6
+Z9 6
+U1 25
+U2 55
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0923-4748
+EI 1879-1719
+J9 J ENG TECHNOL MANAGE
+JI J. Eng. Technol. Manage.
+PD OCT-DEC
+PY 2025
+VL 78
+AR 101914
+DI 10.1016/j.jengtecman.2025.101914
+EA SEP 2025
+PG 15
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA 8CQ1V
+UT WOS:001585487400001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Saunila, M
+   Rantala, T
+   Ukko, J
+AF Saunila, Minna
+   Rantala, Tero
+   Ukko, Juhani
+TI Artificial intelligence-driven digital servitization: The importance of
+   platform characteristics and firm-level factors
+SO INDUSTRIAL MARKETING MANAGEMENT
+LA English
+DT Article
+DE Artificial intelligence; AI; Digital servitization; Digital platform;
+   SME
+ID BUSINESS MODEL INNOVATION; SERVICE INNOVATION; FRAMEWORK; INTERNET;
+   STRATEGY; PATH
+AB This study explores the connection between artificial intelligence (AI) platform characteristics and digital servitization. The study further investigates how firm-related factors influence this connection. The AI platforms that firms utilize are industrial digital platforms that employ AI-based tools to support their operations. Digital servitization has become a common transformation in several industries collaborating with platforms and seeking ways to establish ecosystems. AI provides substantial opportunities for digital servitization to create revenue streams and improve performance by reducing costs and enhancing customer outcomes. However, the underlying characteristics of the AI platforms that support firms' digital servitization have seldom been explored among small and medium-sized enterprises (SMEs). Based on survey data collected from 179 SMEs, this study conceptualizes five characteristics as drivers of AI platform utilization and investigates their impact on digital servitization using multiple regression analyses. First, this study develops an AI platform characteristic construct. Second, the study builds a theoretical framework showing which AI platform characteristics leverage digital servitization. Ultimately, this research contributes to the understanding of the connections between AI platform characteristics and digital servitization.
+C1 [Saunila, Minna; Rantala, Tero; Ukko, Juhani] LUT Univ, Sch Engn Sci, Dept Ind Engn & Management, Mukkulankatu 19, FI-15210 Lahti, Finland.
+RP Saunila, M (corresponding author), LUT Univ, Sch Engn Sci, Dept Ind Engn & Management, Mukkulankatu 19, FI-15210 Lahti, Finland.
+EM minna.saunila@lut.fi; tero.rantala@lut.fi; juhani.ukko@lut.fi
+RI Rantala, Tero/T-4440-2019
+OI Rantala, Tero/0000-0001-6451-5546
+NR 93
+TC 12
+Z9 14
+U1 45
+U2 153
+PU ELSEVIER SCIENCE INC
+PI NEW YORK
+PA STE 800, 230 PARK AVE, NEW YORK, NY 10169 USA
+SN 0019-8501
+EI 1873-2062
+J9 IND MARKET MANAG
+JI Ind. Mark. Manage.
+PD OCT
+PY 2025
+VL 130
+BP 35
+EP 45
+DI 10.1016/j.indmarman.2025.08.007
+EA SEP 2025
+PG 11
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 6ZY9I
+UT WOS:001566044900001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Teece, DJ
+   Pitelis, CN
+AF Teece, David J.
+   Pitelis, Christos N.
+TI Orchestration Theory of the Multinational Enterprise in Digital Platform
+   and AI Ecosystems
+SO MANAGEMENT INTERNATIONAL REVIEW
+LA English
+DT Article
+DE Multinational enterprise; Internalization; Orchestration theory; Dynamic
+   capabilities; Digital platforms; Artificial intelligence; Ecosystems;
+   Value capture
+ID DYNAMIC CAPABILITIES; ENTREPRENEURIAL THEORY; INTERNALIZATION;
+   INNOVATION
+AB The emergence of digital platforms, business ecosystems, and artificial intelligence (AI) is transforming the nature of multinational enterprise (MNE) activity and challenging established theories of international business. While internalization theory has provided a powerful explanation for the existence and boundaries of the MNE through its focus on market imperfections, transaction costs, and governance choices, its explanatory power is increasingly constrained in environments characterized by ecosystem-based value creation, distributed innovation, and technologically mediated forms of control. Building on earlier work by Pitelis and Teece, this paper advances orchestration theory as a broader framework for understanding the contemporary MNE. We argue that modern MNEs are best viewed not simply as organizations that internalize transactions, but as focal firms that orchestrate globally distributed systems of resources, capabilities, partners, and complementary assets. Orchestration encompasses the creation, co-creation, and capture of value through the deployment of dynamic capabilities and the management of complementarities and co-dependencies across organizational and national boundaries. The digital platform and AI era further reinforces the importance of orchestration as control increasingly derives from technological architectures, data flows, ecosystem positioning, and access to critical complementary assets rather than ownership alone. By integrating insights from internalization theory, dynamic capabilities, and ecosystem research, the paper proposes a reconceptualization of the MNE that better reflects the realities of contemporary international business and provides a foundation for future theoretical development.
+C1 [Teece, David J.] Univ Calif Berkeley, Berkeley, CA USA.
+   [Pitelis, Christos N.] Univ Southampton, Business Sch, Southampton, England.
+C3 University of California System; University of California Berkeley;
+   University of Southampton
+RP Pitelis, CN (corresponding author), Univ Southampton, Business Sch, Southampton, England.
+EM teece@haas.berkeley.edu; C.pitelis@soton.ac.uk
+RI Teece, David/A-2868-2013; Pitelis, Christos/O-3145-2015
+FU Pitelis and Teece
+FX This paper updates and extends Pitelis and Teece (2010, 2018). In so
+   doing it celebrates fifty and forty years, respectively, of Teece (1976,
+   1986). We are grateful to the editors of MIR and to the colleagues and
+   reviewers who helped develop our ideas.
+NR 19
+TC 0
+Z9 0
+U1 24
+U2 24
+PU SPRINGER HEIDELBERG
+PI HEIDELBERG
+PA Europaplatz 3, HEIDELBERG, GERMANY
+SN 0938-8249
+EI 1861-8901
+J9 MANAGE INT REV
+JI Manag. Int. Rev.
+PD AUG
+PY 2026
+VL 66
+IS 4
+BP 689
+EP 710
+DI 10.1007/s11575-026-00634-7
+EA JUL 2026
+PG 22
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NR4RM
+UT WOS:001818178700001
+OA Green Submitted, Green Accepted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Pesce, D
+   Franzè, C
+AF Pesce, Danilo
+   Franze, Claudia
+TI When digital platforms meet tradition: Phygital innovation in the
+   cultural heritage
+SO JOURNAL OF ENGINEERING AND TECHNOLOGY MANAGEMENT
+LA English
+DT Article
+DE Cultural and creative industries; Digital platforms; Phygital
+   experiences; Ecosystem; Google arts & culture; Museums; Innovation and
+   tradition
+ID VALUE CREATION; TECHNOLOGY; MUSEUM; ART; AGE
+AB The digitalization of cultural and creative industries has often followed a path of convergence between physical and digital artefacts, leading to the rise of digital platforms that reshape value chains. However, the cultural heritage sector has undergone a different form of digital transformation. Digital platforms in this field create a "phygital" experience that blends tradition with innovation. This study examines the role of digital platforms in fostering social and economic development in the cultural heritage sector, focusing on Google Arts & Culture, launched by Google in 2011. Through a longitudinal case study, we explore how digital platforms create value for multiple stakeholders-museums, users, and the platform itself-by enhancing efficiency, complementarities, novelty, and lock-in mechanisms. Our findings indicate that digital platforms introduce a more dynamic and complex ecosystem that drives growth and innovation while shifting cultural organizations from integrated supply chains to networks of strategic partnerships. The success of digital platforms in promoting social and economic development depends on museums' ability to internalize legacy knowledge and platforms' capacity to reinterpret this knowledge using advanced digital tools. This research contributes to the literature on innovation and strategic management by demonstrating that, rather than disrupting tradition, digital platforms enhance the cultural heritage experience. Additionally, while platforms like Google Arts & Culture operate under a non-profit model to democratize culture, they capture significant value through data aggregation, which may play a key role in training artificial intelligence systems.
+C1 [Pesce, Danilo] Politecn Torino, Corso Duca Abruzzi 24, I-10129 Turin, Italy.
+   [Franze, Claudia] Amer Univ Beirut Mediterraneo, Apostolou Pavlou Ave 51, CY-8046 Paphos, Cyprus.
+   [Franze, Claudia] Amer Univ Beirut Mediterraneo, Fac Engn, Apostolou Pavlou Ave 51, CY-8046 Paphos, Cyprus.
+C3 Polytechnic University of Turin
+RP Pesce, D (corresponding author), Politecn Torino, Dept Management & Prod Engn, Corso Duca Abruzzi 24, I-10129 Turin, Italy.
+EM danilo.pesce@polito.it; cf00@aubmed.ac.cy
+RI Pesce, Danilo/B-6390-2018; Franzè, Claudia/HSG-3963-2023
+OI Pesce, Danilo/0000-0002-3405-8396; Franzè, Claudia/0000-0002-4019-1791
+NR 73
+TC 15
+Z9 17
+U1 31
+U2 126
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0923-4748
+EI 1879-1719
+J9 J ENG TECHNOL MANAGE
+JI J. Eng. Technol. Manage.
+PD JUL-SEP
+PY 2025
+VL 77
+AR 101896
+DI 10.1016/j.jengtecman.2025.101896
+EA JUL 2025
+PG 21
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA 4RI6A
+UT WOS:001524828300001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Ragmoun, W
+   Aloulou, WJ
+AF Ragmoun, Wided
+   Aloulou, Wassim J.
+TI Artificial Intelligence Capabilities, Sustainable Innovation and SMEs'
+   Resilience: A Serial-Parallel Mediation Model of Dynamic and Digital
+   Platform Capabilities
+SO SUSTAINABILITY
+LA English
+DT Article
+DE artificial intelligence capabilities; digital platform capabilities;
+   dynamic capabilities; resilience; sustainable innovation; small and
+   medium enterprises
+ID PLS-SEM
+AB The development of digital capability for resilience remains a major challenge for small and medium-sized enterprises (SMEs). Drawing on dynamic capability theory (DCT), this research develops and tests a model linking artificial intelligence capabilities (AIC), digital platform capabilities (DPC), sustainable innovation (SI) and SME resilience (R). The data were collected from 321 Saudi SMEs and analysed using SmartPLS for structural equation modelling. Findings confirm AIC's mediating effect on both SI and R. Additionally, the results support the conclusion that the DPC developed through AI mediates only the relationship between AIC and SI. Moreover, the sequential parallel mediating model confirms the complementary roles of DPC and dynamic capabilities in linking AIC to SI and R. The validated model offers a practical framework for operations managers seeking to enhance resilience and sustainability and to extend this effect to the corresponding mechanisms linking AIC, SI, and R. In fact, this study clarifies a digital capability pathway in SMEs. In terms of managerial implications, it highlights the importance of AI-driven capabilities as a strategic priority. However, the use of cross-sectional data and a sectoral scope can limit the research contributions and suggest new directions for future longitudinal and cross-country research.
+C1 [Ragmoun, Wided] Qassim Univ, Coll Business & Econ, Dept Business Adm, Buraydah 51452, Saudi Arabia.
+   [Aloulou, Wassim J.] Imam Mohammad Ibn Saud Islamic Univ IMSIU, Coll Business, Dept Business Adm, Riyadh 11564, Saudi Arabia.
+C3 Qassim University; Imam Mohammad Ibn Saud Islamic University (IMSIU)
+RP Aloulou, WJ (corresponding author), Imam Mohammad Ibn Saud Islamic Univ IMSIU, Coll Business, Dept Business Adm, Riyadh 11564, Saudi Arabia.
+EM w.ragmoun@qu.edu.sa; wjaloulou@imamu.edu.sa
+RI Ragmoun, wided/ABC-7841-2022; Aloulou, Wassim/D-6754-2018
+FU Deanship of Scientific Research at Imam Mohammad Ibn Saud Islamic
+   University (IMSIU) [IMSIU-DDRSP2604]
+FX This work was supported and funded by the Deanship of Scientific
+   Research at Imam Mohammad Ibn Saud Islamic University (IMSIU) (grant
+   number IMSIU-DDRSP2604).
+NR 127
+TC 1
+Z9 1
+U1 18
+U2 18
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD APR 27
+PY 2026
+VL 18
+IS 9
+AR 4320
+DI 10.3390/su18094320
+PG 27
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA HW0IE
+UT WOS:001764030100001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Barbu, M
+   Vasiloiu, IC
+   Stanescu, AC
+AF Barbu, Monica
+   Vasiloiu, Ioana Cristina
+   Stanescu, Alina Cristina
+TI AI-driven platform for skills development in the Balkan emerging markets
+SO ROMANIAN JOURNAL OF INFORMATION TECHNOLOGY AND AUTOMATIC CONTROL-REVISTA
+   ROMANA DE INFORMATICA SI AUTOMATICA
+LA English
+DT Article
+DE Digital platforms; Online mentorship; Women professionals; Professional
+   networking; Privacy by design
+ID DIGITAL TRANSFORMATION; STUDENTS
+AB The growing role of digital platforms in professional development has intensified the need for inclusive, personalised and regionally responsive environments that combine mentorship, networking and lifelong learning. Women professionals in the Balkans continue to face structural barriers, including limited access to mentors, reduced professional visibility and fragmented opportunities for cross-border collaboration. This paper presents Balkan Women Connect, a proof-of-concept (PoC) digital platform integrating profile-based onboarding, mentor matching, professional networking, event participation and curated educational resources. A design-oriented methodology translates requirements derived from the literature, regional challenges and project objectives into a modular architecture and user-centred interaction flows. At the PoC stage, personalisation relies on transparent multi-criteria scoring of user-defined skills, interests and career goals; learned ranking is reserved for subsequent validation during the pilot stage. The PoC illustrates the technical feasibility of integrating explainable mentor matching, privacy-aware personalisation, event participation and access to educational resources, but it does not provide empirical evidence of long-term professional impact. Future work will evaluate recommendation quality, usability, engagement, bias, privacy and professional outcomes with real users.
+C1 [Barbu, Monica; Vasiloiu, Ioana Cristina; Stanescu, Alina Cristina] Natl Inst Res & Dev Informat ICI Bucharest, Bucharest, Romania.
+   [Barbu, Monica; Vasiloiu, Ioana Cristina; Stanescu, Alina Cristina] Acad Romanian Scientists AOSR, Bucharest, Romania.
+   [Vasiloiu, Ioana Cristina] Bucharest Univ Econ Studies, Doctoral Sch Econ Informat, Bucharest, Romania.
+C3 National Institute R&D Informatics Bucharest; Academy of Romanian
+   Scientists (AOSR); Bucharest University of Economic Studies
+RP Barbu, M (corresponding author), Natl Inst Res & Dev Informat ICI Bucharest, Bucharest, Romania.; Barbu, M (corresponding author), Acad Romanian Scientists AOSR, Bucharest, Romania.
+EM monica.barbu@ici.ro; ioana.vasiloiu@ici.ro; alina.stanescu@ici.ro
+RI Barbu, Monica/HTL-3141-2023
+NR 25
+TC 0
+Z9 0
+U1 0
+U2 0
+PU INST NATL CERCETARE-DEZVOLTARE INFORMATICA-ICI
+PI BUCHAREST
+PA 8-10 MARESAL A AVERESCU AV, SECTOR 1, BUCHAREST, 011455, ROMANIA
+SN 1220-1758
+EI 1841-4303
+J9 ROM J INF TECH AUT C
+JI Rom. J. Infor. Tech. Autom. Control
+PY 2026
+VL 36
+IS 3
+BP 23
+EP 38
+DI 10.33436/v36i3y202602
+PG 16
+WC Computer Science, Interdisciplinary Applications
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA PI6KS
+UT WOS:001896088700002
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Gutiérrez, RT
+AF Gutierrez, Raul Tabares
+TI About the idea of a Responsible Artificial Intelligence
+SO SOCIOLOGIA Y TECNOCIENCIA
+LA Spanish
+DT Article
+DE Artificial intelligence; innovation studies; responsible innovation;
+   digital transformation; digital cultures
+ID ETHICS
+AB The idea of Responsible Artificial Intelligence (RAI) has emerged in recent years as a reaction to the different challenges posed by the development of Artificial Intelligence (AI) in society. Through a comparative case study, including two campanies focused on the design and the development of AI systems in our country, the text argues that the RAI paradigm is still far from being popular outside these digital platforms and how the development of AI systems does not satisfactorily address the ethical and social implications associated with the deployment of AI systems.
+C1 [Gutierrez, Raul Tabares] TECNALIA, Basque Res & Technol Alliance, Parque Cent Tecnol Bizkaia,Derio Edif 700, Derio 48160, Spain.
+RP Gutiérrez, RT (corresponding author), TECNALIA, Basque Res & Technol Alliance, Parque Cent Tecnol Bizkaia,Derio Edif 700, Derio 48160, Spain.
+EM raul.tabares@tecnalia.com
+RI Tabarés, Raúl/HSF-4744-2023
+OI Tabarés, Raúl/0000-0002-8149-3534
+NR 39
+TC 0
+Z9 0
+U1 1
+U2 10
+PU UNIV VALLADOLID, DEPT SOCIOLOGIA & TRABAJO SOCIAL
+PI PALENCIA 44
+PA ESCUELA UNIV EDUCACION, CAMPUS YUTERA, PALENCIA 44, 34004, SPAIN
+SN 1989-8487
+J9 SOCIOL TEC
+JI Sociol. Tec.
+PY 2025
+VL 15
+IS 2
+BP 129
+EP 150
+DI 10.24197/st.2.2025.129-150
+PG 22
+WC Sociology
+WE Emerging Sources Citation Index (ESCI)
+SC Sociology
+GA 4DZ1G
+UT WOS:001515750100007
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ebrahimi, P
+   Dustmohammadloo, H
+   Kabiri, H
+   Bouzari, P
+   Fekete-Farkas, M
+AF Ebrahimi, Pejman
+   Dustmohammadloo, Hakimeh
+   Kabiri, Hosna
+   Bouzari, Parisa
+   Fekete-Farkas, Maria
+TI Transformational Entrepreneurship and Digital Platforms: A Combination
+   of ISM-MICMAC and Unsupervised Machine Learning Algorithms
+SO BIG DATA AND COGNITIVE COMPUTING
+LA English
+DT Article
+DE transformational entrepreneurship; digital platforms; ISM; MICMAC;
+   unsupervised machine learning algorithms
+ID SOCIAL MEDIA; STRATEGIC ENTREPRENEURSHIP; TECHNOLOGY DIFFUSION; VALUE
+   CREATION; CO-CREATION; INNOVATION; LEADERSHIP; INTRAPRENEURSHIP;
+   CAPABILITIES; BARRIERS
+AB For many years, entrepreneurs were considered the change agents of their societies. They use their initiative and innovative minds to solve problems and create value. In the aftermath of the digital transformation era, a new group of entrepreneurs have emerged who are called transformational entrepreneurs. They use various digital platforms to create value. Surprisingly, despite their importance, they have not been sufficiently investigated. Therefore, this research scrutinizes the elements affecting transformational entrepreneurship in digital platforms. To do so, the authors have considered a two-phase method. First, interpretive structural modeling (ISM) and Matrices d'Impacts Croises Multiplication Applique a Un Classement (MICMAC) are used to suggest a model. ISM is a qualitative method to reach a visualized hierarchical structure. Then, four unsupervised machine learning algorithms are used to ensure the accuracy of the proposed model. The findings reveal that transformational leadership could mediate the relationship between the entrepreneurial mindset and thinking and digital transformation, interdisciplinary approaches, value creation logic, and technology diffusion. The GMM in the full type, however, has the best accuracy among the various covariance types, with an accuracy of 0.895. From the practical point of view, this paper provides important insights for practitioners, entrepreneurs, and public actors to help them develop transformational entrepreneurship skills. The results could also serve as a guideline for companies regarding how to manage the consequences of a crisis such as a pandemic. The findings also provide significant insight for higher education policymakers.
+C1 [Ebrahimi, Pejman] Hungarian Univ Agr & Life Sci MATE, Doctoral Sch Econ & Reg Sci, H-2100 Godollo, Hungary.
+   [Dustmohammadloo, Hakimeh] Calif Language Acad, Kuala Lampur City Ctr, Jalan Ampang, Kuala Lumpur 50450, Malaysia.
+   [Kabiri, Hosna] Sharif Univ Technol, Dept Math Sci, Tehran 1458889694, Iran.
+   [Bouzari, Parisa] Hungarian Univ Agr & Life Sci MATE, Inst Agr & Food Econ, Dept Agr Logist Trade & Mkt, Pater Karoly St 1, H-2100 Godollo, Hungary.
+   [Fekete-Farkas, Maria] Hungarian Univ Agr & Life Sci MATE, Inst Agr & Food Econ, Pater Karoly St 1, H-2100 Godollo, Hungary.
+C3 Hungarian University of Agriculture & Life Sciences; Sharif University
+   of Technology; Hungarian University of Agriculture & Life Sciences;
+   Hungarian University of Agriculture & Life Sciences
+RP Ebrahimi, P (corresponding author), Hungarian Univ Agr & Life Sci MATE, Doctoral Sch Econ & Reg Sci, H-2100 Godollo, Hungary.
+EM ebrahimi.pejman@stud.uni-mate.hu; dostmohamadloo888@gmail.com;
+   kabiri.hs19@gmail.com; bouzari.parisa@stud.uni-mate.hu;
+   farkasne.fekete.maria@uni-mate.hu
+RI Fekete-Farkas, Maria/ABI-4516-2020; Ebrahimi, Pejman/AAO-5463-2020
+OI Fekete-Farkas, Maria/0000-0002-6058-009X; Ebrahimi,
+   Pejman/0000-0003-0125-3707
+NR 112
+TC 21
+Z9 24
+U1 1
+U2 29
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2504-2289
+J9 BIG DATA COGN COMPUT
+JI Big Data Cogn. Comput.
+PD JUN
+PY 2023
+VL 7
+IS 2
+AR 118
+DI 10.3390/bdcc7020118
+PG 18
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Theory & Methods
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA K1ER9
+UT WOS:001013951900001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Liao, HT
+   Pan, CL
+   Zhang, Y
+AF Liao, Han-Teng
+   Pan, Chung-Lien
+   Zhang, Yuan
+TI Smart digital platforms for carbon neutral management and services:
+   Business models based on ITU standards for green digital transformation
+SO FRONTIERS IN ECOLOGY AND EVOLUTION
+LA English
+DT Article
+DE digital economy; carbon neutrality; AI for good; information systems;
+   systems innovation; socio-technical transition; digital platform; open
+   collaboration
+ID DESIGN; COLLABORATION; INDUSTRY; SCIENCE
+AB This brief research report focuses on the effects of artificial intelligence (AI) on the environment, by analyzing the latest documents issued by major standard organizations such as the International Telecommunication Union (ITU) and the Internet Society of China (ISC). By outlining the latest developments into a platform canvas for carbon neutrality management and services, this report identifies the potential of "AI of the environment" (i.e., the material composition and environmental impact of AI itself) and "AI for the environment" (i.e., the purposeful use of smart applications to benefit the environment). The role of AI is contextualized in the digital platform design for the provision of services on carbon emission data, which serves as the material foundation for smart services facing both the producers and the consumers of such information. Contributing to the design of business models that enable open innovations, this report discusses the emission impact reduction mechanisms that can optimize, substitute, induce, manage, and facilitate processes and services, indicating the potential of AI-enabled smart services such as forecasting, planning, and recommendation systems. Despite the limited disciplinary considerations and detailed discussions on specific AI technologies, this report provides a simple, practical, and flexible technology roadmap that can be used as a guide for researchers and practitioners to refine their operations and designs and to follow best practices. This report succinctly visualizes key elements of digital platforms of/for GHG emission reduction and their enabling mechanisms, serving as an AI technology roadmap for future research and innovation in the field.
+C1 [Liao, Han-Teng; Pan, Chung-Lien; Zhang, Yuan] Nanfang Coll Guangzhou, Lab ESG Data Driven Decis, Guangzhou, Peoples R China.
+   [Liao, Han-Teng; Pan, Chung-Lien] Nanfang Coll Guangzhou, Higher Educ Impact Assessment Ctr, Guangzhou, Peoples R China.
+   [Liao, Han-Teng; Pan, Chung-Lien] Oxford Roadmapping, Guangzhou, Guangdong, Peoples R China.
+   [Pan, Chung-Lien; Zhang, Yuan] Nanfang Coll Guangzhou, Sch Accounting, Guangzhou, Peoples R China.
+C3 Nanfang College Guangzhou; Nanfang College Guangzhou; Nanfang College
+   Guangzhou
+RP Liao, HT; Pan, CL (corresponding author), Nanfang Coll Guangzhou, Lab ESG Data Driven Decis, Guangzhou, Peoples R China.; Liao, HT; Pan, CL (corresponding author), Nanfang Coll Guangzhou, Higher Educ Impact Assessment Ctr, Guangzhou, Peoples R China.; Liao, HT; Pan, CL (corresponding author), Oxford Roadmapping, Guangzhou, Guangdong, Peoples R China.; Pan, CL (corresponding author), Nanfang Coll Guangzhou, Sch Accounting, Guangzhou, Peoples R China.
+EM h.liao@ieee.org; panzhl@nfu.edu.cn
+RI Pan, Chung Lien/ACJ-6686-2022; Liao, Han-Teng/AAC-5793-2019
+OI Pan, Chung Lien/0000-0001-9488-5329; Liao, Han-Teng/0000-0003-1081-5599
+NR 46
+TC 18
+Z9 21
+U1 4
+U2 77
+PU FRONTIERS MEDIA SA
+PI LAUSANNE
+PA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND
+SN 2296-701X
+J9 FRONT ECOL EVOL
+JI Front. Ecol. Evol.
+PD MAR 23
+PY 2023
+VL 11
+AR 1134381
+DI 10.3389/fevo.2023.1134381
+PG 10
+WC Ecology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Environmental Sciences & Ecology
+GA C6PL6
+UT WOS:000963112700001
+OA Green Submitted, Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mendonça, S
+   Silva, E
+   Damásio, B
+AF Mendonca, Sandro
+   Silva, Eduardo
+   Damasio, Bruno
+TI The knowledge base of Big Tech: Research as a source of informational
+   leadership by the dominant US digital platforms
+SO TELECOMMUNICATIONS POLICY
+LA English
+DT Article
+DE Big Tech; Digital platforms; Research; Publications; Dynamic
+   capabilities; Technological diversification
+ID ARTIFICIAL-INTELLIGENCE; INNOVATION; TECHNOLOGY; SCIENTISTS; INTERNET;
+   SCIENCE; ECONOMY; SYSTEMS; IMPACT; GROWTH
+AB Investing in research is an essential element in any business model in the digital age. At the forefront of this approach to innovation are digital platforms, which have resources and development strategies that enable them to enter and transform many markets outside their core activities. This work assembles a wealth of evidence to show that the omnipresence of Big Tech has now reached the science & technology sector in a significant way. We analyse the publication growth, influence, themes and partnership profiles of Big Tech (Amazon, Apple, Facebook, Google, and Microsoft). In a process that came alive in the 2000s, it is by the 2010s that these giant US-based ICT-services companies move fast and publish things. They show strong dynamic capabilities in "Physical Sciences" and "Computer Science". Co-authorships reveal links to American universities, mostly in California. Internationally, there is a strong preference for research collaboration with China, with the UK coming second. Results provide a better appreciation of Big Tech's multidimensional footprint and how the science & technology ecosystem is evolving and causing new policy pressures in the 21st century.
+C1 [Mendonca, Sandro] ISCTE Lisbon Univ Inst, Business Res Unit BRU IUL, Lisbon, Portugal.
+   [Mendonca, Sandro] City Univ Macau, ISEG ULisboa, Fac Business, REM UECE, Macau, Peoples R China.
+   [Silva, Eduardo; Damasio, Bruno] Univ Nova Lisboa, Nova Informat Management Sch NOVA IMS, Campus Campolide, P-1070312 Lisbon, Portugal.
+C3 Instituto Universitario de Lisboa; City University of Macau;
+   Universidade Nova de Lisboa
+RP Damásio, B (corresponding author), Univ Nova Lisboa, Nova Informat Management Sch NOVA IMS, Campus Campolide, P-1070312 Lisbon, Portugal.
+EM bdamasio@novaims.unl.pt
+RI /AFS-5191-2022
+FU FCT (Fundacao para a Ciencia e a Tecnologia) [UIDB/04152/2020]
+FX This work was supported by national funds through FCT (Fundacao para a
+   Ciencia e a Tecnologia), under the project-UIDB/04152/2020-Centro de
+   Investigacao em Gestao de Informacao (MagIC)/NOVA IMS)
+   (https://doi.org/10.54499/UIDB/04152/2020).
+NR 167
+TC 7
+Z9 7
+U1 4
+U2 17
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0308-5961
+EI 1879-3258
+J9 TELECOMMUN POLICY
+JI Telecommun. Policy
+PD AUG
+PY 2025
+VL 49
+IS 7
+AR 102908
+DI 10.1016/j.telpol.2025.102908
+EA AUG 2025
+PG 31
+WC Communication; Information Science & Library Science; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Communication; Information Science & Library Science; Telecommunications
+GA 7ZA6T
+UT WOS:001583039600001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Beverungen, D
+   Hess, T
+   Kster, A
+   Lehrer, C
+AF Beverungen, Daniel
+   Hess, Thomas
+   Koster, Antonia
+   Lehrer, Christiane
+TI From private digital platforms to public data spaces: implications for
+   the digital transformation
+SO ELECTRONIC MARKETS
+LA English
+DT Article
+DE Digital transformation; Public data spaces; Digital platforms; GAIA-X
+AB Technological developments such as Cloud Computing, the Internet of Things, Big Data and Artificial Intelligence continue to drive the digital transformation of business and society. With the advent of platform-based ecosystems and their potential to address complex challenges, there is a trend towards greater interconnectedness between different stakeholders to co-create services based on the provision and use of data. While previous research on digital transformation mainly focused on digital transformation within organizations, it is of growing importance to understand the implications for digital transformation on different layers (e.g., interorganizational cooperation and platform ecosystems). In particular, the conceptualization and implications of public data spaces and related ecosystems provide promising research opportunities. This special issue contains five papers on the topic of digital transformation and, with the editorial, further contributes by providing an initial conceptualization of public data spaces' potential to foster innovative progress and digital transformation from a management perspective.
+C1 [Beverungen, Daniel] Paderborn Univ, Paderborn, Germany.
+   [Hess, Thomas] LMU, Munich, Germany.
+   [Koster, Antonia] Weizenbaum Inst Networked Soc, Berlin, Germany.
+   [Koster, Antonia] Univ Potsdam, Potsdam, Germany.
+   [Lehrer, Christiane] Copenhagen Business Sch, Copenhagen, Denmark.
+C3 University of Paderborn; University of Munich; University of Potsdam;
+   Copenhagen Business School
+RP Beverungen, D (corresponding author), Paderborn Univ, Paderborn, Germany.
+EM daniel.beverungen@upb.de
+RI ; Hess, Thomas/A-1774-2016
+OI Lehrer, Christiane/0000-0003-3401-3216; 
+FU Federal Ministry of Education and Research of Germany (BMBF) [16DII127]
+FX Open Access funding enabled and organized by Projekt DEAL. This work has
+   been partly funded by the Federal Ministry of Education and Research of
+   Germany (BMBF) under grant no. 16DII127 ("Deutsches Internet-Institut",
+   Antonia Koster).
+NR 37
+TC 91
+Z9 98
+U1 8
+U2 175
+PU SPRINGER HEIDELBERG
+PI HEIDELBERG
+PA TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY
+SN 1019-6781
+EI 1422-8890
+J9 ELECTRON MARK
+JI Electron. Mark.
+PD JUN
+PY 2022
+VL 32
+IS 2
+BP 493
+EP 501
+DI 10.1007/s12525-022-00553-z
+EA MAY 2022
+PG 9
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 3U9EM
+UT WOS:000795605500001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Kohtamäki, M
+   Leminen, S
+   Parida, V
+AF Kohtamaki, Marko
+   Leminen, Seppo
+   Parida, Vinit
+TI Conceptualizing digital business models (DBM): Framing the interplay
+   between digitalization and business models
+SO TECHNOVATION
+LA English
+DT Article
+DE Digitalization; Digital business model (DBM) and digital; business model
+   innovation (DBMI); Strategy and strategy process; Artificial
+   intelligence (AI); Digital platforms; Ecosystems; Digital servitization;
+   Product-service-software systems (PSSS); Smart solutions; Sustainable
+   product-service systems (SPSS)
+ID INDUSTRIAL INTERNET; SERVITIZATION; INNOVATION; THINGS; SYSTEMS;
+   CAPABILITIES; ECOSYSTEMS; COMPETITION; PRODUCTS; STREAMS
+AB The literature on connectivity-enabled innovative business models (from here on 'digital business models', DBM) is rapidly growing, and the literature explores the connection of digitalization with business models, for instance, the way businesses create, deliver, and capture value by using digital technologies such as artificial intelligence (AI). This study contributes to the field of Digital Business Models (DBM) by structuring the literature based on 101 studies drawn from top-tier academic journals (AJG3 and AJG4 journal quality levels). Based on our bibliometric analysis of the emerging literature, we identify four clusters of digital business model research: 1) digital business model innovation, 2) Internet of Things business models (IOT business models), 3) digital platform business models, and 4) digital servitization business models. Moreover, we position the 8 special issue articles in this landscape of digital business models. Finally, we propose some novel avenues for future research.
+C1 [Kohtamaki, Marko] Univ Vaasa, Lulea Univ Technol Entrepreneurship & Innovat, Sch Management, POB 700, FI-65101 Vaasa, Finland.
+   [Leminen, Seppo] Univ South Eastern Norway, Dept Business Strategy & Polit Sci, Mailbox 7053, N-3007 Drammen, Norway.
+   [Parida, Vinit] Lulea Univ Technol Entrepreneurship & Innovat, Univ South Eastern Norway, USN Business Sch, Lulea, Sweden.
+C3 University of Vaasa; University of South-Eastern Norway; Lulea
+   University of Technology
+RP Kohtamäki, M (corresponding author), Univ Vaasa, Lulea Univ Technol Entrepreneurship & Innovat, Sch Management, POB 700, FI-65101 Vaasa, Finland.
+EM marko.kohtamaki@uwasa.fi; seppo.leminen@usn.no; vinit-parida@ltu.se
+RI Kohtamäki, Marko/ABB-4602-2021; Parida, Vinit/ABA-5703-2021; Leminen,
+   Seppo/AAM-8779-2021
+OI Kohtamäki, Marko/0000-0003-2094-7974; Parida, Vinit/0000-0003-3255-414X;
+   Leminen, Seppo/0000-0002-2918-0020
+FU Finnish Academy
+FX This paper is a product of the MIDAS (Mastering the Next Industrial
+   Revolution: From product -service solutions to Autonomous Systems)
+   research project. The financial support of the Finnish Academy is
+   gratefully acknowledged. Professor Seppo Leminen warmly acknowl- edges
+   the funding of a Drammen City Municipality for his Chaired Professorship
+   of Innovation and Entrepreneurship, which enabled his part in the
+   article.
+NR 92
+TC 34
+Z9 38
+U1 24
+U2 310
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0166-4972
+EI 1879-2383
+J9 TECHNOVATION
+JI Technovation
+PD MAY
+PY 2024
+VL 133
+AR 103013
+DI 10.1016/j.technovation.2024.103013
+EA APR 2024
+PG 10
+WC Engineering, Industrial; Management; Operations Research & Management
+   Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Engineering; Business & Economics; Operations Research & Management
+   Science
+GA RY4R6
+UT WOS:001231210400001
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Long, HY
+   Zhang, HY
+   Wang, B
+AF Long, Huayu
+   Zhang, Huiying
+   Wang, Bo
+TI Enhancing Supply Chain Resilience through Platform Boundary -Spanning
+   Search: A Resource Orchestration Perspective
+SO OPERATIONS MANAGEMENT RESEARCH
+LA English
+DT Article
+DE Supply Chain Resilience (SCR); Platform Boundary-Spanning Search (PBS);
+   Resource Orchestration Theory; Heterogeneous Resource Acquisition (HRA);
+   Alliance Portfolio Diversity (APD)
+ID ALLIANCE PORTFOLIO DIVERSITY; COMPETITIVE ADVANTAGE; FIRM PERFORMANCE;
+   ARTIFICIAL-INTELLIGENCE; INNOVATION PERFORMANCE; DYNAMIC CAPABILITIES;
+   SCALE DEVELOPMENT; METHOD VARIANCE; MANAGEMENT; RECOMMENDATIONS
+AB Existing research mainly focuses on the perspective of digital platform developers and examines the advantages of platforms. However, there is still insufficient analysis of why participating enterprises enhance their supply chain resilience (SCR) after engaging in platform boundary-spanning search (PBS) activities through digital platforms. This study aims to investigate, from a resource orchestration perspective, how platform boundary-spanning search, heterogeneous resource acquisition (HRA), and alliance portfolio diversity (APD) are interrelated and jointly influence supply chain resilience. This study employs SPSS 26.0, SmartPLS 4.0, and AMOS 28 to test the proposed model using a covariance-based structural equation modeling (CB-SEM) approach. Through stratified sampling, data were collected from 234 senior supply-chain managers. Common method bias was preliminarily assessed via multicollinearity tests, and content validity was established using item-level and scale-level indices. Structural relationships and mediating effects were analyzed with AMOS 28 and SPSS 26.0. The results indicate that platform boundary-spanning search via digital platforms enhances enterprises' supply chain resilience. Both heterogeneous resource acquisition and alliance portfolio diversity serve as mediating variables in this relationship. Furthermore, a chained mediation effect exists between these two factors. By emphasizing the role of resource orchestration, this study fills the research gap between platform boundary-spanning search and supply chain resilience. It identifies the crucial roles of heterogeneous resource acquisition and alliance portfolio diversity in improving the effectiveness of supply chain resilience. Moreover, the findings provide theoretical guidance for enterprises seeking to enhance their resilience through boundary-spanning search activities on digital platforms.
+C1 [Long, Huayu; Zhang, Huiying] Tianjin Univ, Coll Management & Econ, 92 Weijin Rd Nankai Dist, Tianjin 300072, Peoples R China.
+   [Wang, Bo] Boston Univ, Questrom Sch Business, Commonwealth Ave, Boston, MA 02215 USA.
+C3 Tianjin University; Boston University
+RP Zhang, HY (corresponding author), Tianjin Univ, Coll Management & Econ, 92 Weijin Rd Nankai Dist, Tianjin 300072, Peoples R China.
+EM lhy_0422@tju.edu.cn; hyzhang@tju.edu.cn; bowang120509@gmail.com
+FU Major Program of National Fund of Philosophy and Social Science of China
+   [No. 21ZD102]
+FX This research is supported by Major Program of the National Social
+   Science Foundation of China (Grant No. 21&ZD102). The reviewers'
+   comments are also highly appreciated.
+NR 95
+TC 0
+Z9 0
+U1 22
+U2 22
+PU SPRINGER
+PI NEW YORK
+PA ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN 1936-9735
+EI 1936-9743
+J9 OPER MANAGE RES
+JI Oper. Manag. Res.
+PD MAY 7
+PY 2026
+VL 19
+IS 2
+AR 28
+DI 10.1007/s12063-026-00590-3
+EA MAY 2026
+PG 24
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA HO7HO
+UT WOS:001759079700001
+DA 2026-10-31
+ER
+
+PT J
+AU De Lorenzi, MC
+   Menegoli, M
+   Giangrande, ML
+AF De Lorenzi, Maria Chiara
+   Menegoli, Marta
+   Giangrande, Maria Laura
+TI Igniting twin transition through artificial intelligence and stakeholder
+   value: The case of platform-based agri-food companies
+SO JOURNAL OF ENGINEERING AND TECHNOLOGY MANAGEMENT
+LA English
+DT Article
+DE Sustainability; Artificial intelligence; Digital platform; Platform
+   thinking; Business model innovation
+ID SUSTAINABLE DEVELOPMENT GOALS; DIGITAL PLATFORM; BUSINESS MODELS;
+   CHALLENGES; INNOVATION; FRAMEWORK; ECOSYSTEMS; MARKETS; DESIGN; FUTURE
+AB This study presents an original and relevant exploration of how platform-based companies can leverage Artificial Intelligence to address sustainability challenges, particularly in compliance with European Sustainable Development Goals. Starting by the observation of platformization as a process bringing to Business Model Innovation and focusing on the intersection of Artificial Intelligence and sustainability, the study fills a critical gap in existing literature, which often overlooks the specific implications of Artificial Intelligence integration in various business scenarios. A comprehensive conceptual framework that guides the study's investigation into Artificial Intelligence as a boost for the twin transition with a focus on advancing stakeholder legitimacy within agri-food platform-based companies was designed. The study was based on a qualitative research approach through a three-phases methodology. The results of study derived from a Systematic Literature Review within content analysis and multiple case study that using desktop analysis on a 52 platform-based agri-food companies sample. Follow a discussion through inside-out and outside-in perspective underline results evidence in order to build academic evidence for practice and empirical evidence for academia. The use of Artificial Intelligence in sustainable practices provides concrete evidence that enhances the understanding of how value is created, captured, and delivered within platform-based business models for sustainability. Moreover, the impact of these AI-driven practices on stakeholder perceptions offers updated empirical insights into Stakeholder Theory, particularly regarding the practical mechanisms through which normative legitimacy is built or undermined in the context of advanced technologies. The research agenda outlines critical avenues for future investigation. These directions aim to deepen our understanding of the complex interplay between advanced technologies, sustainable transformation, and societal acceptance.
+C1 [De Lorenzi, Maria Chiara; Menegoli, Marta; Giangrande, Maria Laura] Univ Salento, Dept Innovat Engn, Campus Ecotekne,Edificio Aldo Romano,Via Monteroni, I-73100 Lecce, Italy.
+C3 University of Salento
+RP De Lorenzi, MC (corresponding author), Univ Salento, Dept Innovat Engn, Campus Ecotekne,Edificio Aldo Romano,Via Monteroni, I-73100 Lecce, Italy.
+EM mariachiara.delorenzi@unisalento.it; marta.menegoli@unisalento.it;
+   marialaura.giangrande@unisalento.it
+RI Menegoli, Marta/AGU-8323-2022; De Lorenzi, Maria Chiara/MZR-3829-2025
+OI Menegoli, Marta/0000-0002-6771-509X; De Lorenzi, Maria
+   Chiara/0009-0002-2143-8514; Giangrande, Maria Laura/0009-0000-6143-1152
+NR 124
+TC 3
+Z9 5
+U1 9
+U2 30
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0923-4748
+EI 1879-1719
+J9 J ENG TECHNOL MANAGE
+JI J. Eng. Technol. Manage.
+PD OCT-DEC
+PY 2025
+VL 78
+AR 101920
+DI 10.1016/j.jengtecman.2025.101920
+EA OCT 2025
+PG 32
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA 8ZT0M
+UT WOS:001601203800001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Berlato, M
+   Binni, L
+   Durmus, D
+   Gatto, C
+   Giusti, L
+   Massari, A
+   Toldo, BM
+   Cascone, S
+   Mirarchi, C
+AF Berlato, Michele
+   Binni, Leonardo
+   Durmus, Dilan
+   Gatto, Chiara
+   Giusti, Letizia
+   Massari, Alessia
+   Toldo, Beatrice Maria
+   Cascone, Stefano
+   Mirarchi, Claudio
+TI Digital Platforms for the Built Environment: A Systematic Review Across
+   Sectors and Scales
+SO BUILDINGS
+LA English
+DT Review
+DE cross-sectoral integration; Building Information Modeling (BIM); digital
+   twin; Artificial Intelligence (AI); lifecycle cost management; BIM-GIS
+   integration; participatory governance; sustainable infrastructure
+ID MAINTENANCE; INTEGRATION; INTERNET; FUTURE; TWIN; TRANSFORMATION;
+   CHALLENGES; MANAGEMENT; FRAMEWORK; SERVICES
+AB The digital transformation of the Architecture, Engineering and Construction sector is accelerating the adoption of digital platforms as critical enablers of data integration, stakeholder collaboration and process optimization. This paper presents a systematic review of 125 peer-reviewed journal articles (2015-2025), selected through a PRISMA-guided search using the Scopus database, with inclusion criteria focused on English-language academic literature on platform-enabled digitalization in the built environment. Studies were grouped into six thematic domains, i.e., artificial intelligence in construction, digital twin integration, lifecycle cost management, BIM-GIS for underground utilities, energy systems and public administration, based on a combination of literature precedent and domain relevance. Unlike existing reviews focused on single technologies or sectors, this work offers a cross-sectoral synthesis, highlighting shared challenges and opportunities across disciplines and lifecycle stages. It identifies the functional roles, enabling technologies and systemic barriers affecting digital platform adoption, such as fragmented data sources, limited interoperability between systems and siloed organizational processes. These barriers hinder the development of integrated and adaptive digital ecosystems capable of supporting real-time decision-making, participatory planning and sustainable infrastructure management. The study advocates for modular, human-centered platforms underpinned by standardized ontologies, explainable AI and participatory governance models. It also highlights the importance of emerging technologies, including large language models and federated learning, as well as context-specific platform strategies, especially for applications in the Global South.
+C1 [Berlato, Michele; Toldo, Beatrice Maria] Univ Padua, Dept Management & Engn, I-36100 Vicenza, Italy.
+   [Binni, Leonardo; Durmus, Dilan] Marche Polytech Univ, Dept Construct Civil Engn & Architecture, I-60131 Ancona, Italy.
+   [Gatto, Chiara; Mirarchi, Claudio] Polytech Univ Milan, Dept Architecture Built Environm & Construct Engn, I-20133 Milan, Italy.
+   [Giusti, Letizia; Massari, Alessia] Univ LAquila, Dept Civil Construct Architectural & Environm Eng, I-67100 Laquila, Italy.
+   [Cascone, Stefano] Univ Catania, Dept Civil Engn & Architecture, I-95125 Catania, Italy.
+C3 University of Padua; Marche Polytechnic University; Polytechnic
+   University of Milan; University of L'Aquila; University of Catania
+RP Cascone, S (corresponding author), Univ Catania, Dept Civil Engn & Architecture, I-95125 Catania, Italy.
+EM michele.berlato@phd.unipd.it; l.binni@pm.univpm.it;
+   d.durmus@pm.univpm.it; chiara.gatto@polimi.it;
+   letizia.giusti@graduate.univaq.it; alessia.massari@graduate.univaq.it;
+   beatricemaria.toldo@studenti.unipd.it; stefano.cascone@unirc.it;
+   claudio.mirarchi@polimi.it
+RI Mirarchi, Claudio/AAZ-2948-2020; Cascone, Stefano/J-1927-2019
+OI Cascone, Stefano/0000-0002-6854-937X; Binni,
+   Leonardo/0009-0001-6999-6374; Berlato, Michele/0009-0007-9698-9691;
+   Giusti, Letizia/0009-0001-7768-7504; Toldo, Beatrice
+   Maria/0009-0002-7744-5297
+FU Department of Civil, Construction-Architectural and Environmental
+   Engineering (DICEAA), Dipartimento di Eccellenza MUR 2023-2027,
+   University of L'Aquila; National Recovery and Resilience Plan (NRRP) -
+   European Union-NextGenerationEU-research program named "Sustainable
+   Mobility Center (Centro Nazionale per la Mobility Sostenibile-CNMS)" [4,
+   CN_000023-CUP I33C22001240001]
+FX This research was carried out within the framework of the ISTeA Giovani
+   initiative, promoted by the Italian Society of Science, Technology and
+   Engineering of Architecture (ISTeA), and coordinated by S. Cascone, F.
+   Pittau, and M. Rotilio. The initiative aims to foster collaborative
+   research and knowledge exchange among early-career researchers working
+   on topics related to innovation, sustainability, and digital transition
+   of the built environment. The activities were supported by the
+   Department of Civil, Construction-Architectural and Environmental
+   Engineering (DICEAA), Dipartimento di Eccellenza MUR 2023-2027,
+   University of L'Aquila. L.B. has received funding from Task n. 4
+   "Education and Research" of the National Recovery and Resilience Plan
+   (NRRP) and in particular component 2-investment 1.4, "Strengthening
+   research facilities and creating 'national R&D champions' on some Key
+   Enabling Technologies" funded by the European
+   Union-NextGenerationEU-research program named "Sustainable Mobility
+   Center (Centro Nazionale per la Mobility Sostenibile-CNMS)"-application
+   code CN_000023-CUP I33C22001240001.
+NR 177
+TC 27
+Z9 34
+U1 25
+U2 66
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2075-5309
+J9 BUILDINGS-BASEL
+JI BUILDINGS-BASEL
+PD JUL 10
+PY 2025
+VL 15
+IS 14
+AR 2432
+DI 10.3390/buildings15142432
+PG 38
+WC Construction & Building Technology; Engineering, Civil
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Construction & Building Technology; Engineering
+GA 5HF7B
+UT WOS:001535628100001
+OA Green Submitted, Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Latino, ME
+   Marzi, G
+   Trabucchi, D
+   Grippa, F
+   Ladd, T
+AF Latino, Maria Elena
+   Marzi, Giacomo
+   Trabucchi, Daniel
+   Grippa, Francesca
+   Ladd, Ted
+TI Transforming business models across digital platforms: Exploring the
+   role of artificial intelligence
+SO JOURNAL OF ENGINEERING AND TECHNOLOGY MANAGEMENT
+LA English
+DT Article
+DE Artificial Intelligence; Digital platforms; Business model innovation;
+   Platform thinking; Two-sided platforms; Multi-sided platforms; Data
+   externalities; Twin transition
+AB The convergence of artificial intelligence (AI) and digital platforms is reconfiguring how organizations create, deliver, and capture value. As platform-based business models proliferate across industries, AI introduces new mechanisms of learning, data-driven value creation, and ecosystem evolution within two-sided and multi-sided platforms. This special issue assembles eight studies that examine AI-enabled platform business model innovation from diverse theoretical, methodological, and sectoral perspectives, including agri-food sustainability, semiconductor manufacturing, ESG rating platforms, open-source ecosystems, B2B platforms, global innovation dynamics, entertainment industry leadership, and blockchain-enabled decentralized systems. This editorial situates these contributions within the broader research trajectory on digital transformation and platform thinking and develops a structured synthesis that highlights recurring patterns across studies. Building on this synthesis, it proposes an integrative conceptual Framework for AI-driven Platform Business Model Transformation, conceptualizing the dynamic alignment and co-evolution among AI roles, platform configurations, and value creation mechanisms. In particular, the framework advances a processual understanding of platform transformation and identifies data externalities as central driver of learning-based value creation. Finally, the editorial outlines a future research agenda grounded in the insights of the special issue, emphasizing the need for further investigation of co-evolutionary dynamics, governance mechanisms, and the theoretical and methodological approaches required to explain AI-enabled platform innovation.
+C1 [Latino, Maria Elena] Univ Salento, Salento, Italy.
+   [Marzi, Giacomo] Scuola IMT Alti Studi Lucca, Lucca, Italy.
+   [Trabucchi, Daniel] Politecn Milan, Milan, Italy.
+   [Grippa, Francesca] Northeastern Univ, Boston, MA USA.
+   [Ladd, Ted] Hult Int Business Sch, San Francisco, CA USA.
+C3 University of Salento; IMT School for Advanced Studies Lucca;
+   Polytechnic University of Milan; Northeastern University
+RP Latino, ME (corresponding author), Univ Salento, Salento, Italy.
+EM mariaelena.latino@unisalento.it
+RI Marzi, Giacomo/B-8910-2015; Trabucchi, Daniel/B-3644-2018; Latino,
+   Maria/ISV-0423-2023; Ladd, Ted/HSE-5006-2023
+NR 33
+TC 0
+Z9 0
+U1 5
+U2 5
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0923-4748
+EI 1879-1719
+J9 J ENG TECHNOL MANAGE
+JI J. Eng. Technol. Manage.
+PD JUL-SEP
+PY 2026
+VL 81
+AR 101983
+DI 10.1016/j.jengtecman.2026.101983
+PG 11
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA NX8GU
+UT WOS:001871102900001
+DA 2026-10-31
+ER
+
+PT C
+AU Latino, ME
+   Marzi, G
+   Trabucchi, D
+AF Latino, Maria Elena
+   Marzi, Giacomo
+   Trabucchi, Daniel
+BE Morales-Alonso, G
+   Schiuma, G
+TI Leveraging Platform Thinking to Exploit Generative AI: A Business Model
+   Transformation Perspective
+SO 19TH INTERNATIONAL FORUM ON KNOWLEDGE ASSET DYNAMICS, IFKAD 2024
+SE Proceedings IFKAD
+LA English
+DT Proceedings Paper
+CT 19th International Forum on Knowledge Assets Dynamics-IFKAD
+CY JUN 12-14, 2024
+CL Madrid, SPAIN
+DE Artificial Intelligence; Platform Thinking; Two-sided platform; Digital
+   Platforms; Business Model Innovation
+ID 2-SIDED MARKETS
+AB Over the past decade, the rise of digital platforms has significantly transformed business landscapes, prompting numerous firms to adopt platform-centric models. These models thrive on the inherent network effects that facilitate consumer interactions and leverage direct network externalities. The development of two-sided platforms, where distinct customer groups interact through a platform, exemplifies this trend, evolving into multisided platforms that broaden their ecosystem and enhance value creation. The integration of Artificial Intelligence into these platforms has accelerated their significance, enhancing scalability and global reach. This study focuses on the intersection of AI and two or multi-sided platforms, using ChatGPT as a case study to explore the evolution of its business model within the platform thinking framework. It highlights Artificial Intelligence's potential to transform business models towards a more interconnected, platform-based approach, emphasizing the strategic shift in value creation and customer engagement. This research contributes to understanding the long-term impact of Artificial Intelligence on platform-based business models, underscoring the importance of strategic integration of AI for sustainable growth and market adaptability.
+C1 [Latino, Maria Elena] Univ Salento, Via Monteroni S-N, I-73040 Lecce, Italy.
+   [Marzi, Giacomo] IMT Sch Adv Studies Lucca, Piazza San Francesco 19, I-55100 Lucca, Italy.
+   [Trabucchi, Daniel] Politecn Milan, Sch Management, Via Lambruschini 4B, I-20156 Milan, Italy.
+C3 University of Salento; IMT School for Advanced Studies Lucca;
+   Polytechnic University of Milan
+RP Latino, ME (corresponding author), Univ Salento, Via Monteroni S-N, I-73040 Lecce, Italy.
+RI Latino, Maria/ISV-0423-2023; Marzi, Giacomo/B-8910-2015; Trabucchi,
+   Daniel/B-3644-2018
+NR 35
+TC 0
+Z9 0
+U1 0
+U2 9
+PU IKAM-INST KNOWLEDGE ASSET MANAGEMENT
+PI MATERA
+PA VIA D SCHIAVONE 1, MATERA, MT 75100, ITALY
+SN 2280-787X
+BN 978-88-96687-17-8
+J9 PR IFKAD
+PY 2024
+BP 475
+EP 488
+PG 14
+WC Business; Computer Science, Interdisciplinary Applications; Information
+   Science & Library Science
+WE Conference Proceedings Citation Index - Science (CPCI-S); Conference Proceedings Citation Index - Social Science &amp; Humanities (CPCI-SSH)
+SC Business & Economics; Computer Science; Information Science & Library
+   Science
+GA BZ0FK
+UT WOS:001524978800032
+DA 2026-10-31
+ER
+
+PT J
+AU Elhajjar, S
+   El Nemar, S
+   Theofanous, G
+   Mouline, JP
+AF Elhajjar, Samer
+   El Nemar, Sam
+   Theofanous, Giannis
+   Mouline, Jean-Pierre
+TI Strategic framework for digital marketing localization: advancing the
+   standardization-adaptation debate in international marketing strategy
+SO INTERNATIONAL MARKETING REVIEW
+LA English
+DT Article; Early Access
+DE International marketing strategy; Digital transformation; Localization;
+   Standardization; Adaptation; Conceptual framework
+ID BRAND; MANAGEMENT; CULTURE; IMPACT
+AB Purpose-This conceptual paper responds to the evolving needs of international marketing strategy (IMS) by proposing atheoretically grounded Digital Marketing Localization Framework (DMLF). The framework revisits the standardization versus adaptation debate, emphasizing its relevance in digitally mediated environments. Design/methodology/approach-A structured literature review was conducted in Scopus, Web of Science and Google Scholar (1983-mid-2025) pertaining to IMS frameworks, digital platforms, cross-cultural behavior and decision-making models. Several peer-reviewed articles and book chapters were included, while studies limited to traditional media or the B2B context were excluded. This synthesis incorporates key classical debates regarding IMS, and advances in digital ecosystems, personalization and cultural engagement. Drawing on an interdisciplinary approach that blends theoretical constructs from interrelated fields, this paper develops a structured, multi-dimensional decision-making framework. Findings-The study highlights the importance of integrating cultural sensitivity, platform-specific dynamics and algorithmic personalization into IMS theory. It addresses gaps in pre-digital frameworks by offering actionable insights for navigating the complexities introduced by digital platforms and cross-border data governance. Research limitations/implications-As a conceptual study, the framework requires empirical validation through future research. Our paper outlines testable propositions and methodologies to evaluate the effectiveness of DMLF across diverse markets. Future researchers need to focus on examining the unresolved tensions between; AI-driven efficiency and culturally embedded authenticity, automation compared to cultural sensitivity, standardization logic compared to adaptive learning, algorithmic optimization compared to managerial judgment and their impact on local decision-making. Practical implications-The DMLF provides actionable guidance for marketing executives to balance global coherence with local relevance. It enables organizations to systematically evaluate digital localization options, ensuring decisions are guided by contextual insights rather than intuition. Originality/value-This research contributes to IMS by adapting foundational debates to the complexities of digital globalization. It offers a comprehensive framework tailored to internet-enabled international operations and proposes an agenda for empirical research that aligns with IMS's broader shift toward analytical rigor and theoretical innovation.
+C1 [Elhajjar, Samer] Natl Univ Singapore, Business Sch, Dept Mkt, Singapore, Singapore.
+   [El Nemar, Sam] Univ Balamand, Fac Business & Management, Tripoli, Lebanon.
+   [Theofanous, Giannis] Univ Nicosia, Sch Business, Dept Management, Nicosia, Cyprus.
+   [Mouline, Jean-Pierre] Univ Lorraine, Nancy, France.
+C3 National University of Singapore; University Balamand; University of
+   Nicosia; Universite de Lorraine
+RP El Nemar, S (corresponding author), Univ Balamand, Fac Business & Management, Tripoli, Lebanon.
+EM samer@nus.edu.sg; sam.elnemar@balamand.edu.lb;
+   giannistheofanous@outlook.com; jean-pierre.mouline@univ-lorraine.fr
+RI Theofanous, Giannis/IST-3674-2023
+NR 104
+TC 0
+Z9 0
+U1 0
+U2 0
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0265-1335
+EI 1758-6763
+J9 INT MARKET REV
+JI Int. Market. Rev.
+PD 2026 OCT 9
+PY 2026
+DI 10.1108/IMR-05-2025-0242
+EA OCT 2026
+PG 26
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA PL3DL
+UT WOS:001897905600001
+DA 2026-10-31
+ER
+
+PT J
+AU Yusifov, F
+   Gurbanov, E
+AF Yusifov, Farhad
+   Gurbanov, Elvin
+TI E-DEMOGRAPHY AS A PLATFORM FOR POPULATION DATA ANALYSIS: A CONCEPTUAL
+   REVIEW AND THE CASE OF AZERBAIJAN
+SO DEMOGRAFIE
+LA English
+DT Article
+DE Electronic demography; Population register; Government registers; Big
+   data; Digital footprints; Artificial intelligence; Machine learning;
+   Internet of Things; ASAN Service
+AB Electronic demography (e-demography) refers to the application of digital technologies and big data in demographic research and population-related decision-making. This study explores the concept, importance, and evolution of e-demography through a comprehensive review of the literature and a comparative assessment of international practices. Particular emphasis is placed on the role of government registers in the development of e-demography systems and the implementation of digital platforms. The study presents Azerbaijan as a practical context by briefly describing the population register and the Azerbaijan Service and Assessment Network (ASAN) Service digital platform as enabling components for e-demography-oriented applications. In addition, the study discusses how e-demography complements classical demographic infrastructure (including vital statistics) and it outlines key challenges and opportunities, such as data quality, interoperability, privacy protection, and institutional capacity. The results highlight the role of digital transformation in demographic management and underscore the potential of global best practices to inform the development of e-demography in Azerbaijan. Implications include enhancing e-government service quality, increasing citizen satisfaction, and improving oversight of socio-political processes. Future research will focus on expanding socio-demographic analyses and applying advanced analytical methods.
+C1 [Yusifov, Farhad; Gurbanov, Elvin] Inst Informat Technol, B Vahabzade Str 9A, AZ-1141 Baku, Azerbaijan.
+C3 Azerbaijan National Academy of Sciences (ANAS); Institute of Information
+   Technology of the Azerbaijan National Academy of Sciences
+RP Yusifov, F (corresponding author), Inst Informat Technol, B Vahabzade Str 9A, AZ-1141 Baku, Azerbaijan.
+EM farhadyusifov@gmail.com; elvingurbanov@list.ru
+RI Yusifov, Farhad/G-6787-2017
+NR 28
+TC 0
+Z9 0
+U1 0
+U2 0
+PU CESKY STATISTICAL OFFICE
+PI PRAGUE 10
+PA NA PADESATEM 81, PRAGUE 10, 10082, CZECH REPUBLIC
+SN 0011-8265
+EI 1805-2991
+J9 DEMOGRAFIE
+JI Demografie
+PY 2026
+VL 68
+IS 1
+BP 42
+EP 51
+DI 10.54694/dem.0375
+PG 10
+WC Demography
+WE Emerging Sources Citation Index (ESCI)
+SC Demography
+GA JA2BB
+UT WOS:001784499200007
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Suleimenova, Z
+   Talimova, L
+   Kuchukova, N
+AF Suleimenova, Zaure
+   Talimova, Lyazat
+   Kuchukova, Nurilya
+TI Foreign Experience in Building an Algorithmic Model for the Formation of
+   Banking Ecosystems
+SO MONTENEGRIN JOURNAL OF ECONOMICS
+LA English
+DT Article
+DE Ecosystem,; banking sector,; digitalization,; transformation,;
+   optimization
+AB The article is devoted to the study of foreign experience in creating algorithmic models for the formation of banking ecosystems. The conceptual approaches and practical implementations used by the world's leading banks to integrate financial and non-financial services into a single digital platform are considered. Special attention is paid to the principles of ecosystem building, including the use of artificial intelligence, machine learning, and cloud technologies to improve customer engagement. The key advantages and challenges associated with the digital transformation of the banking sector, including data management, cybersecurity, and regulatory constraints, are discussed. The results of the study emphasize that algorithmic models of the formation of banking ecosystems contribute to increasing the competitiveness and sustainability of financial institutions, opening up new opportunities for business development and improving customer service. Reducing the share of factors such as payment calculations in explaining changes in equity allows us to consider them as auxiliary to forecasting operating expenses. The findings confirm the possibility of creating an adaptive model that redistributes priorities depending on changes in the external and internal conditions of banking activity. The recommendations are aimed at adapting best international practices in the context of national markets.
+C1 [Suleimenova, Zaure] Karaganda Univ Kazpotrebsoyuz, Karaganda, Kazakhstan.
+   [Talimova, Lyazat] Karaganda Univ Kazpotrebsoyuz, Dept Finance, Karaganda, Kazakhstan.
+   [Kuchukova, Nurilya] Gumilyov Eurasian Univ I Umilyov, Astana, Kazakhstan.
+RP Kuchukova, N (corresponding author), Gumilyov Eurasian Univ I Umilyov, Astana, Kazakhstan.
+EM zaus_89@mail.ru; laztal@mail.ru; nkuchukova@mail.ru
+NR 24
+TC 0
+Z9 0
+U1 1
+U2 1
+PU ECONOMIC LABORATORY TRANSITION RESEARCH PODGORICA-ELIT
+PI PODGORICA
+PA DZ VASINGTONA 4-5, PODGORICA, 00000, MONTENEGRO
+SN 1800-5845
+EI 1800-6698
+J9 MONTENEGRIN J ECON
+JI Montenegrin J. Econ.
+PY 2026
+VL 22
+IS 3
+BP 189
+EP 203
+DI 10.14254/1800-5845/2026.22-3.15
+PG 15
+WC Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA LG5WB
+UT WOS:001824090700014
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Battisti, S
+   Brem, A
+AF Battisti, Sandro
+   Brem, Alexander
+TI How Nespresso transformed from a product-centric business to an
+   AI-driven service platform - and which business model innovation factors
+   made it succeed
+SO EUROPEAN JOURNAL OF INNOVATION MANAGEMENT
+LA English
+DT Article; Early Access
+DE Business model innovation; Digital platform; Artificial intelligence;
+   Omnichannel experience; Competitive advantage; Customer engagement
+ID CUSTOMER EXPERIENCE; CHANNEL; STRATEGIES
+AB Purpose-This real impact article focuses on the interplay between business model innovation and artificial intelligence (AI) in the coffee industry. We explored Nespresso's omnichannel customer engagement as a key case study on AI-enabled platform service model. Drawing on secondary data on customer experience with AI-based solutions, this study shows the business model and key innovation factors of Nespresso. The study focuses on customer service experience and omnichannel engagement rather than the capsule and machine business revenue stream. Design/methodology/approach-This research conducts a single-case study of Nespresso service application scenarios, based on publicly available data from the Nespresso website, reports, partner websites and academic literature. We explored how Nespresso and its parent company, Nestle, structured their business model, as well as five use case scenarios for an omnichannel customer engagement strategy. Findings-The omnichannel experience case of Nespresso represents a fundamental way of companies to transform from classical business models toward an AI-enabled omnichannel service ecosystem. In particular, this case, based on its digital platform and high-end physical boutiques, represents a strategic competitive advantage, enabling a shift from product-centric to service-platform innovation. Originality/value-Omnichannel engagement enabled by AI technologies at Nespresso is a case of real impact of business model innovation for scholars and practitioners. This paper contributes to the literature by showing AI-enabled business model innovation for competitive advantage in the coffee industry, which currently faces high competition. To keep pace, companies like Nespresso should structure their business models to generate new revenue streams from omnichannel customer engagement.
+C1 [Battisti, Sandro; Brem, Alexander] Univ Stuttgart, Inst Entrepreneurship & Innovat Sci ENI, Stuttgart, Germany.
+C3 University of Stuttgart
+RP Battisti, S (corresponding author), Univ Stuttgart, Inst Entrepreneurship & Innovat Sci ENI, Stuttgart, Germany.
+EM sandro.battisti@eni.uni-stuttgart.de;
+   alexander.brem@eni.uni-stuttgart.de
+NR 87
+TC 0
+Z9 0
+U1 0
+U2 0
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1460-1060
+EI 1758-7115
+J9 EUR J INNOV MANAG
+JI Eur. J. Innov. Manag.
+PD 2026 OCT 20
+PY 2026
+DI 10.1108/EJIM-04-2026-0439
+EA OCT 2026
+PG 18
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA PX8JU
+UT WOS:001906412800001
+DA 2026-10-31
+ER
+
+PT J
+AU Rodriguez-Lluesma, C
+   García-Ruiz, P
+   Pinto-Garay, J
+AF Rodriguez-Lluesma, Carlos
+   Garcia-Ruiz, Pablo
+   Pinto-Garay, Javier
+TI The digital transformation of work: A relational view
+SO BUSINESS ETHICS THE ENVIRONMENT & RESPONSIBILITY
+LA English
+DT Article
+ID ARTIFICIAL-INTELLIGENCE; ORGANIZATION; ROBOTS; TASKS
+AB Conversation about the current and potential effects of digital technologies on the nature of work is raging within scholarly and practitioner communities. Artificial intelligence, robotics, data analytics, digital platforms, and automation, among other technologies, are prompting a swift and profound transformation of work. Building on Pierpaolo Donati's relational sociology, we examine the changes these technologies are likely to bring about in work as a human relation. Despite the very real threats of unemployment, job insecurity, precariousness, and surveillance, technology may also encourage the emergence of a work culture that shifts the scales toward a relational realm rather than a transactional one. To this end, we argue that work should be understood as a social relation with four dimensions: exchange value, intrinsic extra-economic purpose, communication for reciprocal services, and correspondence with primary human needs according to use values. Understanding the digital transformation of work from this point of view requires comprehending the differentiation and integration of these four dimensions.
+C1 [Rodriguez-Lluesma, Carlos] Univ Navarra, Dept People Management, IESE Business Sch, Camino Cerro Aguila 3, Madrid 28034, Spain.
+   [Garcia-Ruiz, Pablo] Univ Zaragoza, Dept Sociol, Zaragoza, Spain.
+   [Pinto-Garay, Javier] Univ Los Andes, Sch Business & Econ, Santiago, Chile.
+C3 University of Navarra; IESE Business School; University of Zaragoza;
+   Universidad de los Andes - Chile
+RP Rodriguez-Lluesma, C (corresponding author), Univ Navarra, Dept People Management, IESE Business Sch, Camino Cerro Aguila 3, Madrid 28034, Spain.
+EM clluesma@iese.edu
+RI ; Rodríguez-Lluesma, Carlos/PQX-0138-2026; GARCIA-RUIZ,
+   PABLO/AAS-2936-2020
+OI Pinto-Garay, Javier/0000-0003-3891-2200; García Ruiz, Pablo
+   Emilio/0000-0001-8814-9106
+NR 94
+TC 36
+Z9 47
+U1 3
+U2 72
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 2694-6416
+EI 2694-6424
+J9 BUS ETHICS ENV RESP
+JI Bus. Ethics Environ. Responsib.
+PD JAN
+PY 2021
+VL 30
+IS 1
+BP 157
+EP 167
+DI 10.1111/beer.12323
+EA OCT 2020
+PG 11
+WC Business; Ethics
+WE Social Science Citation Index (SSCI)
+SC Business & Economics; Social Sciences - Other Topics
+GA PL4GT
+UT WOS:000585134500001
+DA 2026-10-31
+ER
+
+PT J
+AU Volkova, N
+   Kuzmuk, I
+   Oliinyk, N
+   Klymenko, I
+   Dankanych, A
+AF Volkova, Nelia
+   Kuzmuk, Ihor
+   Oliinyk, Nataliia
+   Klymenko, Iryna
+   Dankanych, Andrii
+TI DEVELOPMENT TRENDS OF THE DIGITAL ECONOMY: E-BUSINESS, E-COMMERCE
+SO INTERNATIONAL JOURNAL OF COMPUTER SCIENCE AND NETWORK SECURITY
+LA English
+DT Article
+DE digitalization; e-business; e-commerce; EU countries; platforming;
+   Internet of Things; artificial intelligence; robotics; value chain
+AB The introduction of digital technologies affects most socioeconomic processes and activities in the economy, from agriculture to public services. Even though the world is currently only in the early stages of digital transformation, the digital economy is growing rapidly, especially in developing countries. Shortly, digital platforms will be able to replace the "invisible hand" of the market and turn it into digital. Some digital platforms have already reached global reach in some sectors of the economy. The growing value of data and artificial intelligence is reflected in the high capitalization of these enterprises. Their growing role has far-reaching consequences for the organization of economic activity and integration into the field of e-business. However, their importance and level of development in different countries differ significantly.
+   The main purpose of this article is an assessment of the level and trends of the digital economy in the world and the identification of homogeneous groups of states following the main trends in the development of its components from among the EU countries. The methodology of the conducted research is based on the use of general scientific research methods in the analysis of secondary sources and the application of statistical methods of correlation regression and cluster analysis. Macroeconomic indicators and components of DESI (Digital Economy and Society Index) were used for the analysis. Results. Based on the analysis established that most developed countries have a medium level of digitalization of the business environment and a high level of digitalization of socially oriented public services, while countries with lower GDP focus their policies on building digital infrastructure and training qualified personnel. The study summarizes and analyzes current trends in digital technology, analyzes the level and dynamics of integration of digital technologies of the studied EU countries, the level of development of e business and e-commerce. The conceptualization of mechanisms of creation of added value in the digital economy is offered and the possible consequences of digitalization of the economy of developing countries are generalized.
+C1 [Volkova, Nelia] Poltava State Agr Acad, Poltava, Ukraine.
+   [Kuzmuk, Ihor] Yuriy Fedkovych Chernivtsi Natl Univ, Chernovtsy, Ukraine.
+   [Oliinyk, Nataliia] Kiev Natl Univ Trade & Econ, Kharkov Inst Trade & Econ, Kharkov, Ukraine.
+   [Klymenko, Iryna] Natl Transport Univ, Kiev, Ukraine.
+   [Dankanych, Andrii] Mukachevo State Univ, Mukachevo, Ukraine.
+C3 Ministry of Education & Science of Ukraine; Poltava State Agrarian
+   University (PSAU); Ministry of Education & Science of Ukraine; Yuriy
+   Fedkovych Chernivtsi National University; Ministry of Education &
+   Science of Ukraine; Mukachevo State University
+RP Volkova, N (corresponding author), Poltava State Agr Acad, Poltava, Ukraine.
+RI Oliinyk, Nataliia/L-8381-2016; Volkova, Nelia/ACA-3570-2022;
+   Станіславівна, Клименко/ADQ-3490-2022
+OI Волкова, Неля/0000-0002-8374-1546
+NR 52
+TC 9
+Z9 11
+U1 1
+U2 91
+PU INT JOURNAL COMPUTER SCIENCE & NETWORK SECURITY-IJCSNS
+PI SEOUL
+PA DAE-SANG OFFICE 301, SANGDO 5 DONG 509-1, SEOUL, 00000, SOUTH KOREA
+SN 1738-7906
+J9 INT J COMPUT SCI NET
+JI Int. J. Comput. Sci. Netw. Secur.
+PD APR 30
+PY 2021
+VL 21
+IS 4
+BP 186
+EP 198
+DI 10.22937/IJCSNS.2021.21.4.23
+PG 13
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA SD8QI
+UT WOS:000651640500001
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, HY
+   Wen, J
+   Chen, XL
+   Ge, YQ
+   Chen, YT
+AF Zhang, Huayao
+   Wen, Jing
+   Chen, Xiaoling
+   Ge, Yuqing
+   Chen, Yuting
+TI Intelligent System Construction Paths for Digitalization Process of Real
+   Economy: A Study from the Perspective of Artificial Intelligence and
+   Platform Leverage
+SO SCIENTIFIC PROGRAMMING
+LA English
+DT Article
+ID INNOVATION; SERVITIZATION; TRANSFORMATION; STRATEGIES; ECOSYSTEMS;
+   CREATION; FUTURE; SMART; SIDE
+AB This study studies the internal driving force and system construction issues in the integration of information technology and traditional business. Established on theory of platform leverage in the value creation, we use causal analysis and case studies to explore two closely related questions with data of 31 digital platforms (including 21 focal cases and 10 reference cases): (i) what is the value creation mechanism of these digital platforms? and (ii) how does the value creation mechanism affect the construction path of the system? The study identified three typical value creation mechanism configurations, i.e., innovation-driven, business integration, and data-driven, and then explained the system construction paths of these three configurations. We observed that the production and innovation leverages are the general construction drivers of the platform. However, the transaction leverage is only significant in a small number of platforms; that is, the role of network effects can be observed. These findings can deepen our understanding of platform theory in the digitalization of the real economy and explain why network effects cannot be the source of competitive advantage within the economic digitalization scenarios. We believe that it is of great significance to the digital transformation practice of the economy.
+C1 [Zhang, Huayao; Wen, Jing; Chen, Xiaoling; Ge, Yuqing; Chen, Yuting] Zhejiang Univ Technol, Sch Management, Hangzhou 310023, Zhejiang, Peoples R China.
+C3 Zhejiang University of Technology
+RP Wen, J (corresponding author), Zhejiang Univ Technol, Sch Management, Hangzhou 310023, Zhejiang, Peoples R China.
+EM wenjing83@zjut.edu.cn
+FU National Natural Science Foundation of China [71702168]; National Social
+   Science Major Project [19ZDA078]; Science Foundation: Model, Benefit
+   Evaluation and Sustainable Optimization of Shared Manufacturing Value
+   Network [20BGL013]
+FX ,is study was funded by the National Natural Science Foundation of
+   China: Research on the Growth Mechanism of Cross-Border Entrants: the
+   Perspective of Niche Competition (71702168); National Social Science
+   Major Project: Research on the Mechanism and Path of Digital Industry
+   Innovation in Collaborative Promotion of Technical Standards and
+   Intellectual Property (19ZDA078); and project supported by the Science
+   Foundation: Model, Benefit Evaluation and Sustainable Optimization of
+   Shared Manufacturing Value Network (20BGL013).
+NR 48
+TC 0
+Z9 0
+U1 0
+U2 49
+PU HINDAWI LTD
+PI LONDON
+PA ADAM HOUSE, 3RD FLR, 1 FITZROY SQ, LONDON, W1T 5HF, ENGLAND
+SN 1058-9244
+EI 1875-919X
+J9 SCI PROGRAMMING-NETH
+JI Sci. Program.
+PD SEP 14
+PY 2022
+VL 2022
+AR 1027211
+DI 10.1155/2022/1027211
+PG 21
+WC Computer Science, Software Engineering
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA 6S8BC
+UT WOS:000893206500001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Hanke, RE
+   Gibbons, AT
+   Berazaluce, AMC
+   Ponsky, TA
+AF Hanke, Rachel E.
+   Gibbons, Alexander T.
+   Berazaluce, Alejandra M. Casar
+   Ponsky, Todd A.
+TI Digital transformation of academic medicine: Breaking barriers, borders,
+   and boredom
+SO JOURNAL OF PEDIATRIC SURGERY
+LA English
+DT Article
+DE Artificial intelligence; Academic medicine; Transformation
+ID PUBLICATION; SCIENCE; PUSH
+AB Academic medicine is experiencing an exponential increase in knowledge, evidenced by approximately 2.5 million new articles published each year. As a result, staying apprised of practice-changing findings as a busy clinician is nearly impossible. The traditional methods of staying up to date through reading textbooks and journal articles or attending an annual conference are no longer enough. These old approaches do not distribute knowledge equally around the world or inform practitioners adequately of what they need to provide the best patient care. Luckily, digital technology, which contributed to our ability to generate this explosion in research, also holds the solution. We believe the improved filtration and curation of new knowledge will come through the combination of three elements: machine learning, crowd-sourcing, and new digital platforms. Machine learning can be harnessed to identify high-quality research while avoiding unconscious bias towards authors, institutions, or positions, and to create personalized reading lists that encompass essential articles while also addressing personal knowledge gaps. The crowd can also serve to curate the best research through an open-source platform that exposes each step of the research process, from developing questions through discussion of findings, functionally replacing editorial boards with crowd peer-review. Finally, embracing new digital platforms and multimedia delivery formats will move academic medicine into the 21st century, broadening its reach to diverse, international, and multigenerational learners. The digital age will continue to change life as we know it, but we have the power - and the responsibility - to control how it transforms academic medicine. (C) 2019 Elsevier Inc. All rights reserved.
+C1 [Hanke, Rachel E.; Berazaluce, Alejandra M. Casar; Ponsky, Todd A.] Cincinnati Childrens Hosp, 3333 Burnet Ave, Cincinnati, OH 45229 USA.
+   [Gibbons, Alexander T.; Ponsky, Todd A.] Akron Childrens Hosp, 214 West Bowery St, Akron, OH 44308 USA.
+C3 Cincinnati Children's Hospital Medical Center; Akron Children's Hospital
+RP Ponsky, TA (corresponding author), Cincinnati Childrens Hosp, 3333 Burnet Ave, Cincinnati, OH 44308 USA.
+EM todd.ponsky@cchmc.org
+RI Ponsky, Todd/J-1214-2014; Casar Berazaluce, Alejana/CAH-5586-2022
+OI Ponsky, Todd/0000-0001-7195-1493; Casar Berazaluce,
+   Alejana/0000-0002-0895-5130
+NR 10
+TC 7
+Z9 9
+U1 0
+U2 16
+PU W B SAUNDERS CO-ELSEVIER INC
+PI PHILADELPHIA
+PA 1600 JOHN F KENNEDY BOULEVARD, STE 1800, PHILADELPHIA, PA 19103-2899 USA
+SN 0022-3468
+EI 1531-5037
+J9 J PEDIATR SURG
+JI J. Pediatr. Surg.
+PD FEB
+PY 2020
+VL 55
+IS 2
+BP 223
+EP 228
+DI 10.1016/j.jpedsurg.2019.10.037
+PG 6
+WC Pediatrics; Surgery
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Pediatrics; Surgery
+GA KH7YD
+UT WOS:000510865200004
+PM 31732118
+DA 2026-10-31
+ER
+
+PT C
+AU Zimmermann, A
+   Schmidt, R
+   Jugel, D
+   Moehring, M
+AF Zimmermann, Alfred
+   Schmidt, Rainer
+   Jugel, Dierk
+   Moehring, Michael
+BE Dalpiaz, F
+   Zdravkovic, J
+   Loucopoulos, P
+TI Evolution of Enterprise Architecture for Intelligent Digital Systems
+SO RESEARCH CHALLENGES IN INFORMATION SCIENCE (RCIS 2020)
+SE Lecture Notes in Business Information Processing
+LA English
+DT Proceedings Paper
+CT 14th International Conference on Research Challenges in Information
+   Science (RCIS)
+CY SEP 23-25, 2020
+CL Limassol, CYPRUS
+DE Digitalization and digital transformation; Intelligent digital systems;
+   Digital enterprise architecture; Architecture and systems evolution
+AB Intelligent systems and services are the strategic targets of many current digitalization efforts and part of massive digital transformations based on digital technologies with artificial intelligence. Digital platform architectures and ecosystems provide an essential base for intelligent digital systems. The paper raises an important question: Which development paths are induced by current innovations in the field of artificial intelligence and digitalization for enterprise architectures? Digitalization disrupts existing enterprises, technologies, and economies and promotes the architecture of cognitive and open intelligent environments. This has a strong impact on new opportunities for value creation and the development of intelligent digital systems and services. Digital technologies such as artificial intelligence, the Internet of Things, service computing, cloud computing, blockchains, big data with analysis, mobile systems, and social business network systems are essential drivers of digitalization. We investigate the development of intelligent digital systems supported by a suitable digital enterprise architecture. We present methodological advances and an evolutionary path for architectures with an integral service and value perspective to enable intelligent systems and services that effectively combine digital strategies and digital architectures with artificial intelligence.
+C1 [Zimmermann, Alfred; Jugel, Dierk] Reutlingen Univ, Herman Hollerith Ctr, Boblingen, Germany.
+   [Schmidt, Rainer; Moehring, Michael] Munich Univ Applies Sci, Munich, Germany.
+RP Schmidt, R (corresponding author), Munich Univ Applies Sci, Munich, Germany.
+EM alfred.zimmermann@reutlingen-university.de; rainer.schmidt@hm.edu;
+   dierk.jugel@reutlingen-university.de; michael.moehring@hm.edu
+RI Schmidt, Rainer/AAG-9593-2020
+OI Schmidt, Rainer/0000-0002-1637-0589
+NR 22
+TC 8
+Z9 10
+U1 0
+U2 37
+PU SPRINGER INTERNATIONAL PUBLISHING AG
+PI CHAM
+PA GEWERBESTRASSE 11, CHAM, CH-6330, SWITZERLAND
+SN 1865-1348
+EI 1865-1356
+BN 978-3-030-50315-4; 978-3-030-50316-1
+J9 LECT NOTES BUS INF P
+PY 2020
+VL 385
+BP 145
+EP 153
+DI 10.1007/978-3-030-50316-1_9
+PG 9
+WC Computer Science, Information Systems
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BU2TP
+UT WOS:000886556700009
+DA 2026-10-31
+ER
+
+PT J
+AU Arias-Pérez, J
+   Chacón-Henao, J
+   López-Zapata, E
+AF Arias-Perez, Jose
+   Chacon-Henao, Juliana
+   Lopez-Zapata, Esteban
+TI Unlocking agility: Trapped in the antagonism between co-innovation in
+   digital platforms, business analytics capability and external pressure
+   for AI adoption?
+SO BUSINESS PROCESS MANAGEMENT JOURNAL
+LA English
+DT Article
+DE Organizational agility; Business analytics capability; Artificial
+   intelligence; Open innovation; Digital transformation; Digital
+   innovation platforms
+ID ARTIFICIAL-INTELLIGENCE; ORGANIZATIONAL AGILITY; BIG DATA; RESOURCES;
+   KNOWLEDGE; ATTITUDES; MANAGERS; FIRM
+AB PurposeDigital technology is increasingly important in enhancing organizational agility (OA). Institutional theory and resource-based view were harmonized to analyze firms' adoption of digital technologies. However, previous studies on OA have revealed that external pressures imply the imposition of barriers or technological standards that ultimately restrict OA. This study employs this double theoretical lens to investigate the mediation role of business analytics capability (BAC) in the relationship between co-innovation (CO), i.e. open innovation in digital platforms, and OA, as well as the negative moderating effect of external pressure for artificial intelligence adoption (EPAIA) on this mediation.Design/methodology/approachStructural equation modeling was used to test the moderated mediation with survey data from 229 firms.FindingsThe main result indicates that 72% of OA variance is explained by the effect of CO that is transmitted by the mediator (BAC). However, contrary to the authors' expectations, EPAIA only has a positive moderating effect along the path between BAC and OA.Originality/valueThis work contradicts the prevalent notion of the negative consequences of external pressures for artificial intelligence adoption. Specifically, this study's findings refute the notion that institutional pressures are the source of technical problems that disrupt CO and BAC integration and reduce OA. In contrast, the unexpectedly positive effect of EPAIA may indicate that this type of external pressure can be viewed as a significant sign and an opportunity for the company to adopt the industry's most advanced and effective digital transformation practices.
+C1 [Arias-Perez, Jose; Chacon-Henao, Juliana; Lopez-Zapata, Esteban] Univ Antioquia, Dept Adm Sci, Medellin, Colombia.
+C3 Universidad de Antioquia
+RP Arias-Pérez, J (corresponding author), Univ Antioquia, Dept Adm Sci, Medellin, Colombia.
+EM jenrique.arias@udea.edu.co; juliana.chacon@udea.edu.co;
+   esteban.lopez@udea.edu.co
+RI ; López-Zapata, Esteban/Q-8768-2016
+OI Arias-Pérez, José/0000-0002-1948-846X; López-Zapata,
+   Esteban/0000-0001-7744-8805
+FU Universidad de Antioquia [2022-47671]
+FX This work was supported by Universidad de Antioquia under project number
+   2022-47671.
+NR 77
+TC 20
+Z9 25
+U1 4
+U2 158
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1463-7154
+EI 1758-4116
+J9 BUS PROCESS MANAG J
+JI Bus. Process. Manag. J.
+PD OCT 6
+PY 2023
+VL 29
+IS 6
+BP 1791
+EP 1809
+DI 10.1108/BPMJ-10-2022-0484
+EA JUL 2023
+PG 19
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA S9PK8
+UT WOS:001029889900001
+DA 2026-10-31
+ER
+
+PT C
+AU Vowles, S
+   Ruthven, I
+   Saeghe, P
+AF Vowles, Sebastian
+   Ruthven, Ian
+   Saeghe, Pejman
+GP ACM
+TI The Content Authorship-Generation Continuum: A Framework for Classifying
+   AI-Mediated Content
+SO EXTENDED ABSTRACTS OF THE 2026 CHI CONFERENCE ON HUMAN FACTORS IN
+   COMPUTING SYSTEMS, CHI 2026
+LA English
+DT Proceedings Paper
+CT 2026 Conference on Human Factors in Computing Systems-CHI
+CY APR 13-17, 2026
+CL Barcelona, SPAIN
+SP Association for Computing Machinery, ACM SIGCHI
+DE Generative AI; Content moderation; AI authorship; Content governance;
+   Human-AI collaboration; Platform policy; Editorial control
+AB Generative artificial intelligence increasingly creates content at runtime across digital platforms, yet no systematic framework exists for classifying these systems based on content authorship (human versus AI) and generation timing (pre-deployment versus runtime). Platforms, developers, and policymakers lack shared terminology for governance and accountability. We propose the Content Authorship-Generation continuum, a domain-agnostic framework classifying digital experiences into five stages from full human authorship to full AI generation and curation. Organised around editorial control and creative agency principles, the continuum reveals authorship distinctions with direct implications for moderation, design, and transparency. This conceptual framework enables stage-appropriate moderation strategies, design patterns, and accountability models, demonstrating utility through analysis of practical implications for developers, platforms, policymakers, and users.
+C1 [Vowles, Sebastian; Ruthven, Ian] Univ Strathclyde, Comp & Informat Sci, Glasgow, Lanark, Scotland.
+   [Saeghe, Pejman] Univ Strathclyde, Dept Comp & Informat Sci, Glasgow, Lanark, Scotland.
+C3 University of Strathclyde; University of Strathclyde
+RP Vowles, S (corresponding author), Univ Strathclyde, Comp & Informat Sci, Glasgow, Lanark, Scotland.
+EM sebastian.vowles@strath.ac.uk; ian.ruthven@strath.ac.uk;
+   psaeghe@gmail.com
+NR 33
+TC 0
+Z9 0
+U1 0
+U2 0
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 979-8-4007-2281-3
+PY 2026
+DI 10.1145/3772363.3798565
+PG 7
+WC Computer Science, Cybernetics; Computer Science, Interdisciplinary
+   Applications; Computer Science, Theory & Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BA8DG
+UT WOS:001792737300326
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Pisareva, OM
+   Alexeev, VA
+   Stefanovsky, DV
+AF Pisareva, Olga Mikhailovna
+   Alexeev, Vyacheslav Arkadievich
+   Stefanovsky, Dmitry Vladimirovich
+TI Digital twinning in smart agribusiness: Towards a conceptual and
+   methodological framework for organizational digital modelling
+SO BIZNES INFORMATIKA-BUSINESS INFORMATICS
+LA English
+DT Article
+DE digital transformation; digital platform; digital standards; digital
+   model; agriculture; smart agricultural enterprise; factors of
+   production; artificial intelligence; robotic devices
+AB At the present stage, the achievement of the set strategic goals of ensuring Russia's economic independence and technological leadership is associated with the development and implementation of domestic information and cognitive technologies. The country's agro-industrial complex, which is undergoing a complex process of digital transformation with the expansion of the use of robotic technology and intelligent systems, plays a special role in solving the basic tasks of maintaining state sovereignty. The development of platform solutions in agricultural production faces serious limitations and constraints on the effective application of the "digital twin" concept, due to unresolved issues regarding the conceptual and institutional justification for their construction for organizational systems. In this regard, the aim of this study is to substantiate proposals for defining the concept of a digital model of an agricultural enterprise and the formation of a possible option for describing the economic system and basic business processes for conducting full-cycle smart agriculture. The application of content and logical analysis methods, and reengineering technology, allowed us to appropriately define a reference digital model of an enterprise in the agricultural sector and present a possible design for a digital model of the economic system of a smart agricultural enterprise. Definitions of the concepts of "digital model" and "digital twin" for organizational systems are proposed, clarifying existing definitions in terms of reflecting the variability of the description of the organization's business model when displaying the entities of "business architecture" and "business processes" as separate structural elements and the contour of subjective perception of information when making decisions. The structure of a digital model of an agricultural enterprise's economic system in a networked precision farming environment is substantiated, taking into account changes in the composition and role of production factors in a data economy. We demonstrate the need to reflect in this model elements and relationships that address the requirements of ensuring environmental neutrality and social responsibility in full-cycle agricultural production. We recommend using the information image of a digital twin of an agricultural enterprise to design the structure and fill the model of the economic system with data based on regulated forms of planning and reporting documentation when building a digital platform to support management decision-making. The digital twin ontology description scheme expands our understanding of the theoretical foundations of the methodology and tools for designing and developing information models of objects and processes for business systems.
+C1 [Pisareva, Olga Mikhailovna] State Univ Management, Dept Math Methods Econ & Management, 99 Ryazansky Ave, Moscow 109542, Russia.
+   [Pisareva, Olga Mikhailovna] State Univ Management, Inst Informat Syst, 99 Ryazansky Ave, Moscow 109542, Russia.
+   [Alexeev, Vyacheslav Arkadievich] Rabus LLC, 4 Teterinsky Ln, Moscow 109004, Russia.
+   [Alexeev, Vyacheslav Arkadievich] State Univ Management, Engn Project Management Ctr, 99 Ryazansky Ave, Moscow 109542, Russia.
+   [Stefanovsky, Dmitry Vladimirovich] State Univ Management, Dept Informat Syst, 99 Ryazansky Ave, Moscow 109542, Russia.
+C3 State University of Management; State University of Management; State
+   University of Management; State University of Management
+RP Pisareva, OM (corresponding author), State Univ Management, Dept Math Methods Econ & Management, 99 Ryazansky Ave, Moscow 109542, Russia.; Pisareva, OM (corresponding author), State Univ Management, Inst Informat Syst, 99 Ryazansky Ave, Moscow 109542, Russia.
+EM om_pisareva@guu.ru; va_alekseev@guu.ru; dv_stefanovskiy@guu.ru
+FU Ministry of Science and Higher Education of the Russian Federation
+   [075-15-2024-542]
+FX This article was supported by the Ministry of Science and Higher
+   Education of the Russian Federation, Agreement No. 075-15-2024-542.
+NR 44
+TC 0
+Z9 1
+U1 3
+U2 3
+PU NATL RESEARCH UNIV, HIGHER SCH ECONOMICS
+PI MOSCOW
+PA MYASNITSKAYA, 20, MOSCOW, 101000, RUSSIA
+SN 1998-0663
+J9 BIZN INFORM
+JI Bizn. Inform.
+PY 2026
+VL 20
+IS 1
+BP 86
+EP 105
+DI 10.17323/2587-814X.2026.1.86.105
+PG 20
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA GP4DZ
+UT WOS:001741893800006
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Meretukov, GM
+   Gritsaev, SI
+   Pomazanov, VV
+AF Meretukov, Gaysa M.
+   Gritsaev, Sergey I.
+   Pomazanov, Vitaliy V.
+TI CURRENT ISSUES OF DIGITALIZATION OF CRIMINAL PROCEEDINGS: A LOOK INTO
+   THE FUTURE
+SO PRAVOPRIMENENIE-LAW ENFORCEMENT REVIEW
+LA English
+DT Article
+DE Criminal justice; digitalization; artificial intelligence; digital
+   platform; Big Data; LegalTech; personal data; digital technical means
+ID ARTIFICIAL-INTELLIGENCE
+AB The authors point out the main problems of the transformation of criminal justice. Which rest on the need to reform the entire system of the branch of law, as the digitalization of any sphere of activity requires changes in formal and constitutional institutions, culture, as well as the creation and use of AI artificial intelligence systems, the creation of technological capabilities to analyze huge amounts of Big Data and the protection of personal data. This is a condition of digital transformation.
+   In the formation of a strategy of digitalization of criminal justice in the Russian Federation, according to the authors, there is a stalemate, which is difficult to resolve. On the one hand, criminal justice is a procedural institute, which operates strictly within the system of regulations, on the other hand, the digitalization of criminal proceedings requires huge changes in the sphere of law in general and in its individual branches.
+   From the technological point of view, we see from the example of some business projects that such processes of some sectors of the economy are feasible. To build a technological platform for criminal proceedings is currently possible, it requires a transition to electronic criminal records ( with minor amendments to the RF Criminal Procedural Code), to implement artificial intelligence and "drive" it all into technologies for processing large heterogeneous data Big Data, OLAP and DataMining. The problem lies not in the impossibility to change the existing legal model of criminal procedure and other procedural subjects, but in the fact that law enforcement is carried out between values where logic is powerless, where thinking is carried out in the form of understanding. And the necessary condition for understanding requires intuition and empathy as the most important elements of legal thinking of the law enforcement officer. Artificial intelligence cannot have them.
+   In other words, in some parts of the law enforcement will be possible to create some kind of digital platforms, which will not meet the whole concept of building a sectoral platform, the consequence of these particular transformations is the fact that a comprehensive digitalization of criminal justice is not expected in the near future, in view of the thin matter of science - law.
+C1 [Meretukov, Gaysa M.; Gritsaev, Sergey I.; Pomazanov, Vitaliy V.] IT Trubilin Kuban State Agr Univ, Dept Criminalist, 13 Kalinina Ul, Krasnodar 350044, Russia.
+RP Meretukov, GM (corresponding author), IT Trubilin Kuban State Agr Univ, Dept Criminalist, 13 Kalinina Ul, Krasnodar 350044, Russia.
+EM crimkubgau@mail.ru; grizaevserg@mail.ru; sertapru@mail.ru
+RI Gaysa, Meretukov/PII-7691-2026; Pomazanov, Vitaliy/AAF-9860-2021;
+   Gritsaev, Sergey/GWZ-6766-2022
+OI Грицаев, Сергей/0000-0002-0012-448X; Помазанов,
+   Виталий/0000-0001-7575-4809
+NR 29
+TC 3
+Z9 6
+U1 3
+U2 15
+PU DOSTOEVSKY OMSK STATE UNIV
+PI OMSK
+PA PROSPEKT MIRA 55-A, OMSK, 644077, RUSSIA
+SN 2542-1514
+EI 2658-4050
+J9 PRAVOPRIMENENIE-LAW
+JI Pravoprimenenie-Law Enforc. Rev.
+PY 2022
+VL 6
+IS 3
+BP 172
+EP 185
+DI 10.52468/2542-1514.2022.6(3).172-185
+PG 14
+WC Law
+WE Emerging Sources Citation Index (ESCI)
+SC Government & Law
+GA 7T6NK
+UT WOS:000911561000013
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Chotisarn, N
+   Phuthong, T
+AF Chotisarn, Noptanit
+   Phuthong, Thadathibesra
+TI Mapping the landscape of marketing technology: trends, theories and
+   trajectories in ecosystem research
+SO COGENT BUSINESS & MANAGEMENT
+LA English
+DT Article
+DE Marketing technology ecosystem; digital transformation; Artificial
+   intelligence marketing; service-dominant logic; bibliometric analysis
+ID SERVICE-DOMINANT LOGIC; DYNAMIC CAPABILITIES; SMART TOURISM; ENGAGEMENT;
+   MANAGEMENT; ADOPTION; CREATION; FUTURE
+AB The marketing technology ecosystem is rapidly evolving, integrating digital tools and platforms to transform marketing practices. This study analyses this dynamic and diverse field, addressing research trends, theoretical foundations and future directions. This research uses a multimethod approach combining bibliometric analysis, systematic literature review and content analysis. The study analyzed 144 articles from 2017 to 2024, using the theory, context, characteristics and method (TCCM) framework to structure the findings. Key research themes include artificial intelligence (AI), blockchain, digital marketing and customer experience. Journals like Industrial Marketing Management dominate the field, with the United States and the United Kingdom (UK) leading in publications; theoretical foundations focus on service-dominant logic (SDL), digital transformation, and ecosystem perspectives. Commonly used theories include technology acceptance models and dynamic capabilities, applied across various industries and digital platforms. Research methods range from quantitative surveys to qualitative case studies and emerging AI-driven analytics. The study highlights the field's rapid evolution and diverse, interdisciplinary nature, combining various perspectives and expertise. Exciting future research directions include integrating emerging technologies, exploring sustainability and ethical implications, and developing more sophisticated, multimethod approaches to capture the complexity of marketing technology ecosystems.
+C1 [Chotisarn, Noptanit] Thammasat Univ, Thammasat Business Sch, Dept Management Informat Syst, Bangkok, Thailand.
+   [Phuthong, Thadathibesra] Silpakorn Univ, Fac Management Sci, Dept Logist Management, Phetchaburi 76120, Thailand.
+C3 Thammasat University; Silpakorn University
+RP Phuthong, T (corresponding author), Silpakorn Univ, Fac Management Sci, Dept Logist Management, Phetchaburi 76120, Thailand.
+EM phuthong_t@su.ac.th
+OI Phuthong, Thadathibesra/0000-0002-7385-2808; CHOTISARN,
+   NOPTANIT/0000-0003-4013-9464
+NR 126
+TC 9
+Z9 15
+U1 11
+U2 62
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 2331-1975
+J9 COGENT BUS MANAG
+JI Cogent Bus. Manag.
+PD DEC 12
+PY 2025
+VL 12
+IS 1
+AR 2448608
+DI 10.1080/23311975.2024.2448608
+PG 37
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA R3C6G
+UT WOS:001390274000001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Bui, XD
+AF Bui, Xuan Dung
+TI Educational Philosophy in the Digital Era: Lessons from Confucius and
+   Comprehensive Innovation of Vietnam's Education
+SO FRAGMENTOS DE FILOSOFIA
+LA English
+DT Article
+DE lifelong learning; moral development; flexible pedagogy; digital
+   transformation; critical thinking
+ID THINKING
+AB In the era of rapid digital transformation, Vietnam's education system is facing fundamental changes that demand a renewed and adaptive educational philosophy. The emergence of artificial intelligence, digital platforms, and online learning environments has reshaped the ways knowledge is accessed, constructed, and applied. Contemporary education is therefore expected not only to transmit knowledge but also to cultivate creativity, adaptability, ethical awareness, and responsible citizenship. Although Confucian educational philosophy originated in a traditional socio-historical context, many of its foundational principles, such as lifelong learning, moral cultivation, character formation, and social responsibility, remain relevant to modern education. When selectively reinterpreted and integrated with digital innovations, these values can contribute to the development of a balanced education system that nurtures both competence and ethics. This synthesis between traditional wisdom and technological advancement offers important insights for enhancing educational quality and preparing Vietnam's human resources to thrive in an increasingly complex and rapidly changing global environment.
+C1 [Bui, Xuan Dung] Univ Econ Ho Chi Minh City, Ho Chi Minh City, Vietnam.
+C3 University of Economics Ho Chi Minh City
+RP Bui, XD (corresponding author), Univ Econ Ho Chi Minh City, Ho Chi Minh City, Vietnam.
+EM dungbx@ueh.edu.vn
+RI Xuan, Dung/AGE-4864-2022
+FU University of Economics Ho Chi Minh City, Vietnam (UEH)
+FX This research is funded by University of Economics Ho Chi Minh City,
+   Vietnam (UEH)
+NR 19
+TC 0
+Z9 0
+U1 1
+U2 1
+PU UNIV SEVILLA, EDITORIAL
+PI SEVILLE
+PA SECRETARIADO PUBLICACIONES, C/ PORVENIR, NO 27, SEVILLE, 41013, SPAIN
+SN 1132-3329
+EI 2173-6464
+J9 FRAGM FILOS
+JI Fragm. Filos.
+PY 2025
+IS 22
+BP 33
+EP 43
+DI 10.12795/fragmentos_filosofia.2025.22.20
+PG 11
+WC Philosophy
+WE Emerging Sources Citation Index (ESCI)
+SC Philosophy
+GA MF5YI
+UT WOS:001841065100004
+DA 2026-10-31
+ER
+
+PT J
+AU Bontempo, K
+   Hughes, KS
+   Ivankovic, D
+   Parker, V
+   Valentine, K
+AF Bontempo, Kelly
+   Hughes, Kevin S.
+   Ivankovic, Diana
+   Parker, Veronica
+   Valentine, Kathleen
+TI Digital Transformation in Clinical Genetics
+SO CIN-COMPUTERS INFORMATICS NURSING
+LA English
+DT Review
+DE Clinical genetics; Digital health; Digital innovation; Digital tools;
+   Digital transformation; Data-driven; Health care delivery; Genetic
+   counseling; Genetic testing; Service delivery
+ID FUTURE
+AB Using technology to radically improve performance or the influence of business, known as digital transformation, could reshape health care by making care more accessible, personalized, and data-driven, leading to improved patient outcomes and more efficient care delivery. Currently, there is no standardized definition of digital transformation specifically within the context of clinical genetics service delivery. Using Walker and Avant's method of concept analysis, a comprehensive overview of digital transformation in clinical genetics is provided through identifying the concept and describing its attributes, antecedents, consequences, and empirical referents. Six key attributes of digital transformation in clinical genetics were identified: technology-driven data integration, efficiency, patient-centeredness, safety and privacy, equitable access, and outcome improvement. The following definition is proposed: digital transformation in clinical genetics is the integration of data-driven advanced technologies, such as artificial intelligence, data analytics, and digital platforms, into the delivery of genetic services to improve efficiency, enhance patient-centered care, ensure equitable access to services, and optimize clinical outcomes, all while prioritizing the safety and privacy of personal, familial, and genetic data through robust data management. A clear and formal definition will assist practitioners in understanding how digital transformation fits into the evolving landscape of clinical genetics.
+C1 [Bontempo, Kelly; Ivankovic, Diana; Parker, Veronica; Valentine, Kathleen] Clemson Univ, Sch Nursing, 271 Clemson Nursing Bldg, Clemson, SC 29634 USA.
+   [Hughes, Kevin S.] Med Univ South Carolina, Charleston, SC USA.
+C3 Clemson University; Medical University of South Carolina
+RP Bontempo, K (corresponding author), Clemson Univ, Sch Nursing, 271 Clemson Nursing Bldg, Clemson, SC 29634 USA.
+EM kellymbontempo@gmail.com; hughkevi@musc.edu; divanko@clemson.edu;
+   veronic@clemson.edu; klvalen@clemson.edu
+RI Parker, Veronica/I-5160-2013
+NR 29
+TC 0
+Z9 0
+U1 0
+U2 0
+PU LIPPINCOTT WILLIAMS & WILKINS
+PI PHILADELPHIA
+PA TWO COMMERCE SQ, 2001 MARKET ST, PHILADELPHIA, PA 19103 USA
+SN 1538-2931
+EI 1538-9774
+J9 CIN-COMPUT INFORM NU
+JI CIN-Comput. Inform. Nurs.
+PD OCT
+PY 2026
+VL 44
+IS 10
+AR e01479
+DI 10.1097/CIN.0000000000001479
+PG 11
+WC Computer Science, Interdisciplinary Applications; Medical Informatics;
+   Nursing
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Medical Informatics; Nursing
+GA PL2DF
+UT WOS:001897836900010
+DA 2026-10-31
+ER
+
+PT J
+AU Mateluna-Estay, H
+AF Mateluna-Estay, Hernan
+TI Sociotechnical imaginaries of digital transformation in education and
+   their effects on teaching work
+SO REVISTA ESPANOLA DE EDUCACION COMPARADA
+LA Spanish
+DT Article
+DE Sociotechnical imaginaries; alienation; Chile; changes in the teaching
+   profession; platformization
+ID TEACHERS
+AB The advancement of Artificial Intelligence (AI) and digital platforms in education is fostering a new wave of global digital educational reforms, driven by technosolutionist ideologies that are transforming education. These changes are materializing through sociotechnical imaginaries that shape the future of education. In this context, this study critically analyzes the ideology embedded in the Chilean sociotechnical imaginary of educational digital transformation and its effects on the teaching profession. Critical Discourse Analysis (CDA) is employed, combining Van Dijk's ideological approach with the sociocultural perspectives of Fairclough and Wodak. The analysis examines official documents, political discourses, and Chilean educational projects related to digitalization. The findings reveal a discursive framework that establishes processes of digital alienation for teachers through: a) a mandatory professional reconversion focused on the acquisition of digital competencies; b) a loss of control over pedagogical tools due to the imposition of EdTech platforms; and c) mechanisms of real-time surveillance and accountability, implemented through digital platforms such as the Libro de Clases Digital. The study concludes that the Chilean sociotechnical imaginary, behind a technosolutionist discourse, not only redefines education but also establishes new forms of labor alienation within the teaching profession.
+C1 [Mateluna-Estay, Hernan] Univ Bernardo OHiggins, Programa Doctorado Educ, Santiago, Chile.
+   [Mateluna-Estay, Hernan] Univ Barcelona, Barcelona, Spain.
+C3 Universidad Bernardo O'Higgins; University of Barcelona
+RP Mateluna-Estay, H (corresponding author), Univ Bernardo OHiggins, Programa Doctorado Educ, Santiago, Chile.; Mateluna-Estay, H (corresponding author), Univ Barcelona, Barcelona, Spain.
+EM hernan.mateluna@ubo.cl
+OI Mateluna Estay, Hernan/0000-0001-8259-4014
+NR 61
+TC 0
+Z9 0
+U1 4
+U2 15
+PU UNIV NACL EDUCACION A DISTANCIA-UNED, Central Library
+PI MADRID
+PA C/ Senda del Rey, 5, MADRID, SPAIN
+SN 1137-8654
+EI 2174-5382
+J9 REV ESP EDUC COMP
+JI Rev. Esp. Educ. Comp.
+PD OCT
+PY 2025
+IS 48
+BP 115
+EP 133
+DI 10.5944/reec.48.2025.45371
+PG 19
+WC Education & Educational Research
+WE Emerging Sources Citation Index (ESCI)
+SC Education & Educational Research
+GA I2296
+UT WOS:001626339100006
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+EF

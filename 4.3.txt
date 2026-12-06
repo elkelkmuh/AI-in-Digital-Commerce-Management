@@ -1,0 +1,2962 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Artomova, A
+   Kazarian, O
+   Zrybnieva, I
+   Pavlova, I
+   Tsymbalenko, N
+AF Artomova, Anastasiia
+   Kazarian, Oleksandra
+   Zrybnieva, Iryna
+   Pavlova, Irina
+   Tsymbalenko, Nataliia
+TI Digital Platforms as a Catalyst for Logistics Development and Process
+   Optimization
+SO INTERNATIONAL JOURNAL OF CONTEMPORARY ECONOMICS AND ADMINISTRATIVE
+   SCIENCES
+LA English
+DT Article
+DE digital platforms; logistics processes; digital transformation; supply
+   chains; competitiveness
+AB The development of enterprise competitiveness is strongly influenced by the digitalization of business processes and the integration of advanced information technologies. The purpose of this study was to analyze digital management tools and assess their impact on the efficiency and adaptive capacity of Ukrainian enterprises during 2023-2025. The research employed analytical and economic methods, comparative analysis, systematization, generalization, synthesis, and classification and correlation approaches. The information base included data on business process digitalization, performance indicators of ERP and CRM systems, digital platforms, and analytical materials on the application of IoT, blockchain technologies, artificial intelligence, cloud solutions, and Big Data. The results demonstrate a positive relationship between business process digitalization and enterprise competitiveness. The implementation of digital platforms integrating production, financial, marketing, and logistics functions, along with automated analytics and AI-driven tools, enables faster managerial decision-making, greater operational transparency, and cost reduction. These factors contribute to enhanced business flexibility, the development of innovative staff competencies, and increased adaptive potential. Enterprises with a high level of digital transformation show higher productivity, lower operating costs, improved product and service quality, and stronger customer interaction. Case examples from Ukrainian companies, including Myronivskyi Hliboproduct, Nova Poshta, Foxtrot, Varus, and Aurora, confirm the practical effectiveness of digitalization. Overall, digital transformation is a strategic instrument for strengthening enterprise competitiveness in a dynamic global environment. .
+C1 [Artomova, Anastasiia; Tsymbalenko, Nataliia] State Univ Trade & Econ, Econ, Kiev, Ukraine.
+   [Kazarian, Oleksandra] Odesa Inst Private Joint Stock Co Interreg Acad Pe, Kyiv, Ukraine.
+   [Zrybnieva, Iryna] Yuriy Fedkovych Chernivtsi Natl Univ, Chernovtsy, Ukraine.
+   [Pavlova, Irina] Lutsk Natl Tech Univ, Lutsk, Ukraine.
+C3 State University of Trade & Economics; Ministry of Education & Science
+   of Ukraine; Yuriy Fedkovych Chernivtsi National University; Ministry of
+   Education & Science of Ukraine; Lutsk National Technical University
+RP Artomova, A (corresponding author), State Univ Trade & Econ, Econ, Kiev, Ukraine.
+EM anastasiasavenko@gmail.com; kazaranoleksandra@gmail.com;
+   i.zrybneva@chnu.edu.ua; Iruna_Pavlova@ukr.net;
+   n.tsimbalenko@knute.edu.ua
+RI Artomova, Anastasiia/NVM-4180-2025; ZRYBNIEVA, IRYNA/D-3438-2016
+OI ZRYBNIEVA, IRYNA/0000-0003-4156-4702; Kazarian,
+   Oleksandra/0000-0002-5720-5168
+NR 46
+TC 0
+Z9 0
+U1 3
+U2 3
+PU INT JOURNAL CONTEMPORARY ECONOMICS & ADMINISTRATIVE SCIENCES
+PI SHERBROOKE
+PA C/O PAUL LEONARD GALLINA, WILLIAMS SCH BUSINESS, SHERBROOKE, QC J1M 1Z7,
+   CANADA
+SN 1925-4423
+J9 INT J CONTEMP ECON A
+JI Int. J. Contemp. Econ. Adm. Sci.
+PD JAN-JUN
+PY 2026
+VL 16
+IS 1
+BP 98
+EP 118
+DI 10.5281/zenodo.20518223
+PG 21
+WC Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA KT5BS
+UT WOS:001815227200006
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, Q
+   Zhu, XY
+   Zhao, JL
+   Liang, L
+AF Zhang, Qiang
+   Zhu, Xinyu
+   Zhao, J. Leon
+   Liang, Liang
+TI Discovering signals of platform failure risks from customer sentiment:
+   the case of online P2P lending
+SO INDUSTRIAL MANAGEMENT & DATA SYSTEMS
+LA English
+DT Article
+DE Digital platform failure risk; Customer sentiment; Bi-LSTM;
+   Time-dependent cox model
+ID WORD-OF-MOUTH; USER-GENERATED CONTENT; SOCIAL MEDIA; SERVICE INNOVATION;
+   FIRM SURVIVAL; PRODUCT; BUSINESS; GOVERNANCE; EVOLUTION; FACEBOOK
+AB Purpose Digital platforms have grown significantly in recent years. Although high platform failure risks (PFR) have plagued the industry, the literature has only given this issue scant treatment. Customer sentiments are crucial for platforms and have a growing body of knowledge on its analysis. However, previous studies have overlooked rich contextual information emb`edded in user-generated content (UGC). Confronting the research gap of digital platform failure and drawbacks of customer sentiment analysis, we aim to detect signals of PFR based on our advanced customer sentiment analysis approach for UGC and to illustrate how customer sentiments could predict PFR. Design/methodology/approach We develop a deep-learning based approach to improve the accuracy of customer sentiment analysis for further predicting PFR. We leverage a unique dataset of online P2P lending, i.e., a typical setting of transactional digital platforms, including 97,876 pieces of UGC for 2,467 platforms from 2011 to 2018. Findings Our results show that the proposed approach can improve the accuracy of measuring customer sentiment by integrating word embedding technique and bidirectional long short-term memory (Bi-LSTM). On top of that, we show that customer sentiment can improve the accuracy for predicting PFR by 10.96%. Additionally, we do not only focus on a single type of customer sentiment in a static view. We discuss how the predictive power varies across positive, neutral, negative customer sentiments, and during different time periods. Originality/value Our research results contribute to the literature stream on digital platform failure with online information processing and offer implications for digital platform risk management with advanced customer sentiment analysis.
+C1 [Zhang, Qiang] Univ Sci & Technol China, Hefei, Peoples R China.
+   [Zhang, Qiang] City Univ Hong Kong, Dept Informat Syst, Hong Kong, Peoples R China.
+   [Zhu, Xinyu] Shanghai Int Studies Univ, Sch Business & Management, Shanghai, Peoples R China.
+   [Zhao, J. Leon] Chinese Univ Hong Kong, Sch Management & Econ, Shenzhen, Peoples R China.
+   [Liang, Liang] Univ Sci Technol China, Sch Management, Hefei, Peoples R China.
+   [Liang, Liang] Hefei Univ Technol, Sch Management, Hefei, Peoples R China.
+C3 Chinese Academy of Sciences; University of Science & Technology of
+   China, CAS; City University of Hong Kong; Shanghai International Studies
+   University; The Chinese University of Hong Kong, Shenzhen; Chinese
+   Academy of Sciences; University of Science & Technology of China, CAS;
+   Hefei University of Technology
+RP Zhu, XY (corresponding author), Shanghai Int Studies Univ, Sch Business & Management, Shanghai, Peoples R China.
+EM xinyuzhu@shisu.edu.cn
+RI Zhao, J. Leon/A-3921-2008; liang, liang/IAO-8518-2023; QIANG,
+   ZHANG/GPS-9434-2022
+NR 56
+TC 8
+Z9 9
+U1 0
+U2 33
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0263-5577
+EI 1758-5783
+J9 IND MANAGE DATA SYST
+JI Ind. Manage. Data Syst.
+PD MAR 15
+PY 2022
+VL 122
+IS 3
+BP 666
+EP 681
+DI 10.1108/IMDS-05-2021-0308
+EA MAR 2022
+PG 16
+WC Computer Science, Interdisciplinary Applications; Engineering,
+   Industrial
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Engineering
+GA ZY5YH
+UT WOS:000763466800001
+DA 2026-10-31
+ER
+
+PT J
+AU Mishra, S
+   Mishra, P
+AF Mishra, Shrutika
+   Mishra, Priyanshu
+TI Analysis of platform business and secure business intelligence
+SO INTERNATIONAL JOURNAL OF FINANCIAL ENGINEERING
+LA English
+DT Article
+DE Business intelligence; digital platform; data analytics; deep learning;
+   blockchain technology; financial ecosystem; internet of things in
+   business; financial engineering
+ID BLOCKCHAIN TECHNOLOGY; DIGITAL PLATFORMS; ECONOMY; DESIGN; IMPACT
+AB Platform is a business stage where people and technology share the information and make the business ecosystem through the network effect. It is a state-of-the-art technology for business. Platform business is an interaction of the network effects which creates profit in multidimensional way. It encourages business growth and efficiency, which is both exponentially and asymptotically. A platform is a creation which helps and empowers other products and amenities. Digital platforms occur at many levels in internet-based businesses and business models with blockchain technology. They array from high-level platforms to enable a platform business model to a low-level platform which provides an assembly line of business and technology dimensions that other products or services consume to deliver their own business capabilities. This paper deliberates the analysis of platform learning business approaches and secure business transactions like blockchain technology. Platform business along with secure business intelligence (BI) is now a prerequisite of the frontrunners for noble organizations to keep customers active, alive and compete the business in the digital age. Blockchain technology plays a vital role in this issue. Presently, businesses implement attract data-driven, network-driven, cloud-driven and blockchain technology platform-intensive approaches. Artificial intelligence, deep learning and machine learning are playing a great role in analyzing the data and classifying customer patterns and retaining customers in the business principles of market. Currently, we are competent enough to analyze online and offline data using these intelligent business tools. These business tools are very useful to identify customers' marketing trends and their buying patterns. Securities in the business are more demanding and need professional ventures. Business people are now copious, focused and vigilant for secure transactions and demand blockchain technology-based platforms. Blockchain technology is nowadays becoming a boon for industrialists to keep their transactions more secure. As businesses and industries grow, they are now using blockchain technology to secure and track the items in supply chain management using digital platforms and BI. This concept is very relevant in the current scenario and state-of-the-art business platforms. We have exasperated the study in this direction, that is, how to concentrate on strategic revolution in financial sector with various innovative econometrics and simulator tools. This paper also addresses the recent research gap in the secure digital platform and analyzes the state-of-the-art methodology for the optimized solutions for the industry.
+C1 [Mishra, Shrutika] Banaras Hindu Univ, Fac Commerce, Varanasi 221005, Uttar Pradesh, India.
+   [Mishra, Priyanshu] Banaras Hindu Univ, Fac Social Sci, Varanasi 221005, Uttar Pradesh, India.
+C3 Banaras Hindu University (BHU); Banaras Hindu University (BHU)
+RP Mishra, S (corresponding author), Banaras Hindu Univ, Fac Commerce, Varanasi 221005, Uttar Pradesh, India.
+EM shrutika.bhu@gmail.com; priyanshu18.bhu@gmail.com
+RI Mishra, Shrutika/HNI-5933-2023
+OI Mishra, Shrutika/0000-0003-3029-6503
+NR 84
+TC 6
+Z9 6
+U1 0
+U2 39
+PU WORLD SCIENTIFIC PUBL CO PTE LTD
+PI SINGAPORE
+PA 5 TOH TUCK LINK, SINGAPORE 596224, SINGAPORE
+SN 2424-7863
+EI 2424-7944
+J9 INT J FINANC ENG
+JI Int. J. Financ. Eng.
+PD SEP
+PY 2022
+VL 09
+IS 03
+AR 2250002
+DI 10.1142/S2424786322500025
+EA MAR 2022
+PG 29
+WC Business, Finance
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA 4P3HQ
+UT WOS:000849376800001
+DA 2026-10-31
+ER
+
+PT J
+AU Wei, RQ
+   Pardo, C
+AF Wei, Ruiqi
+   Pardo, Catherine
+TI Looking for resource density in the platform supply network
+SO JOURNAL OF PURCHASING AND SUPPLY MANAGEMENT
+LA English
+DT Article
+DE Digital platforms; Platform supply networks; Value co -creation;
+   Resource density; Case studies
+ID SERVICE-DOMINANT LOGIC; CHAIN MANAGEMENT; POWER; GOVERNANCE; BUYER;
+   COLLABORATION; PERSPECTIVE; PERFORMANCE; MODULARITY; INNOVATION
+AB In a platform supply network, a platform owner uses a digital platform to link other firms such as suppliers, customers, logistics firms and other service firms for resource combination to manage supply chains in a comprehensive manner. Resources from different providers are combined on the platform to create value for suppliers. The literature on the Service-Dominant Logic (SDL) has implied that resource density (defined as the optimal combination of resources) is key to value co-creation. Resource density is enhanced when the number and variety of resources and/or their combinability at the opportune time and place are boosted. Yet the process by which the platform owner, complementors (independent companies providing complementary services) and suppliers interact to make this happen is still unclear. This research aims to explore how these three kinds of actors interact to build a resource density situation that guarantees satisfactory value creation in a platform supply network. Based on a qualitative study of a Business-to-Business (B2B) e-commerce digital platform, we identify three mechanisms through which these companies achieve resource density. The findings demonstrate how the mechanisms for achieving resource density manifest in the platform supply network context. We reveal that resource density can be achieved at three different levels, and that artificial intelligence and digital platforms play key roles in optimizing resource density.
+C1 [Wei, Ruiqi; Pardo, Catherine] Emlyon Business Sch, 23 Ave Guy Collongue, F-69134 Ecully, France.
+C3 emlyon business school
+RP Wei, RQ (corresponding author), Emlyon Business Sch, 23 Ave Guy Collongue, F-69134 Ecully, France.
+EM wei@em-lyon.com; pardo@em-lyon.com
+RI Wei, Ruiqi/GZN-0882-2022
+OI Wei, Ruiqi/0000-0002-2728-3827
+NR 79
+TC 11
+Z9 12
+U1 3
+U2 46
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 1478-4092
+EI 1873-6505
+J9 J PURCH SUPPLY MANAG
+JI J. Purch. Supply Manag.
+PD JUN
+PY 2024
+VL 30
+IS 3
+AR 100938
+DI 10.1016/j.pursup.2024.100938
+EA JUN 2024
+PG 15
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA WA3T7
+UT WOS:001252116300001
+DA 2026-10-31
+ER
+
+PT J
+AU Yang, F
+   Abedin, MZ
+   Qiao, YN
+   Ye, LY
+AF Yang, Fan
+   Abedin, Mohammad Zoynul
+   Qiao, Yanan
+   Ye, Lvyang
+TI Toward Trustworthy Governance of AI-Generated Content (AIGC): A
+   Blockchain-Driven Regulatory Framework for Secure Digital Ecosystems
+SO IEEE TRANSACTIONS ON ENGINEERING MANAGEMENT
+LA English
+DT Article
+DE Artificial intelligence generated content (AIGC) regulation; blockchain
+   governance; consensus mechanism; data security; data traceability;
+   Artificial intelligence generated content (AIGC) regulation; blockchain
+   governance; consensus mechanism; data security; data traceability
+AB Digital platforms are experiencing a growing presence of generative artificial intelligence (AI) content, raising concerns due to the prevalence of misinformation that disrupts market integrity. Consequently, the development of effective regulatory measures for overseeing generative AI content becomes imperative. This necessitates the establishment of mechanisms to detect and filter out inaccuracies, ensuring compliance with regulatory requirements. In addition, collaboration among experts, regulators, and AI developers is essential to encourage responsible AI deployment on digital platforms. Successful governance hinges on principles of transparency, accountability, and proactive risk management to navigate the evolving generative AI on digital platforms. Therefore, in order to address the security issues currently faced by artificial intelligence generated content (AIGC), this article first proposes a method of efficient cache mechanism for AIGC content. The secure method of determining the identity of AIGC content owners is proposed based on blockchain technology. Subsequently, it suggests mechanisms for access control and data encryption for generated content within a blockchain environment. Finally, it presents an efficient data supervision mechanism tailored to the AIGC environment. The methods outlined in this article aim to enhance security from three perspectives: protection of content creators' identities, safeguarding data security, and ensuring effective data supervision within the AIGC framework. The experimental results further confirm that our proposed method not only ensures the security of the AIGC framework but also provides an efficient data analysis and supervision solution for digital platforms.
+C1 [Yang, Fan; Qiao, Yanan] Xi An Jiao Tong Univ, Sch Comp Sci & Technol, Xian 710049, Peoples R China.
+   [Yang, Fan] Guangxi Normal Univ, Guangxi Key Lab Multisource Informat Min & Secur, Guilin 541004, Peoples R China.
+   [Yang, Fan] Jilin Univ, Key Lab Symbol Computat & Knowledge Engn, Minist Educ, Changchun 130012, Peoples R China.
+   [Abedin, Mohammad Zoynul] Swansea Univ, Sch Management, Dept Accounting & Finance, Swansea SA1 8EN, Wales.
+   [Ye, Lvyang] Xian Inst Electromech Informat Technol, Xian 710065, Peoples R China.
+   [Ye, Lvyang] Sci & Technol Electromech Dynam Control Lab, Xian 710065, Peoples R China.
+C3 Xi'an Jiaotong University; Guangxi Normal University; Jilin University;
+   Swansea University
+RP Qiao, YN (corresponding author), Xi An Jiao Tong Univ, Sch Comp Sci & Technol, Xian 710049, Peoples R China.; Abedin, MZ (corresponding author), Swansea Univ, Sch Management, Dept Accounting & Finance, Swansea SA1 8EN, Wales.
+EM f.yangcs@xjtu.edu.cn; m.z.abedin@swansea.ac.uk;
+   qiaoyanan@mail.xjtu.edu.cn; lvyangye2016@163.com
+RI Ye, Lvyang/IVU-7605-2023; Abedin, Mohammad Zoynul/K-2821-2019; Qiao,
+   Yanan/MAI-3675-2025
+OI Abedin, Mohammad Zoynul/0000-0002-4688-0619; 
+FU Natural Science Basic Research Program of Shaanxi [2023-JC-YB-490];
+   Research Fund of Guangxi Key Lab of Multisource Information Mining
+   Security [MIMS24-06]; Fundamental Research Funds for the Central
+   Universities, JLU [93K172024K12]
+FX This work was supported in part by the Natural Science Basic Research
+   Program of Shaanxi under Program 2023-JC-YB-490, in part by the Research
+   Fund of Guangxi Key Lab of Multisource Information Mining & Security
+   under Program MIMS24-06, and in part by the Fundamental Research Funds
+   for the Central Universities, JLU under Program 93K172024K12.
+NR 36
+TC 23
+Z9 29
+U1 26
+U2 303
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 0018-9391
+EI 1558-0040
+J9 IEEE T ENG MANAGE
+JI IEEE Trans. Eng. Manage.
+PY 2024
+VL 71
+BP 14945
+EP 14962
+DI 10.1109/TEM.2024.3472292
+PG 18
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA J6H9U
+UT WOS:001338069500001
+DA 2026-10-31
+ER
+
+PT J
+AU Frunza, S
+AF Frunza, Sandu
+TI SPIRITUAL INFLUENCERS AND DIGITAL RELIGION
+SO JOURNAL FOR THE STUDY OF RELIGIONS AND IDEOLOGIES
+LA English
+DT Article
+DE spiritual influencer; religious influencer; Christian influencers;
+   digital religion; religious experience; existential meaning;
+   authenticity; communication technologies; digital platforms
+ID SOCIAL MEDIA INFLUENCERS
+AB Digital religion brings to the fore the figure of the spiritual influencer. This figure is accompanied by other significant actors, such as the religious influencer and Christian influencers, as well as by a wide variety of communities of followers, adherents, or believers. Digital religion is an outcome of the development of communication technologies and digital platforms, which open not only toward religious or spiritual content, but also toward religious practices and spiritual techniques mediated by technology and Artificial Intelligence. The present text focuses on revealing the specificity of the profile of spiritual influencers. Presenting themselves as an alternative to traditional ways of doing religion, spiritual influencers nevertheless stand in continuity with them by offering a holistic perspective on the human being's search for existential meaning and for the living of a good and authentic life. They operate within a hybrid register that brings together the real and the virtual world, within a construction of digital religious experience in which the individual finds himself or herself as part of a digital identity delivered according to the principles of spiritual marketing. The sphere of action of spiritual influencers, as agents in the construction of existential meaning, is very broad: it concerns a spiritual culture of personal fulfilment, the attainment of well-being, and a good life understood as a happy, that is, authentic, life.
+C1 [Frunza, Sandu] Babes Bolyai Univ, Dept Commun Publ Relat & Advertising, Cluj Napoca, Romania.
+C3 Babes Bolyai University from Cluj
+RP Frunza, S (corresponding author), Babes Bolyai Univ, Dept Commun Publ Relat & Advertising, Cluj Napoca, Romania.
+EM sandu.frunza@ubbcluj.ro
+RI Frunza, Sandu/GTE-6203-2022
+NR 24
+TC 0
+Z9 0
+U1 0
+U2 0
+PU UNIV BABES-BOLYAI
+PI CLUJ-NAPOCA
+PA MIHAIL KOGALNICEANU NR. 1, CLUJ-NAPOCA RO-3400, ROMANIA
+SN 1583-0039
+J9 J STUDY RELIG IDEOL
+JI J. Study Relig. Ideol
+PD SUM
+PY 2026
+VL 25
+IS 74
+BP 23
+EP 37
+PG 15
+WC Religion
+WE Arts &amp; Humanities Citation Index (A&amp;HCI)
+SC Religion
+GA MX8DQ
+UT WOS:001853436900002
+DA 2026-10-31
+ER
+
+PT J
+AU Krasnomovets, V
+   Mazniev, I
+   Sarana, O
+   Shulha, O
+   Khomiuk, N
+   Artemchuk, L
+AF Krasnomovets, Viktoriia
+   Mazniev, Ievgen
+   Sarana, Oleksandr
+   Shulha, Olha
+   Khomiuk, Nataliia
+   Artemchuk, Liudmyla
+TI OPERATIONAL MANAGEMENT OF SERVICE FIELD ENTERPRISES UNDER THE CONDITIONS
+   OF DIGITALIZATION IN THE SYSTEM OF SUSTAINABLE DEVELOPMENT
+SO AD ALTA-JOURNAL OF INTERDISCIPLINARY RESEARCH
+LA English
+DT Article
+DE digital economy; digitization of business processes; service sector;
+   digital platforms; artificial intelligence
+ID ECONOMIC-SECURITY; COMMUNICATION TECHNOLOGIES; AGRICULTURAL ENTERPRISES;
+   STRATEGIC MANAGEMENT; MODERN INFORMATION; UKRAINE; EFFICIENCY;
+   LOGISTICS; BUSINESS; CONTEXT
+AB The article explores the unique impact of digitalization on the operational management of service enterprises, underscoring the importance of strategies and tools for optimizing business processes. These tools empower enterprises to effectively use digital technologies, increasing productivity while reducing negative environmental impact. The study also highlights the crucial role of innovative solutions in ensuring sustainable development and how digital technologies can enhance service quality, meeting consumers' evolving needs. The article concludes by emphasizing the necessity of involving the audience in implementing digital innovations into the management system of service enterprises, aligning with the contemporary demands of efficient and sustainable development.
+C1 [Krasnomovets, Viktoriia] Bohdan Khmelnytsky Natl Univ Cherkasy, 81 Shevchenko Blvrd, UA-18000 Cherkassy, Ukraine.
+   [Mazniev, Ievgen; Sarana, Oleksandr] Volodymyr Dahl East Ukrainian Natl Univ, 17 Ioanna Pavla Str, UA-01042 Kiev, Ukraine.
+   [Shulha, Olha] Borys Grinchenko Kyiv Metropolitan Univ, 13-B Levka Lukianenka Str, UA-04212 Kiev, Ukraine.
+   [Khomiuk, Nataliia] Lesya Ukrainka Volyn Natl Univ, 28 Vynnychenko Str, UA-43025 Lutsk, Ukraine.
+   [Artemchuk, Liudmyla] Natl Univ Life & Environm Sci Ukraine, 11 Heroiv Oborony St, UA-03041 Kiev, Ukraine.
+C3 Ministry of Education & Science of Ukraine; Bohdan Khmelnytsky National
+   University of Cherkasy; Ministry of Education & Science of Ukraine;
+   Volodymyr Dahl East Ukrainian National University; Ministry of Education
+   & Science of Ukraine; Borys Grinchenko Kyiv Metropolitan University;
+   Ministry of Education & Science of Ukraine; Lesya Ukrainka Volyn
+   National University; National University of Life & Environmental
+   Sciences of Ukraine
+RP Krasnomovets, V (corresponding author), Bohdan Khmelnytsky Natl Univ Cherkasy, 81 Shevchenko Blvrd, UA-18000 Cherkassy, Ukraine.
+EM krasnomovets_v_a@ukr.net; maznev@snu.edu.ua; sarana@snu.edu.ua;
+   o.shulha@kubg.edu.ua; nataliiabillous@gmail.com;
+   artemchuklm@nubip.edu.ua
+RI Artemchuk, Liudmyla/ABA-2078-2021; Shulha, Olha/JJF-5308-2023; Khomiuk,
+   Nataliia/T-8190-2018; Krasnomovets, Viktoriia/HZI-5421-2023
+NR 34
+TC 0
+Z9 0
+U1 0
+U2 2
+PU MAGNANIMITAS
+PI HRADEC KRALOVE
+PA CESKOSLOVENSKE ARMADY 300, HRADEC KRALOVE, 500 03, CZECH REPUBLIC
+SN 1804-7890
+J9 AD ALTA-INTERDISCIP
+JI AD ALTA-J. Interdiscip. Res.
+PY 2024
+VL 14
+IS 1
+SI SI
+BP 235
+EP 239
+PG 5
+WC Multidisciplinary Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Science & Technology - Other Topics
+GA RN4G8
+UT WOS:001228321900039
+DA 2026-10-31
+ER
+
+PT J
+AU Kam, B
+   Ahsan, K
+   Deng, HP
+   Duan, SP
+AF Kam, Booi
+   Ahsan, Kamrul
+   Deng, Hepu
+   Duan, Sophia
+TI Digital platforms in supply chain and logistics management: A systematic
+   literature review
+SO TRANSPORTATION RESEARCH PART E-LOGISTICS AND TRANSPORTATION REVIEW
+LA English
+DT Review
+DE Digital platforms; Supply chains; Logistics; Literature review;
+   Fourth-party logistics service providers
+ID E-COMMERCE; TECHNOLOGY; KNOWLEDGE; INDUSTRY; IMPACT; RISK
+AB Digital platforms (DPs) have dramatically transformed supply chain and logistics management (SCLM). How DPs have contributed to supply chains and logistics operations, however, have not been systematically documented. This study examines the roles DPs play in SCLM. Through a systematic review of 251 peer-reviewed quality journal articles published between 2006 and 2025, this study identifies four key DP roles: service agency, solution incubator, mission-specific outcome shaper, and performance booster. Analyzing the interdependency linkages between the four roles, this study develops an integrated framework, capturing six sets of mutually reinforcing relationships that gives rise to a DP-orchestrated value growth cycle. The theoretical and practical implications of these relationships are discussed, including the converging roles between DPs and conventional fourth-party logistics service providers. This study also identifies the noticeable gaps in the literature and proposes an agenda for future research in a range of areas. Reviewing the interrelationships between the roles DPs have played in the SCLM landscape, this study extends the research horizon in this domain as more artificial intelligence (AI)-powered algorithms continue to propel their ways into different facets of SCLM practices.
+C1 [Kam, Booi; Ahsan, Kamrul; Deng, Hepu] RMIT Univ, Coll Business & Law, Melbourne, Australia.
+   [Duan, Sophia] La Trobe Univ, La Trobe Business Sch, Melbourne, Australia.
+C3 Royal Melbourne Institute of Technology (RMIT); La Trobe University
+RP Ahsan, K (corresponding author), RMIT Univ, Coll Business & Law, Sch Accounting Informat Syst & Supply Chain, RMIT Bldg 80,445 Swanston St, Melbourne, Vic 3000, Australia.
+EM booi.kam@rmit.edu.au; kamrul.ahsan@rmit.edu.au; hepu.deng@rmit.edu.au;
+   Sophia.Duan@latrobe.edu.au
+RI ; Kam, Booi/I-6384-2016
+OI Ahsan, Kamrul/0000-0002-9757-1285; Duan, Sophia/0000-0002-8235-0092; 
+NR 211
+TC 10
+Z9 13
+U1 46
+U2 75
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 1366-5545
+EI 1878-5794
+J9 TRANSPORT RES E-LOG
+JI Transp. Res. Pt. e-Logist. Transp. Rev.
+PD MAY
+PY 2026
+VL 209
+AR 104737
+DI 10.1016/j.tre.2026.104737
+EA MAY 2026
+PG 28
+WC Economics; Engineering, Civil; Operations Research & Management Science;
+   Transportation; Transportation Science & Technology
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering; Operations Research & Management
+   Science; Transportation
+GA DV2OF
+UT WOS:001692883500001
+OA Green Accepted, hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Florian-Pacheco, W
+   Vilora-Núñez, C
+   Jimeno, M
+   Cardona, J
+   Sacoto-Cabrera, EJ
+AF Florian-Pacheco, Wendy
+   Vilora-Nunez, Cesar
+   Jimeno, Miguel
+   Cardona, Jairo
+   Sacoto-Cabrera, Erwin J.
+GP IEEE
+TI From Data Gaps to Effective Emergency Management: Redesigning a Digital
+   Platform for Industrial Safety
+SO 2025 IEEE TECHNOLOGY AND ENGINEERING MANAGEMENT SOCIETY
+   CONFERENCE-GLOBAL, TEMSCON GLOBAL
+LA English
+DT Proceedings Paper
+CT 2025 Technology and Engineering Management Conference-TEMSCON-Annual
+CY JUN 18-21, 2025
+CL COLOMBIA
+SP Institute of Electrical and Electronics Engineers Inc
+DE Web Service Design; Risk Management; Technological Emergencies;
+   Hazardous Chemicals; Software Improvement
+AB SIMET is a web-based platform developed to strengthen risk management and emergency response among industrial companies linked to APELL Barranquilla. Focused on technological emergencies involving hazardous chemicals, it includes features like risk analysis, resource management, decision support, and reporting. However, delays and incomplete data submissions hinder performance and user satisfaction. This paper proposes a service design improvement to enhance SIMET's functionality by improving communication strategies, implementing targeted training, and adding real-time tracking tools. It also suggests integrating artificial intelligence to support data submission, ensuring SIMET remains effective for both emergency preparedness and routine risk management. These improvements aim to increase adoption and foster a proactive safety culture in Barranquilla's industrial sector.
+C1 [Florian-Pacheco, Wendy] Univ Simon Bolivar, Engn Fac, Barranquilla, Colombia.
+   [Vilora-Nunez, Cesar] Univ Tecnol Bolivar, Sch Digital Transformat, Cartagena, Colombia.
+   [Jimeno, Miguel] Univ Norte, Comp Sci Dept, Barranquilla, Colombia.
+   [Cardona, Jairo] Univ Norte, Elect & Elect Engn Dept, Barranquilla, Colombia.
+   [Sacoto-Cabrera, Erwin J.] Univ Politecn Salesiana, GIHP4C, Cuenca, Ecuador.
+C3 Universidad Simon Bolivar - Colombia; Universidad Tecnologica de
+   Bolivar; Universidad del Norte Colombia; Universidad del Norte Colombia;
+   Universidad Politecnica Salesiana
+RP Florian-Pacheco, W (corresponding author), Univ Simon Bolivar, Engn Fac, Barranquilla, Colombia.
+EM wendy.florian@unisimon.edu.co; cesarvilorian@utb.edu.co;
+   majimeno@uninorte.edu.co; jacardona@uninorte.edu.co; esacoto@ups.edu.ec
+RI Jimeno, Miguel/M-5251-2018; Sacoto-Cabrera, Erwin/AAD-6634-2021
+OI Viloria-Núñez, César/0000-0002-8012-8738; Florian,
+   Wendy/0000-0001-6241-6472; Sacoto-Cabrera, Erwin/0000-0003-2916-0369
+NR 13
+TC 0
+Z9 0
+U1 2
+U2 4
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+BN 979-8-3315-4275-7; 979-8-3315-4274-0
+PY 2025
+DI 10.1109/TEMSCONGLOBAL64363.2025.11238308
+PG 6
+WC Engineering, Multidisciplinary; Operations Research & Management Science
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Engineering; Operations Research & Management Science
+GA BA0IW
+UT WOS:001665616300029
+DA 2026-10-31
+ER
+
+PT C
+AU Borikar, R
+   Thorat, S
+   Ingole, AS
+   Kandare, UA
+AF Borikar, Ruchita
+   Thorat, Sakshi
+   Ingole, A. S.
+   Kandare, U. A.
+BE Senjyu, T
+   So-In, C
+   Joshi, A
+TI Credit Card Fraud Detection Using Machine Learning and Python
+SO SMART TRENDS IN COMPUTING AND COMMUNICATIONS, SMARTCOM 2025, VOL 2
+SE Lecture Notes in Networks and Systems
+LA English
+DT Proceedings Paper
+CT 9th International Conference on Smart Trends in Computing and
+   Communications-SmartCom
+CY JAN 29-31, 2025
+CL Pune, INDIA
+SP Global Knowledge Research Foundation
+DE Credit card; Accuracy; 5-Fold; Machine learning; Algorithms; Metrics
+AB Credit card fraud remains a significant issue in the financial industry, with increasing numbers of transactions being processed online and through digital platforms. Traditional fraud detection systems, relying on predefined rules and manual analysis, are no longer adequate to combat the growing complexity and scale of fraudulent activities. In response, machine learning (ML) has emerged as an effective solution for detecting fraud in real time, offering the ability to analyze large datasets and recognize patterns that may indicate suspicious behavior. This project aims to build a system for fraud using machine learning methods, based on a dataset sourced from Kaggle and guided by an IEEE paper. The project involves several key stages, starting from raw data preprocessing and feature selection, followed by training and evaluating machine learning models with algorithms like Decision Trees, Logistic Regression and Random Forest and Support Vector Machines (SVM). Additionally, the model is evaluated through fivefold cross-validation to ensure robustness. This system not only enhances fraud detection accuracy but also minimizes false positives, thereby improving overall efficiency.
+C1 [Borikar, Ruchita; Thorat, Sakshi; Ingole, A. S.] SCTR, Pune Inst Comp Technol, E&TC, Pune, Maharashtra, India.
+   [Kandare, U. A.] BRACT, Vishwakarma Inst Technol, E&TC, Pune, Maharashtra, India.
+RP Borikar, R (corresponding author), SCTR, Pune Inst Comp Technol, E&TC, Pune, Maharashtra, India.
+EM ruchitaborikar@gmail.com
+RI Ingole, Amol/QPB-1852-2026
+NR 4
+TC 0
+Z9 0
+U1 0
+U2 0
+PU SPRINGER-VERLAG SINGAPORE PTE LTD
+PI SINGAPORE
+PA 152 BEACH ROAD, #21-01/04 GATEWAY EAST, SINGAPORE, 189721, SINGAPORE
+SN 2367-3370
+EI 2367-3389
+BN 978-981-96-7498-5; 978-981-96-7499-2
+J9 LECT NOTE NETW SYST
+PY 2026
+VL 1458
+BP 195
+EP 206
+DI 10.1007/978-981-96-7499-2_17
+PG 12
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications; Telecommunications
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Telecommunications
+GA BA2IE
+UT WOS:001697208300017
+DA 2026-10-31
+ER
+
+PT J
+AU Rombouts, J
+   Ternes, M
+   Wilms, I
+AF Rombouts, Jeroen
+   Ternes, Marie
+   Wilms, Ines
+TI Cross-temporal forecast reconciliation at digital platforms with machine
+   learning
+SO INTERNATIONAL JOURNAL OF FORECASTING
+LA English
+DT Article
+DE Hierarchical time series; Forecast reconciliation; Machine learning;
+   Cross-temporal aggregation; Demand forecasting; Platform econometrics
+AB Platform businesses operate on a digital core, and their decision-making requires high-dimensional accurate forecast streams at different levels of cross-sectional (e.g., geographical regions) and temporal aggregation (e.g., minutes to days). It also necessitates coherent forecasts across all hierarchy levels to ensure aligned decision-making across different planning units such as pricing, product, controlling, and strategy. Given that platform data streams feature complex characteristics and interdependencies, we introduce a non-linear hierarchical forecast reconciliation method that produces cross- temporal reconciled forecasts in a direct and automated way through popular machine learning methods. The method is sufficiently fast to allow forecast-based high-frequency decision-making that platforms require. We empirically test our framework on unique, large-scale streaming datasets from a leading on-demand delivery platform in Europe and a bicycle-sharing system in New York City. (c) 2024 The Author(s). Published by Elsevier B.V. on behalf of International Institute of Forecasters. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+C1 [Rombouts, Jeroen] ESSEC Business Sch, Informat Syst Decis Sci & Stat, 3 Ave Bernard Hirsch, F-95000 Cergy, France.
+   [Ternes, Marie; Wilms, Ines] Maastricht Univ, Sch Business & Econ, POB 616, NL-6200 MD Maastricht, Netherlands.
+C3 ESSEC Business School; Maastricht University
+RP Wilms, I (corresponding author), Maastricht Univ, Sch Business & Econ, POB 616, NL-6200 MD Maastricht, Netherlands.
+EM i.wilms@maastrichtuniversity.nl
+OI Wilms, Ines/0000-0003-3269-4601; Rombouts, Jeroen/0000-0003-2255-4875
+FU Dutch Research Council (NWO) [VI.Vidi.211.032]
+FX We thank the Editor, Associate Editor, and Referee
+   fortheirconstructiveanddetailedcomments,whichsubstan-tiallyimprovedthequ
+   alityofthemanuscript.Wearealsovery grateful to Benjamin Wolter, Pablo
+   Perez Piskunow Roger Caminal, and Afonso Rodrigues for expert
+   advice,toRobHyndman,ArtemProkhorov,andRobertoRenoforcomments provided on
+   earlier versions of the paper, andto the participants of the IMS
+   International Conference on Statistics and Data Science (ICSDS 2023) for
+   helpful discussions. The last author was financially supported by the
+   Dutch Research Council (NWO) under grant number VI.Vidi.211.032.
+NR 42
+TC 9
+Z9 9
+U1 2
+U2 12
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0169-2070
+EI 1872-8200
+J9 INT J FORECASTING
+JI Int. J. Forecast.
+PD JAN-MAR
+PY 2025
+VL 41
+IS 1
+BP 321
+EP 344
+DI 10.1016/j.ijforecast.2024.05.008
+EA NOV 2024
+PG 24
+WC Economics; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA N8F3P
+UT WOS:001366623300001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Beguni, C
+   Zadobrischi, E
+   Cailean, AM
+   Avatamanitei, SA
+   Stoian, FM
+AF Beguni, Catalin
+   Zadobrischi, Eduard
+   Cailean, Alin-Mihai
+   Avatamanitei, Sebastian-Andrei
+   Stoian, Florinel-Madalin
+TI AI-Driven Mobility-as-a-Service: A Review
+SO SUSTAINABILITY
+LA English
+DT Review
+DE AI-based Mobility-as-a-Service; data integration and interoperability;
+   predictive systems and demand forecasting; decision support system;
+   policy and planning; fairness and ethical AI; cybersecurity and privacy
+   protection
+ID MAAS; BARRIERS
+AB Mobility-as-a-Service (MaaS) has emerged as a promising approach to urban transportation by integrating multiple mobility services into a single digital platform for trip planning, booking, and payment. More recently, Artificial Intelligence (AI) has expanded the capabilities of MaaS, enabling more efficient data processing, predictive analytics, personalized services, and intelligent decision support. This narrative review examines the current state of research on AI-enabled MaaS from both technological and socioeconomic perspectives. The analysis covers five major research areas: data integration and interoperability, predictive systems and demand forecasting, AI-enabled decision support for policy and planning, fairness and ethical AI, and cybersecurity and privacy protection. The findings show that successful implementation depends not only on advances in AI algorithms but also on high-quality interoperable data, effective governance, regulatory support, public trust, and collaboration among stakeholders. The review concludes that the main challenges facing AI-enabled MaaS are no longer primarily technical but organizational, institutional, and social. Future research should focus on trustworthy and explainable AI, privacy-preserving learning, standardized evaluation methods, fairness-aware optimization, resilient cybersecurity, and long-term assessments of MaaS impacts on sustainable urban mobility.
+C1 [Beguni, Catalin; Zadobrischi, Eduard; Cailean, Alin-Mihai] Stefan cel Mare Univ Suceava, Dept Comp Elect & Automat, Suceava 720229, Romania.
+   [Beguni, Catalin; Zadobrischi, Eduard; Cailean, Alin-Mihai; Avatamanitei, Sebastian-Andrei] Stefan cel Mare Univ Suceava, Integrated Ctr Res Dev & Innovat Adv Mat Nanotechn, Suceava 720229, Romania.
+   [Stoian, Florinel-Madalin] Proptech Ind, Slatina 230047, Romania.
+C3 Stefan cel Mare University of Suceava; Stefan cel Mare University of
+   Suceava
+RP Cailean, AM (corresponding author), Stefan cel Mare Univ Suceava, Dept Comp Elect & Automat, Suceava 720229, Romania.; Cailean, AM (corresponding author), Stefan cel Mare Univ Suceava, Integrated Ctr Res Dev & Innovat Adv Mat Nanotechn, Suceava 720229, Romania.
+EM catalin.beguni@usm.ro; eduard.zadobrischi@usm.ro; alin.cailean@usm.ro;
+   sebastian.avatamanitei@usm.ro; florinstoian2003@gmail.com
+RI BEGUNI, Catalin/AAQ-3889-2021; Zadobrischi, Eduard/AAV-5117-2020
+FU North-East Regional Programme 2021-2027 [338686]
+FX This research was funded within the project "AI-based IT Platform for
+   Innovative and Sustainable Shared Mobility Solutions" (SMIS Code:
+   338686), implemented by PROPTECH INDUSTRY S.R.L. as project leader. The
+   project is funded through the North-East Regional Programme 2021-2027,
+   Priority PRNE_P1-A more competitive and innovative region, under the
+   call Support for strengthening the innovation capacity of SMEs through
+   RDI projects and investments necessary for the development of innovative
+   products and processes (PR/NE/2024/P1/RSO1.1_RSO1.3/1).
+NR 76
+TC 0
+Z9 0
+U1 0
+U2 0
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD SEP 4
+PY 2026
+VL 18
+IS 17
+AR 9109
+DI 10.3390/su18179109
+PG 32
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA OB0UB
+UT WOS:001873303400001
+OA gold
+DA 2026-10-31
+ER
+
+PT C
+AU Wang, L
+   Zhao, B
+   Yang, Y
+   Wang, F
+AF Wang, Lei
+   Zhao, Bin
+   Yang, Yong
+   Wang, Fei
+BE Jia, Y
+   Zhang, W
+   Fu, Y
+   Liu, Y
+TI Adaptive Dutch Auction Framework: Real-Time Pricing Optimization and
+   Buyer Engagement
+SO PROCEEDINGS OF 2025 CHINESE INTELLIGENT SYSTEMS CONFERENCE, VOL I
+SE Lecture Notes in Electrical Engineering
+LA English
+DT Proceedings Paper
+CT 21st Chinese Intelligent Systems Conference-CISC
+CY OCT 25-26, 2025
+CL Beijing, PEOPLES R CHINA
+DE Dutch Auction; Dynamic Pricing; Behavioral Analytics; Price Elasticity;
+   Algorithmic Uncertainty
+ID DESIGN
+AB This study addresses critical limitations in contemporary Dutch auction systems through a novel adaptive framework that integrates real-time behavioral analytics with dynamic pricing mechanisms. While traditional implementations employ static, uniform strategies, our approach introduces three key innovations: 1) real-time adaptation of price decrements based on item-specific price-volume relationships and buyer engagement signals, 2) continuous optimization of auction parameters via machine learning, and 3) algorithmic generation of non-linear price reduction patterns to sustain bidder excitement. By bridging auction theory with operational practice, the framework demonstrates significant improvements in transaction efficiency and participant engagement. The systems price-induced virality mechanism further amplifies auction visibility through strategic triggering of organic social media dissemination. These advancements offer a scalable solution for digital platforms seeking to balance revenue maximization with bidder retention in dynamic markets.
+C1 [Wang, Lei; Zhao, Bin; Yang, Yong; Wang, Fei] JD Com Inc, Beijing, Peoples R China.
+RP Wang, L (corresponding author), JD Com Inc, Beijing, Peoples R China.
+EM u5419419@anu.edu.au
+NR 7
+TC 0
+Z9 0
+U1 0
+U2 0
+PU SPRINGER-VERLAG SINGAPORE PTE LTD
+PI SINGAPORE
+PA 152 BEACH ROAD, #21-01/04 GATEWAY EAST, SINGAPORE, 189721, SINGAPORE
+SN 1876-1100
+EI 1876-1119
+BN 978-981-95-6815-4; 978-981-95-6813-0; 978-981-95-6812-3
+J9 LECT NOTES ELECTR EN
+PY 2026
+VL 1545
+BP 100
+EP 109
+DI 10.1007/978-981-95-6813-0_9
+PG 10
+WC Automation & Control Systems; Computer Science, Artificial Intelligence
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Automation & Control Systems; Computer Science
+GA BA8DB
+UT WOS:001792718500009
+DA 2026-10-31
+ER
+
+PT J
+AU Aboumejd, F
+   Oualidi, MAE
+   Ahlaqqach, M
+AF Aboumejd, Fatimaezahraa
+   Oualidi, Moulay Ali El
+   Ahlaqqach, Mustapha
+TI HARNESSING ARTIFICIAL INTELLIGENCE IN E-COMMERCE: A CRITICAL REVIEW
+SO LOGFORUM
+LA English
+DT Review
+DE Artificial intelligence; e-commerce; pickup and delivery; parcel
+   sorting; address verification; reverse logistics
+AB Background: The COVID-19 pandemic triggered a sharp increase in demand for online shopping, as traditional distribution channels increasingly gave way to digital platforms in response to changing consumer behavior. This shift created a highly competitive environment for businesses seeking to enter or expand within the online market. Consequently, e-commerce logistics and postal logistics providers were compelled to adapt rapidly to meet evolving e-customers' requirements. Traditional logistics models proved inadequate, prompting scholars and practitioners to explore how emerging technologies-particularly artificial intelligence (AI)-could be integrated into existing processes to enable more adaptive and efficient approaches to urban logistics. The aim of this paper is to synthesize existing literature on AI applications in e-commerce logistics, focusing on four operational clusters: pickup and delivery, parcel sorting, address verification, and reverse logistics. Accordingly, this study provides a comprehensive state-of-the-art review of AI applications, a critical gap analysis, and actionable insights for future AI-driven innovations in e-commerce logistics. Methods: This review adopts a narrative approach, drawing on a targeted selection of relevant and recent literature published between 2019 and 2025. Key insights were identified through academic databases and analyzed to classify AI methods across selected e-commerce logistics operations. The objective is to summarize current trends, identify research gaps, and inform future research directions. Results: The review reveals that many AI methods remain underexplored or unused across several e-commerce logistics operations. In addition, multiple critical operational and performance parameters are insufficiently addressed in the existing literature. Conclusions: This study highlights significant underexplored opportunities for applying artificial intelligence in ecommerce logistics. The findings underscore the need for deeper investigation and novel AI-driven solutions to enhance the efficiency, resilience, and sustainability of e-commerce logistics systems.
+C1 [Aboumejd, Fatimaezahraa; Oualidi, Moulay Ali El; Ahlaqqach, Mustapha] Hassan II Univ, Lab Adv Res Ind & Logist Engn LARILE ENSEM, Casablanca, Morocco.
+C3 Hassan II University of Casablanca
+RP Aboumejd, F (corresponding author), Hassan II Univ, Lab Adv Res Ind & Logist Engn LARILE ENSEM, Casablanca, Morocco.
+EM fatimaezahraa.aboumejd.doc22@ensem.ac.ma; a.eloualidi@ensem.ac.ma;
+   ahlaqqach@gmail.com
+RI ; AHLAQQACH, Mustapha/HJH-5907-2023
+OI EL OUALIDI, MOULAY ALI/0000-0003-4715-9855; 
+NR 33
+TC 0
+Z9 1
+U1 9
+U2 18
+PU POZNAN SCH LOGISTICS
+PI POZNAN
+PA UL E ESTKOWSKIEGO 6, POZNAN, 61-755, POLAND
+SN 1895-2038
+EI 1734-459X
+J9 LOGFORUM
+JI LogForum
+PY 2026
+VL 22
+IS 1
+BP 61
+EP 73
+DI 10.17270/J.LOG.001317
+PG 13
+WC Management
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA AY2EO
+UT WOS:001659587400005
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Fernando, C
+   Walgampaya, C
+   Alawatugoda, J
+AF Fernando, Channa
+   Walgampaya, Chamila
+   Alawatugoda, Janaka
+TI C2IDTL: Novel Click to Image Conversion Approach for Deep Transfer
+   Learning in Click Fraud Detection on Digital Platforms
+SO IEEE ACCESS
+LA English
+DT Article
+DE Fraud; Hidden Markov models; Computational modeling; Data models;
+   Biological system modeling; Transfer learning; Training; Electronic
+   commerce; Business; Pipelines; C2IDTL; click fraud; deep transfer
+   learning (DTL); CNN; machine learning (ML)
+ID CLASSIFICATION
+AB The global retail industry has witnessed a massive expansion of e-commerce businesses in the last decade by transforming physical stores into digitalised entities. One of the biggest threats to e-commerce is click fraud, which generates fraudulent clicks without genuine intention on online advertisements using automated software programs or organised human activities. This has become a major threat to the online advertising eco systems, causing heavy losses for tech companies like Google, Facebook, and Meta which rely on pay per click (PPC) models. To overcome click fraud, we propose a novel click to image conversion technique to generate synthetic images from clicks and perform click fraud detection on those generated images directly with Xception, Inception, VGG, ResNet and DenseNet DTL models (C2IDTL). This novel approach embedded the feature importance and spatial structure into synthetic images to enable the identification of complex pattern recognition via DTL models. We evaluated the performance of C2IDTL on three publicly available datasets, namely FDMA 2012 BuzzCity, TalkingData AdTracking and Sweden Ad click datasets and compared the performances with the conventional state of the art ML models. C2IDTL enhances the fraud detection by exceeding 91.18% accuracy, 90.90% F1 score and 96.45% AUC based on the k-fold cross validation performed on all three datasets. Consequently, these results validate the robustness and the ability to generalise across diverse click datasets evaluated in prior scientific literature. Despite DTL's association with the visual domain, this study challenges its traditional usage and opens avenues for future studies to optimise performance and robustness.
+C1 [Fernando, Channa] Univ Peradeniya, Fac Engn, Comp Ctr, Peradeniya 20400, Sri Lanka.
+   [Walgampaya, Chamila] Univ Peradeniya, Fac Engn, Dept Engn Math, Peradeniya 20400, Sri Lanka.
+   [Alawatugoda, Janaka] Rabdan Acad, Res & Innovat Ctr Div, Abu Dhabi, U Arab Emirates.
+C3 University of Peradeniya; University of Peradeniya; Rabdan Academy
+RP Alawatugoda, J (corresponding author), Rabdan Acad, Res & Innovat Ctr Div, Abu Dhabi, U Arab Emirates.
+EM jalawatugoda@ra.ac.ae
+RI Alawatugoda, Janaka/R-4456-2019; Walgampaya, Chamila/AAE-9098-2022
+OI Alawatugoda, Janaka/0000-0001-9431-5836; Fernando,
+   Channa/0000-0002-8318-4516
+NR 79
+TC 0
+Z9 0
+U1 4
+U2 9
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2025
+VL 13
+BP 90293
+EP 90315
+DI 10.1109/ACCESS.2025.3571187
+PG 23
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA 3EH4N
+UT WOS:001498285200011
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Marques, PC
+   Rodrigues, T
+   Reis, J
+   Anes, V
+   Abreu, A
+AF Marques, Pedro Carmona
+   Rodrigues, Tiago
+   Reis, Joao
+   Anes, Vitor
+   Abreu, Antonio
+TI Supply chain efficiency in Industry 4.0: a study on mitigating the
+   bullwhip effect with machine learning and blockchain technologies
+SO JOURNAL OF INDUSTRIAL AND PRODUCTION ENGINEERING
+LA English
+DT Article
+DE Machine learning; blockchain; supply chain, bullwhip effect; information
+   sharing; Industry 4.0
+ID LEAD TIME; DEMAND; IMPACT; VARIABILITY; MANAGEMENT; SYSTEM
+AB The business context has changed significantly with the growth of digital platforms, the global expansion of local suppliers and the greater complexity of products, presenting new challenges for supply chain management, particularly the bullwhip effect and high operating costs. Hence, this study investigates the impact of blockchain technology on supply chain performance, with a particular focus on mitigating the bullwhip effect. Unlike previous research, which focused on information sharing, this analysis combines machine learning with blockchain to develop a model that improves the accuracy and transparency of shared information. The proposed model examines the viability of these technologies in supply chain management, using strategic analyses and simulations to assess their efficiency and the benefits obtained. Results show that blockchain integration reduces lead times by up to 64% and increases delivery performance by over 2,100%, primarily by enabling real-time, transparent information sharing.
+C1 [Marques, Pedro Carmona; Reis, Joao] Lusofona Univ & RCM2, Fac Engn, Ind Engn & Management, Campo Grande 376, P-1749024 Lisbon, Portugal.
+   [Marques, Pedro Carmona; Rodrigues, Tiago; Anes, Vitor; Abreu, Antonio] Polytech Inst Lisbon, EM ISEL, Lisbon, Portugal.
+C3 Polytechnic Institute of Lisbon
+RP Marques, PC (corresponding author), Lusofona Univ & RCM2, Fac Engn, Ind Engn & Management, Campo Grande 376, P-1749024 Lisbon, Portugal.
+EM p4803@ulusofona.pt
+RI Anes, Vitor/D-6173-2014; Carmona Marques, Pedro/H-3387-2013; Rodrigues,
+   Tiago/K-4064-2016; Abreu, Antonio/D-3964-2014
+OI Anes, Vitor/0000-0002-8526-398X; Carmona Marques,
+   Pedro/0000-0003-4891-1754; 
+NR 68
+TC 1
+Z9 1
+U1 5
+U2 17
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 2168-1015
+EI 2168-1023
+J9 J IND PROD ENG
+JI J. IND. PROD. ENG.
+PD NOV 17
+PY 2025
+VL 42
+IS 8
+BP 967
+EP 989
+DI 10.1080/21681015.2025.2503204
+EA MAY 2025
+PG 23
+WC Engineering, Industrial
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering
+GA K6332
+UT WOS:001492333000001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Ilyas, B
+   Sharifi, A
+AF Ilyas, Bilal
+   Sharifi, Ayyoob
+TI Sentiment Analysis for Disaster Risk Management Using Data from the
+   Pakistan Citizen Portal: A Case Study on Flood and Heatwave Complaints
+SO INTERNATIONAL JOURNAL OF DISASTER RISK SCIENCE
+LA English
+DT Article
+DE Disaster risk management; Lexicon-based methods; Machine learning
+   algorithms; Pakistan Citizen Portal; Sentiment analysis
+AB Effective disaster risk management requires bottom-up approaches that leverage citizen feedback to gain insights into disaster events on field. While much existing research in this domain focuses on social media platforms, the rich potential of government-operated digital feedback systems in capturing citizen experiences and concerns during disaster events remains underexplored. To address this gap, this study utilizes sentiment analysis to evaluate complaints submitted on the Pakistan Citizen Portal concerning flood and heat events. A hybrid methodology is adopted, combining VADER, SVM, LR, and BERT models to uncover sentiment trends and emotions expressed by citizens. Additionally, Latent Dirichlet Allocation is employed to identify key topics of concern, enhancing decision making and resource allocation. Our findings demonstrate the effectiveness of BERT in capturing sentiment trends while addressing the linguistic and cultural nuances inherent to the data. Emotions are detected based on Ekman's six basic emotions, with sadness and anger emerging as the predominant ones. Key topics identified include property damage from floods and electricity problems related to heat events. The insights derived from this analysis provide a policy-relevant assessment of disaster risk management in Pakistan, illustrating how digital citizen feedback can inform resource allocation, preparedness planning, and communication strategies. By translating citizen sentiment into actionable insights, this study demonstrates the potential of digital platforms like the Pakistan Citizen Portal to enhance community resilience, strengthen preparedness, and support more responsive and inclusive disaster governance.
+C1 [Ilyas, Bilal] Hiroshima Univ, Grad Sch Innovat & Practice Smart Soc, Higashihiroshima, Hiroshima 7398529, Japan.
+   [Sharifi, Ayyoob] Hiroshima Univ, IDEC Inst, Higashihiroshima, Hiroshima 7398529, Japan.
+   [Sharifi, Ayyoob] Hiroshima Univ, Network Educ & Res Peace & Sustainabil NERPS, Higashihiroshima, Hiroshima 7398529, Japan.
+C3 Hiroshima University; Hiroshima University; Hiroshima University
+RP Sharifi, A (corresponding author), Hiroshima Univ, IDEC Inst, Higashihiroshima, Hiroshima 7398529, Japan.; Sharifi, A (corresponding author), Hiroshima Univ, Network Educ & Res Peace & Sustainabil NERPS, Higashihiroshima, Hiroshima 7398529, Japan.
+EM sharifi@hiroshima-u.ac.jp
+RI Sharifi, Ayyoob/M-7584-2013
+NR 67
+TC 0
+Z9 0
+U1 3
+U2 3
+PU SPRINGER
+PI NEW YORK
+PA ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN 2095-0055
+EI 2192-6395
+J9 INT J DISAST RISK SC
+JI Int. J. Disaster Risk Sci.
+PD JUN
+PY 2026
+VL 17
+IS 3
+BP 496
+EP 512
+DI 10.1007/s13753-026-00740-y
+EA JUN 2026
+PG 17
+WC Geosciences, Multidisciplinary; Meteorology & Atmospheric Sciences;
+   Water Resources
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Geology; Meteorology & Atmospheric Sciences; Water Resources
+GA JL0TM
+UT WOS:001785198200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Chizubem, B
+   Subbiah, A
+   Izuchukwu, OC
+   Musa, KS
+AF Chizubem, Benson
+   Subbiah, Ajith
+   Izuchukwu, Obasi Chukwuma
+   Musa, Kamara Sidikie
+TI Real-time monitoring using digital platforms for enhanced safety in
+   hydrogen facilities - Current perspectives and future directions
+SO INTERNATIONAL JOURNAL OF HYDROGEN ENERGY
+LA English
+DT Article
+DE Digital tools; Hydrogen safety; Safety design; Risk assessment
+ID JET DIFFUSION FLAMES; RISK-MANAGEMENT; NATURAL-GAS; STORAGE; FUEL;
+   HAZARDS; INFRASTRUCTURE; BOROHYDRIDES; TECHNOLOGY; SIMULATION
+AB Hydrogen, as a versatile and clean energy carrier, holds immense potential for addressing climate change and transitioning towards sustainable energy systems. However, ensuring safety throughout the hydrogen lifecycle remains paramount to widespread adoption. In this context, digital tools have emerged as game-changers, offering innovative solutions to enhance safety practices and mitigate risks associated with hydrogen technologies. This paper provides comprehensive information on the impacts of digital tools on hydrogen safety assessment. Consequently, digital tools have offered a valuable means of monitoring and reporting Health, Safety, and Environmental (HSE) concerns and compliance within hydrogen applications in the operational facility. Through these tools, the presence of hydrogen leaks, fire, and explosion can all be effectively tracked and managed. Also, tools such as computational fluid dynamics (CFD) simulations and machine learning algorithms, virtual reality (VR) environments, and Internet of Things (IoT) sensors for assessing release scenarios, enhanced understanding of hydrogen behaviour in different environments, and real-time monitoring of operational parameters to mitigate potential risks. The tools enable the establishment of predictive maintenance strategies within hydrogen facilities. The outcomes of this study shed light on the significance of digital tools in bolstering hydrogen safety measures and enhancing safety protocols, redefining operational efficiency, and proactively identifying and mitigating potential hazards, thereby facilitating the safety and promoting the development of hydrogen infrastructure and their sustainable deployment of hydrogen as a key enabler of the future energy transition.
+C1 [Chizubem, Benson; Izuchukwu, Obasi Chukwuma; Musa, Kamara Sidikie] European Univ Cyprus, Ctr Risk & Safety Environm, Diogenis 6, CY-2404 Engomi, Nicosia, Cyprus.
+   [Subbiah, Ajith] Stella Marys Coll Engn, Aruthenganvilai 629202, Tamil Nadu, India.
+C3 European University Cyprus
+RP Chizubem, B (corresponding author), European Univ Cyprus, Ctr Risk & Safety Environm, Diogenis 6, CY-2404 Engomi, Nicosia, Cyprus.
+EM chizubem@yahoo.com
+RI Obasi, Izuchukwu/LFU-0705-2024; Subbiah, Ajith/AAQ-4216-2020
+OI Subbiah, Ajith/0000-0002-6826-3945; Obasi,
+   Izuchukwu/0009-0007-4529-5008; Benson, Chizubem/0000-0002-0473-9078
+NR 130
+TC 24
+Z9 29
+U1 2
+U2 19
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0360-3199
+EI 1879-3487
+J9 INT J HYDROGEN ENERG
+JI Int. J. Hydrog. Energy
+PD JAN 13
+PY 2025
+VL 98
+BP 487
+EP 499
+DI 10.1016/j.ijhydene.2024.12.128
+EA DEC 2024
+PG 13
+WC Chemistry, Physical; Electrochemistry; Energy & Fuels
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Chemistry; Electrochemistry; Energy & Fuels
+GA Q2U1M
+UT WOS:001383287500001
+DA 2026-10-31
+ER
+
+PT J
+AU Pagels, J
+   Hannappel, L
+   Bathe, J
+   Wnent, J
+   Gräsner, JT
+AF Pagels, Julia
+   Hannappel, Leonie
+   Bathe, Janina
+   Wnent, Jan
+   Grasner, Jan-Thorsten
+TI Artificial Intelligence in Emergency Medicine: Efficient Logistics by
+   Data-driven Systems
+SO ANASTHESIOLOGIE INTENSIVMEDIZIN NOTFALLMEDIZIN SCHMERZTHERAPIE
+LA German
+DT Article
+DE AI-supported logistics; data-based decision support; interoperability;
+   resource allocation; AI-supported logistics; data-based decision
+   support; interoperability; resource allocation
+AB Emergency medicine is facing increasing logistical pressure due to rising case numbers, demographic change, staff shortages, the ongoing hospital reform and new threat scenarios such as pandemics or infrastructure failures. While artificial intelligence (AI) in anesthesiology and intensive care mainly supports diagnostic and prognostic tasks, its main potential in emergency medicine lies in improving logistics. Efficient coordination of transport decisions, real-time knowledge of treatment capacities and predictive resource allocation can directly influence response times and patient outcomes.This article focuses on the role of data-driven systems in emergency medical logistics. Using practical examples and current research projects, it illustrates how digital tools can support dispatch decisions, optimize patient transfers and improve system-wide coordination. The simulation model SCATTER is presented as an example of how structural, process and patient data can be combined to analyze transfer strategies and evaluate their system effects. In addition, the concept of a National Control Centre is discussed as a future platform to integrate real-time information, simulation results and decision support.In conclusion, AI in emergency medicine should be understood primarily as a tool for strengthening logistics and system resilience. Its effectiveness depends largely on the availability of reliable, interoperable data and on the integration of digital platforms across institutional boundaries.
+C1 [Pagels, Julia; Hannappel, Leonie; Bathe, Janina; Wnent, Jan] Univ Klinikums Schleswig Holstein UKSH, Inst Rettungs & Notfallmed, Campus Kiel,Arnold Heller Str 3, D-24105 Kiel, Germany.
+RP Pagels, J (corresponding author), Univ Klinikums Schleswig Holstein UKSH, Inst Rettungs & Notfallmed, Campus Kiel,Arnold Heller Str 3, D-24105 Kiel, Germany.
+EM julia.pagels@uksh.de
+RI Gräsner, Jan-Thorsten/G-1934-2014
+NR 23
+TC 0
+Z9 0
+U1 0
+U2 0
+PU GEORG THIEME VERLAG KG
+PI STUTTGART
+PA Oswald-Hesse-Strasse 50, D-70469 STUTTGART, GERMANY
+SN 0939-2661
+EI 1439-1074
+J9 ANASTH INTENSIV NOTF
+JI Anasthesiol. Intensivmed. NotfMed. Schmerzther.
+PD MAR
+PY 2026
+VL 61
+IS 03
+BP 184
+EP 196
+DI 10.1055/a-2683-3053
+PG 13
+WC Anesthesiology; Critical Care Medicine
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Anesthesiology; General & Internal Medicine
+GA FL2YQ
+UT WOS:001721451000001
+PM 41871582
+DA 2026-10-31
+ER
+
+PT J
+AU Dalain, AF
+   Alnadi, M
+   Allahham, MI
+   Yamin, MA
+AF Dalain, Ali F.
+   Alnadi, Mohammad
+   Allahham, Mahmoud Izzat
+   Yamin, Mohammad Ali
+TI The Impact of Technological Innovations on Digital Supply Chain
+   Management: The Mediating Role of Artificial Intelligence: An Empirical
+   Study
+SO LOGISTICS-BASEL
+LA English
+DT Article
+DE technological innovations; efficiency; flexibility; digital supply chain
+   management; artificial intelligence
+AB Background: This study examines the impact of technological innovations on digital supply chain management, with a focus on the mediating role of artificial intelligence. With global supply chains increasingly relying on digital platforms, the integration of advanced technologies has become essential for achieving efficiency and competitiveness. Methods: The research employs a mixed-methods approach, combining survey data and expert interviews with professionals from Jordan's industrial sector. It investigates how emerging digital innovations influence supply chain performance and examines the extent to which artificial intelligence contributes to automation, predictive analytics, and data-driven decision-making. Results: The findings reveal that artificial intelligence plays a pivotal role in enhancing the effectiveness of technological innovations within digital supply chain systems. Specifically, AI improves adaptability to market fluctuations, increases operational efficiency, and strengthens strategic flexibility. These outcomes suggest that organizations adopting AI-enabled innovations are better equipped to respond to uncertainty and achieve superior supply chain performance. Conclusions: The study concludes that technological innovations significantly advance digital supply chain management when supported by artificial intelligence as a mediating factor. The integration of AI not only magnifies the value of digital innovations but also enables sustainable performance improvements and reinforces competitiveness in dynamic industrial environments.
+C1 [Dalain, Ali F.; Yamin, Mohammad Ali] Univ Jeddah, Coll Business, Jeddah 21432, Saudi Arabia.
+   [Alnadi, Mohammad] Philadelphia Univ, Fac Business, Dept Business Adm, Amman 19392, Jordan.
+   [Allahham, Mahmoud Izzat] Luminus Tech Coll Univ, Coll Business Adm, POB 183334, Amman 11118, Jordan.
+C3 University of Jeddah; Philadelphia University Jordan
+RP Dalain, AF (corresponding author), Univ Jeddah, Coll Business, Jeddah 21432, Saudi Arabia.
+EM aawad1@uj.edu.sa; malnadi@philadelphia.edu.jo; m.allahham@ltuc.edu.jo;
+   mayameen@uj.edu.sa
+RI Alnadi, Mohammad/LDF-8675-2024; ALLAHHAM, MAHMOUD/CAG-5238-2022; DALAIN,
+   Ali/ISU-7290-2023; Yamin, Mohammad/AAA-4346-2020
+FU Deputyship for Research & Innovation, Ministry of Education in Saudi
+   Arabia [MoE-IF-UJ-R2-22-20360-1]
+FX This research was funded by Deputyship for Research & Innovation,
+   Ministry of Education in Saudi Arabia grant number
+   MoE-IF-UJ-R2-22-20360-1.
+NR 51
+TC 7
+Z9 10
+U1 9
+U2 19
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2305-6290
+J9 LOGISTICS-BASEL
+JI Logistics
+PD SEP 27
+PY 2025
+VL 9
+IS 4
+AR 138
+DI 10.3390/logistics9040138
+PG 17
+WC Management; Operations Research & Management Science
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics; Operations Research & Management Science
+GA AG4KF
+UT WOS:001647531300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Razzaq, K
+   Shah, M
+   Abbasi, SI
+AF Razzaq, Kamran
+   Shah, Mahmood
+   Abbasi, Saman Ikram
+TI Beyond Situational Crime Prevention: How Artificial Intelligence
+   Transforms Crime Prevention Theory into Online Retail
+SO ASIAN JOURNAL OF CRIMINOLOGY
+LA English
+DT Article
+DE Artificial intelligence; Situational crime prevention; Cybercrime;
+   Online retail; Online retail security; Systematic literature review;
+   Fraud detection
+ID THREAT DETECTION; MACHINE; CYBERSECURITY
+AB The exponential growth of online retail has been accompanied by a parallel rise in sophisticated cybercrime, which threatens consumer trust and economic stability. Unlike existing research that focuses solely on AI security tools, the current study systematically utilises artificial intelligence (AI) in conjunction with situational crime prevention, identifying important insights from crime prevention studies. While AI has emerged as a powerful technical countermeasure, its application is often disconnected from established criminological theory. This study presents a systematic literature review of AI-based online retail security through the lens of criminological theory, revealing that current technology-based measures neglect theoretical considerations. Following the PRISMA protocol, we searched four major academic databases, namely Web of Science, ACM, IEEE Xplore, and Scopus, for peer-reviewed articles published in the past 15 years. Our analysis of the final corpus of selected studies reveals that, while AI techniques such as anomaly detection, natural language processing, and biometric analysis are increasingly effective against threats such as fraud and account takeovers, their deployment aligns with SCP strategies largely implicitly rather than by design. The findings indicate a strong focus on increasing the risks and efforts for offenders, but significantly less attention is paid to reducing rewards, reducing provocations, or removing excuses. This review highlights critical gaps in the literature: the absence of an integrated framework that integrates AI's technical capabilities with SCP's theoretical robustness. By mapping current AI applications to the five pillars of SCP, this paper offers a novel synthesis that bridges the divide between computer science and criminology, proposing a more holistic, theoretically grounded approach to securing the future of online retail.
+C1 [Razzaq, Kamran] Northumbria Univ, Newcastle Business Sch, Newcastle Upon Tyne, England.
+   [Shah, Mahmood] Muscat Univ, Directorate Res, Muscat, Oman.
+   [Abbasi, Saman Ikram] Capital Univ Sci & Technol, Islamabad, Pakistan.
+C3 Northumbria University; Newcastle University - UK; Capital University of
+   Science & Technology
+RP Razzaq, K (corresponding author), Northumbria Univ, Newcastle Business Sch, Newcastle Upon Tyne, England.
+EM kamran.razzaq@northumbria.ac.uk; mshah@muscatuniversity.edu.om;
+   samanabbasi000@gmail.com
+RI Razzaq, Kamran/NGS-6287-2025
+NR 105
+TC 0
+Z9 0
+U1 4
+U2 4
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 1871-0131
+EI 1871-014X
+J9 ASIAN J CRIMINOL
+JI Asian J. Criminol.
+PD AUG 14
+PY 2026
+VL 21
+IS 1
+AR 35
+DI 10.1007/s11417-026-09505-4
+EA AUG 2026
+PG 25
+WC Criminology & Penology
+WE Social Science Citation Index (SSCI)
+SC Criminology & Penology
+GA MS4HY
+UT WOS:001849771400001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Yu, Y
+   Wu, Z
+   Han, YN
+   Li, ZQ
+   Wei, WQ
+AF Yu, Yue
+   Wu, Zhen
+   Han, Yanni
+   Li, Zhuoqun
+   Wei, Wenqi
+GP IEEE
+TI Unlocking Financial Statement Fraud Detection: Tracking Disclosure
+   Changes via Representation Learning
+SO ICASSP 2025-2025 IEEE INTERNATIONAL CONFERENCE ON ACOUSTICS, SPEECH AND
+   SIGNAL PROCESSING, ICASSP
+SE International Conference on Acoustics Speech and Signal Processing
+   ICASSP
+LA English
+DT Proceedings Paper
+CT 2025 International Conference on Acoustics Speech and Signal
+   Processing-ICASSP-Annual
+CY APR 06-11, 2025
+CL Hyderabad, INDIA
+SP Institute of Electrical and Electronics Engineers Inc, Signal Processing Society
+DE fraud detection; representation learning; financial disclosure
+AB The rapid dissemination of information through digital platforms has revolutionized the way we access and consume data, creating conditions that may lead to an increase in financial statement fraud, which jeopardizes the efficient functioning of capital markets. This paper propose a sophisticated representation learning method to detect financial statement fraud by tracking detailed changes in a firm's Management Discussion and Analysis (MD&A) documents over time. Unlike traditional word frequency approaches, we start by aligning paragraphs between consecutive disclosures based on their representation-level similarities. Given the paragraph-embedding similarity, we categorize paragraphs into three types: added, deleted and matched. Next, we construct multivariate change trajectory representations based on fraud-relevant word categories, such as sentiment and uncertainties. Finally, we develop a fraud detection model using these word-level change trajectory representations. Extensive experiments on 24 years of financial report data, from 1995 to 2019, show that our representation learning approach significantly improves financial statement fraud detection performance across 7 different backbone machine learning models, consistently outperforming traditional word frequency-based approaches. Our method marks a new paradigm in feature engineering for financial statement fraud detection.
+C1 [Yu, Yue; Wu, Zhen; Han, Yanni; Li, Zhuoqun] Chinese Acad Sci, Inst Informat Engn, Beijing, Peoples R China.
+   [Yu, Yue; Wu, Zhen; Han, Yanni; Li, Zhuoqun] Univ Chinese Acad Sci, Sch Cyber Secur, Beijing, Peoples R China.
+   [Yu, Yue; Wu, Zhen; Han, Yanni; Li, Zhuoqun] Key Lab Cyberspace Secur Def, Beijing, Peoples R China.
+   [Wei, Wenqi] Fordham Univ, New York, NY 10023 USA.
+C3 Chinese Academy of Sciences; Institute of Information Engineering, CAS;
+   Chinese Academy of Sciences; University of Chinese Academy of Sciences,
+   CAS; Fordham University
+RP Han, YN (corresponding author), Chinese Acad Sci, Inst Informat Engn, Beijing, Peoples R China.; Han, YN (corresponding author), Univ Chinese Acad Sci, Sch Cyber Secur, Beijing, Peoples R China.; Han, YN (corresponding author), Key Lab Cyberspace Secur Def, Beijing, Peoples R China.; Wei, WQ (corresponding author), Fordham Univ, New York, NY 10023 USA.
+EM hanyanni@iie.ac.cn; wenqiwei@fordham.edu
+RI Wei, Wenqi/AAF-4752-2020
+FU Chongqing Municipal undergraduate universities and institutes affiliated
+   to CAS [HZ2021015]
+FX This work is supported by the Cooperation project between Chongqing
+   Municipal undergraduate universities and institutes affiliated to CAS
+   (HZ2021015).
+NR 29
+TC 0
+Z9 0
+U1 4
+U2 4
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+SN 1520-6149
+BN 979-8-3503-6875-8; 979-8-3503-6874-1
+J9 INT CONF ACOUST SPEE
+PY 2025
+AR 4019
+DI 10.1109/ICASSP49660.2025.10887753
+PG 5
+WC Acoustics; Computer Science, Artificial Intelligence; Engineering,
+   Electrical & Electronic
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Acoustics; Computer Science; Engineering
+GA BZ2CO
+UT WOS:001548470300194
+DA 2026-10-31
+ER
+
+PT J
+AU Kumar, S
+   Sharma, C
+   Mishra, MK
+   Sharma, S
+   Bhardwaj, V
+AF Kumar, Sunil
+   Sharma, Chetan
+   Mishra, Manoj Kumar
+   Sharma, Shamneesh
+   Bhardwaj, Vivek
+TI Smart, sustainable, and green: the digital transformation of
+   green-marketing
+SO DISCOVER SUSTAINABILITY
+LA English
+DT Review
+DE Green marketing; Sustainable marketing; Latent Dirichlet allocation;
+   Natural language processing; Topic modelling; Sustainable development
+   goals
+ID SUPPLY CHAIN MANAGEMENT; WORD-OF-MOUTH; COMPETITIVE ADVANTAGE;
+   PURCHASING BEHAVIOR; MODERATING ROLE; CONSUMPTION; STRATEGY;
+   INITIATIVES; ORIENTATION; CHALLENGES
+AB As Sustainability becomes a central aspect of consumer values and corporate responsibility, marketing has evolved to incorporate concepts such as "green," "sustainable," and "smart" marketing, which are now being increasingly facilitated and amplified by digital technologies. This research investigates the intersection of digital transformation and green marketing, particularly emphasizing the transformative impact of technologies such as the Internet of Things (IoT), blockchain, artificial intelligence (AI), and digital platforms on sustainable marketing practices. The authors employ Latent Dirichlet allocation (LDA), a topic modeling technique, to analyze 2,061 research publications on green marketing from the Scopus database from 1991 to 2025. The analysis identifies the most prevalent themes and research clusters, which include sustainable consumption, digital marketing techniques, consumer purchasing intention, and green supply chains. An in-depth comprehension of contemporary research trends is provided by coherence-based evaluations, which generate solutions that encompass two, five, and ten topics. The primary scientific contribution of this work is the systematic mapping of fragmented literature and the identification of research voids, which has resulted in the proposal of a Theory-Context-Methodology (TCM) framework to guide future research. This investigation bolsters the theoretical underpinnings of green marketing and underscores the transformative influence of digital technology on promoting environmental Sustainability through marketing innovation.
+C1 [Kumar, Sunil] GITAM, GITAM Sch Business, Visakhapatnam, India.
+   [Sharma, Chetan] PhysicsWalla Ltd, PW Inst Innovat, Lucknow, India.
+   [Mishra, Manoj Kumar] Marwadi Univ, Sch Management, Rajkot, India.
+   [Sharma, Shamneesh] UpGrad Educ Pvt Ltd, Bangalore, India.
+   [Bhardwaj, Vivek] Manipal Univ Jaipur, Sch Comp Sci & Engn, Jaipur 303007, India.
+C3 Gandhi Institute of Technology & Management (GITAM); Marwadi University;
+   Manipal University Jaipur
+RP Sharma, C (corresponding author), PhysicsWalla Ltd, PW Inst Innovat, Lucknow, India.; Bhardwaj, V (corresponding author), Manipal Univ Jaipur, Sch Comp Sci & Engn, Jaipur 303007, India.
+EM shunkumar156@gmail.com; chetanshekhu@gmail.com; misramanoj22@gmail.com;
+   shamneesh.sharma@gmail.com; vivek.bhardwaj@jaipur.manipal.edu
+RI Kumar, sunil/HPF-5411-2023; Mishra, Manoj Kumar/AFA-7185-2022; Sharma,
+   Shamneesh/D-1300-2013; Bhardwaj, Vivek/HHS-0188-2022; Sharma,
+   Chetan/IWU-9248-2023
+OI Mishra, Manoj Kumar/0000-0003-1857-9076; Sharma,
+   Shamneesh/0000-0003-3102-0808; Bhardwaj, Vivek/0000-0002-2288-6987;
+   Sharma, Chetan/0000-0001-5401-8503
+FU Manipal University Jaipur
+FX Open access funding provided by Manipal University Jaipur.
+NR 158
+TC 21
+Z9 25
+U1 17
+U2 63
+PU SPRINGERNATURE
+PI LONDON
+PA CAMPUS, 4 CRINAN ST, LONDON, N1 9XW, ENGLAND
+EI 2662-9984
+J9 DISCOV SUSTAIN
+JI Discov. Sustain.
+PD MAY 10
+PY 2025
+VL 6
+IS 1
+AR 388
+DI 10.1007/s43621-025-01242-5
+PG 25
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Emerging Sources Citation Index (ESCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA 2PC2R
+UT WOS:001487939000003
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Kumar, S
+   Mookerjee, V
+   Shubham, A
+AF Kumar, Subodha
+   Mookerjee, Vijay
+   Shubham, Abhinav
+TI Research in Operations Management and Information Systems Interface
+SO PRODUCTION AND OPERATIONS MANAGEMENT
+LA English
+DT Article
+DE information systems; operations management; interface; future roadmap
+ID INTERNET ADVERTISEMENT CAMPAIGNS; ELECTRONIC MEDICAL-RECORDS;
+   CONTROL-THEORETIC APPROACH; SUPPLY-CHAIN; SCHEDULING ADVERTISEMENTS;
+   SOFTWARE MAINTENANCE; WEB PAGE; BIG DATA; SERVICE; ONLINE
+AB Owing to its multidisciplinary nature, the operations management (OM) and information systems (IS) interface distinguishes itself from the individually focused perspective of both fields. The number and depth of contributions in this department can help both disciplines advance to better address important theoretical and practical challenges of the business world. In this paper, we study the characteristics of problems at the interface between OM and IS, and review past work that has been instrumental in setting the tone and direction of research at this interface. We extend our discussion to provide directions for future research at the OM and IS interface in the domains such as smart city management, healthcare, deep learning and artificial intelligence, fintech and blockchain, Internet of Things and Industry 4.0, and social media and digital platforms.
+C1 [Kumar, Subodha; Shubham, Abhinav] Temple Univ, Fox Sch Business, Philadelphia, PA 19122 USA.
+   [Mookerjee, Vijay] Univ Texas Dallas, Naveen Jindal Sch Management, Richardson, TX 75080 USA.
+C3 Pennsylvania Commonwealth System of Higher Education (PCSHE); Temple
+   University; University of Texas System; University of Texas Dallas
+RP Kumar, S (corresponding author), Temple Univ, Fox Sch Business, Philadelphia, PA 19122 USA.
+EM subodha@temple.edu; vijaym@utdallas.edu; shubham.abhinav@temple.edu
+RI ; mookerjee, vijay/Q-5020-2018
+OI Shubham, Abhinav/0000-0003-4221-8916; 
+NR 114
+TC 160
+Z9 180
+U1 5
+U2 468
+PU WILEY
+PI HOBOKEN
+PA 111 RIVER ST, HOBOKEN 07030-5774, NJ USA
+SN 1059-1478
+EI 1937-5956
+J9 PROD OPER MANAG
+JI Prod. Oper. Manag.
+PD NOV
+PY 2018
+VL 27
+IS 11
+SI SI
+BP 1893
+EP 1905
+DI 10.1111/poms.12961
+PG 13
+WC Engineering, Manufacturing; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Engineering; Operations Research & Management Science
+GA HA2JF
+UT WOS:000450062800001
+DA 2026-10-31
+ER
+
+PT C
+AU Sierra-Granados, J
+   Ruiz-Catalan, JL
+   Rosado, DG
+   Serrano, MA
+AF Sierra-Granados, Joaquin
+   Ruiz-Catalan, Jose L.
+   Rosado, David G.
+   Serrano, Manuel A.
+GP ACM
+TI Design and Development of a Predictive Security Threat Management System
+   Leveraging CWEs, CVEs, and CAPECs
+SO IEEE/ACM 12TH INTERNATIONAL CONFERENCE ON BIG DATA COMPUTING,
+   APPLICATIONS AND TECHNOLOGIES, BDCAT 2025
+LA English
+DT Proceedings Paper
+CT 12th International Conference on Big Data Computing, Applications and
+   Technologies-BDCAT
+CY DEC 01-04, 2025
+CL Nantes, FRANCE
+SP Institute of Electrical and Electronics Engineers Inc, ACM SIGARCH, IEEE Computer Society, Acm
+DE cybersecurity; CVE; CWE; CAPEC; CVSS; risk prediction; machine learning
+AB Organizations increasingly rely on digital platforms to support their operations, decision-making processes, and the delivery of critical services. This growing dependence has expanded their exposure to cyber threats that jeopardize the confidentiality, integrity, availability, and operational continuity of information systems. This paper presents a system specifically designed to support the identification and management of risks in technological infrastructures. The proposed solution collects vulnerability data daily from official sources and correlates it with the organization's assets, enabling the prioritization of risks according to their criticality level. Furthermore, the system integrates a prediction module based on machine learning techniques, capable of estimating the aggregated evolution of risk for the following month. This predictive capability facilitates preventive decision-making and strengthens proactive cybersecurity risk management strategies.
+C1 [Sierra-Granados, Joaquin; Ruiz-Catalan, Jose L.; Rosado, David G.] Univ Castilla La Mancha, GSyA Res Grp, Ciudad Real, Spain.
+   [Serrano, Manuel A.] Univ Castilla La Mancha, Alarcos Res Grp, Ciudad Real, Spain.
+C3 Universidad de Castilla-La Mancha; Universidad de Castilla-La Mancha
+RP Sierra-Granados, J (corresponding author), Univ Castilla La Mancha, GSyA Res Grp, Ciudad Real, Spain.
+EM joaquin.sierra@uclm.es; joseluis.ruiz@uclm.es; david.grosado@uclm.es;
+   Manuel.Serrano@uclm.es
+RI Serrano, Manuel/N-8266-2013; Rosado, David/L-8221-2014
+FU European Union (Chist-Era Program) [PCI2023145980-2,
+   MICIU/AEI/10.13039/501100011033]; Consejeria de Educacion, Cultura y
+   Deportes de la JCCM [MICIU/AEI/10.13039/501100011033,
+   PID2024-155363OB-C44, SBPLY/24/180225/000074]; FEDER; 
+   [RED2024-154240-T]
+FX This publication would not have been possible without the support of the
+   following projects: Di4SPDS (PCI2023145980-2), funded by
+   MICIU/AEI/10.13039/501100011033 and by the European Union (Chist-Era
+   Program); KOSMOS-UCLM (PID2024-155363OB-C44) funded by
+   MICIU/AEI/10.13039/501100011033 /FEDER, UE; AURORA
+   (SBPLY/24/180225/000074), funded by the Consejeria de Educacion, Cultura
+   y Deportes de la JCCM, and FEDER (Programa Operativo de Castilla-La
+   Mancha 2021-2027); RADAR (2025-GRIN-38447) funded by FEDER; and Grant
+   RED2024-154240-T funded by MICIU/AEI/10.13039/501100011033.
+NR 27
+TC 0
+Z9 0
+U1 0
+U2 0
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY, UNITED STATES
+BN 979-8-4007-2286-8
+PY 2025
+AR 28
+DI 10.1145/3773276.3775245
+PG 6
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Computer Science, Software Engineering
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BA1AG
+UT WOS:001676613800028
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Ozay, D
+   Jahanbakht, M
+   Wang, SY
+AF Ozay, Dervis
+   Jahanbakht, Mohammad
+   Wang, Shouyi
+TI AI-Based Dynamic Pricing: A Cross Industry Bibliometric Review of
+   Trends, Challenges, and Future Directions
+SO JOURNAL OF THEORETICAL AND APPLIED ELECTRONIC COMMERCE RESEARCH
+LA English
+DT Review
+DE dynamic pricing; artificial intelligence; machine learning; deep
+   reinforcement learning; bibliometric analysis
+ID REVENUE MANAGEMENT; BIG DATA; ALGORITHM; NETWORK
+AB Artificial intelligence has transformed dynamic pricing by enabling firms to forecast demand more accurately, respond to market uncertainty, and optimize prices in real time. Existing reviews remain fragmented, typically focusing on a single industry or on isolated methodological streams like reinforcement learning or time-series forecasting. To address this gap, this study provides a comprehensive, cross-industry synthesis of AI-based Dynamic Pricing through a systematic bibliometric analysis of 1301 Scopus-indexed publications from January 2005 to August 2025. E-commerce and digital platforms serve as the study's central analytical lens because they frequently combine real-time transactional data, rapid price adjustment, customer-level behavioral information, platform competition, and algorithmic repricing. The analysis also extends to other digitally mediated pricing environments, including energy, mobility, electric-vehicle charging, hospitality, transportation, and retail, allowing the study to examine how methods, adoption patterns, and governance concerns vary across sectors. Using VOSviewer and CiteSpace, the study maps the intellectual structure of the field and identifies eight major research clusters. The findings reveal a clear methodological shift from rule-based and econometric approaches toward deep learning, multi-agent reinforcement learning, and simulation-driven decision systems. They also show that data-intensive and platform-mediated sectors are becoming increasingly prominent in the development and application of advanced AI-based pricing methods, while established revenue-management domains such as airlines and hospitality remain important foundations of the field. Building on these patterns, the study outlines future research opportunities centered on interpretable and uncertainty-aware pricing models, ethical and fair pricing mechanisms, and cross-industry transfer of methods and regulatory practices. This synthesis provides a structured foundation for advancing theory, methodology, and practice in AI-based DP.
+C1 [Ozay, Dervis; Jahanbakht, Mohammad; Wang, Shouyi] Univ Texas Arlington, Dept Ind Mfg & Syst Engn, Arlington, TX 76019 USA.
+   [Jahanbakht, Mohammad] Sharif Univ Technol, Grad Sch Management & Econ, Tehran 14599, Iran.
+C3 University of Texas System; University of Texas Arlington; Sharif
+   University of Technology
+RP Ozay, D (corresponding author), Univ Texas Arlington, Dept Ind Mfg & Syst Engn, Arlington, TX 76019 USA.
+EM dervis.ozay@mavs.uta.edu; mohammad.jahanbakht@sharif.edu;
+   shouyiw@uta.edu
+RI Jahanbakht, Mohammad/J-5513-2017; Ozay, Dervis/MFI-7902-2025
+NR 77
+TC 0
+Z9 0
+U1 2
+U2 2
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 0718-1876
+J9 J THEOR APPL EL COMM
+JI J. Theor. Appl. Electron. Commer. Res.
+PD AUG 19
+PY 2026
+VL 21
+IS 8
+AR 280
+DI 10.3390/jtaer21080280
+PG 26
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA NG2FS
+UT WOS:001859149300001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Kumar, RJ
+   Kumar, IA
+   Eswaran, M
+   Mohan, MB
+   Aseer, JR
+   Bahubalendruni, MVAR
+AF Kumar, Raghupatruni Jagadeesh
+   Kumar, I. Anil
+   Eswaran, M.
+   Mohan, M. Beju
+   Aseer, J. Ronald
+   Bahubalendruni, M. V. A. Raju
+TI Autonomous mobile robots in intelligent warehousing: Workflow-centric
+   integration for Industry 5.0 logistics
+SO ADVANCED ENGINEERING INFORMATICS
+LA English
+DT Review
+DE Autonomous mobile robots; Warehouse automation; Robotic logistics;
+   Industry 5.0; Multi-robot coordination
+ID TASK ALLOCATION; SENSOR FUSION; BIG DATA; SYSTEMS; DESIGN; LOCALIZATION;
+   OPTIMIZATION; METHODOLOGY; CHALLENGES; MANAGEMENT
+AB The rapid expansion of e-commerce and digital supply chains has increased the operational complexity of warehouse logistics, creating demand for flexible automation systems capable of handling dynamic inventory flows and high-throughput order fulfillment. Autonomous mobile robots (AMRs) have emerged as a key enabling technology, supporting mobile material handling, adaptive navigation, and scalable coordination in modern warehouse environments. However, existing research often examines individual robotic capabilities in isolation, such as localization, navigation, or multi-robot coordination, without fully addressing how these technologies integrate into real warehouse workflows. This review examines AMR-enabled warehouse systems from a workflow-centric perspective, connecting core robotic technologies with operational logistics processes. The study synthesizes developments in perception, localization and mapping, path planning, fleet coordination, communication infrastructures, and AI-driven decision-support systems. It further analyzes how these technologies support major warehouse operations including inbound receiving, storage allocation, robotic material transport, order fulfillment, and outbound dispatch. Industrial implementations from large logistics operators are also discussed to illustrate practical deployment strategies and large-scale robotic coordination. The review also outlines emerging intelligent warehouse ecosystems in which robotic fleets interact with digital platforms, predictive analytics, and human supervision aligned with Industry 5.0 principles. Key challenges and future research directions are identified to support the development of scalable, resilient, and human-centric robotic warehouse systems.
+C1 [Kumar, Raghupatruni Jagadeesh; Mohan, M. Beju; Aseer, J. Ronald; Bahubalendruni, M. V. A. Raju] Natl Inst Technol Puducherry, Dept Mech Engn, Ind Robot & Mfg Automat Lab, Karaikal 609609, India.
+   [Kumar, Raghupatruni Jagadeesh; Kumar, I. Anil] Lendi Inst Engn & Technol, Dept Mech Engn, Robot Simulat & Digital Mfg Lab, Vizianagaram 535005, India.
+   [Eswaran, M.] Vellore Inst technol, Sch Mech Engn, Chennai Campus, Chennai 600127, India.
+C3 National Institute of Technology (NIT System); National Institute of
+   Technology Puducherry; Vellore Institute of Technology (VIT); VIT
+   Chennai
+RP Bahubalendruni, MVAR (corresponding author), Natl Inst Technol Puducherry, Dept Mech Engn, Robot Simulat & Digital Mfg Lab, Karaikal 609609, India.
+EM bahubalindruni@gmail.com
+RI Bahubalendruni, M V A Raju/L-6404-2013; M, Eswaran/HTN-4058-2023;
+   RAGHUPATRUNI, JAGADEESH KUMAR/OBO-4533-2025; Aseer, J.
+   Ronald/AAQ-7278-2020
+OI RAGHUPATRUNI, JAGADEESH KUMAR/0009-0004-8505-2025; 
+NR 288
+TC 2
+Z9 2
+U1 29
+U2 29
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 1474-0346
+EI 1873-5320
+J9 ADV ENG INFORM
+JI Adv. Eng. Inform.
+PD NOV
+PY 2026
+VL 76
+AR 104858
+DI 10.1016/j.aei.2026.104858
+PN A
+PG 29
+WC Computer Science, Artificial Intelligence; Engineering,
+   Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA JQ3LF
+UT WOS:001795448300001
+DA 2026-10-31
+ER
+
+PT J
+AU Sun, ZY
+   Morgan, K
+AF Sun, Zhaoyang
+   Morgan, Kayla
+TI Predicting the future of retail services: Trends, technologies, and
+   strategic imperatives for 2025-2035
+SO JOURNAL OF RETAILING AND CONSUMER SERVICES
+LA English
+DT Article
+DE Retail services; Future trends; Emerging technologies; Strategic
+   imperatives; 2025-2035; Omnichannel retailing; AI-Driven
+   personalization; Digital-physical integration
+AB The rapid convergence of digital platforms and shifting consumer behaviors is driving an unprecedented structural transformation across the global retail landscape. This paper examines the systemic evolution of retail channel revenue distributions and operational capabilities, establishing the critical strategic imperatives required to navigate market disruption over the 2025-2035 horizons. The primary objective of this study is to empirically model the longitudinal shifts between traditional physical retail, e-commerce, and physical channels, while concurrently diagnosing the capability gaps across diverse corporate scales. Methodologically, this research deploys a mixed-methods empirical framework, integrating a quantitative survey of 418 retail industry professionals with qualitative interviews from 32 senior executives across six countries, analyzed using Structural Equation Modeling (SEM) and Two-Way Repeated Measures ANOVA. The empirical findings reveal a definitive market polarization: traditional physical retail is projected to contract significantly from 54.3% to 30.8%, while e-commerce expands to claim a dominant 52.7% revenue share by 2035. Our multi-method analysis validates that digital-physical integration and AI-driven personalization (beta = 0.38, p < .001) directly resolve post-pandemic operational vulnerabilities, emerging as the primary drivers of future performance outcomes. Longitudinal analysis confirms a steady decline in traditional commodity metrics, while scenario simulations warn that small and medium-sized enterprises face a severe (66.5%) market share loss under unmitigated polarization. To address this structural market polarization, this study provides a rigorous, data-driven defense by establishing the Retail Evolution Framework (REF) to explain how systemic retail survival requires aligning operational tools with shifting institutional norms. The study bridges the dynamic capabilities gap under the Resource-Based View while offering actionable strategies for ethical data governance. Practically, these insights provide an actionable investment roadmap for corporate managers to redirect capital allocations from physical footprint expansion into automated data ecosystems and cloud-based logistics architectures to maintain long-term competitive viability.
+C1 [Sun, Zhaoyang] Shandong Univ, Sch Journalism & Commun, Jinan 250100, Peoples R China.
+   [Morgan, Kayla] Griffith Univ, Nathan, Qld, Australia.
+   [Morgan, Kayla] Capital Univ Econ & Business, Sch Econ, Beijing 100070, Peoples R China.
+C3 Shandong University; Griffith University; Capital University of
+   Economics & Business
+RP Sun, ZY (corresponding author), Shandong Univ, Sch Journalism & Commun, Jinan 250100, Peoples R China.
+EM zhaoysn@sdu.edu.cn; tfsc33838@gmail.com
+NR 33
+TC 0
+Z9 0
+U1 7
+U2 7
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0969-6989
+EI 1873-1384
+J9 J RETAIL CONSUM SERV
+JI J. Retail. Consum. Serv.
+PD FEB
+PY 2027
+VL 95
+AR 105062
+DI 10.1016/j.jretconser.2026.105062
+EA SEP 2026
+PN A
+PG 15
+WC Business
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA OI7BU
+UT WOS:001878481200001
+DA 2026-10-31
+ER
+
+PT J
+AU Lai, ZW
+   Sumbal, S
+   Khaskheli, MB
+   Wang, Y
+AF Lai, Zhuiwen
+   Sumbal, Sumbal
+   Khaskheli, Muhammad Bilawal
+   Wang, Ying
+TI The Impact of Digital Marketing on Sustainable Consumption and
+   Environmental Product Management in China: A Business Model and Legal
+   Perspective
+SO SUSTAINABILITY
+LA English
+DT Article
+DE environmental economics; business policies; sustainable digital economy;
+   law; sustainable consumption; sustainable marketing; E-commerce;
+   artificial intelligence; supply chain management
+ID E-COMMERCE; GROWTH; TRANSFORMATION; FIRMS; SMES
+AB This paper examines the role of digital marketing in promoting sustainable consumption within the Chinese economy, with a focus on economic and environmental product management, as well as business policies. In a world where digital platforms are increasingly playing a significant role in shaping consumption patterns, more organizations are relying on digital marketing to promote sustainable products and encourage sustainable consumption habits. This study examines the role of economic feedback, legal frameworks, and sustainability in environmental policy in shaping patterns of consumption and production. Through the lens of legal-constitutional and business approaches, in other words, the paper examines the extent to which sustainable activities in the digital marketing realm foster sustainable consumption patterns that align with corporate social responsibility and environmental management. The research methods are based on secondary data, the literature review, legal thought, and analysis, considering materials published between 2016 and 2024. Moreover, the paper discusses, with specific reference to the modern Chinese corporation, the extent to which legal limitations, in addition to other factors, influence sustainable consumption patterns in contemporary sustainability strategies of the economy. This study concludes that sustainable consumption patterns, with specific reference to economic and environmental product management, can be effectively achieved in the modern economy and supply chain management.
+C1 [Lai, Zhuiwen] Shantou Univ, Local Govt Dev Res Inst, 243 Daxue Rd, Shantou 515063, Peoples R China.
+   [Sumbal, Sumbal] Xi An Jiao Tong Univ, Sch Publ Policy & Adm, 28 Xianning West Rd, Xian 710049, Peoples R China.
+   [Khaskheli, Muhammad Bilawal] Hainan Univ, Sch Law, 58 Peoples Ave, Haikou 570228, Peoples R China.
+   [Wang, Ying] Shenzhen Polytech Univ, Sch Econ, Shenzhen 518055, Peoples R China.
+   [Wang, Ying] Financial Taxat & Legal Res Ctr Guangdong Hong Kon, Shenzhen 518055, Peoples R China.
+C3 Shantou University; Xi'an Jiaotong University; Hainan University;
+   Shenzhen Polytechnic University
+RP Wang, Y (corresponding author), Shenzhen Polytech Univ, Sch Econ, Shenzhen 518055, Peoples R China.; Wang, Y (corresponding author), Financial Taxat & Legal Res Ctr Guangdong Hong Kon, Shenzhen 518055, Peoples R China.
+EM cwlai@stu.edu.cn; mbk_01235@126.com; wying830@szpu.edu.cn
+FU Ministry of Education of the People's Republic of China on Humanity and
+   Social Science Youth Foundation, Research on the Refinement of Local
+   Legislation on Social Credit: A Study of 15 Local Regulations
+   [21YJC820023]
+FX Funded by the Ministry of Education of the People's Republic of China on
+   Humanity and Social Science Youth Foundation, Research on the Refinement
+   of Local Legislation on Social Credit: A Study of 15 Local Regulations
+   (21YJC820023).
+NR 103
+TC 6
+Z9 7
+U1 14
+U2 23
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2071-1050
+J9 SUSTAINABILITY-BASEL
+JI Sustainability
+PD DEC 18
+PY 2025
+VL 17
+IS 24
+AR 11353
+DI 10.3390/su172411353
+PG 26
+WC Green & Sustainable Science & Technology; Environmental Sciences;
+   Environmental Studies
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Science & Technology - Other Topics; Environmental Sciences & Ecology
+GA AG0PO
+UT WOS:001647274800001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Li, Q
+   Wang, Y
+   Xiong, Y
+   Zhang, S
+   Zhou, Y
+AF Li, Qin
+   Wang, Yu
+   Xiong, Yu
+   Zhang, Shu
+   Zhou, Yu
+TI Machine learning-based optimisation in a two-echelon logistics network
+   for the dry port operation in China
+SO INTERNATIONAL JOURNAL OF SYSTEMS SCIENCE-OPERATIONS & LOGISTICS
+LA English
+DT Article
+DE Two-echelon logistics network; machine learning-based hybrid algorithm;
+   dry port; small enterprises; China's belt and road initiative
+ID VEHICLE-ROUTING PROBLEM; LARGE NEIGHBORHOOD SEARCH; SIMULTANEOUS PICKUP;
+   DELIVERY PROBLEM; ALGORITHM; LOCATION; FORMULATION; ALLOCATION
+AB Efforts of creating economic recovery after the COVID-19 pandemic stipulate international logistics demands in the countries and regions affected by China's Belt and Road initiative. Considering the increasing number of small and middle-sized enterprises, there is a great challenge to make transportation plans for the hub port, dry ports, and related enterprises. We investigate a two-echelon vehicle routing problem with simultaneous pickups and deliveries. On one hand, freights are transported from a central depot to multiple satellites, then distributed from the satellites to customers. On the other hand, freights collected from the customers will be loaded at the satellites, then transported back to the depot. We model the problem as mixed integer programming and propose a machine learning-based hybrid algorithm to solve the problem. Our hybrid algorithm comprises a K-Nearest Neighbour algorithm and an Adaptive Large Neighbourhood Search heuristic. We apply our modelling and solution approach to a real case based on the online digital platform 'Inland Port Cloud Wharf' in China, which matches international demands of commodities with domestic supplies. Our computational experiments based on a practical case study show the efficiency of our KNN_ALNS algorithm in optimising networks with multimodal coordination and addressing real-world logistics complexities.
+C1 [Li, Qin; Wang, Yu; Zhang, Shu; Zhou, Yu] Chongqing Univ, Sch Econ & Business Adm, Chongqing, Peoples R China.
+   [Wang, Yu; Zhang, Shu; Zhou, Yu] Chongqing Univ, Chongqing Key Lab Logist, Chongqing, Peoples R China.
+   [Xiong, Yu] Univ Surrey, Surrey Business Sch, Guildford, England.
+   [Zhang, Shu] Chongqing Univ, 174 Shazheng St, Chongqing 400044, Peoples R China.
+C3 Chongqing University; Chongqing University; University of Surrey;
+   Chongqing University
+RP Zhang, S (corresponding author), Chongqing Univ, 174 Shazheng St, Chongqing 400044, Peoples R China.
+EM zhangshu@cqu.edu.cn
+RI Xiong, Yu/JHS-8956-2023; Zhang, Shu/JXY-7594-2024
+OI Xiong, Yu/0000-0001-7170-6201; 
+FU Fundamental Research Funds for the Central Universities [2021CDJSKJC12,
+   2021CDJSKCG34]; National Natural Science Foundation of China [71971032,
+   71971033, 72371040, 72371039]
+FX This work was supported by Fundamental Research Fundsfor the Central
+   Universities: [Grant Number 2021CDJSKJC12and 2021CDJSKCG34]; National
+   Natural Science Foundationof China: [Grant Number 71971032, 71971033,
+   72371040, and 72371039]
+NR 84
+TC 5
+Z9 6
+U1 8
+U2 92
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 2330-2674
+EI 2330-2682
+J9 INT J SYST SCI-OPER
+JI Int. J. Syst. Sci.- Oper. Logist.
+PD DEC 31
+PY 2023
+VL 10
+IS 1
+AR 2252321
+DI 10.1080/23302674.2023.2252321
+PG 27
+WC Engineering, Industrial; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA Q7UO3
+UT WOS:001059540100001
+DA 2026-10-31
+ER
+
+PT J
+AU Dellbrügge, M
+   Stein, S
+   Prandtstetter, M
+AF Dellbrugge, Marius
+   Stein, Sandra
+   Prandtstetter, Matthias
+TI A digital decision support tool to encourage intermodal freight
+   transport-methodology and strategic usability
+SO MULTIMODAL TRANSPORTATION
+LA English
+DT Article
+DE Intermodal freight transport; Digital decision support tool; Ecoscore;
+   Physical Internet; Emissions Reduction
+AB The transport sector remains a major contributor to CO2 emissions in Europe, necessitating innovative solutions to decarbonize freight logistics. Although technological and organizational solutions, such as smart containers, digital platforms, standardized equipment, predictive analytics, or alternative fuels, exist, customers still hesitate to adopt intermodal transport. This reluctance is driven by barriers such as operational complexity and reliability concerns, limited rail infrastructure and terminal capacity, economic uncertainties, and fragmented digital integration. To encourage a further modal shift and force intermodal transport as a sustainable alternative to traditional unimodal trucking throughout Europe, a digital decision support tool was developed in the Austrian lighthouse project "PhysICAL ". The core contribution is the imTraUm platform, a user-friendly, web-based strategic tool that enables decision-makers to input real transport demands and receive a comparative analysis of unimodal versus intermodal transport options. KPIs such as transport prices, CO2 emissions, transport time, distance and a newly introduced ecoscore, which incorporates CO2, noise, and light emissions, are used to assess and visualize the environmental and economic impacts of both transport options. The tool illustrates that collaborative intermodal solutions can deliver tangible environmental and economic benefits, highlighting the potential of digital tools and the Physical Internet to support a more sustainable, efficient, and transparent European freight transport system.
+C1 [Dellbrugge, Marius] TU Dortmund Univ, Inst Transport Logist, Leonhard Euler Str 2, D-44227 Dortmund, Germany.
+   [Stein, Sandra] Fraunhofer Austria Res GmbH, Theresianumgasse 7, A-1040 Vienna, Austria.
+   [Prandtstetter, Matthias] AIT Austrian Inst Technol, Ctr Energy, Giefinggasse 4, A-1210 Vienna, Austria.
+C3 Dortmund University of Technology; Austrian Institute of Technology
+   (AIT)
+RP Dellbrügge, M (corresponding author), TU Dortmund Univ, Inst Transport Logist, Leonhard Euler Str 2, D-44227 Dortmund, Germany.
+EM marius.dellbruegge@tu-dortmund.de
+RI Dellbrügge, Marius/POV-4026-2026; /AAK-4373-2020
+FU Austrian Federal Ministry for Climate Action , Environment, Energy,
+   Mobility , Innovation and Technology (BMK) [877710]
+FX This work received funding by the Austrian Federal Ministry for Climate
+   Action , Environment, Energy, Mobility , Innovation and Technology (BMK)
+   in the research program "Mobilitat der Zukunft" under grant number
+   877710 (PhysICAL) .
+NR 33
+TC 1
+Z9 1
+U1 3
+U2 4
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+EI 2772-5863
+J9 MULTIMOD TRANSPORT
+JI Multimod. Transp.
+PD SEP
+PY 2026
+VL 5
+IS 3
+AR 100289
+DI 10.1016/j.multra.2026.100289
+PG 16
+WC Transportation; Transportation Science & Technology
+WE Emerging Sources Citation Index (ESCI)
+SC Transportation
+GA EO0AU
+UT WOS:001705618800001
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Lu, H
+   Shaharudin, MS
+AF Lu, Huie
+   Shaharudin, Muhammad Shabir
+TI Role of digital transformation for sustainable competitive advantage of
+   SMEs: a systematic literature review
+SO COGENT BUSINESS & MANAGEMENT
+LA English
+DT Article
+DE Small and medium enterprises (SMEs); Sustainable competitive advantage;
+   Digital transformation; Digital strategy; Systematic literature review
+ID SUPPLY CHAIN MANAGEMENT; INTEGRATION; TECHNOLOGY; KNOWLEDGE; INDUSTRY
+AB The digital revolution has fundamentally changed how businesses create value. Small and medium enterprises (SMEs), with their limited resources, must adapt to this new landscape to maintain a competitive edge through digital transformation (DT). This paper explores how SMEs can build sustainable competitive advantage (SCA) via DT. Using the WOS Core Collection database, we conducted a comprehensive review and bibliometric analysis, examining 1,856 articles on SCA, with a detailed focus on 57 that specifically address DT. The findings show that DT enhances SMEs' innovation and dynamic capabilities, helping them overcome resource constraints and better respond to market shifts. Key digital technologies such as big data, artificial intelligence, and digital platforms are crucial in driving these results. Practical insights are also offered for SMEs managers to tailor digital strategies, optimize operations, and build SCA.
+C1 [Lu, Huie; Shaharudin, Muhammad Shabir] Univ sains Malaysia, Sch Management, George Town 11800, Malaysia.
+   [Lu, Huie] Anhui Vocat Coll Def Technol, Sch Econ & Trade Management, Luan, Peoples R China.
+C3 Universiti Sains Malaysia
+RP Shaharudin, MS (corresponding author), Univ sains Malaysia, Sch Management, George Town 11800, Malaysia.
+EM shabir@usm.my
+RI ; Shaharudin, Muhammad Shabir/R-6095-2018
+OI lu, helen/0009-0002-7071-778X; Shaharudin, Muhammad
+   Shabir/0000-0002-3453-7813
+FU Philosophy and Social Science Research Programs for Universities of
+   Anhui Province [2023AH052736]
+FX This work was supported by Philosophy and Social Science Research
+   Programs for Universities of Anhui Province in 2023 'Research on Project
+   Management and Digital Integration Strategy of Logistics Enterprises
+   Based on QCA' (Project number: 2023AH052736)
+NR 84
+TC 28
+Z9 40
+U1 12
+U2 87
+PU TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OR14 4RN, OXON, ENGLAND
+SN 2331-1975
+J9 COGENT BUS MANAG
+JI Cogent Bus. Manag.
+PD DEC 31
+PY 2024
+VL 11
+IS 1
+AR 2419489
+DI 10.1080/23311975.2024.2419489
+PG 20
+WC Business
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA K2G1Q
+UT WOS:001342104200001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Aburbeian, AHM
+   Fernández-Veiga, M
+AF Aburbeian, Alsharif Hasan Mohamad
+   Fernandez-Veiga, Manuel
+TI Secure Internet Financial Transactions: A Framework Integrating
+   Multi-Factor Authentication and Machine Learning
+SO AI
+LA English
+DT Article
+DE multi-factor authentication; fraud detection; machine learning; face
+   recognition; user-friendly system
+ID CARD FRAUD DETECTION
+AB Securing online financial transactions has become a critical concern in an era where financial services are becoming more and more digital. The transition to digital platforms for conducting daily transactions exposed customers to possible risks from cybercriminals. This study proposed a framework that combines multi-factor authentication and machine learning to increase the safety of online financial transactions. Our methodology is based on using two layers of security. The first layer incorporates two factors to authenticate users. The second layer utilizes a machine learning component, which is triggered when the system detects a potential fraud. This machine learning layer employs facial recognition as a decisive authentication factor for further protection. To build the machine learning model, four supervised classifiers were tested: logistic regression, decision trees, random forest, and naive Bayes. The results showed that the accuracy of each classifier was 97.938%, 97.881%, 96.717%, and 92.354%, respectively. This study's superiority is due to its methodology, which integrates machine learning as an embedded layer in a multi-factor authentication framework to address usability, efficacy, and the dynamic nature of various e-commerce platform features. With the evolving financial landscape, a continuous exploration of authentication factors and datasets to enhance and adapt security measures will be considered in future work.
+C1 [Aburbeian, Alsharif Hasan Mohamad] Arab Amer Univ, Dept Nat Engn & Technol Sci, P-600 Ramallah, Palestine.
+   [Fernandez-Veiga, Manuel] Univ Vigo, AtlanTTic Res Ctr, Vigo 36310, Spain.
+C3 Arab American University; Universidade de Vigo; atlanTTic
+RP Aburbeian, AHM (corresponding author), Arab Amer Univ, Dept Nat Engn & Technol Sci, P-600 Ramallah, Palestine.
+EM a.aburbeian@student.aaup.edu; mveiga@det.uvigo.es
+RI Fernández Veiga, Manuel/L-1304-2014
+OI Fernández Veiga, Manuel/0000-0002-5088-0881; Aburbeian, Alsharif
+   Hasan/0000-0002-0797-8576
+NR 79
+TC 22
+Z9 29
+U1 3
+U2 12
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2673-2688
+J9 AI-BASEL
+JI AI
+PD MAR
+PY 2024
+VL 5
+IS 1
+BP 177
+EP 194
+DI 10.3390/ai5010010
+PG 18
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA MC5H7
+UT WOS:001191436600001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Bouras, A
+   Gasmi, H
+   Belhi, A
+   Hammi, A
+   Aouni, B
+AF Bouras, Abdelaziz
+   Gasmi, Houssem
+   Belhi, Abdelhak
+   Hammi, Assam
+   Aouni, Belaid
+BE Varol, A
+   Karabatak, M
+   Varol, C
+TI Enterprise Information Systems enhancement: A HyperLedger Fabric based
+   application
+SO 9TH INTERNATIONAL SYMPOSIUM ON DIGITAL FORENSICS AND SECURITY (ISDFS'21)
+LA English
+DT Proceedings Paper
+CT 9th International Symposium on Digital Forensics and Security (ISDFS)
+CY JUN 28-29, 2021
+CL Firat Univ, Elazig, TURKEY
+SP IEEE Turkey Sect, Maltepe Univ, Sam Houston State Univ, Gazi Univ, San Diego State Univ, Arab Open Univ, Hacettepe Univ, Polytechnic Inst Cavado & Ave, Balikesir Univ, Ondokuz Mayis Univ, Assoc Software & Cyber Secur Turkey, Informat Assoc Turkey, Recep Tayyip Erdogan Univ, Singidunum Univ, TELUQ Univ, Yildiz Teknik Univ
+HO Firat Univ
+DE Blockchain; Enterprise Information System; Transparency; Traceability;
+   HyperLedger Fabric
+AB Nowadays data analytics and Artificial Intelligence (AI) tools are used at all levels of the extended enterprise, from the shop floor level to run and improve operations, to the strategic process level to make high levels decisions. Failing to provide a unique and fit for all solution, the system providers focus on joining the dots along the digital threads with data continuity in mind. Unfortunately, the existing separate solutions contribute to data overlaps and involve data safety issues. Re-defining the place of the Enterprise Information System components such as Product Lifecycle Management (PLM) and Supply Chain Management (SCM) solutions in a wider digitalization landscape, from product creation to smart factory/Industry 4.0 is the scope of many current works. This includes enhancement in terms of traceability and timely information sharing, addressed through blockchain as digital platforms with features like immutability, transparency, and decentralization of data and information. In this paper, we show how blockchain can overcome such barriers and propose a case study for improving the Enterprise Information System through a blockchain-based solution. The solution would provide more transparent supply chains with improved product traceability as a consequent result of the tamper-proof and decentralization nature of blockchains.
+C1 [Bouras, Abdelaziz; Gasmi, Houssem; Belhi, Abdelhak; Hammi, Assam] Qatar Univ, Coll Engn, CSE Dept, Doha, Qatar.
+   [Aouni, Belaid] Qatar Univ, Coll Business & Econ, Doha, Qatar.
+C3 Qatar University; Qatar University
+RP Bouras, A (corresponding author), Qatar Univ, Coll Engn, CSE Dept, Doha, Qatar.
+EM abdelaziz.bouras@qu.edu.qa; houssem.gasmi@qu.edu.qa;
+   abdelhak.belhi@qu.edu.qa; assam.hammi@qu.edu.qa; belaid.aouni@qu.edu.qa
+FU Qatar National Research Fund (a member of Qatar Foundation)
+   [NPRP11S-1227-170135]
+FX This publication was made possible by NPRP grant NPRP11S-1227-170135
+   from the Qatar National Research Fund (a member of Qatar Foundation).
+   The statements made herein are solely the responsibility of the authors
+   (www.supplyledger.qa).
+NR 14
+TC 0
+Z9 1
+U1 0
+U2 6
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+BN 978-1-6654-4481-1
+PY 2021
+DI 10.1109/ISDFS52919.2021.9486371
+PG 5
+WC Computer Science, Artificial Intelligence; Computer Science, Theory &
+   Methods
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science
+GA BT6VC
+UT WOS:000844418700034
+DA 2026-10-31
+ER
+
+PT J
+AU Wang, YQ
+   Hu, CG
+   Cheng, Y
+AF Wang, Yueqi
+   Hu, Chenguang
+   Cheng, Yang
+TI How Do Top Managers in Small-and-Medium-Sized Enterprises Form
+   Opportunity Beliefs for Digital Transformation Strategy? An
+   Attention-Based View
+SO IEEE TRANSACTIONS ON ENGINEERING MANAGEMENT
+LA English
+DT Article
+DE Business; Digital transformation; Artificial intelligence; Internet of
+   Things; Hands; Logic; Focusing; Education; Decision making; Aggregates;
+   Attention engagement; attention-based view (ABV); digital transformation
+   (DT); opportunity belief; top manager (TM)
+ID OPERATIONS MANAGEMENT; INNOVATION; IMPLEMENTATION; INFORMATION;
+   PERSPECTIVE; ENGAGEMENT; CAPABILITY; PLATFORMS; ROLES; LOGIC
+AB The engineering management (EM) literature has widely accepted that digital technologies provide new opportunities for small-and-medium-sized enterprises (SMEs)' growth. Identifying and acting upon opportunities requires top managers (TMs) to allocate and sustain their attention toward monitoring and interpreting signals from the external environment. However, present studies largely view TMs as invisible or perfectly rational, thus lacking sufficient investigation of their attention-based practices in SMEs' digital transformation (DT). Drawing on the attention-based view (ABV), we examine how TMs in SMEs utilize attention engagement efforts to form opportunity beliefs for DT strategies. Specifically, we adopt a case study within a typical SME in China, which has transformed from a traditional manufacturer to a digital platform enterprise over the period of 2009-2025. The analyses are based on the fundamental logic of "noticed environmental changes & horbar;attention engagement efforts & horbar;opportunity belief" in ABV. With rigorous case study tactics for validity, reliability, and generalizability, we develop a framework with different aggregates of TMs' attention engagement efforts in forming four opportunity beliefs successively for DT strategies (i.e., market development, market penetration, product development, and platform development). Overall, by investigating the role of TMs' attention engagement efforts in DT, we contribute to the micro foundation of DT within the EM literature in the context of SMEs.
+C1 [Wang, Yueqi] Dalian Univ Technol, Sch Econ & Management, Dalian 116023, Peoples R China.
+   [Hu, Chenguang] Beijing Normal Hong Kong Baptist Univ, Fac Business & Management, Dept Management, Zhuhai 519087, Peoples R China.
+   [Cheng, Yang] Aalborg Univ, Dept Mat & Prod, DK-9220 Aalborg, Denmark.
+C3 Dalian University of Technology; Aalborg University
+RP Hu, CG (corresponding author), Beijing Normal Hong Kong Baptist Univ, Fac Business & Management, Dept Management, Zhuhai 519087, Peoples R China.
+EM yueqi_wang@dlut.edu.cn; chenguanghu@bnbu.edu.cn; cy@mp.aau.dk
+RI Wang, Yueqi/RGK-1023-2026
+FU Fundamental Research Funds for the Central Universities of China
+   [DUT25RW208]; Guangdong Higher Education Upgrading Plan [2025WTSCX120];
+   Guangdong University Teaching Quality and Teaching Reform Project
+   [UICR0400020-22, UICR0400039-22]
+FX This work was supported in part by the Fundamental Research Funds for
+   the Central Universities of China under Grant DUT25RW208, in part by the
+   Guangdong Higher Education Upgrading Plan (2021-2025) under Grant
+   2025WTSCX120, and in part by the Guangdong University Teaching Quality
+   and Teaching Reform Project under Grant UICR0400020-22 and Grant
+   UICR0400039-22.
+NR 76
+TC 0
+Z9 0
+U1 17
+U2 25
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 0018-9391
+EI 1558-0040
+J9 IEEE T ENG MANAGE
+JI IEEE Trans. Eng. Manage.
+PY 2026
+VL 73
+BP 2244
+EP 2256
+DI 10.1109/TEM.2026.3669411
+PG 13
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA FI9WF
+UT WOS:001719879000003
+DA 2026-10-31
+ER
+
+PT J
+AU Chen, CJ
+   Song, YX
+   Hsueh, C
+AF Chen, Chung-Jen
+   Song, You-Xiang
+   Hsueh, Cheng
+TI Strategic Platform Configuration: Network Position, Environmental
+   Conditions, and Integration Decisions
+SO IEEE TRANSACTIONS ON ENGINEERING MANAGEMENT
+LA English
+DT Article
+DE Business; Engineering management; Industries; Biological system
+   modeling; Ecosystems; Social network theory; Roads; Manufacturing;
+   Logistics; Electronic mail; Brokerage; centrality; external environment;
+   platform strategy; social network theory
+ID STRUCTURAL HOLES; SOCIAL-STRUCTURE; ALLIANCE FORMATION; FIRM
+   CAPABILITIES; PERFORMANCE; INNOVATION; UNCERTAINTY; COMPETITION;
+   DIMENSIONS; CENTRALITY
+AB In this article, we investigate how firms determine whether to adopt integrated-platform configurations-blending physical and digital operations-versus operating through a single modality. While prior research has focused predominantly on digital platforms, less attention has been paid to what drives the choice to pursue more complex, hybrid models. Drawing on social network theory and environmental contingency perspectives, we examine how firms' network positions-specifically centrality and brokerage-influence their likelihood of pursuing platform integration. We also explore how these relationships are moderated by industry-level conditions, including environmental munificence and dynamism. Using a panel dataset of 424 publicly listed U.S. firms from 2013 to 2024, we develop a continuous platform integration score derived from firm disclosures and validated using machine learning techniques, including bidirectional encoder representations from transformers (BERT)opic and Sentence-BERT. To estimate causal relationships, we employ Arellano-Bond dynamic panel models. Results show that both centrality and brokerage increase the likelihood of integration, but their effects are contingent on the external environment. To ensure a high level of research rigor, we also conduct extensive robustness checks, including alternative variable specifications and industry exclusion tests. This study contributes to platform and engineering management literature by offering a nuanced understanding of platform design in complex organizational and environmental contexts.
+C1 [Chen, Chung-Jen] Natl Taiwan Univ, Coll Management, Dept Business Adm, Taipei 10617, Taiwan.
+   [Song, You-Xiang] Univ Auckland, Auckland Business Sch, Dept Management & Int Business, Auckland 1010, New Zealand.
+   [Hsueh, Cheng] Natl Taiwan Univ, Grad Inst Business Adm, Coll Management, Taipei 10617, Taiwan.
+C3 National Taiwan University; University of Auckland; National Taiwan
+   University
+RP Song, YX (corresponding author), Univ Auckland, Auckland Business Sch, Dept Management & Int Business, Auckland 1010, New Zealand.
+EM mcjchen@ntu.edu.tw; joe.song@auckland.ac.nz; d09741002@ntu.edu.tw
+NR 78
+TC 1
+Z9 1
+U1 4
+U2 7
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 0018-9391
+EI 1558-0040
+J9 IEEE T ENG MANAGE
+JI IEEE Trans. Eng. Manage.
+PY 2026
+VL 73
+BP 1904
+EP 1917
+DI 10.1109/TEM.2026.3663984
+PG 14
+WC Business; Engineering, Industrial; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Engineering
+GA FE1AG
+UT WOS:001716558600003
+DA 2026-10-31
+ER
+
+PT J
+AU Sund, L
+   Saber, H
+   Muires, J
+   Talari, S
+   Ketter, W
+AF Sund, Lennard
+   Saber, Hossein
+   Muires, Janik
+   Talari, Saber
+   Ketter, Wolfgang
+TI Transitioning toward efficient smart charging of electric vehicles:
+   Challenges and perspectives
+SO ENGINEERING MANAGEMENT
+LA English
+DT Editorial Material
+DE electric vehicles; smart charging; eneggy artificial intelligence;
+   sustainability; transportation
+ID COORDINATION; OPTIMIZATION; ALGORITHMS; IMPACTS; SYSTEMS; WELFARE;
+   ENERGY; MODEL
+AB Rapid diffusion of electric vehicles (EVs) is central to global decarbonization strategies. Yet, large-scale uncoordinated charging threatens the stability of the distribution grid, increases congestion costs, and can erode the environmental benefits of electrified mobility. Smart charging has therefore emerged as a critical paradigm for aligning mobility demand with power system constraints through adaptive, information-driven coordination. This commentary develops a comprehensive operations-management-oriented perspective on EV smart charging as a complex socio-techno-economic system shaped by interacting physical infrastructures, digital platforms, market mechanisms, and heterogeneous human behavior. We synthesize existing research into an integrated framework that distinguishes between a physical layer (vehicles, charging infrastructure, grids, and mobility needs) and a digital layer (data exchange, coordination, and service provision), and organize the landscape into five interdependent ecosystems: electricity, charging, mobility services, users, and regulation. Building on this framework, we articulate five key research opportunities: (i) coordination of heterogeneous stakeholders with conflicting objectives; (ii) scalable and flexible control strategies; (iii) strategic infrastructure and investment planning under uncertainty; (iv) effective governance and policy design, and (v) modeling EV user preferences and behavior. We highlight how addressing these opportunities can enhance system efficiency, reliability, sustainability, and user acceptance. By positioning smart charging at the intersection of energy and mobility systems and emphasizing the central role of digital-physical integration, this commentary provides a unifying lens and a forward-looking research agenda for scholars seeking to contribute to the design of smart, sustainable urban mobility and power systems.
+C1 [Sund, Lennard; Saber, Hossein; Muires, Janik; Talari, Saber; Ketter, Wolfgang] Univ Cologne, Fac Management Econ & Social Sci, Albertus Magnus Pl, D-50923 Cologne, Germany.
+C3 University of Cologne
+RP Ketter, W (corresponding author), Univ Cologne, Fac Management Econ & Social Sci, Albertus Magnus Pl, D-50923 Cologne, Germany.
+EM ketter@wiso.uni-koeln.de
+RI Ketter, Wolfgang/W-4931-2017; Sund, Lennard/JCN-7905-2023; Muires,
+   Janik/KBA-5604-2024
+OI Muires, Janik/0000-0002-7931-7603
+NR 99
+TC 0
+Z9 0
+U1 0
+U2 0
+PU HIGHER EDUCATION PRESS
+PI BEIJING
+PA CHAOYANG DIST, 4, HUIXINDONGJIE, FUSHENG BLDG, BEIJING 100029, PEOPLES R
+   CHINA
+SN 3091-5074
+EI 3091-5082
+J9 ENG MANAGE-PRC
+JI Eng. Manag.
+PD JUN
+PY 2026
+VL 13
+IS 2
+BP 559
+EP 569
+DI 10.1007/s42524-026-5415-9
+EA MAY 2026
+PG 11
+WC Engineering, Industrial
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering
+GA LJ5MF
+UT WOS:001779994700001
+DA 2026-10-31
+ER
+
+PT J
+AU Xue, J
+   Li, G
+   Ivanov, D
+AF Xue, Jing
+   Li, Guo
+   Ivanov, Dmitry
+TI Digital transformation in the blockchain era: Balancing efficiency and
+   resilience in operations management
+SO INTERNATIONAL JOURNAL OF PRODUCTION ECONOMICS
+LA English
+DT Article
+DE Blockchain; Operations and supply chain management; Digitalization;
+   Corporate innovation; Organizational resilience
+ID DYNAMIC CAPABILITIES
+AB Nowadays, blockchain and other disruptive digital technologies have driven corporate digital transformation (DT) and empowered traditional business processes for achieving high-quality development. DT is considered an effective way for gaining a competitive advantage by incentivizing innovation. However, theoretical and empirical mechanisms behind the effect of DT on corporate innovation remain unclear from the perspective of operations and supply chain management (OSCM). To fill this gap, we use panel data of China's A-share listed companies from 2010 to 2020 and employ a two-way fixed effect model to uncover the relationship between DT and corporate innovation. Our findings suggest that DT can significantly improve innovation outcomes. Sub-technology regression analysis reveals that artificial intelligence (AI), big data, cloud computing, and digital applications positively affect corporate innovation in terms of quantity and quality. Surprisingly, joint effect analysis shows that the interaction term coefficient between blockchain and AI is significantly negative, indicating a competitive relationship between these two technologies. Moreover, firms with higher information transparency and lower market competition are more adaptable during DT and thus generate higher innovation returns compared with their counterparts. Mechanism tests indicate that digitalization can stimulate innovation through balancing efficiency and resilience. Specifically, DT reduces resource misallocation and waste, which in turn enhances the resource allocation efficiency of firms. Information sharing supported by digital platforms improves firms' visibility and velocity to market environments, ensures the continuity and stability of business operations, and ultimately improves organizational resilience. These findings shed light on the substantial potential of the effect of blockchain and other disruptive digital technologies from the perspective of OSCM and provide insights for promoting the digitalization of enterprises.
+C1 [Xue, Jing; Li, Guo] Beijing Inst Technol, Sch Management, Beijing 100081, Peoples R China.
+   [Xue, Jing; Li, Guo] Sustainable Dev Res Inst Econ & Soc Beijing, Beijing 100081, Peoples R China.
+   [Xue, Jing; Li, Guo] Minist Ind & Informat Technol, Key Lab Digital Econ & Policy Intelligence, Beijing 100081, Peoples R China.
+   [Ivanov, Dmitry] Berlin Sch Econ & Law, Dept Business & Econ, Berlin, Germany.
+C3 Beijing Institute of Technology; Berlin School of Economics & Law
+RP Li, G (corresponding author), Beijing Inst Technol, Sch Management, Beijing 100081, Peoples R China.
+EM liguo@bit.edu.cn
+RI ; Li, Guo/ACY-6481-2022; Ivanov, Dmitry/HCH-2541-2022
+OI Ivanov, Dmitry/0000-0003-4932-9627; Li, Guo/0000-0002-7127-1102; 
+FU National Natural Science Foundation of China [72272013, 71971027,
+   72321002]; Fundamental Research Funds for the Central Universities;
+   China Scholarship Council Program [202306030140]
+FX The authors sincerely thank the editors and anonymous review-ers for
+   their constructive comments and suggestions. This research is partially
+   supported by the National Natural Science Foundation of China under the
+   grant nos. 72272013, 71971027, and 72321002; the Fundamental Research
+   Funds for the Central Universities; the China Scholarship Council
+   Program under grant no. 202306030140.
+NR 44
+TC 69
+Z9 81
+U1 74
+U2 363
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0925-5273
+EI 1873-7579
+J9 INT J PROD ECON
+JI Int. J. Prod. Econ.
+PD APR
+PY 2025
+VL 282
+AR 109525
+DI 10.1016/j.ijpe.2025.109525
+EA JAN 2025
+PG 13
+WC Engineering, Industrial; Engineering, Manufacturing; Operations Research
+   & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Operations Research & Management Science
+GA U9J4H
+UT WOS:001414864200001
+HC Y
+HP N
+DA 2026-10-31
+ER
+
+PT J
+AU Butler, T
+   Gozman, D
+   Lyytinen, K
+AF Butler, Tom
+   Gozman, Daniel
+   Lyytinen, Kalle
+TI The regulation of and through information technology: Towards a
+   conceptual ontology for IS research
+SO JOURNAL OF INFORMATION TECHNOLOGY
+LA English
+DT Editorial Material
+DE Information technology; information systems; regulations; risk;
+   compliance; ontology
+ID INSTITUTIONAL LOGICS; FINANCIAL-MARKETS; E-GOVERNMENT; RISK; PRINCIPLES;
+   SUSTAINABILITY; ORGANIZATIONS; IMBRICATION; CHALLENGES; FRAMEWORK
+AB This special issue addresses a largely neglected area of Information Systems (IS) research - the regulation of and through Information Technology (IT). As with other human technologies, IT artefacts present risks and can harm individuals, groups, organisations, economies, and society: However, this remains a largely unexplored topic in IS research. Nevertheless, regulators, social commentators, the media, and the public have voiced their concerns about such risks, particularly those related to artificial intelligence (AI), cybersecurity, privacy, digital assets (e.g. cryptocurrencies), and the market dominance of digital platforms. Accordingly, regulations have been instituted or proposed to regulate IT artefacts in and across several business sectors. Additionally, in response to the informational challenges posed by a complex web of laws and regulations, regulators and business organisations have implemented IT artefacts to transform regulatory and supervisory processes or to enhance organisational risk management and compliance reporting capabilities. This special issue addresses the research challenges related to emergent issues surrounding the regulation of and through IT. In this editorial, we take stock of where the field currently stands. We advance a conceptual ontology of IT regulation to guide future research by specifying several taken-for-granted core concepts. By rendering the concepts, categories, and their relationships explicit, the model and its related research questions provide a firm foundation to generate a cumulative body of research on the regulation of and through IT.
+C1 [Butler, Tom] Univ Coll Cork, Dept Business Informat Syst, Cork City, Ireland.
+   [Gozman, Daniel] Univ Sydney, Business Sch, Sydney, NSW, Australia.
+   [Lyytinen, Kalle] Case Western Reserve Univ, Weatherhead Sch Management, Cleveland, OH USA.
+   [Gozman, Daniel] Univ Sydney, Business Sch, Sydney, NSW 2006, Austria.
+C3 University College Cork; University of Sydney; University System of
+   Ohio; Case Western Reserve University
+RP Gozman, D (corresponding author), Univ Sydney, Business Sch, Sydney, NSW 2006, Austria.
+EM daniel.gozman@sydney.edu.au
+RI Gozman, Daniel/JDC-4259-2023; Lyytinen, Kalle/O-8202-2017
+OI Gozman, Daniel/0000-0002-7399-9201; Butler, Tom/0000-0002-4053-183X;
+   Lyytinen, Kalle/0000-0002-3352-5343
+NR 156
+TC 30
+Z9 34
+U1 10
+U2 116
+PU SAGE PUBLICATIONS LTD
+PI LONDON
+PA 1 OLIVERS YARD, 55 CITY ROAD, LONDON EC1Y 1SP, ENGLAND
+SN 0268-3962
+EI 1466-4437
+J9 J INF TECHNOL-UK
+JI J. Inf. Technol.
+PD JUN
+PY 2023
+VL 38
+IS 2
+SI SI
+BP 86
+EP 107
+DI 10.1177/02683962231181147
+PG 22
+WC Computer Science, Information Systems; Information Science & Library
+   Science; Management
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Computer Science; Information Science & Library Science; Business &
+   Economics
+GA J8MF2
+UT WOS:001012102700001
+OA Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Akram, N
+   Irfan, R
+   Al-Shamayleh, AS
+   Kousar, A
+   Qaddos, A
+   Imran, M
+   Akhunzada, A
+AF Akram, Natasha
+   Irfan, Rabia
+   Al-Shamayleh, Ahmad Sami
+   Kousar, Adila
+   Qaddos, Abdul
+   Imran, Muhammad
+   Akhunzada, Adnan
+TI Online Recruitment Fraud (ORF) Detection Using Deep Learning Approaches
+SO IEEE ACCESS
+LA English
+DT Article
+DE Accuracy; Classification tree analysis; Recruitment; Transformers; Deep
+   learning; Nearest neighbor methods; Employment; Machine learning; Data
+   augmentation; Personnel; Online services; Class imbalance; data
+   augmentation; deep learning; employment scam; fraud detection; machine
+   learning; online recruitment; SMOTE; transformer-based models
+ID CLASSIFICATION; SMOTE
+AB Most companies nowadays are using digital platforms for the recruitment of new employees to make the hiring process easier. The rapid increase in the use of online platforms for job posting has resulted in fraudulent advertising. The scammers are making money through fraudulent job postings. Online recruitment fraud has emerged as an important issue in cybercrime. Therefore, it is necessary to detect fake job postings to get rid of online job scams. In recent studies, traditional machine learning and deep learning algorithms have been implemented to detect fake job postings; this research aims to use two transformer-based deep learning models, i.e., Bidirectional Encoder Representations from Transformers (BERT) and Robustly Optimized BERT-Pretraining Approach (RoBERTa) to detect fake job postings precisely. In this research, a novel dataset of fake job postings is proposed, formed by the combination of job postings from three different sources. Existing benchmark datasets are outdated and limited due to knowledge of specific job postings, which limits the existing models' capability in detecting fraudulent jobs. Hence, we extend it with the latest job postings. Exploratory Data Analysis (EDA) highlights the class imbalance problem in detecting fake jobs, which tends the model to act aggressively toward the minority class. Responding to overcome this problem, the work at hand implements ten top-performing Synthetic Minority Oversampling Technique (SMOTE) variants. The models' performances balanced by each SMOTE variant are analyzed and compared. All implemented approaches are performed competitively. However, BERT+SMOBD SMOTE achieved the highest balanced accuracy and recall of about 90%.
+C1 [Akram, Natasha; Irfan, Rabia; Kousar, Adila] Natl Univ Sci & Technol NUST, Sch Elect Engn & Comp Sci SEECS, Islamabad 44000, Pakistan.
+   [Al-Shamayleh, Ahmad Sami] Al Ahliyya Amman Univ, Fac Informat Technol, Dept Data Sci & Artificial Intelligence, Amman 19328, Jordan.
+   [Qaddos, Abdul; Imran, Muhammad] COMSATS Univ Islamabad CUI, Dept Comp Sci, Islamabad 45550, Pakistan.
+   [Akhunzada, Adnan] Univ Doha Sci & Technol, Coll Comp & Informat Technol, Dept Data & Cybersecur, Doha 24449, Qatar.
+C3 National University of Sciences & Technology - Pakistan; Al-Ahliyya
+   Amman University; COMSATS University Islamabad (CUI)
+RP Akram, N (corresponding author), Natl Univ Sci & Technol NUST, Sch Elect Engn & Comp Sci SEECS, Islamabad 44000, Pakistan.; Akhunzada, A (corresponding author), Univ Doha Sci & Technol, Coll Comp & Informat Technol, Dept Data & Cybersecur, Doha 24449, Qatar.
+EM nakram.mscs19seecs@seecs.edu.pk; adnan.adnan@udst.edu.qa
+RI Akhunzada, Adnan/MVU-7084-2025; Al-Shamayleh, Ahmad Sami/IVU-8846-2023;
+   Irfan, Rabia/AAM-7050-2020
+OI Akhunzada, Adnan/0000-0001-8370-9290; , Shekar
+   Gajam/0009-0000-5469-4616; Akram, Natasha/0009-0008-4265-2660; , Abdul
+   Qaddos/0009-0002-6627-5931; Imran, Muhammad/0000-0003-4184-6603;
+   Al-Shamayleh, Ahmad Sami/0000-0002-7222-2433; 
+FU Qatar National Library
+FX The open access funding is provided by Qatar National Library. Besides,
+   we also extend appreciation for the necessary support of Al-Ahliyya
+   University.
+NR 59
+TC 6
+Z9 10
+U1 5
+U2 31
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2024
+VL 12
+BP 109388
+EP 109408
+DI 10.1109/ACCESS.2024.3435670
+PG 21
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA C8N5N
+UT WOS:001291881300001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Avanesyan, N
+   Erfan, V
+   Rudenko, O
+   Mylnichenko, S
+   Dovha, A
+   Petrynskyi, D
+AF Avanesyan, Narine
+   Erfan, Vitalii
+   Rudenko, Oksana
+   Mylnichenko, Serhii
+   Dovha, Anna
+   Petrynskyi, Dmytro
+TI AGRICULTURAL ENTERPRISES IN THE CONDITIONS OF TRANSFORMATIONAL CHANGES:
+   INNOVATIVE STRATEGIES AND FINANCIAL SOLUTIONS FOR REGIONAL DEVELOPMENT
+SO FINANCIAL AND CREDIT ACTIVITY-PROBLEMS OF THEORY AND PRACTICE
+LA English
+DT Article
+DE innovation strategy, financial support, mechanism, public
+   administration, national image, region; state and regional programs,
+   digitalization, agricultural enterprises
+AB In conditions of rapid change, the strategic stability of agricultural enterprises and the ability to innovate are key factors in ensuring regional economic stability and food security. The purpose of the article is to study the features of the functioning of agricultural enterprises in conditions of transformation when choosing innovative strategies and financial solutions for regional development. In the article, the features of the functioning of agricultural enterprises in conditions of transformational changes are examined, in particular, the key components of the organizational support of such transformations are analyzed, which allows for a structured assessment of strategic planning, institutional support, digitalization, and innovative development of enterprises. It is established that the effective implementation of innovative activity and the implementation of digital solutions is carried out based on the public management mechanism that integrates methods, approaches, tools, and tasks for the activation of agricultural enterprises as a component of regional development. An analysis of state and regional programs to support small and medium-sized businesses aimed at stimulating the development of the agricultural sector was conducted, and their significance for the restoration of production processes, modernization of infrastructure, and increasing the financial capacity of enterprises was shown. Particular attention was paid to the digital component of agribusiness transformations: it was demonstrated that the integration of digital platforms, machine learning technologies, automation of workflows, and big data processing systems allows for increasing the efficiency of management decisions, ensuring transparency of financial accounting, optimizing logistics and production processes, and also promoting the development of innovative strategies of enterprises. Based on the conducted research, the choice of innovative strategies for agricultural enterprises was substantiated, taking into account security risks, resource capacity, and opportunities for using digital solutions, which contribute to increasing the competitiveness of businesses and the development of territorial communities.
+C1 [Avanesyan, Narine] Natl Polytech Univ Armenia, Dept Engn Econ, Yerevan, Armenia.
+   [Erfan, Vitalii] Uzhgorod Natl Univ, Econ Sci, Uzhgorod, Ukraine.
+   [Erfan, Vitalii] Uzhgorod Natl Univ, Dept Econ Entrepreneurship & Trade, Uzhgorod, Ukraine.
+   [Rudenko, Oksana; Mylnichenko, Serhii] Cherkasy State Technol Univ, Dept Management & Business Adm, Cherkassy, Ukraine.
+   [Dovha, Anna; Petrynskyi, Dmytro] Chernihiv Polytech Natl Univ, Dept Management & Adm, Chernihiv, Ukraine.
+C3 National Polytechnic University of Armenia; Ministry of Education &
+   Science of Ukraine; State University Uzhhorod National University;
+   Ministry of Education & Science of Ukraine; State University Uzhhorod
+   National University; Ministry of Education & Science of Ukraine;
+   Cherkasy State Technological University; Ministry of Education & Science
+   of Ukraine; Chernihiv Polytechnic National University
+RP Rudenko, O (corresponding author), Cherkasy State Technol Univ, Dept Management & Business Adm, Cherkassy, Ukraine.
+EM o.rudenko@chdtu.edu.ua
+RI erfan, vitalii/MCJ-8941-2025; Rudenko, Oksana/AAG-9839-2021
+NR 36
+TC 0
+Z9 0
+U1 3
+U2 3
+PU FINTECHALIANCE
+PI Kyiv
+PA Highway Kharkivska, bldg 180/21, Kyiv, UKRAINE
+SN 2306-4994
+EI 2310-8770
+J9 FINANC CREDIT ACT
+JI Financ. Credit Act.
+PY 2026
+VL 2
+IS 67
+BP 503
+EP 520
+DI 10.55643/fcaptp.2.67.2026.5201
+PG 18
+WC Business, Finance
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA HO7BA
+UT WOS:001759062400035
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Hnatyshyn, L
+   Prokopyshyn, O
+   Maletska, O
+   Keleberda, T
+   Pylypenko, K
+AF Hnatyshyn, Liudmyla
+   Prokopyshyn, Oksana
+   Maletska, Olha
+   Keleberda, Taras
+   Pylypenko, Kateryna
+TI Digital innovations in accounting as economic growth factors of an
+   enterprise
+SO SCIENTIFIC BULLETIN OF MUKACHEVO STATE UNIVERSITY-SERIES ECONOMICS
+LA English
+DT Article
+DE digitalisation; automation; financial technology; efficiency; data
+   analysis; competitiveness
+AB The study aimed to analyse the impact of digital innovations on accounting and the efficiency of the financial processes of enterprises. The methodology included an analysis of the financial performance of Kernel, one of the leaders in Ukraine's agricultural sector. The key financial indicators of the company were compared before and after the introduction of digital innovations, such as the automation of accounting processes, the use of optical character recognition and the introduction of electronic consignment notes. The study analysed how modern accounting automation technologies, machine learning, data analytics, forecasting algorithms, artificial intelligence (AI) for anomaly detection, cloud technologies and blockchain have changed approaches to accounting, reducing costs, and increasing the accuracy and transparency of financial reporting. The study results demonstrated that the introduction of digital tools allowed Kernel to significantly improve its key economic indicators. Revenues grew from USD 2168.9 million in 2017 to USD 3581 million in 2024 (+49% compared to 2018). The company's earnings before interest, taxes, depreciation and amortisation increased from USD 319.2 million to USD 381 million (+71%), and net profit in 2024 was USD 168 million. The use of electronic consignment notes ensured efficient management of logistics processes, minimised risks and improved product transportation management. The use of digital technologies has helped to increase the efficiency of operations, reduce costs and improve economic performance. The study established that automation of accounting operations through the introduction of digital platforms, such as the system of electronic consignment notes and integration of cloud technologies, has reduced the time for processing financial data, reduced the probability of errors and increased the accuracy of financial reporting. Recommendations for Ukrainian enterprises included the introduction of accounting process automation, which included the use of accounting software, including QuickBooks, as well as the integration of blockchain to increase the security and transparency of financial transactions. The study confirmed that digital innovations in accounting were not only a technological necessity, but also an important factor in the economic growth of enterprises, which reduced costs, improved management decisions, optimised budget control and increased the competitiveness of companies in the market
+C1 [Hnatyshyn, Liudmyla; Prokopyshyn, Oksana; Maletska, Olha; Keleberda, Taras] Stepan Gzhytskyi Natl Univ Vet Med & Biotechnol Lv, 50 Pekarska Str, UA-79010 Lvov, Ukraine.
+   [Pylypenko, Kateryna] Bogdan Khmelnitsky Melitopol State Pedag Univ, 6 Zaporizkoho Kozatstva Str, UA-69000 Zaporizhzhia, Ukraine.
+RP Hnatyshyn, L (corresponding author), Stepan Gzhytskyi Natl Univ Vet Med & Biotechnol Lv, 50 Pekarska Str, UA-79010 Lvov, Ukraine.
+RI Pylypenko, Kateryna/KRP-9619-2024; Prokopyshyn, Oksana/GXM-8717-2022;
+   Мaletska, Olha/ITT-8956-2023; Hnatyshyn, Liudmyla/AEQ-6885-2022
+OI Мaletska, Olha/0000-0002-0004-7605; Hnatyshyn,
+   Liudmyla/0000-0003-4425-0514
+NR 51
+TC 1
+Z9 2
+U1 9
+U2 35
+PU MUKACHEVO STATE UNIV
+PI MUKACHEVO
+PA UZHHORODSKA ST, 26, MUKACHEVO, 00000, UKRAINE
+SN 2313-8114
+EI 2518-1254
+J9 SCI B MUKACHEVO-ECON
+JI Sci Bull. Mukachevo State Univ.
+PY 2025
+VL 12
+IS 1
+DI 10.52566/msu-econ1.2025.75
+PG 170
+WC Business, Finance; Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA 2GV4J
+UT WOS:001482326600006
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Pérez-García, E
+   Alfheeaid, HA
+   Sanjuán, E
+   Raposo, A
+   Jaber, JR
+   Ramirez, AS
+   Saraiva, A
+   BinMowyna, MN
+   Carrascosa, C
+AF Perez-Garcia, Esteban
+   Alfheeaid, Hani A.
+   Sanjuan, Esther
+   Raposo, Antonio
+   Jaber, Jose Raduan
+   Ramirez, Ana S.
+   Saraiva, Ariana
+   BinMowyna, Mona N.
+   Carrascosa, Conrado
+TI Digitalization pathways for food loss and waste prevention in agri-food
+   supply chains: Current evidence, challenges and future directions
+SO TRENDS IN FOOD SCIENCE & TECHNOLOGY
+LA English
+DT Article
+DE Agri-food supply chains; Digitalization; Food loss and waste; Food waste
+   prevention; Industry 4.0
+ID TECHNOLOGIES; CONSUMPTION; BARRIERS; DRIVERS
+AB Background: Food loss and waste (FLW) remains a major challenge for global agri-food systems, generating substantial environmental, economic, and social impacts. Digitalization has emerged as a promising strategy to improve resource efficiency and support FLW prevention, yet the effectiveness of different digital technologies remains uneven and often insufficiently evaluated. Scope and approach: This critical review examines the contribution of Industry 4.0 and Agriculture 4.0 technologies, including the Internet of Things (IoT), artificial intelligence (AI), big data analytics, blockchain, and consumer-oriented digital platforms, to FLW prevention across the entire agri-food supply chain. Rather than cataloguing technological applications, the review critically distinguishes between demonstrated reductions in FLW and improvements in technical performance that are frequently assumed to translate into waste prevention, while evaluating technological maturity, implementation barriers, and future research priorities. Key findings and conclusions: IoT-enabled monitoring and smart logistics provide the strongest direct evidence for reducing spoilage risks; among AI applications, inventory management is comparatively well supported, although much of the broader AI/ML evidence remains based on operational proxies. Evidence for blockchain applications, dynamic pricing, and consumer-facing technologies remains limited or highly context dependent. Persistent barriers include fragmented data infrastructures, interoperability constraints, unequal digital capabilities, uncertain economic returns, and rebound effects. Digital technologies can contribute meaningfully to FLW prevention only when integrated with organizational, behavioural, and governance strategies. Future research should prioritize standardized impact metrics, longitudinal system-level evaluations, and integrated environmental assessments capable of quantifying real reductions in FLW and associated sustainability tradeoffs.
+C1 [Perez-Garcia, Esteban; Sanjuan, Esther; Ramirez, Ana S.; Carrascosa, Conrado] Univ Palmas Gran Canaria, Fac Vet, Dept Anim Pathol & Prod Bromatol & Food Technol, Trasmontana s-n, Arucas 35413, Spain.
+   [Alfheeaid, Hani A.] Qassim Univ, Coll Agr & Food, Dept Food Sci & Human Nutr, Buraydah 51452, Saudi Arabia.
+   [Raposo, Antonio] Lusofona Univ, CBIOS Res Ctr Biosci & Hlth Technol, ECTS Sch Hlth Sci & Technol, Campo Grande 376, P-1749024 Lisbon, Portugal.
+   [Jaber, Jose Raduan] Univ Palmas Gran Canaria, Fac Vet, Dept Morphol, Trasmontana s-n, Arucas 35413, Spain.
+   [Saraiva, Ariana] Lusofona Univ, Lisbon Univ Ctr, Fac Vet Med, Res Vet Med I MVET, Campo Grande 376, P-1749024 Lisbon, Portugal.
+   [Saraiva, Ariana] Lusofona Univ, Lisbon Univ Ctr, Fac Vet Med, Vet & Anim Res Ctr CECAV, Campo Grande 376, P-1749024 Lisbon, Portugal.
+   [BinMowyna, Mona N.] Shaqra Univ, Appl Coll, Shaqra 11911, Saudi Arabia.
+C3 Universidad de Las Palmas de Gran Canaria; Qassim University; Lusofona
+   University; Universidad de Las Palmas de Gran Canaria; Universidade de
+   Lisboa; Lusofona University; Universidade de Lisboa; Lusofona
+   University; Shaqra University
+RP Raposo, A (corresponding author), Lusofona Univ, CBIOS Res Ctr Biosci & Hlth Technol, ECTS Sch Hlth Sci & Technol, Campo Grande 376, P-1749024 Lisbon, Portugal.
+EM esteban.perezgarcia@ulpgc.es; h.alfheeaid@qu.edu.sa;
+   esther.sanjuan@ulpgc.es; antonio.raposo@ulusofona.pt;
+   joseraduan.jaber@ulpgc.es; anasofia.ramirez@ulpgc.es;
+   ariana.saraiva@ulusofona.pt; m.mwena@su.edu.sa;
+   conrado.carrascosa@ulpgc.es
+RI بن موينع, منى ناصر عبدالله/HPD-8539-2023; Raposo, António/G-8329-2018;
+   Alfheeaid, Hani/AAE-7700-2019; Jaber Mohamad, Jose Raduan/HKM-3880-2023;
+   Ramírez, Ana/L-5255-2014; Carrascosa, Conrado/HQA-4824-2023
+OI Sanjuán, Esther/0000-0002-4789-8124; 
+NR 78
+TC 0
+Z9 0
+U1 2
+U2 2
+PU ELSEVIER SCIENCE LONDON
+PI LONDON
+PA 84 THEOBALDS RD, LONDON WC1X 8RR, ENGLAND
+SN 0924-2244
+EI 1879-3053
+J9 TRENDS FOOD SCI TECH
+JI Trends Food Sci. Technol.
+PD DEC
+PY 2026
+VL 178
+AR 106084
+DI 10.1016/j.tifs.2026.106084
+EA SEP 2026
+PG 16
+WC Food Science & Technology
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Food Science & Technology
+GA OI1EC
+UT WOS:001878079200001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Hong, HB
+   Thinh, MH
+   Thao, NTP
+   Bac, DT
+   Hau, NV
+   Tai, DD
+AF Hong, Hoang Bich
+   Thinh, Mai Hoang
+   Thao, Nguyen Thi Phuong
+   Bac, Dang Thi
+   Hau, Nguyen Van
+   Tai, Do Duc
+TI DETERMINANTS OF ONLINE SALES PERFORMANCE IN THE REFRIGERATION AND
+   ELECTRONICS SECTOR: FINANCIAL AND OPERATIONAL EVIDENCE FROM FIRMS IN THE
+   ERA OF DIGITAL TRANSFORMATION AND ARTIFICIAL INTELLIGENCE
+SO FINANCIAL AND CREDIT ACTIVITY-PROBLEMS OF THEORY AND PRACTICE
+LA English
+DT Article
+DE accounting; finance; business performance; economics; artificial
+   intelligence (AI); digital transformation; consumer electronics
+   industry; profit
+ID INFORMATION-TECHNOLOGY; CONSUMER ACCEPTANCE; USER ACCEPTANCE; SOCIAL
+   MEDIA
+AB This study extends the existing literature by developing and empirically testing an integrated framework that simultaneously examines the effects of e-service quality, technology and logistics support, and social influence on online sales performance in Vietnam's refrigeration and consumer electronics industry. Drawing on service quality theory, technology acceptance theory, and social influence theory, the research develops an integrated framework to examine how e-service quality, technology and logistics support, and social influence affect sales outcomes. Unlike previous studies that primarily investigated these determinants separately or in general e-commerce settings, this study integrates operational, technological, and social dimensions into a unified framework for a high-value product sector in an emerging economy. A quantitative research design was employed, with data collected from customers experienced in online purchasing of high-value products. The reliability and validity of the measurement scales were assessed using Cronbach's alpha and exploratory factor analysis (EFA), while multiple regression analysis was employed to examine the proposed relationships. The findings reveal that all three factors exert significant positive effects on online sales performance, with e-service quality emerging as the most influential determinant. Technology and logistics support also play a crucial role, particularly in ensuring timely delivery, installation, and after-sales services. Social influence, reflected through online reviews and recommendations, further shapes purchasing decisions in digital environments. Importantly, the findings highlight that online sales performance in this sector is not only driven by digital platforms but also by integrated operational and service systems that directly affect financial outcomes, including cost efficiency and revenue stability. The study advances the literature by providing one of the first integrated empirical examinations of online sales performance in Vietnam's refrigeration and consumer electronics sector, while offering practical evidence on how operational capabilities, digital technologies, and customer-oriented service strategies jointly enhance business performance in the era of digital transformation and artificial intelligence.
+C1 [Hong, Hoang Bich] Univ Labour & Social Affairs, Dept Insurance, Hanoi, Vietnam.
+   [Thinh, Mai Hoang] Univ Econ Technol Ind, Dept Business Adm, Hanoi, Vietnam.
+   [Thao, Nguyen Thi Phuong] Banking Acad Vietnam, Accounting & Auditing, Hanoi, Vietnam.
+   [Bac, Dang Thi] Hanoi Univ Business & Technol, Dept Accounting & Auditing, Hanoi, Vietnam.
+   [Hau, Nguyen Van] Posts & Telecommun Inst Technol, Dept Accounting & Auditing, Hanoi, Vietnam.
+   [Tai, Do Duc] Hanoi Univ Ind, Dept Accounting & Auditing, Hanoi, Vietnam.
+C3 Banking Academy of Vietnam; Hanoi University of Industry (HaUI)
+RP Thao, NTP (corresponding author), Banking Acad Vietnam, Accounting & Auditing, Hanoi, Vietnam.
+EM thaontp@hvnh.edu.vn
+RI Nguyen, Hau/IAQ-6826-2023
+NR 26
+TC 0
+Z9 0
+U1 1
+U2 1
+PU FINTECHALIANCE
+PI Kyiv
+PA Highway Kharkivska, bldg 180/21, Kyiv, UKRAINE
+SN 2306-4994
+EI 2310-8770
+J9 FINANC CREDIT ACT
+JI Financ. Credit Act.
+PY 2026
+VL 4
+IS 69
+BP 448
+EP 464
+DI 10.55643/fcaptp.4.69.2026.5240
+PG 17
+WC Business, Finance
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA NQ8IN
+UT WOS:001866354200024
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Xu, XH
+   Shen, YH
+   Chen, WY
+   Gong, YM
+   Wang, HW
+AF Xu, Xianhao
+   Shen, Yaohan
+   Chen, Wanying (Amanda)
+   Gong, Yeming
+   Wang, Hongwei
+TI Data-driven decision and analytics of collection and delivery point
+   location problems for online retailers
+SO OMEGA-INTERNATIONAL JOURNAL OF MANAGEMENT SCIENCE
+LA English
+DT Article
+DE Data-driven decision making and analytics; Customer behavior data;
+   Machine learning; Collection and delivery points; Facility location
+ID FACILITY LOCATION; PERSPECTIVE; NETWORKS; PICKUP; URBAN
+AB The location of collection and delivery points (CDPs), impacted by online customers' demand data, plays an important role for online retailers. While previous delivery points optimization researches do not use customer behavior data, we propose new models, integrating with customer behavior data analysis, to optimize collection and delivery points for online retailers. We explore a real customer behavior data and use totally 257,685 users' records (212,062 records for training set and 45,623 records test set). We first estimate the customer purchase probability by five data mining models. Based on the estimation results, we establish two facility location models to respectively optimize the attended and unattended CDPs locations with the objective of cost minimization. Our numerical experiments make a quantitative analysis of customer service level and location cost. Our results can further help online retailers to decide the suitable CDPs with trading off the consumer service level and the total logistics cost. We make interesting contributions: (i) we analyze real customer behavior data and find that gradient boosting trees algorithm outperform other four algorithms when estimating customers' purchase probabilities; (ii) We propose a new data-driven method integrating data mining models and facility location models to determine CDP locations for online retailers. (c) 2020 Elsevier Ltd. All rights reserved.
+C1 [Xu, Xianhao; Shen, Yaohan; Wang, Hongwei] Huazhong Univ Sci & Technol, Sch Management, Wuhan, Peoples R China.
+   [Chen, Wanying (Amanda)] Zhejiang Gongshang Univ, Hangzhou 310018, Peoples R China.
+   [Gong, Yeming] EMLYON Business Sch, 23 Ave Guy Collongue, F-69134 Ecully, France.
+C3 Huazhong University of Science & Technology; Zhejiang Gongshang
+   University; emlyon business school
+RP Chen, WY (corresponding author), Zhejiang Gongshang Univ, Hangzhou 310018, Peoples R China.
+EM wanyingchen@mail.zjgsu.edu.cn
+RI wang, hongwei/G-3843-2013; Gong, Yeming/I-7148-2012
+OI CHEN, Wanying （Amanda）/0000-0002-8650-4888; Gong,
+   Yeming/0000-0001-9270-5507
+FU National Natural Science Foundation of China [71620107002, 71821001,
+   71971095]; National Social Science Foundation of China [16ZDA013];
+   Ministry of Education, Humanities and Social Sciences of China
+   [17YJC630013]; Zhejiang Natural Science Foundation [LQ19G030 0 04];
+   Qianjiang River Talent Scholarship [QJC1802002]; Business Intelligence
+   Center of EMLYON
+FX Yaohan Shen and Xianhao Xu are first author of this paper. We thank
+   Haitao Li for discussion in the earlier version. This research was
+   supported in part by the National Natural Science Foundation of China
+   [grant number 71620107002, 71821001, 71971095], the National Social
+   Science Foundation of China [grant number 16ZDA013], the Ministry of
+   Education, Humanities and Social Sciences of China [grant number
+   17YJC630013] and Zhejiang Natural Science Foundation [grant number
+   LQ19G030 0 04], Qianjiang River Talent Scholarship (grant number
+   QJC1802002).Yeming GONG is supported by Business Intelligence Center of
+   EMLYON.
+NR 38
+TC 52
+Z9 54
+U1 2
+U2 137
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0305-0483
+EI 1873-5274
+J9 OMEGA-INT J MANAGE S
+JI Omega-Int. J. Manage. Sci.
+PD APR
+PY 2021
+VL 100
+AR 102280
+DI 10.1016/j.omega.2020.102280
+EA JAN 2021
+PG 12
+WC Management; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Operations Research & Management Science
+GA PY8GE
+UT WOS:000612278900015
+DA 2026-10-31
+ER
+
+PT J
+AU Zighan, S
+   Aburub, F
+AF Zighan, Saad
+   Aburub, Faisal
+TI Managing team dynamics in modern supply chains operating in hybrid and
+   remote environments, leveraging synergy and overcoming the social
+   loafing effect
+SO INTERNATIONAL JOURNAL OF LOGISTICS MANAGEMENT
+LA English
+DT Article
+DE Modern supply chains; Team dynamics; Hybrid and remote work; Social
+   loafing; Planning; Logistics; Supplier coordination
+ID WORK; MANAGEMENT; INDUSTRY; LIGHT; HANDS
+AB PurposeSupply chains (SCs) have evolved significantly post-COVID-19, with hybrid and remote work reshaping team interactions and coordination. This study investigates the impact of these changes on SC team dynamics, focusing on the social loafing effect and its functional implications across planning, logistics, procurement, supplier coordination and analytics-intensive roles.Design/methodology/approachA qualitative research approach was employed, using interviews with SC professionals to capture insights into team interactions, effort distribution and the effects of digitally mediated work environments. Thematic analysis identified structural and interpersonal factors influencing team performance and coordination across SC flows.FindingsSocial loafing in SC teams arises not solely from individual disengagement but also from misalignments in interpersonal relationships, structural clarity and digital coordination mechanisms. The study finds that roles with low task visibility and high information dependency, such as demand planning, cross-functional coordination and supplier interface management, are particularly susceptible; conversely, execution-focused logistics and transport teams with observable outputs experience lower risks. Key post-pandemic shifts, including widespread hybrid work adoption, reliance on real-time digital platforms and integration of predictive analytics, have reshaped accountability, collaboration and performance perception across SC functions.Research limitations/implicationsFindings are based on a qualitative sample from a specific geographical context, which may limit generalizability. Future research should employ quantitative and longitudinal methods to validate these insights across industries, functions and SC tiers.Practical implicationsOrganizations can mitigate social loafing by fostering trust, defining roles precisely and implementing transparent performance evaluation mechanisms, particularly in planning, coordination and analytics-intensive functions. Effective use of digital collaboration tools, combined with structural and interpersonal alignment, strengthens resilience, agility and cross-functional coordination in hybrid and remote SC teams.Originality/valueThis research bridges a notable gap by linking social loafing to specific supply chain management (SCM) contexts and flows. It advances a multidimensional understanding of team dynamics in hybrid and distributed SCs, providing both theoretical and practical insights to improve collaboration, transparency and performance across SCM functions.
+C1 [Zighan, Saad] Qatar Univ, Dept Management & Mkt, Doha, Qatar.
+   [Aburub, Faisal] Univ Petra, Business Intelligence & Data Analyt Dept, Amman, Jordan.
+C3 Qatar University; Petra University
+RP Zighan, S (corresponding author), Qatar Univ, Dept Management & Mkt, Doha, Qatar.
+EM szighan@qu.edu.qa; faburub@uop.edu.jo
+RI Zighan, Saad/GWN-2527-2022
+OI Zighan, Saad/0000-0002-5624-9118
+NR 69
+TC 1
+Z9 1
+U1 19
+U2 23
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0957-4093
+EI 1758-6550
+J9 INT J LOGIST MANAG
+JI Int. J. Logist. Manag.
+PD JUN 25
+PY 2026
+VL 37
+IS 4
+BP 996
+EP 1019
+DI 10.1108/IJLM-01-2025-0028
+EA FEB 2026
+PG 24
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA KB6TO
+UT WOS:001693562300001
+DA 2026-10-31
+ER
+
+PT J
+AU Knutha, T
+   Ahrholdtb, DC
+AF Knutha, Tobias
+   Ahrholdtb, Dennis C.
+TI Consumer Fraud in Online Shopping: Detecting Risk Indicators through
+   Data Mining
+SO INTERNATIONAL JOURNAL OF ELECTRONIC COMMERCE
+LA English
+DT Article
+DE decision trees; fraud detection; data mining; machine learning; consumer
+   fraud; transaction data; explorative analytics; e-retail
+ID DECEPTION; STRATEGIES; INTERNET; COMMERCE; NEED
+AB Consumer fraud in online shopping has become a major problem and severe challenge for online retailers. However, detection lags behind - for academia and practice - and data-driven knowledge about risk indicators in transaction data is still very limited. Thus, this study focuses on the empirical data-based identification of consumer fraud risk indicators and combinations in online shopping transaction data. We demonstrate the use of a decision tree as a data mining technique for analysis of data from one of the world's largest online retailers. Thereby, several patterns of fraud that improve separation of online shopping transactions into fraudulent and legitimate cases are identified. Thus, results can guide the choice of variables and design of fraud prevention actions and systems in future practical and theoretical work.
+C1 [Knutha, Tobias] FOM Univ Appl Sci, Schaferkampsallee 16a, D-20357 Hamburg, Germany.
+   [Ahrholdtb, Dennis C.] HSBA Hamburg Sch Business Adm, Dept Mkt Transformat, Willy Brandt Str 75, D-20459 Hamburg, Germany.
+RP Knutha, T (corresponding author), FOM Univ Appl Sci, Schaferkampsallee 16a, D-20357 Hamburg, Germany.; Knutha, T (corresponding author), HSBA Hamburg Sch Business Adm, Dept Mkt Transformat, Willy Brandt Str 75, D-20459 Hamburg, Germany.
+EM tobias.knuth@fom.de
+NR 72
+TC 24
+Z9 28
+U1 6
+U2 76
+PU ROUTLEDGE JOURNALS, TAYLOR & FRANCIS LTD
+PI ABINGDON
+PA 2-4 PARK SQUARE, MILTON PARK, ABINGDON OX14 4RN, OXON, ENGLAND
+SN 1086-4415
+EI 1557-9301
+J9 INT J ELECTRON COMM
+JI Int. J. Electron. Commer.
+PD JUL 3
+PY 2022
+VL 26
+IS 3
+BP 388
+EP 411
+DI 10.1080/10864415.2022.2076199
+PG 24
+WC Business; Computer Science, Software Engineering
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Business & Economics; Computer Science
+GA 2K8TU
+UT WOS:000816602500006
+DA 2026-10-31
+ER
+
+PT J
+AU Alomari, E
+   Katib, I
+   Albeshri, A
+   Yigitcanlar, T
+   Mehmood, R
+AF Alomari, Ebtesam
+   Katib, Iyad
+   Albeshri, Aiiad
+   Yigitcanlar, Tan
+   Mehmood, Rashid
+TI Iktishaf plus : A Big Data Tool with Automatic Labeling for Road Traffic
+   Social Sensing and Event Detection Using Distributed Machine Learning
+SO SENSORS
+LA English
+DT Article
+DE smart cities; big data; event detection; road traffic; distributed
+   machine learning; automatic labeling; social media; data analytics;
+   social media analytics; Arabic tweets
+ID APACHE SPARK; SPMV COMPUTATIONS; ANOMALY DETECTION; SMART; SYSTEMS; IOT;
+   CONGESTION; LOGISTICS; TRANSPORT; FRAMEWORK
+AB Digital societies could be characterized by their increasing desire to express themselves and interact with others. This is being realized through digital platforms such as social media that have increasingly become convenient and inexpensive sensors compared to physical sensors in many sectors of smart societies. One such major sector is road transportation, which is the backbone of modern economies and costs globally 1.25 million deaths and 50 million human injuries annually. The cutting-edge on big data-enabled social media analytics for transportation-related studies is limited. This paper brings a range of technologies together to detect road traffic-related events using big data and distributed machine learning. The most specific contribution of this research is an automatic labelling method for machine learning-based traffic-related event detection from Twitter data in the Arabic language. The proposed method has been implemented in a software tool called Iktishaf+ (an Arabic word meaning discovery) that is able to detect traffic events automatically from tweets in the Arabic language using distributed machine learning over Apache Spark. The tool is built using nine components and a range of technologies including Apache Spark, Parquet, and MongoDB. Iktishaf+ uses a light stemmer for the Arabic language developed by us. We also use in this work a location extractor developed by us that allows us to extract and visualize spatio-temporal information about the detected events. The specific data used in this work comprises 33.5 million tweets collected from Saudi Arabia using the Twitter API. Using support vector machines, naive Bayes, and logistic regression-based classifiers, we are able to detect and validate several real events in Saudi Arabia without prior knowledge, including a fire in Jeddah, rains in Makkah, and an accident in Riyadh. The findings show the effectiveness of Twitter media in detecting important events with no prior knowledge about them.
+C1 [Alomari, Ebtesam; Katib, Iyad; Albeshri, Aiiad] King Abdulaziz Univ, Fac Comp & Informat Technol, Jeddah 21589, Saudi Arabia.
+   [Yigitcanlar, Tan] Queensland Univ Technol, Sch Architecture & Built Environm, 2 George St, Brisbane, Qld 4000, Australia.
+   [Yigitcanlar, Tan] Univ Fed Santa Catarina, Sch Technol, Campus Univ, BR-88040900 Florianopolis, SC, Brazil.
+   [Mehmood, Rashid] King Abdulaziz Univ, High Performance Comp Ctr, Jeddah 21589, Saudi Arabia.
+C3 King Abdulaziz University; Queensland University of Technology (QUT);
+   Universidade Federal de Santa Catarina (UFSC); King Abdulaziz University
+RP Mehmood, R (corresponding author), King Abdulaziz Univ, High Performance Comp Ctr, Jeddah 21589, Saudi Arabia.
+EM EAlomari0011@stu.kau.edu.sa; IAKatib@kau.edu.sa; aaalbeshri@kau.edu.sa;
+   tan.yigitcanlar@qut.edu.au; RMehmood@kau.edu.sa
+RI Mehmood, Rashid/A-4833-2014; Yigitcanlar, Tan/J-1142-2012; Katib,
+   Iyad/H-9728-2012; Albeshri, Aiiad/E-7159-2015
+OI Mehmood, Rashid/0000-0002-4997-5322; Yigitcanlar,
+   Tan/0000-0001-7262-7118; Katib, Iyad/0000-0003-3376-3218; Albeshri,
+   Aiiad/0000-0003-3796-0294; Alomari, Ebtesam/0000-0003-4781-1145
+FU Deanship of Scientific Research (DSR) at King Abdulaziz University,
+   Jeddah [RG-11-611-40]
+FX This project was funded by the Deanship of Scientific Research (DSR) at
+   King Abdulaziz University, Jeddah, under grant number RG-11-611-40. The
+   authors, therefore, acknowledge with thanks the DSR for their technical
+   and financial support.
+NR 88
+TC 45
+Z9 45
+U1 0
+U2 23
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 1424-8220
+J9 SENSORS-BASEL
+JI Sensors
+PD MAY
+PY 2021
+VL 21
+IS 9
+AR 2993
+DI 10.3390/s21092993
+PG 33
+WC Chemistry, Analytical; Engineering, Electrical & Electronic; Instruments
+   & Instrumentation
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Chemistry; Engineering; Instruments & Instrumentation
+GA SC6RB
+UT WOS:000650794500001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Yang, H
+   Aqlan, F
+   Zhao, RC
+AF Yang, Hui
+   Aqlan, Faisal
+   Zhao, Richard
+TI Toward Smart Manufacturing Metaverse via Digital Twinning in Extended
+   Reality
+SO JOURNAL OF COMPUTING AND INFORMATION SCIENCE IN ENGINEERING
+LA English
+DT Article
+DE extended reality; virtual reality; augmented reality; mixed reality;
+   smart manufacturing; sensing technology; digital twin; human-machine
+   interface; cybermanufacturing; artificial intelligence (AI); generative
+   AI; human-computer interfaces/interactions; virtual and augmented
+   reality environments
+ID INTERNET; THINGS
+AB The rapid evolution of modern manufacturing systems is driven by the integration of emerging metaverse technologies, such as artificial intelligence (AI) and digital twin (DT) with different forms of extended reality (XR) like virtual reality (VR), augmented reality (AR), and mixed reality (MR). These advances confront manufacturing workers with complex and evolving environments that demand digital literacy for problem-solving in the future workplace. However, manufacturing industry faces a critical shortage of skilled workforce with digital literacy in the world. Further, global pandemic has significantly changed how people work and collaborate digitally and remotely. There is an urgent need to rethink digital platformization and leverage emerging technologies to propel industrial evolution toward human-centered manufacturing metaverse (MfgVerse). This article presents a forward-looking perspective on the development of smart MfgVerse, highlighting current efforts in learning factory, cognitive digital twinning, and the new sharing economy of manufacturing-as-a-service (MaaS). MfgVerse is converging into multiplex networks, including a social network of human stakeholders, an interconnected network of manufacturing things or agents (e.g., machines, robots, facilities, material handling systems), a network of digital twins of physical things, as well as auxiliary networks of sales, supply chain, logistics, and remanufacturing systems. We also showcase the design and development of a learning factory for workforce training in extended reality. Finally, future directions, challenges, and opportunities are discussed for human-centered manufacturing metaverse. We hope this work helps stimulate more comprehensive studies and in-depth research efforts to advance MfgVerse technologies.
+C1 [Yang, Hui] Penn State Univ, Dept Ind & Mfg Engn, University Pk, PA 16801 USA.
+   [Aqlan, Faisal] Univ Louisville, Dept Ind & Syst Engn, Louisville, KY 40292 USA.
+   [Zhao, Richard] Univ Calgary, Dept Comp Sci, Calgary, AB T2N 1N4, Canada.
+C3 Pennsylvania Commonwealth System of Higher Education (PCSHE);
+   Pennsylvania State University; Pennsylvania State University -
+   University Park; University of Louisville; University of Calgary
+RP Yang, H (corresponding author), Penn State Univ, Dept Ind & Mfg Engn, University Pk, PA 16801 USA.
+EM huy25@psu.edu; faisal.aqlan@louisville.edu; richard.zhao1@ucalgary.ca
+RI ; Zhao, Richard/ABE-7356-2021
+OI Yang, Hui/0000-0001-5997-6823; 
+FU Division of Civil, Mechanical and Manufacturing Innovation [2531899];
+   National Science Foundation [2302833]
+FX This work was supported in part by the National Science Foundation under
+   Grant No. IIS-2302833 (to FA on learning factory in extended reality),
+   IIS-2302834 (to HY on learning factory in extended reality),
+   CMMI-2531899 (to HY on generative AI for smart manufacturing), and the
+   Natural Sciences and Engineering Research Council of Canada (NSERC)
+   Discovery Grant (to RZ on virtual reality). Any opinions, findings, or
+   conclusions found in this article are those of the authors and do not
+   necessarily reflect the views of sponsors.
+NR 65
+TC 4
+Z9 4
+U1 7
+U2 14
+PU ASME
+PI NEW YORK
+PA TWO PARK AVE, NEW YORK, NY 10016-5990 USA
+SN 1530-9827
+EI 1944-7078
+J9 J COMPUT INF SCI ENG
+JI J. Comput. Inf. Sci. Eng.
+PD DEC 1
+PY 2025
+VL 25
+IS 12
+AR 120813
+DI 10.1115/1.4070437
+PG 13
+WC Computer Science, Interdisciplinary Applications; Engineering,
+   Manufacturing
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA AN2MK
+UT WOS:001652134200003
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Cheng, YD
+   Yin, GH
+   Yang, SS
+AF Cheng, Yuandong
+   Yin, Guanghui
+   Yang, Shanshan
+TI A machine learning-based intelligent decision supporting model for
+   E-commerce operations
+SO DISCOVER COMPUTING
+LA English
+DT Article
+DE e-commerce; Data-driven decisions; Decision-support system; Deep neural
+   networks; Genetic algorithm, machine learning; Recommendation systems;
+   Reinforcement learning
+AB Introduction In today's dynamic E-commerce environment, efficient inventory management and streamlined logistics pose significant hurdles for online retailers. Online retailers face new daily challenges with transportation, pricing, product recommendations, and inventory management. Making the best judgments to optimize revenue and consumer delight is not straightforward due to the dynamic, complex nature of e-commerce data. Using real-world data, this research compares SDMA-ML to traditional techniques, demonstrating how its intelligent, data-driven tactics can increase revenue, reduce costs, and improve customer satisfaction. The research proposes Smart Decision-Making Aids based on Machine Learning (SDMA-ML) to support data-driven decisions for e-commerce operations. Using cutting-edge machine learning methods, such as reinforcement learning and deep neural networks, this strategy enables data-driven decision-making across key e-commerce areas.Materials and methods The study compares the performance of the SDMA-ML model with baseline methods using real-world e-commerce datasets. Some essential elements include recurrent neural networks for inventory management, deep reinforcement learning for logistics optimization, collaborative filtering for product suggestions, and genetic algorithm pricing optimization. The product recommendations system offers tailored recommendations via collaborative filtering to foster customer loyalty and cross-selling. It uses optimization components that employ genetic algorithms to search for the field's most lucrative dynamic pricing schemes. The suggested approach outperforms conventional techniques across several decision domains, as demonstrated by tests on real e-commerce datasets.Results The method efficiently boosts income by making tailored recommendations, improving inventory levels, reducing operating expenses, and increasing profitability through astute pricing. A decision-support system helps online retailers make data-driven decisions and provides a combined AI-powered solution to gain a competitive edge.Clinical trial number Not applicable.
+C1 [Cheng, Yuandong] Anhui Univ Sci & Technol, Sch Econ & Management, Huainan 232001, Peoples R China.
+   [Yin, Guanghui] Xianning Polytech, Sch Informat Engn, Xianning 437100, Peoples R China.
+   [Yang, Shanshan] Zhengzhou Univ Ind Technol, Zhengzhou 451150, Peoples R China.
+C3 Anhui University of Science & Technology; Zhengzhou University of
+   Industrial Technology
+RP Yin, GH (corresponding author), Xianning Polytech, Sch Informat Engn, Xianning 437100, Peoples R China.; Yang, SS (corresponding author), Zhengzhou Univ Ind Technol, Zhengzhou 451150, Peoples R China.
+EM yghygh@yeah.net; YangShanshan_yss@outlook.com
+FU 2023 Ministry of Education supply and demand docking employment
+   education project "School and enterprise seamless joint construction
+   model research" [20230112015]; 2022 Ministry of Education's
+   industry-University-research Collaborative Education project
+   "Construction of Practical Teaching System of Human Resource Management
+   under the Background of 1+X Certificate" [220501712253047]
+FX This study was supported by the 2022 Ministry of Education's
+   industry-University-research Collaborative Education project
+   "Construction of Practical Teaching System of Human Resource Management
+   under the Background of 1 + X Certificate" (Project No.
+   220501712253047); 2023 Ministry of Education supply and demand docking
+   employment education project "School and enterprise seamless joint
+   construction model research" (Project No. 20230112015).
+NR 37
+TC 0
+Z9 0
+U1 1
+U2 1
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 2948-2984
+EI 2948-2992
+J9 DISCOV COMPUT
+JI Discov. Comput.
+PD OCT 13
+PY 2026
+VL 29
+IS 1
+AR 751
+DI 10.1007/s10791-026-10620-0
+PG 40
+WC Computer Science, Information Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA PT8SO
+UT WOS:001903714500005
+OA gold
+DA 2026-10-31
+ER
+
+EF

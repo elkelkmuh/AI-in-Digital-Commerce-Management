@@ -1,0 +1,1342 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Wu, T
+AF Wu, Tao
+TI Clustering-driven matheuristic for profit-oriented hub location problem
+   with origin and destination assignments
+SO COMPUTERS & OPERATIONS RESEARCH
+LA English
+DT Article
+DE Hub location; Transportation; Logistics; Matheuristic; Lagrangian
+   relaxation; Clustering; Machine learning
+ID NETWORK DESIGN-PROBLEMS; BENDERS DECOMPOSITION; SINGLE
+AB This paper studies a profit-oriented hub location problem with origin and destination assignments (POHL-ODA) motivated by recent advances in network design for e-commerce businesses. A key feature of this POHL-ODA problem is that the origins and destinations of flows must be chosen from a set of potential locations, unlike traditional hub location problems where these locations are predetermined. Additionally, the POHL-ODA problem incorporates capacities tied to product families and routing capacities influenced by equipment limitations along transportation routes between hubs. We show that the POHL-ODA problem is NP-hard and that current commercial mixed-integer linear programming solvers often struggle to find optimal solutions for medium-to large-scale instances, primarily due to the complexity introduced by production selection, hub location variables, and the large number of transportation routes. To overcome these challenges, we propose clustering-driven matheuristic approaches, which efficiently reduces the problem size by eliminating certain variables and transportation routes. The reduced problem is then solved using a branch-and-cut method. The core innovation of the matheuristic lies in generating various types of solutions quickly-such as through sequential optimization, Lagrangian relaxation, and linear programming relaxation. Based on these solutions, we develop clustering models that group variables into clusters, providing valuable insights to guide a heuristic search for more effective problem solving. We further introduce a Lagrangian relaxation approach to generate upper bounds for large-scale instances. The effectiveness of the proposed matheuristic is demonstrated through extensive computational experiments. Additionally, we provide managerial insights into how modeling the integrated POHL-ODA problem with origins and destinations can improve business profitability compared to the sequential decision-making using traditional hub location models.
+C1 [Wu, Tao] Tongji Univ, Sch Econ & Management, Shanghai 200092, Peoples R China.
+   [Wu, Tao] Tongji Univ, Lab High Qual Urban Dev & Strateg Decis, Shanghai 200092, Peoples R China.
+C3 Tongji University; Tongji University
+RP Wu, T (corresponding author), Tongji Univ, Sch Econ & Management, Shanghai 200092, Peoples R China.; Wu, T (corresponding author), Tongji Univ, Lab High Qual Urban Dev & Strateg Decis, Shanghai 200092, Peoples R China.
+EM danielwu9999@gmail.com
+NR 54
+TC 0
+Z9 0
+U1 4
+U2 4
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0305-0548
+EI 1873-765X
+J9 COMPUT OPER RES
+JI Comput. Oper. Res.
+PD OCT
+PY 2026
+VL 194
+AR 107582
+DI 10.1016/j.cor.2026.107582
+PG 16
+WC Computer Science, Interdisciplinary Applications; Engineering,
+   Industrial; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Operations Research & Management Science
+GA KA0QL
+UT WOS:001802039500001
+DA 2026-10-31
+ER
+
+PT J
+AU Deshai, N
+   Rao, BB
+AF Deshai, N.
+   Rao, B. Bhaskara
+TI Unmasking deception: a CNN and adaptive PSO approach to detecting fake
+   online reviews
+SO SOFT COMPUTING
+LA English
+DT Article
+DE Fake reviews; Adaptive particle swarm optimization; Natural language
+   processing; Convolutional neural network; Deep contextualized word
+   representation
+ID SPAM DETECTION
+AB Online reviews play a critical role in modern word-of-mouth communication, influencing consumers' shopping preferences and purchase decisions, and directly affecting a company's reputation and profitability. However, the credibility and authenticity of these reviews are often questioned due to the prevalence of fake online reviews that can mislead customers and harm e-commerce's credibility. These fake reviews are often difficult to identify and can lead to erroneous conclusions in user feedback analysis. This paper proposes a new approach to detect fake online reviews by combining convolutional neural network (CNN) and adaptive particle swarm optimization with natural language processing techniques. The approach uses datasets from popular online review platforms like Ott, Amazon, Yelp, TripAdvisor, and IMDb and applies feature selection techniques to select the most informative features. The paper suggests using attention mechanisms like bidirectional encoder representations from transformers and generative pre-trained transformer, as well as other techniques like Deep contextualized word representation, word2vec, GloVe, and fast Text, for feature extraction from online review datasets. The proposed method uses a multimodal approach based on a CNN architecture that combines text data to achieve a high accuracy rate of 99.4%. This outperforms traditional machine learning classifiers in terms of accuracy, recall, and F measure. The proposed approach has practical implications for consumers, manufacturers, and sellers in making informed product choices and decision-making processes, helping maintain the credibility of online consumer reviews. The proposed model shows excellent generalization abilities and outperforms conventional discrete and existing neural network benchmark models across multiple datasets. Moreover, it reduces the time complexity for both training and testing.
+C1 [Deshai, N.; Rao, B. Bhaskara] GITAM Univ, Dept CSE Gitam IT, Visakhapatnam 530045, Andhra Pradesh, India.
+C3 Gandhi Institute of Technology & Management (GITAM)
+RP Deshai, N (corresponding author), GITAM Univ, Dept CSE Gitam IT, Visakhapatnam 530045, Andhra Pradesh, India.
+EM desaij4@gmail.com
+RI ; n, deshai/S-5739-2016
+OI Bhaskara Rao, Boddu/0000-0002-2074-5953; n, deshai/0000-0002-4883-6224
+NR 72
+TC 15
+Z9 18
+U1 1
+U2 40
+PU SPRINGER
+PI NEW YORK
+PA ONE NEW YORK PLAZA, SUITE 4600, NEW YORK, NY, UNITED STATES
+SN 1432-7643
+EI 1433-7479
+J9 SOFT COMPUT
+JI Soft Comput.
+PD AUG
+PY 2023
+VL 27
+IS 16
+BP 11357
+EP 11378
+DI 10.1007/s00500-023-08507-z
+EA JUN 2023
+PG 22
+WC Computer Science, Artificial Intelligence; Computer Science,
+   Interdisciplinary Applications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA J9AG9
+UT WOS:000999968000001
+PM 37362263
+OA Green Accepted, Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Bauer, J
+   Jannach, D
+AF Bauer, Josef
+   Jannach, Dietmar
+TI Hybrid session-aware recommendation with feature-based models
+SO USER MODELING AND USER-ADAPTED INTERACTION
+LA English
+DT Article
+DE Recommender systems; Session-based recommendation; Hybrid approaches;
+   Tabular data
+ID GROUP DECISION-MAKING; WEIGHTED AVERAGING OPERATORS; ANALYTIC HIERARCHY
+   PROCESS; VECTOR-SPACE FORMULATION; CONSENSUS MODEL; SELECTION PROCESS;
+   SOCIAL NETWORKS; SUPPORT-SYSTEM; ACTION-RULES; AGGREGATION
+AB Session-based recommender systems model the interests of users based on their browsing behavior with the goal of making suitable item suggestions in an ongoing usage session. Most existing work in this growing research area make only use of the most recent observed interactions for each user, and they typically solely rely on user-item interaction data (e.g., click events) for interest modeling. Thus, they do not leverage important forms of other information which are commonly available in practical settings. In this work, we therefore propose a hybrid approach for personalized session-based ("session-aware") recommendation, which (i) is able to take into account various types of side information as model features and which (ii) can be combined with existing session-based (or session-aware) recommendation models. Technically, our approach is based on stacking several session-based modeling approaches with efficient machine learning methods for tabular data, in our case using Gradient Boosting Machines (GBMs). We successfully evaluated our approach (named HySAR) on two public e-commerce datasets. Specifically, we also demonstrate the effectiveness of a number of novel model features that we engineered in the course of this research. These features, which were mostly unexplored in previous works, relate to various types of information related to the users, their actions, the items, as well as contextual session characteristics. Different existing recommendation approaches and further problem specific features can be easily added in our generic method to improve recommendations.
+C1 [Bauer, Josef; Jannach, Dietmar] Univ Klagenfurt, Klagenfurt, Austria.
+C3 University of Klagenfurt
+RP Bauer, J (corresponding author), Univ Klagenfurt, Klagenfurt, Austria.
+EM josef.b.bauer@gmail.com; dietmar.jannach@aau.at
+FU University of Klagenfurt
+FX Open access funding provided by University of Klagenfurt. No funds,
+   grants, or other supportwas received. The authors have no relevant
+   financial or non-financial interests to disclose
+NR 53
+TC 5
+Z9 5
+U1 1
+U2 6
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 0924-1868
+EI 1573-1391
+J9 USER MODEL USER-ADAP
+JI User Model. User-Adapt. Interact.
+PD JUL
+PY 2024
+VL 34
+IS 3
+SI SI
+BP 691
+EP 728
+DI 10.1007/s11257-023-09379-6
+EA OCT 2023
+PG 38
+WC Computer Science, Cybernetics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA C2I9V
+UT WOS:001079855500001
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Weixing, G
+   Zhuoming, R
+   Wenli, D
+   Tongfeng, W
+AF Weixing, Guo
+   Zhuoming, Ren
+   Wenli, Du
+   Tongfeng, Weng
+TI TFT-MPIR: An end-to-end multi-period inventory replenishment strategy
+   based on temporal fusion transformer
+SO EXPERT SYSTEMS WITH APPLICATIONS
+LA English
+DT Article
+DE Inventory replenishment; End-to-end; Temporal fusion transformer; Neural
+   network
+ID APPROXIMATION ALGORITHMS; NEWSVENDOR; MODEL
+AB The inherent uncertainty associated with demand and vendor lead time significantly complicates replenishment strategies, which is challenge in the dynamic realm of e-commerce platforms. An end-to-end multi-period inventory replenishment strategy based on temporal fusion transformer (TFT-MPIR) is tailored for an integrated inventory replenishment decision-making process, and takes into account stochastic demand, vendor lead time, as well as linear transportation costs. TFT-MPIR which is fundamentally trained on an extensive amount of historical data, utilizes deep learning to directly calculate replenishment orders based on contextual and historical insights, deviating from the conventional two-step Predict-Then-Optimize (PTO) approach. The TFTMPIR neural network framework designed with the concept of modularity enables an in-depth understanding and optimization of its structure and parameters. Specifically, the demand forecasting module utilizes temporal fusion transformer for advanced multi-quantile forecasting, generating comprehensive demand projections that significantly improve the accuracy of subsequent replenishment decisions. Numerical experiments incorporate authentic historical data from a prominent beverage supplier. Compared to the optimal solution (OPT) for inventory costs, TFT-MPIR exhibits a variance of 15.8%, markedly surpassing other integrated inventory strategies namely (t, R, S), PTO, and E2E-Multi-layer perceptron(E2E-MLP), which demonstrate divergences of 34.8%, 24.1%, and 22.3% respectively from OPT. Furthermore, TFT-MPIR framework achieves a cost reduction of 8.3% relative to the conventional PTO, and 19% in comparison to the (t, R, S). The robustness and scalability of the TFT-MPIR are substantiated through the adjustment of the ratio between unit stockout cost and unit transportation cost, coupled with sensitivity analysis.
+C1 [Weixing, Guo; Zhuoming, Ren; Tongfeng, Weng] Hangzhou Normal Univ, Alibaba Business Sch, Hangzhou 311121, Peoples R China.
+   [Wenli, Du] Scuola Super Meridionale, Modeling Engn Risk & Complex, I-80138 Naples, Italy.
+C3 Hangzhou Normal University
+RP Zhuoming, R (corresponding author), Hangzhou Normal Univ, Alibaba Business Sch, Hangzhou 311121, Peoples R China.
+EM zhuomng.ren@hznu.edu.cn
+OI REN, Zhuo-Ming/0000-0001-6366-9615
+FU National Natural Science Foun-dation of China [61803137, 11805128];
+   Scientific Research Fund of Zhejiang Provincial Education Department,
+   China [Y202353590]
+FX The work is partially supported by National Natural Science Foun-dation
+   of China (Grant Nos. 61803137 and 11805128) , Scientific Research Fund
+   of Zhejiang Provincial Education Department, China (Y202353590) .
+NR 48
+TC 4
+Z9 4
+U1 6
+U2 47
+PU PERGAMON-ELSEVIER SCIENCE LTD
+PI OXFORD
+PA THE BOULEVARD, LANGFORD LANE, KIDLINGTON, OXFORD OX5 1GB, ENGLAND
+SN 0957-4174
+EI 1873-6793
+J9 EXPERT SYST APPL
+JI Expert Syst. Appl.
+PD FEB 1
+PY 2025
+VL 261
+AR 125464
+DI 10.1016/j.eswa.2024.125464
+EA OCT 2024
+PG 12
+WC Computer Science, Artificial Intelligence; Engineering, Electrical &
+   Electronic; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Operations Research & Management Science
+GA I7G3A
+UT WOS:001331900800001
+DA 2026-10-31
+ER
+
+PT J
+AU Ben Hassen, M
+   Zahhaf, S
+   Gargouri, F
+AF Ben Hassen, Mariam
+   Zahhaf, Sahbi
+   Gargouri, Faiez
+TI Resolving the "three-fit" problems in enterprise information systems: a
+   design science approach with ontological solutions
+SO BUSINESS PROCESS MANAGEMENT JOURNAL
+LA English
+DT Article
+DE Enterprise information systems; Business process modeling; Knowledge
+   management; Sensitive business process; Core domain ontologies
+ID SENSITIVE BUSINESS PROCESSES; PROCESS MODELS; KNOWLEDGE; MANAGEMENT
+AB PurposeAddressing integrity, flexibility and interoperability challenges in enterprise information systems (EISs) is often hindered by the "three-fit" barrier, which encompasses vertical, horizontal and transversal fit problems. To overcome these obstacles, we propose solutions aimed at defining the business view of EIS. This study addresses these issues by proposing solutions tailored to the business view of EIS. Specifically, it introduces the core ontology of sensitive business processes (COSBP), a conceptual framework designed to formalize and define the multidimensional dimensions of sensitive business processes (SBPs). By providing a unified structure of central concepts and semantic relationships, COSBP enhances both knowledge management (KM) and business process management (BPM) in organizational contexts.Design/methodology/approachThis paper adopts the design science research methodology covering the phases of a design-oriented research project that develops new artifacts, such as the COSBP ontology, based on SBP modeling requirements. Following a formal multi-level, multi-component approach, COSBP is structured into sub-ontologies across different abstraction levels. Built upon the Descriptive Ontology for Linguistic and Cognitive Engineering (DOLCE) foundational ontology, COSBP integrates and extends core concepts from core domain ontologies in business processes. The framework specifies six key modeling dimensions of SBPs - functional, organizational, behavioral, informational, intentional and knowledge - each represented as a distinct class of ontological modules (OMs).FindingsCOSBP offers a semantically rich and precise framework for modeling SBPs, addressing complexity and ambiguity in conceptual modeling. It supports the creation of expressive and effective SBP models while enabling consensus-driven representation at a generic level. Additionally, COSBP serves as a foundation for extending modeling notations and developing tools that align with these notations. Its application in enterprise environments improves the integration, adaptability and interoperability of EISs, ultimately enhancing organizational processes and decision-making.Originality/valueThe development of the COSBP ontology holds considerable potential for application in various industries beyond its original focus on business process management and KM. The ontology's capability to semantically model sensitive, knowledge-intensive and dynamic processes can be extended to other real-life scenarios in other complex domains and sectors - for example, finance and banking, government and public services, insurance, manufacturing and supply chain management, retail, E-commerce, logistics and transportation crisis management, government and public services, higher education and so on. By integrating artificial intelligence (AI) with the COSBP ontology, we aim to enable more intelligent decision-making, process monitoring and improved management of SBPs in knowledge-driven domains.
+C1 [Ben Hassen, Mariam; Gargouri, Faiez] Univ Sfax, Dept Informat Syst, MIRACL Lab, ISIMS, Sfax, Tunisia.
+   [Ben Hassen, Mariam] Univ Gafsa, Higher Inst Business Adm, Gafsa, Tunisia.
+   [Zahhaf, Sahbi] Univ Sfax, Fac Sci Sfax, Dept Comp Sci, Data Engn & Semant Res Unit, Sfax, Tunisia.
+C3 Universite de Sfax; Multimedia, InfoRmation Systems & Advancing
+   Computing Laboratory (MIRACL); Universite de Gafsa; Universite de Sfax;
+   Faculty of Sciences Sfax
+RP Ben Hassen, M (corresponding author), Univ Sfax, Dept Informat Syst, MIRACL Lab, ISIMS, Sfax, Tunisia.
+EM mariem.benhassen@isims.usf.tn; sahbi.zahaf@isi.utm.tn;
+   faiez.gargouri@isims.usf.tn
+NR 118
+TC 0
+Z9 0
+U1 5
+U2 28
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1463-7154
+EI 1758-4116
+J9 BUS PROCESS MANAG J
+JI Bus. Process. Manag. J.
+PD NOV 5
+PY 2025
+VL 31
+IS 6
+BP 2518
+EP 2578
+DI 10.1108/BPMJ-04-2024-0230
+EA DEC 2024
+PG 61
+WC Business; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA 9HR7U
+UT WOS:001383203500001
+DA 2026-10-31
+ER
+
+PT J
+AU Dai, HY
+   Ta, L
+   Xu, X
+AF Dai, Hongyan
+   Ta, La
+   Xu, Xun
+TI Does the new entrant eat my pie or enlarge my pie? Market entry
+   investigation in the online-to-offline on-demand context
+SO DECISION SUPPORT SYSTEMS
+LA English
+DT Article
+DE E-commerce; Online-to-offline mode; On-demand; Market entry; Consumer
+   shopping behavior
+ID WAL-MART; EMPIRICAL-ANALYSIS; IMPACT; LOYALTY; SALES; DELIVERY;
+   OPTIMIZATION; SATISFACTION; STRATEGIES; PROMOTION
+AB The facilitation of information technology has led to the rapid development of online-to-offline commerce, and this mode is attracting increasing businesses to enter the market. Its unique on-demand features affect con-sumers' shopping behaviors. This study uses a difference-in-difference approach with propensity score matching and machine learning approaches to examine the impact of a new giant online-to-offline entrant on consumers' ordering and spending behavior. We find that overall, the new entrant has a negative impact on consumers' ordering and spending from the perspective of existing providers. This negative impact is amplified if the con-sumers are highly engaged on the platform. However, the new entrant effect is reduced if the providers use in -house rather than outsourced deliverymen or consumers have a relatively long distance from the new entrant. Furthermore, the new entrant effect is altered if the platform implements technological innovation. On a provider level, the new entrant has a direct negative impact on consumers' ordering and spending from homogenous providers; however, a positive spillover effect is observed in terms of increasing consumers' spending on het-erogeneous providers. The direct effect occurs immediately, while the spillover effect appears in a time-lagged pattern. On a product level, we find that the new entrant negatively affects consumers' ordering and spending on substitute products also sold by the new entrant, but that their spending on non-substitute products is boosted. Our findings provide decision support for the new entrant and existing providers to expand the market to stimulate consumers' purchase from both, to enhance their financial performance.
+C1 [Dai, Hongyan; Ta, La] Cent Univ Finance & Econ, Business Sch, 39 South Coll Rd, Beijing 100081, Peoples R China.
+   [Xu, Xun] Calif State Univ Dominguez Hills, Coll Business Adm & Publ Policy, Dept Informat Syst & Operat Management, 1000 Victoria St, Carson, CA 90747 USA.
+C3 Central University of Finance & Economics; California State University
+   System; California State University Dominguez Hills
+RP Xu, X (corresponding author), Calif State Univ Dominguez Hills, Coll Business Adm & Publ Policy, Dept Informat Syst & Operat Management, 1000 Victoria St, Carson, CA 90747 USA.
+EM daihy@cufe.edu.cn; tala@email.cufe.edu.cn; xunxu@csudh.edu
+FU National Natural Science Foundation of China [72172169, 91646125,
+   72232002]; Program for Innovation Research at the Central University of
+   Finance
+FX This study is supported by the National Natural Science Foundation of
+   China (Nos. 72172169, 91646125, and 72232002) and the Program for
+   Innovation Research at the Central University of Finance and Eco-
+   nomics. We thank Dr. Stanley Lim, Assistant Professor in Broad College
+   of Business at Michigan State University, and the anonymous reviewers
+   and editors for their constructive comments to improve the study.
+NR 83
+TC 4
+Z9 5
+U1 0
+U2 30
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0167-9236
+EI 1873-5797
+J9 DECIS SUPPORT SYST
+JI Decis. Support Syst.
+PD DEC
+PY 2023
+VL 175
+AR 114036
+DI 10.1016/j.dss.2023.114036
+EA NOV 2023
+PG 15
+WC Computer Science, Artificial Intelligence; Computer Science, Information
+   Systems; Operations Research & Management Science
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Operations Research & Management Science
+GA Y6HG3
+UT WOS:001106244000001
+DA 2026-10-31
+ER
+
+PT J
+AU Song, YN
+   Hua, XL
+AF Song, Yanan
+   Hua, Xiaolong
+TI Innovation Path of Leasing Trade under Smart Logistics Technology by Big
+   Data Analysis
+SO MOBILE INFORMATION SYSTEMS
+LA English
+DT Article
+ID ARTIFICIAL-INTELLIGENCE
+AB With the continuous development of big data and the increasing maturity of e-commerce, people's requirements for modern logistics are becoming increasingly diversified. Conventional modern logistics service level is insufficient to meet the needs of consumers. Therefore, research on the innovative path of big data analysis of leasing trade under smart logistics technology is increasingly important. Smart logistics pays much attention to the integration of the Internet of Things, sensor networks, and the existing internet and realizes the automation, visualization, controllability, intelligence, and networking of logistics through sophisticated, dynamic, and scientific management, thereby improving resource utilization rate and productivity level, creating a more comprehensive connotation of social value. This work aimed to study the use of smart logistics technology to make electric car leasing to a higher level and to innovate the promotion and use mode of leasing trade. A shared business model of electric vehicles was proposed based on the internet and smart logistics technology. The experimental results showed that smart logistics technology contributes to exploring and expanding the role of electric vehicles in solving group users' short-distance travel and improving an urban transportation system. It could offer a basis for nationwide promotion, thus promoting the development of the new energy vehicle industry and testing the practicability of the model. Regarding the improvement of the sample information system, the experimental results showed that the user's full satisfaction is approximately 50%, while there remain the customers who would ask for further improvements. Besides, most customers believe that the accuracy and sensitivity of the existing in-vehicle information display need to be enhanced.
+C1 [Song, Yanan] Macau Univ Sci & Technol, Sch Business, Macau, Peoples R China.
+   [Hua, Xiaolong] Inner Mongolia Univ Finance & Econ, Sch Finance, Hohhot, Peoples R China.
+C3 Macau University of Science and Technology; Inner Mongolia University of
+   Finance & Economics
+RP Hua, XL (corresponding author), Inner Mongolia Univ Finance & Econ, Sch Finance, Hohhot, Peoples R China.
+EM hxl@imufe.edu.cn
+OI SONG, YANAN/0000-0002-5092-0329; Hua, Xiaolong/0000-0002-5722-2857
+NR 24
+TC 0
+Z9 1
+U1 0
+U2 41
+PU HINDAWI LTD
+PI LONDON
+PA ADAM HOUSE, 3RD FLR, 1 FITZROY SQ, LONDON, W1T 5HF, ENGLAND
+SN 1574-017X
+EI 1875-905X
+J9 MOB INF SYST
+JI Mob. Inf. Syst.
+PD SEP 28
+PY 2021
+VL 2021
+AR 8347904
+DI 10.1155/2021/8347904
+PG 12
+WC Computer Science, Information Systems; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Telecommunications
+GA YN8VP
+UT WOS:000747530500002
+OA hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Ramzan, S
+   Ali, B
+   Raza, A
+   Hussain, I
+   Fitriyani, NL
+   Gu, Y
+   Syafrudin, M
+AF Ramzan, Shabana
+   Ali, Basharat
+   Raza, Ali
+   Hussain, Ibrar
+   Fitriyani, Norma Latif
+   Gu, Yeonghyeon
+   Syafrudin, Muhammad
+TI An innovative artificial neural network model for smart crop prediction
+   using sensory network based soil data
+SO PEERJ
+LA English
+DT Article
+DE Agriculture; Crop prediction system; Internet of things; Artificial
+   neural network
+ID CLASSIFICATION
+AB A thriving agricultural system is the cornerstone of an expanding economy of agricultural countries. Farmers' crop productivity is significantly reduced when they choose the crop without considering environmental factors and soil characteristics. Crop prediction enables farmers to select crops that maximize crop yield and earnings. Accurate crop prediction is mainly concerned with agricultural research, which plays a major role in selecting accurate crops based on environmental factors and soil characteristics. Recently, recommender systems (RS) have gained much attention and are being utilized in various fields such as e-commerce, music, health, text, movies etc. Machine learning techniques can help predict the crop accurately. We proposed an innovative artificial neural network (ANN) based crop prediction system (CPS) to address the farmer's issue. The parameters considered during sensor-based soil data collection for this study are nitrogen, phosphorus, potassium, temperature, humidity, pH, rainfall, electrical conductivity, and soil texture. Python programming language is used to design and validate the proposed system. The accuracy and reliability of the proposed CPS are assessed by using accuracy, precision, recall, and F1-score. We also optimized the proposed CPS by performing a hyperparameter Optimization analysis of applied learning methods. The proposed CPS model accuracy for both real-time collected and state-of-the-art datasets is 99%. The experimental results show that our proposed solution assists farmers in selecting the accurate crop and producing at their best, increasing their profit.
+C1 [Ramzan, Shabana] Govt Sadiq Coll Women Univ Bahawalpur, Bahawalpur, Pakistan.
+   [Ali, Basharat] Agron Res Stn Bahawalpur, Bahawalpur, Pakistan.
+   [Raza, Ali; Hussain, Ibrar] Univ Lahore, Dept Software Engn, Lahore, Pakistan.
+   [Hussain, Ibrar] Shinawatra Univ, Fac Engn & Informat Technol, Pathum Thani, Bangtoey, Thailand.
+   [Fitriyani, Norma Latif; Gu, Yeonghyeon; Syafrudin, Muhammad] Sejong Univ, Dept Artificial Intelligence & Data Sci, Seoul, South Korea.
+C3 University of Lahore; Metharath University; Sejong University
+RP Gu, Y; Syafrudin, M (corresponding author), Sejong Univ, Dept Artificial Intelligence & Data Sci, Seoul, South Korea.
+EM yhgu@sejong.ac.kr; udin@sejong.ac.kr
+RI ALI, BASHARAT/OHU-0686-2025; Raza, Ali/AGR-1378-2022; Syafrudin,
+   Muhammad/P-9657-2017; Fitriyani, Norma Latif/S-4105-2018
+OI Syafrudin, Muhammad/0000-0002-5640-4413; Fitriyani, Norma
+   Latif/0000-0002-1133-3965
+FU Rural Development Administration, Republic of Korea [RS-2021-RD010360]
+FX This work was carried out with the <STRONG>Funding </STRONG>of
+   "Cooperative Research Program for Agriculture Science and Technology
+   Development (Project No. RS-2021-RD010360, Development of pests and
+   plant diseases diagnosis using intelligent image recognition) "Rural
+   Development Administration, Republic of Korea. The funders had no role
+   in study design, data collection and analysis, decision to publish, or
+   preparation of the manuscript.
+NR 44
+TC 3
+Z9 4
+U1 1
+U2 5
+PU PEERJ INC
+PI LONDON
+PA 341-345 OLD ST, THIRD FLR, LONDON, EC1V 9LL, ENGLAND
+SN 2167-8359
+J9 PEERJ
+JI PeerJ
+PD NOV 29
+PY 2024
+VL 10
+AR e2478
+DI 10.7717/peerj-cs.2478
+PG 28
+WC Multidisciplinary Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics
+GA P0R7J
+UT WOS:001375096700001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT C
+AU Ilapakurti, A
+   Vuppalapati, C
+AF Ilapakurti, Anitha
+   Vuppalapati, Chandrasekar
+GP IEEE
+TI Building an IoT Framework for Connected Dairy
+SO 2015 IEEE FIRST INTERNATIONAL CONFERENCE ON BIG DATA COMPUTING SERVICE
+   AND APPLICATIONS (BIGDATASERVICE 2015)
+LA English
+DT Proceedings Paper
+CT 1st IEEE International Conference on Big Data Computing Service and
+   Applications (BigDataService)
+CY MAR 30-APR 03, 2015
+CL San Francisco, CA
+SP IEEE, IEEE Comp Soc, San Jose Univ, Beihang Univ, ITC NSTI, Arizona State Univ, Peking Univ, NE Polytechn Univ, Deakin Univ Australia, UOttawa, UTS, Univ Leeds, Taiyuan Univ Technol, Tsinghua Univ
+DE Heat Stress; Sensor Tag; IoT; CEP; Complex Event Processing; Internet Of
+   Things; Dairy; BLE; Bluetooth Low Energy; iOS; Android; IoT reference
+   architecture; streaming analytics; Decision Tree; Memory Data Cube;
+   Machine Learning; Regression Analysis; Dairy Cattle; e-commerce
+AB Heat stress (HS) causes cows to produce less milk with the same nutritional input, which effectively increases farmers' production costs. The economic toll due to higher-temperature, heat stress is a $1 billion annual problemi. Not only in the United States, but also around the globe heat stress causes an adverse impact on dairy productivity. The opportunities, however, for the dairy industry is to electronically monitor cattle temperature and implement appropriate measures so that the impact of HS can be minimized. The U.S. Department of Agriculture estimates nearly $2.4 billion a year in losses from animal illnesses that lead to death can be prevented by electronically checking on cattle's' vital signs(ii). This research paper recommends the most innovative electronic monitor framework, the 'Smart Connected Objects", aka, 'the Internet of Things (IoT)', that enables dairies to minimize the economic impact of HS and, at the same, capture the higher Return on Assets (ROA) & Return on Investment (ROI) by improving operational efficiencies. Happy Cow, more importantly, means happier, more profitable, dairy industry and richer and creamer dairy products. The proposed framework supports both offline and online dairy IoT. This paper presents a prototyping solution design as well as its application and certain experimental results.
+C1 [Ilapakurti, Anitha] Hanumayamma Innovat & Technol Inc, IoT & Data Analyt Grp, Fremont, CA 94536 USA.
+   [Vuppalapati, Chandrasekar] San Jose State Univ, Dept Comp Engn, San Jose, CA 95192 USA.
+C3 California State University System; San Jose State University
+RP Ilapakurti, A (corresponding author), Hanumayamma Innovat & Technol Inc, IoT & Data Analyt Grp, Fremont, CA 94536 USA.
+EM ailapakurti@hanuinnotech.com; chandrasekar.vuppalapati@sjsu.edu
+NR 13
+TC 23
+Z9 26
+U1 0
+U2 16
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+BN 978-1-4799-8128-1
+PY 2015
+BP 275
+EP 285
+DI 10.1109/BigDataService.2015.39
+PG 11
+WC Computer Science, Software Engineering; Computer Science, Theory &
+   Methods; Engineering, Electrical & Electronic
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Engineering
+GA BE7CO
+UT WOS:000375074100034
+DA 2026-10-31
+ER
+
+PT J
+AU Wu, W
+   Shen, LD
+   Zhao, ZH
+   Harish, AR
+   Zhong, RY
+   Huang, GQ
+AF Wu, Wei
+   Shen, Leidi
+   Zhao, Zhiheng
+   Harish, Arjun Rachana
+   Zhong, Ray Y.
+   Huang, George Q.
+TI Internet of Everything and Digital Twin enabled Service Platform for
+   Cold Chain Logistics
+SO JOURNAL OF INDUSTRIAL INFORMATION INTEGRATION
+LA English
+DT Article
+DE Service platform; Internet of everything; Digital twin; Cold chain
+   logistics; Abnormal stationary detection; Indoor positioning
+ID WAREHOUSE; IOT; MANAGEMENT; SYSTEM
+AB The proliferation of the e-commerce market has posed challenges to staff safety, product quality, and operational efficiency, especially for cold chain logistics (CCL). Recently, the logistics of vaccine supply under the worldwide COVID-19 pandemic rearouses public attention and calls for innovative solutions to tackle the challenges remaining in CCL. Accordingly, this study proposes a cyber-physical platform framework applying the Internet of Everything (IoE) and Digital Twin (DT) technologies to promote information integration and provide smart services for different stakeholders in the CCL. In the platform, reams of data are generated, gathered, and leveraged to interconnect and digitalize physical things, people, and processes in cyberspace, paving the way for digital servitization. Deep learning techniques are used for accident identification and indoor localization based on Bluetooth Low Energy (BLE) to actualize real-time staff safety supervision in the cold warehouse. Both algorithms are designed to take advantage of the IoE infrastructure to achieve online self-adapting in response to surrounding evolutions. Besides, with the help of mobile and desktop applications, paperless operation for shipment, remote temperature and humidity (T & H) monitoring, anomaly detection and warning, and customer interaction are enabled. Thus, information traceability and visibility are highly fortified in this way. Finally, a real-life case study is conducted in a pharmaceutical distribution center to demonstrate the feasibility and practicality of the proposed platform and methods. The dedicated hardware and software are developed and deployed on site. As a result, the effectiveness of staff safety management, operational informatization, product quality assurance, and stakeholder loyalty maintenance shows a noticeable improvement. The insights and lessons harvested in this study may spark new ideas for researchers and inspire practitioners to meet similar needs in the industry.
+C1 [Wu, Wei] Chongqing Univ, Coll Mech & Vehicle Engn, Chongqing, Peoples R China.
+   [Shen, Leidi; Harish, Arjun Rachana; Zhong, Ray Y.] Univ Hong Kong, Dept Ind & Mfg Syst Engn, Hong Kong, Peoples R China.
+   [Zhao, Zhiheng; Huang, George Q.] Hong Kong Polytech Univ, Dept Ind & Syst Engn, Hong Kong, Peoples R China.
+   [Huang, George Q.] Hong Kong Polytech Univ, Hung Hom, Room FJ401,4-F, Core F,11 Yuk Choi Rd, Hong Kong, Peoples R China.
+C3 Chongqing University; University of Hong Kong; Hong Kong Polytechnic
+   University; Hong Kong Polytechnic University
+RP Huang, GQ (corresponding author), Hong Kong Polytech Univ, Dept Ind & Syst Engn, Hong Kong, Peoples R China.; Huang, GQ (corresponding author), Hong Kong Polytech Univ, Hung Hom, Room FJ401,4-F, Core F,11 Yuk Choi Rd, Hong Kong, Peoples R China.
+EM gq.huang@polyu.edu.hk
+RI Zhao, Zhiheng/GSD-1480-2022; Rachana Harish, Arjun/JQJ-5851-2023; WU,
+   WEI/ACD-4726-2022; Zhong, Ray/K-6918-2012; Huang, George/O-9005-2018
+OI Zhao, Zhiheng/0000-0002-0024-8116; Rachana Harish,
+   Arjun/0000-0002-8436-3321; WU, WEI/0000-0001-6838-4993; 
+FU RGC HK TRS [T32-707-22-N]
+FX Acknowledgements This work is partially supported by grants from RGC HK
+   TRS (Project No.: T32-707-22-N) .
+NR 46
+TC 77
+Z9 84
+U1 14
+U2 209
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 2467-964X
+EI 2452-414X
+J9 J IND INF INTEGR
+JI J. Ind. Inf. Integr.
+PD JUN
+PY 2023
+VL 33
+AR 100443
+DI 10.1016/j.jii.2023.100443
+EA MAR 2023
+PG 12
+WC Computer Science, Interdisciplinary Applications; Engineering,
+   Industrial
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA O2SL5
+UT WOS:001042368800001
+OA Green Submitted
+DA 2026-10-31
+ER
+
+PT J
+AU Chen, YH
+   Visnjic, I
+   Parida, V
+   Zhang, ZG
+AF Chen, Yihua
+   Visnjic, Ivanka
+   Parida, Vinit
+   Zhang, Zhengang
+TI On the road to digital servitization - The (dis)continuous interplay
+   between business model and digital technology
+SO INTERNATIONAL JOURNAL OF OPERATIONS & PRODUCTION MANAGEMENT
+LA English
+DT Article
+DE Digital servitization; Business model innovation; Digital business
+   model; Value creation; Value driver; Servitization; Digitalization
+ID VALUE CO-CREATION; PUNCTUATED EQUILIBRIUM; FIRM PERFORMANCE; MARKET
+   STRATEGY; SERVICE; CAPABILITY; MANAGEMENT; INNOVATION; DIVERSIFICATION;
+   TRANSFORMATION
+AB Purpose The authors seek to understand the process of digital servitization as a shift of manufacturing companies from the provision of standard products and services to smart solutions. Specifically, the authors focus on changes in the business model (i.e. the value proposition, the value delivery system and the value capture mechanism) for digital servitization. Design/methodology/approach The authors examine a Chinese air conditioner manufacturer, Gree, who became the global leader with their smart solutions. These solutions included performance-based contracts underpinned by artificial intelligence (AI)-powered air conditioners that automatically adjust to environmental changes and are capable of remote monitoring and servicing thanks to its Internet of things (IoT) technology. Findings To successfully offer smart solution value propositions, a manufacturer needs an ecosystem value delivery system composed of suppliers, distributors, partners and customers. Once the ecosystem relationships are well aligned, the manufacturer gains value with multiple value capture mechanisms (i.e. efficiency, accountability, shared customer value and novelty). To arrive at this point, a manufacturer has to pass through different stages that are characterized by both discontinuous and continuous interplay between business models and digital technologies. At the beginning of each stage, new value propositions and value delivery systems are first discontinuously created and then enabled with digital technology. As a result, new value capture mechanisms are activated. Meanwhile, the elements of the existing business model are continuously improved. Research limitations/implications By combining process-perspective and business-model lenses, the authors offer nuanced insights into how digital servitization unfolds. Practical implications Executives can obtain insights into the business model elements, they need to change over the course of digital servitization and how to manage the process. Originality/value A longitudinal case study of a traditional manufacturer that has achieved stellar success through digital servitization business models development.
+C1 [Chen, Yihua; Zhang, Zhengang] South China Univ Technol, Sch Business Adm, Guangzhou, Peoples R China.
+   [Visnjic, Ivanka] Ramon Llull Univ, ESADE Business Sch, Barcelona, Spain.
+   [Parida, Vinit] Lulea Univ Technol, Entrepreneurship & Innovat, Lulea, Sweden.
+   [Parida, Vinit] Univ Vaasa, Sch Management, Vaasa, Finland.
+C3 South China University of Technology; Universitat Ramon Llull; Escuela
+   Superior de Administracion y Direccion de Empresas (ESADE); Lulea
+   University of Technology; University of Vaasa
+RP Visnjic, I (corresponding author), Ramon Llull Univ, ESADE Business Sch, Barcelona, Spain.
+EM payihuachen@mail.scut.edu.cn; ivanka.visnjic@esade.edu;
+   vinit.parida@ltu.se; adgzhang@scut.edu.cn
+RI Visnjic, Ivanka/S-8346-2016; Chen, Yihua/ACE-4242-2022; Parida,
+   Vinit/ABA-5703-2021
+OI Visnjic, Ivanka/0000-0002-1628-2634; Chen, Yihua/0000-0001-8227-554X;
+   Parida, Vinit/0000-0003-3255-414X
+FU Major Project of National Social Science Fund of China [18ZDA062];
+   Spanish Ministry of Science, Innovation and Universities [101022-A-100];
+   Vinnova; PiiA Process Industrial IT and Automation
+FX The authors gratefully acknowledge the help and excellent comments
+   provided by the International Journal of Operations & Production
+   Management editorial team and Servitization 2.0 Special Issue Editors:
+   Rodrigo Rabetino, Marko Kohtamaki, Christian Kowalkowski, Tim S. Baines
+   and Rui Sousa. Yihua Chen and Zhengang Zhang acknowledge financial
+   support from the Major Project of National Social Science Fund of China
+   (No. 18ZDA062). Ivanka Visnjic acknowledges financial support from the
+   Spanish Ministry of Science, Innovation and Universities, Reference:
+   PGC2018-2010;101022-A-100 "SERSISTEMICS". Vinit Parida acknowledges
+   financial support from Vinnova and PiiA Process Industrial IT and
+   Automation. The authors are also very grateful for the insightful and
+   constructive comments from the anonymous reviewers.
+NR 97
+TC 145
+Z9 166
+U1 18
+U2 482
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0144-3577
+EI 1758-6593
+J9 INT J OPER PROD MAN
+JI Int. J. Oper. Prod. Manage.
+PD AUG 13
+PY 2021
+VL 41
+IS 5
+SI SI
+BP 694
+EP 722
+DI 10.1108/IJOPM-08-2020-0544
+EA JUN 2021
+PG 29
+WC Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA UA9VC
+UT WOS:000658380000001
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT C
+AU Saia, R
+   Carta, S
+   Fenu, G
+   Pompianu, L
+AF Saia, Roberto
+   Carta, Salvatore
+   Fenu, Gianni
+   Pompianu, Livio
+BE DiVimercati, SDC
+   Samarati, P
+TI A Region-based Training Data Segmentation Strategy to Credit Scoring
+SO SECRYPT : PROCEEDINGS OF THE 19TH INTERNATIONAL CONFERENCE ON SECURITY
+   AND CRYPTOGRAPHY
+LA English
+DT Proceedings Paper
+CT 19th International Conference on Security and Cryptography (SECRYPT)
+CY JUL 11-13, 2022
+CL Lisbon, PORTUGAL
+DE Business Intelligence; Decision Support System; Risk Assessment; Credit
+   Scoring; Machine Learning
+ID ALGORITHM
+AB The rating of users requesting financial services is a growing task, especially in this historical period of the COVID-19 pandemic characterized by a dramatic increase in online activities, mainly related to e-commerce. This kind of assessment is a task manually performed in the past that today needs to be carried out by automatic credit scoring systems, due to the enormous number of requests to process. It follows that such systems play a crucial role for financial operators, as their effectiveness is directly related to gains and losses of money. Despite the huge investments in terms of financial and human resources devoted to the development of such systems, the state-of-the-art solutions are transversally affected by some well-known problems that make the development of credit scoring systems a challenging task, mainly related to the unbalance and heterogeneity of the involved data, problems to which it adds the scarcity of public datasets. The Region-based Training Data Segmentation (RTDS) strategy proposed in this work revolves around a divide-and-conquer approach, where the user classification depends on the results of several sub-classifications. In more detail, the training data is divided into regions that bound different users and features, which are used to train several classification models that will lead toward the final classification through a majority voting rule. Such a strategy relies on the consideration that the independent analysis of different users and features can lead to a more accurate classification than that offered by a single evaluation model trained on the entire dataset. The validation process carried out using three public real-world datasets with a different number of features. samples, and degree of data imbalance demonstrates the effectiveness of the proposed strategy. which outperforms the canonical training one in the context of all the datasets.
+C1 [Saia, Roberto; Carta, Salvatore; Fenu, Gianni; Pompianu, Livio] Univ Cagliari, Dept Math & Comp Sci, Via Osped 72, I-09124 Cagliari, Italy.
+C3 University of Cagliari
+RP Saia, R (corresponding author), Univ Cagliari, Dept Math & Comp Sci, Via Osped 72, I-09124 Cagliari, Italy.
+RI /S-1754-2017; Pompianu, Livio/ISB-5824-2023
+FU project "Studio per l'adeguamento di aree portale per tematismo - BRIC
+   INAIL 2019 - FENU" [CUP F24G20000100001]; PON R&I 2014-2020 Action IV.6
+   [CUP F25F21002270003]
+FX This research is partially funded and supported by: project "Studio per
+   l'adeguamento di aree portale per tematismo - BRIC INAIL 2019 - FENU"
+   CUP F24G20000100001"; "PON R&I 2014-2020 Action IV.6 - CUP
+   F25F21002270003".
+NR 25
+TC 1
+Z9 1
+U1 0
+U2 1
+PU SCITEPRESS
+PI SETUBAL
+PA AV D MANUELL, 27A 2 ESQ, SETUBAL, 2910-595, PORTUGAL
+BN 978-989-758-590-6
+PY 2022
+BP 275
+EP 282
+DI 10.5220/0011137400003283
+PG 8
+WC Computer Science, Information Systems; Computer Science, Theory &
+   Methods; Mathematics, Applied
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Computer Science; Mathematics
+GA BT8EZ
+UT WOS:000853004900023
+OA Green Submitted, hybrid
+DA 2026-10-31
+ER
+
+PT J
+AU Ishfaq, U
+   Ali, T
+   Daud, A
+   Alreshoodi, M
+   Irshad, A
+AF Ishfaq, Umar
+   Ali, Tassawar
+   Daud, Ali
+   Alreshoodi, Mohammed
+   Irshad, Azeem
+TI Modeling Topic-Specific Influential Users in QA Forums Using Association
+   Rule Mining
+SO IEEE ACCESS
+LA English
+DT Article
+DE Social networking (online); Association rule learning; Message systems;
+   Market research; Prediction algorithms; Patents; Clustering algorithms;
+   Itemsets; Text mining; Technological innovation; classification;
+   influential users; QA forum; social network analysis; StackOverflow;
+   deep learning
+ID SOCIAL NETWORKS; IDENTIFICATION; BLOGGERS
+AB Social networks have enabled the exchange of information that has accelerated the diffusion of online content. Social networks offer multiple forms of social interaction that facilitate users in generating online content. The increasing popularity of social networks has attracted many researchers to investigate their impact on users and confirmed significant influence of social networks on markets, social life, and politics. Therefore, identification of the influential users in social networks has become a popular research area due to several of its applications in diverse domains such as e-commerce, viral marketing, political campaigns etc. However, earlier research either consider linguistic content or utilize network-based representation for finding the influential users in social networks. This paper incorporates association rule mining (ARM) based algorithms, that are mostly used for market-basket analysis, for exploring the behavior of users and predict their participation in social interactions. The study identifies topic-based influential users using Apriori and FPGrowth on the dataset of a popular online question-answer community. In addition, the study employs standard evaluation metrics such as confidence, support, lift, and conviction for computing association rules. Subsequently, the obtained results are validated using conventional measures including accuracy, precision, and recall in accordance with the perspective of association rules. The experiments are performed on multiple social networking datasets and the obtained results prove the visibility and quality of the proposed method against well-established degree centrality, PageRank, and HITS. In addition, the results validate the effectiveness of ARM in identifying influential users in social networks. The generated rule set can help create efficient decision support systems that are becoming prevalent in providing solutions to real-world problems.
+C1 [Ishfaq, Umar; Ali, Tassawar] COMSATS Univ Islamabad, Dept Comp Sci, Wah Campus, Wah Cantt 470040, Pakistan.
+   [Daud, Ali] Rabdan Acad, Fac Resilience, Abu Dhabi, U Arab Emirates.
+   [Alreshoodi, Mohammed] Qassim Univ, Appl Coll, Unit Sci Res, Buraydah 52571, Saudi Arabia.
+   [Irshad, Azeem] GGC Asghar Mall, Punjab Higher Educ Dept, Fac Comp Sci, Rawalpindi 46040, Pakistan.
+C3 COMSATS University Islamabad (CUI); Rabdan Academy; Qassim University
+RP Alreshoodi, M (corresponding author), Qassim Univ, Appl Coll, Unit Sci Res, Buraydah 52571, Saudi Arabia.; Irshad, A (corresponding author), GGC Asghar Mall, Punjab Higher Educ Dept, Fac Comp Sci, Rawalpindi 46040, Pakistan.
+EM mo.alreshoodi@qu.edu.sa; irshadazeem2@gmail.com
+RI Irshad, Azeem/E-7400-2010; Daud, Ali/ABA-8422-2020; Alreshoodi,
+   Mohammed/AAK-4165-2020
+OI Irshad, Azeem/0000-0002-1366-2834; Ali, Tassawar/0009-0007-6196-7230;
+   Daud, Ali/0000-0002-8284-6354; 
+FU Deanship of Graduate Studies and Scientific Research at Qassim
+   University [QU-APC-2024-9/1]
+FX This work was supported by the Deanship of Graduate Studies and
+   Scientific Research at Qassim University under Grant QU-APC-2024-9/1.
+NR 62
+TC 0
+Z9 1
+U1 0
+U2 5
+PU IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC
+PI PISCATAWAY
+PA 445 HOES LANE, PISCATAWAY, NJ 08855-4141 USA
+SN 2169-3536
+J9 IEEE ACCESS
+JI IEEE Access
+PY 2024
+VL 12
+BP 196498
+EP 196516
+DI 10.1109/ACCESS.2024.3517702
+PG 19
+WC Computer Science, Information Systems; Engineering, Electrical &
+   Electronic; Telecommunications
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering; Telecommunications
+GA Q8P9O
+UT WOS:001387239300009
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Mrinali, A
+   Gupta, P
+AF Mrinali, Akanksha
+   Gupta, Pankaj
+TI Enhanced CBIR based secure cloth recommendation system using hybrid
+   algorithm with explainable AI and RAG descriptors
+SO DISCOVER COMPUTING
+LA English
+DT Article
+DE CBIR; Cloth recommendation; Explainable AI; Region adjacency graph; Data
+   security; Hybrid algorithm
+ID VIRTUAL TRY-ON
+AB In this paper, we propose an Enhanced Content-Based Image Retrieval (CBIR) system designed for secure and personalized cloth recommendation, utilizing a hybrid algorithm integrated with Explainable AI (XAI) techniques and Region Adjacency Graph (RAG) descriptors. With the rapid growth of online shopping and fashion recommendation platforms, providing accurate, secure, and transparent recommendations has become essential. Traditional CBIR systems often face limitations in capturing complex clothing features and providing users with interpretable suggestions. To address these challenges, our approach combines multiple advanced techniques within a hybrid algorithm that enhances the feature extraction process. This includes leveraging RAG descriptors to model spatial relationships between regions in an image, which allows for more precise retrieval of similar clothing items based on shape, texture, and pattern features. Moreover, by incorporating Explainable AI into the recommendation framework, our system ensures that users are presented with clear, understandable justifications for each recommendation. This transparency improves user trust and offers insights into the decision-making process behind the algorithm's choices. The secure aspect of our system is achieved by embedding security mechanisms to safeguard sensitive user data, ensuring that the recommendation process is not only accurate but also privacy-preserving. To validate the effectiveness of the proposed system, we conducted extensive experiments using diverse fashion datasets. The results demonstrate significant improvements in both retrieval accuracy and interpretability compared to traditional CBIR systems. Our system excels in identifying complex clothing attributes and providing relevant recommendations, while the XAI integration enhances user engagement by offering explanations for the suggested items. This research contributes to the evolving field of personalized fashion recommendation by proposing a secure, efficient, and explainable CBIR system capable of meeting modern user demands. Unlike previous CBIR-based fashion recommendation systems, which emphasize either accuracy or personalization, our work uniquely integrates three dimensions of explainability, region adjacency graph (RAG) descriptors, and secure data handling within a hybrid deep learning framework. This holistic approach advances personalized fashion recommendation by ensuring transparency, robustness, and privacy, making it a novel contribution in the e-commerce domain.
+C1 [Mrinali, Akanksha] Manipal Univ Jaipur, Dept Artificial Intelligence & Machine Learning, Jaipur 303007, Rajasthan, India.
+   [Gupta, Pankaj] Birla Inst Technol, Dept CSE, Mesra, Ranchi, India.
+C3 Manipal University Jaipur; Birla Institute of Technology Mesra
+RP Mrinali, A (corresponding author), Manipal Univ Jaipur, Dept Artificial Intelligence & Machine Learning, Jaipur 303007, Rajasthan, India.
+EM akanksha.mrinali@jaipur.manipal.edu; p.gupta@bitmesra.ac.in
+FU Manipal University Jaipur
+FX Open access funding provided by Manipal University Jaipur.
+NR 38
+TC 0
+Z9 1
+U1 7
+U2 7
+PU SPRINGER
+PI DORDRECHT
+PA VAN GODEWIJCKSTRAAT 30, 3311 GZ DORDRECHT, NETHERLANDS
+SN 2948-2984
+EI 2948-2992
+J9 DISCOV COMPUT
+JI Discov. Comput.
+PD APR 3
+PY 2026
+VL 29
+IS 1
+AR 195
+DI 10.1007/s10791-026-10012-4
+PG 53
+WC Computer Science, Information Systems
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA GC1MQ
+UT WOS:001732879100003
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Kolupaieva, I
+   Tiesheva, L
+AF Kolupaieva, Irina
+   Tiesheva, Larysa
+TI Asymmetry and convergence in the development of digital technologies in
+   the EU countries
+SO EQUILIBRIUM-QUARTERLY JOURNAL OF ECONOMICS AND ECONOMIC POLICY
+LA English
+DT Article
+DE EU; digitalization; digital gap; digital technologies; convergence;
+   digital strategy; competitiveness
+ID TRANSFORMATION; SUSTAINABILITY; DIVIDE; IMPACT; FSQCA; GAP
+AB Research background: Digitalization in the context of the COVID-19 pandemic has accelerated significantly across Europe, including in regions that are at the stage of catch-up development. However, as innovative technologies are intensively integrated into everyday life, the digital gap between the EU countries is increasing. The widening digital gap is becoming a serious threat to achieving the EU's sustainable development goals and building a sustainable European society.Purpose of the article: The purpose of the article was to empirically substantiate the inclusiveness and convergence of the digital strategy in the EU countries.Methods: Using the method of fuzzy sets, the level of asymmetry in access to transactional (e-commerce), information (cloud computing), operational (artificial intelligence) technologies in the EU countries was assessed. The negative impact of the digital gap within the countries (the gap between small, medium, large companies) and the global digital gap (the gap be-tween EU countries) on the competitiveness of countries was established, for which correlation analysis and the Granger causality test were used.Findings & value added: The findings of this study contribute to the literature of digital transformation and digital gap of European countries. The impact of the digital gap in transactional, information, operational technologies on the competitiveness of countries is differentiated depending on the level of digitalization of the country. Cluster groups of countries are determined by the convergence of digitalization and ways to ensure long-term competitiveness. The directions for reducing the digital gap in the EU countries are substantiated by changing the priorities of spending on innovation and increasing productivity, diversifying the digital technologies used. The empirical results obtained can serve as a basis for improving the effectiveness of the digitalization policy in the EU countries in accordance with individual convergence goals. The main added value of the paper is related to the presented research procedure, which can be used in analyses of digital technologies development also for other countries. The results provide valuable insights into evaluating the digital technologies in European countries.
+C1 [Kolupaieva, Irina] Kharkiv Natl Univ Radio Elect, Kharkov, Ukraine.
+   [Tiesheva, Larysa] V N Karazin Kharkiv Natl Univ, Kharkiv, Ukraine.
+C3 Ministry of Education & Science of Ukraine; Kharkiv National University
+   of Radio Electronics
+RP Kolupaieva, I (corresponding author), Kharkiv Natl Univ Radio Elect, Kharkov, Ukraine.
+EM irina.kolupaieva@liu.se
+RI Tiesheva, Larysa/IXN-0694-2023; Kolupaieva, Irina/N-1232-2016
+OI Kolupaieva, Irina/0000-0003-1256-0817
+FU European Federation of Academies of Sciences and Humanities (ALLEA)
+   [EFDS/FL1/03]; Erasmus Jean Monnet [101047751-EUDI4C]
+FX This article is elaborated in the framework of the projects: (i)
+   #EFDS/FL1/03 funded by European Federation of Academies of Sciences and
+   Humanities (ALLEA) ; (ii) Erasmus Jean Monnet #101047751-EUDI4C.
+NR 44
+TC 24
+Z9 32
+U1 3
+U2 29
+PU INST ECONOMIC RESEARCH-POLAND
+PI OLSZTYN
+PA Ul Ks. Roberta Bilitewskiego, Nr 5, Lok 19, OLSZTYN, POLAND
+SN 1689-765X
+EI 2353-3293
+J9 EQUILIBRIUM
+JI Equilibrium
+PD SEP
+PY 2023
+VL 18
+IS 3
+BP 687
+EP 716
+DI 10.24136/eq.2023.022
+PG 30
+WC Economics
+WE Emerging Sources Citation Index (ESCI)
+SC Business & Economics
+GA Y3GE1
+UT WOS:001104178600002
+OA gold
+DA 2026-10-31
+ER
+
+PT J
+AU Arbatani, TR
+   Norouzi, E
+   Omidi, A
+   Valero-Pastor, JM
+AF Arbatani, Taher Roshandel
+   Norouzi, Esmaeil
+   Omidi, Afshin
+   Valero-Pastor, Jose Maria
+TI Competitive strategies of mobile applications in online taxi services
+   The cases of Snapp and Tap30 in Iran
+SO INTERNATIONAL JOURNAL OF EMERGING MARKETS
+LA English
+DT Article
+DE Competitive strategy; Mobile applications; Emerging markets;
+   Ridesharing; Digital business
+ID PORTERS GENERIC STRATEGIES; COLLABORATIVE CONSUMPTION; DYNAMIC
+   CAPABILITIES; MEDIATING ROLE; PERFORMANCE; INNOVATION; BUSINESS
+AB Purpose
+   The purpose of this paper is to analyze competitive strategies implemented by two Iranian taxi service mobile apps - Snapp and Tap30 - in different domains by using the modified version of the generic strategies proposed by Porter and focusing on the online taxi market.
+   Design/methodology/approach
+   Due to the in-depth nature of competitive strategies in ridesharing platforms, the study employs comparative case research to understand the dynamics of such businesses in terms of developing mobile applications. By comparatively investigating competitive strategies of two Iranian mobile apps in ridesharing business, it is possible to extract rich knowledge about the commonalities between cases and the specificities of each of them to reach success in this market.
+   Findings
+   Although Snapp has made significant efforts to provide various services to passengers, the findings show that it has not been able to do it intelligently, as it has failed to identify customers' new needs. In addition, Snapp is trying to keep its position in the Iranian market by monopolizing it. On the contrary, Tap30 has paid attention to the intelligence of services in order to explore and exploit new opportunities, so that it can be distinguished from its rival and gain competitive advantage. The proper and timely use of artificial intelligence by these apps will be a major issue that will greatly determine their future success on the market, according to the conclusion of this work.
+   Research limitations/implications
+   Like other qualitative researches, this study also has limitations in generalizing findings to other communities. For this purpose, it is recommended that the results of this study be generalized more cautiously. Moreover, access to some data in the digital market of Iran was one of the significant issues that researchers faced with. However, using a large number of different databases, attempts were made to reduce such limitations.
+   Practical implications
+   Applying the competitive strategies introduced in the present research, platform managers would be benefited from using the insights provided here. In particular, they should understand the fact that competitive advantages are deeply tied to a combination of product/service differentiation, costs leadership and marketing strategies rather than focusing on just one dimension.
+   Originality/value
+   Focusing on the strategy literature, the paper contributes to business debates on ridesharing platforms, especially in an emerging market, Iran. This study also moves digital entrepreneurship literature forward in online taxi services by shedding light on their competitive strategies in an emerging economy.
+C1 [Arbatani, Taher Roshandel; Norouzi, Esmaeil; Omidi, Afshin] Univ Tehran, Fac Management, Tehran, Iran.
+   [Valero-Pastor, Jose Maria] Univ Miguel Hernandez Elche, Fac Human & Legal Sci, Dept Human & Social Sci, Elche, Spain.
+C3 University of Tehran; Universidad Miguel Hernandez de Elche
+RP Arbatani, TR (corresponding author), Univ Tehran, Fac Management, Tehran, Iran.
+EM arbatani@ut.ac.ir; norouziesmaeil@ut.ac.ir; aomidi@ut.ac.ir;
+   jose.valerop@umh.es
+RI Valero-Pastor, José M/ABB-4614-2020; Omidi, Afshin/AAF-1032-2019
+OI Valero-Pastor, José M/0000-0002-6210-2761; Omidi,
+   Afshin/0000-0003-0611-006X
+NR 61
+TC 11
+Z9 15
+U1 1
+U2 40
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 1746-8809
+EI 1746-8817
+J9 INT J EMERG MARK
+JI Int. J. Emerg. Mark.
+PD JAN 11
+PY 2021
+VL 16
+IS 1
+SI SI
+BP 113
+EP 130
+DI 10.1108/IJOEM-01-2019-0029
+PG 18
+WC Business; Economics; Management
+WE Social Science Citation Index (SSCI)
+SC Business & Economics
+GA PV3IF
+UT WOS:000609883800007
+DA 2026-10-31
+ER
+
+PT J
+AU Hernandez-Bocanegra, DC
+   Ziegler, J
+AF Hernandez-Bocanegra, Diana C.
+   Ziegler, Juergen
+TI Explaining Recommendations through Conversations: Dialog Model and the
+   Effects of Interface Type and Degree of Interactivity
+SO ACM TRANSACTIONS ON INTERACTIVE INTELLIGENT SYSTEMS
+LA English
+DT Article
+DE Recommender systems; explanations; argumentation; interactive
+   interfaces; conversational agent; dataset; intent detection; user study
+ID E-COMMERCE; EXPLANATIONS; TAXONOMY
+AB Explaining system-generated recommendations based on user reviews can foster users' understanding and assessment of the recommended items and the recommender system (RS) as a whole. While up to now explanations have mostly been static, shown in a single presentation unit, some interactive explanatory approaches have emerged in explainable artificial intelligence (XAI), making it easier for users to examine system decisions and to explore arguments according to their information needs. However, little is known about how interactive interfaces should be conceptualized and designed to meet the explanatory aims of transparency, effectiveness, and trust in RS. Thus, we investigate the potential of interactive, conversational explanations in review-based RS and propose an explanation approach inspired by dialog models and formal argument structures. In particular, we investigate users' perception of two different interface types for presenting explanations, a graphical user interface (GUI)-based dialog consisting of a sequence of explanatory steps, and a chatbot-like natural-language interface.
+   Since providing explanations by means of natural language conversation is a novel approach, there is a lack of understanding how users would formulate their questions with a corresponding lack of datasets. We thus propose an intent model for explanatory queries and describe the development of ConvEx-DS, a dataset containing intent annotations of 1,806 user questions in the domain of hotels, that can be used to to train intent detection methods as part of the development of conversational agents for explainable RS. We validate the model by measuring user-perceived helpfulness of answers given based on the implemented intent detection. Finally, we report on a user study investigating users' evaluation of the two types of interactive explanations proposed (GUI and chatbot), and to test the effect of varying degrees of interactivity that result in greater or lesser access to explanatory information. By using Structural Equation Modeling, we reveal details on the relationships between the perceived quality of an explanation and the explanatory objectives of transparency, trust, and effectiveness. Our results show that providing interactive options for scrutinizing explanatory arguments has a significant positive influence on the evaluation by users (compared to low interactive alternatives). Results also suggest that user characteristics such as decision-making style may have a significant influence on the evaluation of different types of interactive explanation interfaces.
+C1 [Hernandez-Bocanegra, Diana C.; Ziegler, Juergen] Univ Duisburg Essen, Forsthausweg 2, D-47057 Duisburg, Germany.
+C3 University of Duisburg Essen
+RP Hernandez-Bocanegra, DC (corresponding author), Univ Duisburg Essen, Forsthausweg 2, D-47057 Duisburg, Germany.
+EM diana.hernandez-bocanegra@uni-due.de; juergen.ziegler@uni-due.de
+OI Hernandez-Bocanegra, Diana C/0000-0002-1773-2633; Ziegler,
+   Jürgen/0000-0001-9603-5272
+FU German Research Foundation (DFG) [GRK 2167]; Research Training Group
+   User-Centred Social Media
+FX This work was funded by the German Research Foundation (DFG) under Grant
+   No. GRK 2167, Research Training Group User-Centred Social Media.
+NR 124
+TC 26
+Z9 30
+U1 3
+U2 40
+PU ASSOC COMPUTING MACHINERY
+PI NEW YORK
+PA 1601 Broadway, 10th Floor, NEW YORK, NY USA
+SN 2160-6455
+EI 2160-6463
+J9 ACM T INTERACT INTEL
+JI ACM Trans. Interact. Intell. Syst.
+PD JUN
+PY 2023
+VL 13
+IS 2
+AR 6
+DI 10.1145/3579541
+PG 47
+WC Computer Science, Artificial Intelligence
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA K7WT3
+UT WOS:001018513000001
+OA Bronze
+DA 2026-10-31
+ER
+
+PT J
+AU Gao, HM
+   Liu, HW
+   Lin, WZ
+   Chen, CF
+AF Gao, Hongming
+   Liu, Hongwei
+   Lin, Weizhen
+   Chen, Chunfeng
+TI Graph-theoretic approach to detecting real-time intents within purchase
+   conversion funnel using clickstream data
+SO KYBERNETES
+LA English
+DT Article
+DE Purchase conversion; CRM; Intent; Clickstream graph; Conversion funnel;
+   Artificial intelligence algorithms
+ID CONSUMER SEARCH; COMMERCE; BEHAVIOR; MODEL
+AB Purpose Purchase conversion prediction aims to improve user experience and convert visitors into real buyers to drive sales of firms; however, the total conversion rate is low, especially for e-retailers. To date, little is known about how e-retailers can scientifically detect users' intents within a purchase conversion funnel during their ongoing sessions and strategically optimize real-time marketing tactics corresponding to dynamic intent states. This study mainly aims to detect a real-time state of the conversion funnel based on graph theory, which refers to a five-class classification problem in the overt real-time choice decisions (RTCDs)-click, tag-to-wishlist, add-to-cart, remove-from-cart and purchase-during an ongoing session. Design/methodology/approach The authors propose a novel graph-theoretic framework to detect different states of the conversion funnel by identifying a user's unobserved mindset revealed from their navigation process graph, namely clickstream graph. First, the raw clickstream data are identified into individual sessions based on a 30-min time-out heuristic approach. Then, the authors convert each session into a sequence of temporal item-level clickstream graphs and conduct a temporal graph feature engineering according to the basic, single-, dyadic- and triadic-node and global characteristics. Furthermore, the synthetic minority oversampling technique is adopted to address with the problem of classifying imbalanced data. Finally, the authors train and test the proposed approach with several popular artificial intelligence algorithms. Findings The graph-theoretic approach validates that users' latent intent states within the conversion funnel can be interpreted as time-varying natures of their online graph footprints. In particular, the experimental results indicate that the graph-theoretic feature-oriented models achieve a substantial improvement of over 27% in line with the macro-average and micro-average area under the precision-recall curve, as compared to the conventional ones. In addition, the top five informative graph features for RTCDs are found to be Transitivity, Edge, Node, Degree and Reciprocity. In view of interpretability, the basic, single-, dyadic- and triadic-node and global characteristics of clickstream graphs have their specific advantages. Practical implications The findings suggest that the temporal graph-theoretic approach can form an efficient and powerful AI-based real-time intent detecting decision-support system. Different levels of graph features have their specific interpretability on RTCDs from the perspectives of consumer behavior and psychology, which provides a theoretical basis for the design of computer information systems and the optimization of the ongoing session intervention or recommendation in e-commerce. Originality/value To the best of the authors' knowledge, this is the first study to apply clickstream graphs and real-time decision choices in conversion prediction and detection. Most studies have only meditated on a binary classification problem, while this study applies a graph-theoretic approach in a five-class classification problem. In addition, this study constructs temporal item-level graphs to represent the original structure of clickstream session data based on graph theory. The time-varying characteristics of the proposed approach enhance the performance of purchase conversion detection during an ongoing session.
+C1 [Gao, Hongming] Guangzhou Univ, Sch Management, Guangzhou, Peoples R China.
+   [Gao, Hongming; Liu, Hongwei; Lin, Weizhen; Chen, Chunfeng] Guangdong Univ Technol, Sch Management, Guangzhou, Peoples R China.
+C3 Guangzhou University; Guangdong University of Technology
+RP Gao, HM (corresponding author), Guangzhou Univ, Sch Management, Guangzhou, Peoples R China.; Gao, HM (corresponding author), Guangdong Univ Technol, Sch Management, Guangzhou, Peoples R China.
+EM hm.gao.norma1@gmail.com
+RI Gao, Hongming/AAP-1258-2021
+OI Gao, Hongming/0000-0001-6273-6695; Lin, Weizhen/0000-0003-1646-4152;
+   Hongwei, Liu/0000-0003-1133-4930; Chen, Chunfeng/0000-0001-6309-4196
+FU National Natural Science Foundation of China [71671048]; Guangdong
+   Construction of High-Level Colleges for Postgraduate Study Abroad
+   Project in Guangdong University of Technology [262515006]; Top
+   Innovation Graduate Student Cultivation Project Fund
+FX This research was supported by the National Natural Science Foundation
+   of China [grant number 71671048]; Guangdong Construction of High-Level
+   Colleges for Postgraduate Study Abroad Project in Guangdong University
+   of Technology [grant number 262515006]; and Top Innovation Graduate
+   Student Cultivation Project Fund.
+NR 57
+TC 5
+Z9 7
+U1 2
+U2 56
+PU EMERALD GROUP PUBLISHING LTD
+PI Leeds
+PA Floor 5, Northspring 21-23 Wellington Street, Leeds, W YORKSHIRE,
+   ENGLAND
+SN 0368-492X
+EI 1758-7883
+J9 KYBERNETES
+JI Kybernetes
+PD NOV 9
+PY 2023
+VL 52
+IS 11
+BP 5139
+EP 5163
+DI 10.1108/K-06-2021-0473
+EA JUL 2022
+PG 25
+WC Computer Science, Cybernetics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA X8NK4
+UT WOS:000824855000001
+DA 2026-10-31
+ER
+
+PT J
+AU Grigg, NS
+AF Grigg, Neil S.
+TI Digital Transformation in Water Utilities: Status, Challenges, and
+   Prospects
+SO SMART CITIES
+LA English
+DT Review
+DE digital transformation; water utilities; distribution systems; digital
+   twins; process optimization; enterprise management
+ID ARTIFICIAL-INTELLIGENCE; TWINS; TECHNOLOGY; MANAGEMENT
+AB Highlights What are the main findings? Digital transformation in water utilities occurs along two pathways, one to serve business operations and the other to operate and maintain their intensive infrastructures with evolving tools like data-centric asset management, decision support systems, SCADA systems, digital twins, and process optimization. Digital advances in water utilities occur more through their support community of their own technology gatekeepers, consultants, and vendors than through academic and government research projects, and technological innovation will evolve slowly among leading edge utilities, as many others are too stressed with basic issues to adopt many of them. What is the implication of the main finding? Support for utility leadership in data-centric management offers a promising avenue to overcome legacy problems of aging infrastructure, water losses, and contamination problems in drinking water networks. Promoting innovation through utility networking and peer-to-peer knowledge transfer offers policy leaders a promising pathway to improve urban water services and requires understanding of the importance of knowledge management in allocating financial resources for utility work.Highlights What are the main findings? Digital transformation in water utilities occurs along two pathways, one to serve business operations and the other to operate and maintain their intensive infrastructures with evolving tools like data-centric asset management, decision support systems, SCADA systems, digital twins, and process optimization. Digital advances in water utilities occur more through their support community of their own technology gatekeepers, consultants, and vendors than through academic and government research projects, and technological innovation will evolve slowly among leading edge utilities, as many others are too stressed with basic issues to adopt many of them. What is the implication of the main finding? Support for utility leadership in data-centric management offers a promising avenue to overcome legacy problems of aging infrastructure, water losses, and contamination problems in drinking water networks. Promoting innovation through utility networking and peer-to-peer knowledge transfer offers policy leaders a promising pathway to improve urban water services and requires understanding of the importance of knowledge management in allocating financial resources for utility work.Abstract While digital transformation in e-commerce receives the most publicity, applications in energy and water utilities have been ongoing for decades. Using a methodology based on a systematic review, the paper offers a model of how it occurs in water utilities, reviews experiences from the field, and derives lessons learned to create a road map for future research and implementation. Innovation in water utilities occurs more in the field than through organized research, and utilities share their experiences globally through networks such as water associations, focus groups, and media outlets. Their digital transformation journeys are evident in business practices, operations, and asset management, including methods like decision support systems, SCADA systems, digital twins, and process optimization. Meanwhile, they operate traditional regulated services while being challenged by issues like aging infrastructure and workforce capacity. They operate complex and expensive distribution systems that require grafting of new controls onto older systems with vulnerable components.
+   Digital transformation in utilities is driven by return on investment and regulatory and workforce constraints and leads to cautious adoption of innovative methods unless required by external pressures. Utility adoption occurs gradually as digital tools help utilities to leverage system data for maintenance management, system renewal, and water loss control. Digital twins offer the advantages of enterprise data, decision support, and simulation models and can support distribution system optimization by integrating advanced metering infrastructure devices and water loss control through more granular pressure control. Models to anticipate water main breaks can also be included. With such advances, concerns about cyber security will grow. The lessons learned from the review indicate that research and development for new digital tools will continue, but utility adoption will continue to evolve slowly, even as many utilities globally are too stressed with difficult issues to adopt them. Rather than rely on government and academics for research support, utilities will need help from their support community of regulators, consultants, vendors, and all researchers to navigate the pathways that lie ahead.
+C1 [Grigg, Neil S.] Colorado State Univ, Dept Civil & Environm Engn, Ft Collins, CO 80523 USA.
+C3 Colorado State University System; Colorado State University Fort Collins
+RP Grigg, NS (corresponding author), Colorado State Univ, Dept Civil & Environm Engn, Ft Collins, CO 80523 USA.
+EM neilg@engr.colostate.edu
+NR 81
+TC 14
+Z9 16
+U1 13
+U2 29
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2624-6511
+J9 SMART CITIES-BASEL
+JI Smart Cities
+PD JUN 15
+PY 2025
+VL 8
+IS 3
+AR 99
+DI 10.3390/smartcities8030099
+PG 19
+WC Engineering, Electrical & Electronic; Urban Studies
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering; Urban Studies
+GA 4EX2U
+UT WOS:001516381000001
+OA Green Submitted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Ahmed, A
+   Saleem, K
+   Khalid, O
+   Gao, JC
+   Rashid, U
+AF Ahmed, Adeel
+   Saleem, Khalid
+   Khalid, Osman
+   Gao, Jiechao
+   Rashid, Umer
+TI Trust-aware denoising autoencoder with spatial-temporal activity for
+   cross-domain personalized recommendations
+SO NEUROCOMPUTING
+LA English
+DT Article
+DE Cross-domain information; Collaborative filtering; K-means clustering;
+   Denoising autoencoder; Implicit trust; Latent Dirichlet allocation;
+   Sentiment analysis
+ID NETWORK; SYSTEM
+AB Recently, cross-domain recommendation systems have been very helpful in improving the quality of rec-ommendation and solving the problem of cold start and data sparsity. Cross-domain recommender sys-tems allow the transfer of knowledge from one domain with dense ratings to other domain with sparse ratings. Such transfer of knowledge helps in addressing the data sparseness and cold start issues in tra-ditional recommender systems. Although cross-domain recommendations have evolved significantly, yet employment of various factors, such as time, trust, and location remains a challenge. Most of the existing approaches ignore the important fact that at what specific time the user may be interested in the recom-mended item. Moreover, a person's trust level and sentiments may be influenced by the variation in the location and time, thereby affecting the decision making. In this paper, we propose a cross-domain rec-ommender system that not only takes into account the time at finer granularity levels (e.g., hours, days, weeks, etc.), but also considers a persons location, trust level, and sentiment analysis while computing recommendations. Our proposed model, named as, Trust-Aware Spatial-Temporal Activity based Denoising Autoencoder (TSTDAE), employs autoencoder-based deep-learning models to generate top-N recommendations for a given user and addresses the cold-start problem in the cross-domain scenario of 'User Overlap'. The proposed work is fivefold: i) Filter out the users' biased profiles based on sentiment analysis. ii) Learn the features using autoencoder and then perform clustering among the users of source and target domains to discover the best neighbors. iii) Compute the trust and ratio of preference bias between active user (the user to whom top-N items are recommended) and their neighbors and grade the neighbors based on unbiased preferences iv) Project the best time for recommending the items to an active user and generate the top-N recommendations. We have evaluated the proposed model on a public dataset of e-commerce retail service 'AliExpress' for the evaluation metrics: Precision, Mean Absolute Precision (MAP), Normalized Discounted Cumulative Gain (NDCG), and Hit Ratio (HR). The experimental results showed improved performance of the proposed system over the existing models.(c) 2022 Elsevier B.V. All rights reserved.
+C1 [Ahmed, Adeel; Saleem, Khalid; Rashid, Umer] Quaid i Azam Univ, Dept Comp Sci, Islamabad 45320, Pakistan.
+   [Khalid, Osman] COMSATS Univ, Dept Comp Sci, Abbottabad Campus, Islamabad, Pakistan.
+   [Gao, Jiechao] Univ Virginia, Dept Comp Sci, Charlottesville, VA USA.
+C3 Quaid I Azam University; COMSATS University Islamabad (CUI); University
+   of Virginia
+RP Ahmed, A (corresponding author), Quaid i Azam Univ, Dept Comp Sci, Islamabad 45320, Pakistan.
+EM adeel.ahmed@cs.qau.edu.pk; ksaleem@qau.edu.pk; osman@cuiatd.edu.pk;
+   jg5ycn@virginia.edu; umerrashid@qau.edu.pk
+RI Khalid, Osman/LNQ-2109-2024; Gao, Jiechao/AAV-1830-2021; Saleem,
+   Khalid/ACQ-6881-2022; Ahmed, Adeel/IUP-7128-2023; Rashid,
+   Umer/AGW-1380-2022; Rashid, Umer/AGW-1380-2022
+OI Ahmed, Adeel/0000-0001-7733-3370; Rashid, Umer/0000-0002-2419-3172;
+   Rashid, Umer/0000-0002-3453-7979
+NR 78
+TC 16
+Z9 20
+U1 0
+U2 27
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0925-2312
+EI 1872-8286
+J9 NEUROCOMPUTING
+JI Neurocomputing
+PD OCT 28
+PY 2022
+VL 511
+BP 477
+EP 494
+DI 10.1016/j.neucom.2022.09.023
+EA SEP 2022
+PG 18
+WC Computer Science, Artificial Intelligence
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science
+GA 6I1OT
+UT WOS:000885899000010
+DA 2026-10-31
+ER
+
+PT C
+AU Vlasov, A
+   Shevkunov, I
+   Egiazarian, K
+   Gurovich, A
+   Rozhkov, D
+   Närhi, M
+   Viheriälä, J
+   Guina, M
+AF Vlasov, Aleksandr
+   Shevkunov, Igor
+   Egiazarian, Karen
+   Gurovich, Andrei
+   Rozhkov, Denis
+   Naerhi, Mikko
+   Viheriaelae, Jukka
+   Guina, Mircea
+GP IEEE
+TI Advancing Microscopy Techniques for Accurate Alignment in Photonic
+   Integration
+SO 2025 IMAPS NORDIC CONFERENCE ON MICROELECTRONICS PACKAGING, NORDPAC
+LA English
+DT Proceedings Paper
+CT 2025 Nordic Conference on Microelectronics Packaging-NORDPAC-Annual
+CY JUN 10-12, 2025
+CL Copenhagen, DENMARK
+DE assembly processes; laser-assisted bonding; photonic integration;
+   heterogeneous integration; silicon devices; silicon photonics;
+   through-silicon vision; infrared imaging; infrared microscopy
+ID SILICON; ABSORPTION; SETUP
+AB The constantly shifting landscape of information technology-spurred by advancements in artificial intelligence, cloud computing, search engines, e-commerce, and Big Data-has intensified the demand for new application spaces. Although photonics is instrumental in broadening worldwide information networks, contemporary requirements favor tightly integrated solutions over standalone components. This shift necessitates advanced methodologies capable of delivering stringent alignment tolerances for photonic devices, rapid assembly, and consistent reproducibility at volume. Precise alignment is paramount, since even minor deviations can significantly decrease optical coupling efficiency, device performance, and productivity in high-throughput manufacturing.
+   A key strategy for addressing these challenges lies in Short Wavelength Infrared (SWIR) imaging, which exploits silicon's transparency at wavelengths above 1 mu m to enable real-time observation of bonding interfaces through the silicon substrate-using a bottom-illumination architecture. As silicon photonics gains traction, achieving waveguide-to-waveguide alignment before and controlling it after assembly to sub-micrometer accuracy becomes increasingly critical, preventing unacceptably high coupling loss. In this work, we showcase the further development of a Through-Silicon Microscopy (TSM) system that unites an infrared imaging channel with a laser-irradiation channel for efficient and energy-effective Laser-Assisted Bonding (LAB) assembly process. By combining classical optical system design principles with cutting-edge imaging and beam-shaping approaches, we established optimal system parameters through finite element and ray-tracing simulations. The result is a powerful platform for next-generation photonic integration, delivering precise, high-throughput characterization and alignment with minimal thermal-induced warpage. The design was motivated by the need to overcome a key limitation in hybrid photonic integration: sub-micron alignment under realistic bonding conditions. Unlike prior through-silicon imaging systems, our configuration simultaneously optimizes imaging quality and irradiation efficiency, enabling real-time alignment and bonding in a compact, production-compatible setup.
+   Central to this design is a cost-effective TSM setup featuring bottom illumination/irradiation architecture and a dedicated laser channel for LAB. This configuration supports a rapid, energy-efficient, and flexible bonding procedures, simultaneously ensuring sub-mu m alignment for heterogeneous photonic integration. Overall, our findings underline the versatility and scalability of this approach, positioning it as a compelling solution for contemporary photonics challenges.
+C1 [Vlasov, Aleksandr; Gurovich, Andrei; Viheriaelae, Jukka; Guina, Mircea] Tampere Univ, Fac Engn & Nat Sci, Phys Unit, Optoelect Res Ctr, Tampere, Finland.
+   [Shevkunov, Igor; Egiazarian, Karen] Tampere Univ, Fac Informat Technol & Commun Sci, Computat Imaging Grp, Tampere, Finland.
+   [Naerhi, Mikko] Tampere Univ, Fac Engn & Nat Sci, Adv Coherent Sources Grp, Phys Unit, Tampere, Finland.
+   [Gurovich, Andrei] Ampliconyx Oy, Tampere, Finland.
+   [Rozhkov, Denis] TU Ilmenau, Ilmenau, Germany.
+C3 Tampere University; Tampere University; Tampere University; Technische
+   Universitat Ilmenau
+RP Vlasov, A (corresponding author), Tampere Univ, Fac Engn & Nat Sci, Phys Unit, Optoelect Res Ctr, Tampere, Finland.
+EM aleksandr.vlasov@tuni.fi
+RI Guina, Mircea/F-4183-2014; Vlasov, Aleksandr/Q-2028-2019; Eguiazarian,
+   Karen/G-4299-2014
+FU Academy of Finland [336357]
+FX This work was supported by the Academy of Finland (project no. 336357,
+   PROFI 6 - TAU Imaging Research Platform)
+NR 41
+TC 0
+Z9 0
+U1 0
+U2 2
+PU IEEE
+PI NEW YORK
+PA 345 E 47TH ST, NEW YORK, NY 10017 USA
+BN 979-8-3315-2552-1; 978-91-89971-83-7
+PY 2025
+PG 6
+WC Engineering, Electrical & Electronic; Optics
+WE Conference Proceedings Citation Index - Science (CPCI-S)
+SC Engineering; Optics
+GA BZ1YA
+UT WOS:001546505400001
+DA 2026-10-31
+ER
+
+PT J
+AU Rosário, AT
+   Raimundo, R
+AF Rosario, Alberico Travassos
+   Raimundo, Ricardo
+TI Internet of Things and Distributed Computing Systems in Business Models
+SO FUTURE INTERNET
+LA English
+DT Review
+DE internet of things; distributed computer systems; business
+ID SUSTAINABILITY; ARCHITECTURE; CLOUD; IOT
+AB The integration of the Internet of Things (IoT) and Distributed Computing Systems (DCS) is transforming business models across industries. IoT devices allow immediate monitoring of equipment and processes, mitigating lost time and enhancing efficiency. In this case, manufacturing companies use IoT sensors to monitor machinery, predict failures, and schedule maintenance. Also, automation via IoT reduces manual intervention, resulting in boosted productivity in smart factories and automated supply chains. IoT devices generate this vast amount of data, which businesses analyze to gain insights into customer behavior, operational inefficiencies, and market trends. In turn, Distributed Computing Systems process this data, providing actionable insights and enabling advanced analytics and machine learning for future trend predictions. While, IoT facilitates personalized products and services by collecting data on customer preferences and usage patterns, enhancing satisfaction and loyalty, IoT devices support new customer interactions, like wearable health devices, and enable subscription-based and pay-per-use models in transportation and utilities. Conversely, real-time monitoring enhances security, as distributed systems quickly respond to threats, ensuring operational safety. It also aids regulatory compliance by providing accurate operational data. In this way, this study, through a Bibliometric Literature Review (LRSB) of 91 screened pieces of literature, aims at ascertaining to what extent the aforementioned capacities, overall, enhance business models, in terms of efficiency and effectiveness. The study concludes that those systems altogether leverage businesses, promoting competitive edge, continuous innovation, and adaptability to market dynamics. In particular, overall, the integration of both IoT and Distributed Systems in business models augments its numerous advantages: it develops smart infrastructures e.g., smart grids; edge computing that allows data processing closer to the data source e.g., autonomous vehicles; predictive analytics, by helping businesses anticipate issues e.g., to foresee equipment failures; personalized services e.g., through e-commerce platforms of personalized recommendations to users; enhanced security, while reducing the risk of centralized attacks e.g., blockchain technology, in how IoT and Distributed Computing Systems altogether impact business models. Future research avenues are suggested.
+C1 [Rosario, Alberico Travassos] Univ Europeia, Res Unit Governance Competitiveness & Publ Pol GOV, P-1200649 Lisbon, Portugal.
+   [Raimundo, Ricardo] ISEC Lisboa, Super Lisbon Inst Educ & Sci, Inst Super Educ & Ciencias, P-1750142 Lisbon, Portugal.
+   [Raimundo, Ricardo] Univ Europeia, IADE Fac Design Tecnol & Comunicacao, P-1200649 Lisbon, Portugal.
+C3 Universidade Europeia; Universidade Europeia
+RP Rosário, AT (corresponding author), Univ Europeia, Res Unit Governance Competitiveness & Publ Pol GOV, P-1200649 Lisbon, Portugal.
+EM alberico@ua.pt; ricardo.raimundo@iseclisboa.pt
+RI Rosário, Albérico/AAT-7696-2020; Raimundo, Ricardo Jorge/KCY-7128-2024
+OI Rosário, Albérico/0000-0003-4793-4110; Raimundo, Ricardo
+   Jorge/0000-0002-7022-9447
+FU Research Unit on Governance, Competitiveness and Public Policies -
+   national funds through FCT-Fundacao para a Ciencia e a Tecnologia
+   [UIDB/04058/2020, UIDP/04058/2020]; ISEC Lisboa
+FX The first author received financial support from the Research Unit on
+   Governance, Competitiveness and Public Policies (UIDB/04058/2020) +
+   (UIDP/04058/2020), funded by national funds through FCT-Fundacao para a
+   Ciencia e a Tecnologia, and the second author received financial support
+   from ISEC Lisboa. Both entities provided invaluable support.
+NR 102
+TC 6
+Z9 7
+U1 2
+U2 18
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+SN 1999-5903
+J9 FUTURE INTERNET
+JI Future Internet
+PD OCT
+PY 2024
+VL 16
+IS 10
+AR 384
+DI 10.3390/fi16100384
+PG 27
+WC Computer Science, Information Systems
+WE Emerging Sources Citation Index (ESCI)
+SC Computer Science
+GA K2Y9D
+UT WOS:001342595300001
+OA Green Accepted, gold
+DA 2026-10-31
+ER
+
+PT J
+AU Zhang, MJ
+   Zhang, YJ
+   Yang, JQ
+   Yao, B
+AF Zhang, Mingjun
+   Zhang, Yujing
+   Yang, Jianqing
+   Yao, Bing
+TI Exploring The Discrete Mathematical Models of Express Logistics Networks
+SO JOURNAL OF ELECTRONICS & INFORMATION TECHNOLOGY
+LA Chinese
+DT Article
+DE Express logistics networks; Topological model; Optimization algorithm;
+   Computation complexity; Weighted graph
+AB Objective With the rapid growth of e-commerce, express delivery volumes have surged, placing increased demands on existing logistics infrastructure and operational models. An efficient express logistics network can help reduce costs, improve transportation efficiency, and enhance logistics management. Therefore, analyzing the structure and operation of express logistics networks, as well as identifying ways to optimize these networks, has become a critical focus for logistics companies. The goal is to improve operational efficiency and support balanced regional economic development. Current research on express logistics networks involves constructing various models, such as mathematical optimization models, decision models, and network evaluation models, and applying algorithms like heuristic, genetic, and greedy algorithms, as well as those based on complex network theory, to optimize network structure, performance, and planning decisions. However, a limitation of existing studies is the lack of models closely aligned with the practical realities of express logistics, and the absence of effective new algorithms to address the complex, evolving challenges faced by express logistics networks. This study proposes a novel discrete mathematical model, also known as a topology model, for express logistics networks from the perspective of graph theory. The model comprises a road network (physical network), a topology network (mathematical model), and an information network (soft control system), providing a closer alignment with real-world express logistics scenarios. Through both qualitative and quantitative analyses of the model, along with the design of corresponding optimization algorithms, this research offers a reference for the in-depth study and scientific optimization of express logistics networks. Methods This study employs various methods: (1) Mathematical Model Construction: A new discrete mathematical model for express logistics networks is developed, accounting for the nonlinear, stochastic, and discrete characteristics of the network. The model integrates physical, topological, and informational networks. (2) Qualitative Analysis: The topology model of the express logistics network is qualitatively analyzed using graph theory concepts and algorithms, where the network topology model is represented as a weighted structure in graph theory. (3) Quantitative Analysis: The mathematical model is analyzed quantitatively using statistical parameters, optimization algorithms, and other mathematical techniques. The edges in the topological model are assigned route length weights, and new optimization algorithms-such as the distribution algorithm, control set algorithm, and pre-designated subgraph algorithm-are proposed to optimize the express logistics network topology. (4) Case Study and Optimization: The topology model is applied to the express logistics network in the central district of Lanzhou City (Chengguan District), where corresponding optimization algorithms are implemented. Solutions to challenges, such as the computational complexity of the model, are proposed. Results and Discussions The mathematical model in this study is a topological graph based on graph theory, where various matrices are used to input the express logistics network's topology into the computer for subsequent calculations. Innovation 1: A topological model of the express logistics network is created.
+   Innovation 2: The topological model of the express logistics network is optimized and quantitatively analyzed, and a minimum weight path m-control set algorithm (m >= 2) and a pre-designated subgraph control algorithm are developed(Algorithm 3, Algorithm 4). These models and algorithms are then applied to the study of the express logistics network in the Chengguan District of Lanzhou City. Innovation 3: In response to the large-scale data and the limitations in computer computing power, as well as the absence of a super-large computer at the author's institution, the large-scale matrix calculation is divided into smaller regional matrices for optimized computation. Innovation 4: Different optimization algorithms are selected for different areas of the road network map of Lanzhou City's Chengguan District (Fig. 4, Fig. 5). Multiple calculation results are integrated to obtain the minimum weight path of the pre-designated subgraph for the Chengguan District, validating the effectiveness of the model and algorithms. Conclusions This study addresses existing issues in express logistics network research through the aforementioned work and innovations. A new model and new algorithms, better suited to practical logistics scenarios, are developed. Based on the case study, new problems and methods are proposed, offering further possibilities for optimizing express logistics networks. With the rapid development of emerging technologies such as the Internet of Things, big data, and artificial intelligence, future research could focus on deeply integrating these technologies to enable real-time and accurate collection and analysis of logistics data. Access to high-quality and diverse data can further improve the accuracy of the model's calculations and enhance intelligent decision-making capabilities. This study has only considered assigning route length weights to the edges in the topological model; future work may explore multi-objective, multi-weight optimization models for express logistics networks to meet the practical decision-making needs of different logistics service providers.
+C1 [Zhang, Mingjun; Zhang, Yujing; Yang, Jianqing] Lanzhou Univ Finance & Econ, Sch Informat Engn & Artificial Intelligence, Lanzhou 730020, Peoples R China.
+   [Zhang, Mingjun] Cansu Prov Key Lab Smart Commerce, Lanzhou 730020, Peoples R China.
+   [Yao, Bing] Northwest Normal Univ, Coll Math & Stat, Lanzhou 730070, Peoples R China.
+C3 Lanzhou University of Finance & Economics; Northwest Normal University -
+   China
+RP Zhang, YJ (corresponding author), Lanzhou Univ Finance & Econ, Sch Informat Engn & Artificial Intelligence, Lanzhou 730020, Peoples R China.
+EM zyjdm@qq.com
+RI Zhang, Yujing/ABB-3590-2021
+FU National Natural Science Foundation of China [61363060, 61662066];
+   Lanzhou University of Finance and Economics Research Funding Programme
+   [Lzufe2022B-002]; Natural Science Foundation of Gansu Province
+   [23JRRA1785, 25JRRA232]
+FX The National Natural Science Foundation of China (61363060, 61662066) ,
+   Lanzhou University of Finance and Economics Research Funding Programme
+   (Lzufe2022B-002) , The Natural Science Foundation of Gansu Province
+   (23JRRA1785, 25JRRA232)
+NR 20
+TC 0
+Z9 0
+U1 1
+U2 6
+PU CHINESE ACAD SCIENCES, INST ELECTRONICS
+PI BEIJING
+PA PO BOX 2702, BEIJING, 100190, PEOPLES R CHINA
+SN 1009-5896
+J9 J ELECTRON INF TECHN
+JI J. Electron. Inf. Technol.
+PD MAR
+PY 2025
+VL 47
+IS 3
+BP 769
+EP 779
+DI 10.11999/JEIT240767
+PG 11
+WC Engineering, Electrical & Electronic
+WE Emerging Sources Citation Index (ESCI)
+SC Engineering
+GA 2ZV4S
+UT WOS:001495254500006
+DA 2026-10-31
+ER
+
+EF
